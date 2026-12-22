@@ -1,0 +1,478 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AFCAT CBT Workspace — CadetDrill</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d480359784383c38===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0066CC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0052A3',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#334155',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#0F172A',
+        'light-tertiary': '#4F46E5',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0E7FF',
+        'light-on-tertiary-container': '#312E81',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F4F7FF',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F4F7FF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5FD',
+        'light-surface-container': '#E6EEFA',
+        'light-surface-container-high': '#DCE6F7',
+        'light-surface-container-highest': '#D1DFF4',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#93C5FD',
+        'dark-primary': '#60A5FA',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#CBD5E1',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#F1F5F9',
+        'dark-tertiary': '#A5B4FC',
+        'dark-on-tertiary': '#1E1B4B',
+        'dark-tertiary-container': '#3730A3',
+        'dark-on-tertiary-container': '#E0E7FF',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0B1120',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263348',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#0066CC',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.9px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.05px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .aurora-canvas {
+      background-color: #EAF0FF;
+      background-image:
+        radial-gradient(at 8% 12%, rgba(167, 206, 255, 0.72) 0px, transparent 52%),
+        radial-gradient(at 90% 10%, rgba(203, 184, 255, 0.68) 0px, transparent 48%),
+        radial-gradient(at 84% 82%, rgba(163, 236, 224, 0.64) 0px, transparent 52%),
+        radial-gradient(at 14% 86%, rgba(255, 209, 184, 0.56) 0px, transparent 48%);
+    }
+    .liquid-glass-pill {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.70) 0%, rgba(255, 255, 255, 0.44) 100%);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.10), inset 0 1.5px 1px rgba(255, 255, 255, 0.96), inset 0 -1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .liquid-glass-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.68) 0%, rgba(255, 255, 255, 0.44) 100%);
+      backdrop-filter: blur(26px) saturate(185%);
+      -webkit-backdrop-filter: blur(26px) saturate(185%);
+      border: 1px solid rgba(255, 255, 255, 0.80);
+      box-shadow: 0 16px 40px -12px rgba(15, 23, 42, 0.10), inset 0 1.5px 1px rgba(255, 255, 255, 0.94), inset 0 -1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .liquid-glass-option {
+      background: rgba(255, 255, 255, 0.58);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.86);
+      box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.94);
+    }
+    .liquid-btn-primary {
+      box-shadow: 0 8px 20px -6px rgba(0, 102, 204, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.42);
+    }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="aurora-canvas text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- AFCAT C-DAC Floating Pill Top Bar + 4-Section Switcher -->
+    <div class="sticky top-0 z-30 pt-gutter-md px-gutter-lg flex flex-col gap-gutter-sm">
+      <header class="max-w-7xl w-full mx-auto h-14 px-gutter-lg rounded-full liquid-glass-pill flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../student-dashboard/StudentDashboard.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Exit</span>
+          </a>
+          <span class="text-light-outline-variant">|</span>
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container">AFCAT 01/2026</span>
+            <h1 data-design-text-token="title-md" class="hidden sm:block font-title text-title-md text-light-on-surface">IAF Computer Based Test</h1>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <span data-design-text-token="label-sm" class="hidden sm:inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/60">
+            Medium: English Only
+          </span>
+
+          <div class="flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/60">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">timer</span>
+            <span id="afcat-timer" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">01:38:45</span>
+          </div>
+
+          <div class="hidden md:flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant/60">
+            <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center">AS</div>
+            <div class="flex flex-col leading-tight">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Aarav Sharma</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">AF26-041982</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- 4-Section AFCAT CBT Pill Bar (100 Qs Total) -->
+      <div class="max-w-7xl w-full mx-auto px-gutter-md py-gutter-xs rounded-full liquid-glass-pill flex items-center justify-between gap-gutter-md overflow-x-auto">
+        <div role="tablist" aria-label="AFCAT Exam Sections" class="flex items-center gap-gutter-xs">
+          <button type="button" role="tab" aria-selected="false" data-sec="ga" class="afcat-sec-tab px-gutter-md py-gutter-xs rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change">
+            General Awareness (25)
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-sec="verbal" class="afcat-sec-tab px-gutter-md py-gutter-xs rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change">
+            Verbal Ability (30)
+          </button>
+          <button type="button" role="tab" aria-selected="true" data-sec="num" class="afcat-sec-tab px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-light-primary text-light-on-primary whitespace-nowrap transition-colors duration-state-change">
+            Numerical Ability (20)
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-sec="reason" class="afcat-sec-tab px-gutter-md py-gutter-xs rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change">
+            Reasoning &amp; Military Aptitude (25)
+          </button>
+        </div>
+        <span data-design-text-token="mono-sm" class="hidden lg:inline font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0 pr-gutter-sm">100 Qs · 300 Marks</span>
+      </div>
+    </div>
+
+    <!-- Main Split CBT Workspace -->
+    <div class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left: Frosted-Glass CBT Question Area (8 cols) -->
+      <main class="lg:col-span-8 liquid-glass-card rounded-lg overflow-hidden flex flex-col">
+        <!-- Thin Cobalt Progress Bar -->
+        <div class="h-1.5 w-full bg-light-surface-container">
+          <div class="h-full bg-light-primary rounded-r-full transition-all duration-state-change" style="width: 40%"></div>
+        </div>
+
+        <!-- Question Meta Header -->
+        <div class="px-gutter-xl py-gutter-md border-b border-light-outline-variant/60 flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md">
+            <span id="afcat-q-num" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">Question No. 08 of 20</span>
+            <span id="afcat-q-topic" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">· Numerical Ability · Boats &amp; Streams</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant/60">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">+3.0</span>
+            <span class="text-light-outline-variant">/</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-error tabular-nums">-1.0</span>
+          </div>
+        </div>
+
+        <!-- Question Stem & Pill Radio Options -->
+        <section class="p-gutter-xl flex-1 flex flex-col gap-gutter-xl">
+          <p id="afcat-q-stem" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface max-w-prose text-pretty">
+            A boat travels 36 km downstream in 3 hours and 24 km upstream in 4 hours. What is the speed of the stream in km/hr?
+          </p>
+
+          <div id="afcat-options" class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Answer choices">
+            <button type="button" data-choice="A" class="afcat-opt text-left liquid-glass-option rounded-full px-gutter-lg py-gutter-sm hover:border-light-primary transition-colors duration-state-change flex items-center gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="opt-letter font-mono text-mono-sm w-7 h-7 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface shrink-0">A</span>
+              <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-light-on-surface">2.5 km/hr</span>
+            </button>
+
+            <button type="button" data-choice="B" class="afcat-opt text-left liquid-glass-option rounded-full px-gutter-lg py-gutter-sm hover:border-light-primary transition-colors duration-state-change flex items-center gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="opt-letter font-mono text-mono-sm w-7 h-7 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface shrink-0">B</span>
+              <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-light-on-surface">3.0 km/hr</span>
+            </button>
+
+            <button type="button" data-choice="C" class="afcat-opt text-left liquid-glass-option rounded-full px-gutter-lg py-gutter-sm hover:border-light-primary transition-colors duration-state-change flex items-center gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="opt-letter font-mono text-mono-sm w-7 h-7 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface shrink-0">C</span>
+              <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-light-on-surface">4.5 km/hr</span>
+            </button>
+
+            <button type="button" data-choice="D" class="afcat-opt text-left liquid-glass-option rounded-full px-gutter-lg py-gutter-sm hover:border-light-primary transition-colors duration-state-change flex items-center gap-gutter-md">
+              <span data-design-text-token="mono-sm" class="opt-letter font-mono text-mono-sm w-7 h-7 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface shrink-0">D</span>
+              <span data-design-text-token="body-md" class="opt-text font-body text-body-md text-light-on-surface">6.0 km/hr</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Authentic C-DAC CBT Bottom Action Bar -->
+        <div class="px-gutter-xl py-gutter-md border-t border-light-outline-variant/60 flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button id="afcat-btn-review" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-warning-container text-on-warning-container px-gutter-lg py-gutter-xs rounded-full font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">flag</span>
+              <span data-design-text-token="label-lg">Mark for Review &amp; Next</span>
+            </button>
+
+            <button id="afcat-btn-clear" type="button" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Clear Response</span>
+            </button>
+          </div>
+
+          <button id="afcat-btn-save" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-xl py-gutter-xs rounded-full font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shadow-sm">
+            <span data-design-text-token="label-lg">Save &amp; Next</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </main>
+
+      <!-- Right: Frosted-Glass 5-State CBT Question Palette + Submit (4 cols) -->
+      <aside class="lg:col-span-4 liquid-glass-card rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant/60">
+          <h2 id="afcat-palette-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Numerical Ability Palette</h2>
+          <span id="afcat-palette-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">20 Qs</span>
+        </div>
+
+        <!-- 5-State CBT Legend (C-DAC / TCS iON Standard) -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="w-3 h-3 rounded-full bg-success-container inline-block shrink-0"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Answered (6)</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="w-3 h-3 rounded-full bg-light-error-container inline-block shrink-0"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Not Answered (2)</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="w-3 h-3 rounded-full bg-warning-container inline-block shrink-0"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Marked Review (1)</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="w-3 h-3 rounded-full bg-light-surface-container inline-block shrink-0"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Not Visited (10)</span>
+          </div>
+          <div class="col-span-2 flex items-center gap-gutter-xs">
+            <span class="w-3 h-3 rounded-full bg-light-primary inline-block shrink-0"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Answered &amp; Marked for Review (1 — Evaluated)</span>
+          </div>
+        </div>
+
+        <!-- 20-Question Grid -->
+        <div id="afcat-palette-grid" class="grid grid-cols-5 gap-gutter-sm">
+          <button type="button" class="h-9 rounded-full bg-success-container text-on-success-container font-mono text-mono-sm tabular-nums">01</button>
+          <button type="button" class="h-9 rounded-full bg-success-container text-on-success-container font-mono text-mono-sm tabular-nums">02</button>
+          <button type="button" class="h-9 rounded-full bg-light-error-container text-light-on-error-container font-mono text-mono-sm tabular-nums">03</button>
+          <button type="button" class="h-9 rounded-full bg-success-container text-on-success-container font-mono text-mono-sm tabular-nums">04</button>
+          <button type="button" class="h-9 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-sm tabular-nums">05</button>
+          <button type="button" class="h-9 rounded-full bg-success-container text-on-success-container font-mono text-mono-sm tabular-nums">06</button>
+          <button type="button" class="h-9 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums shadow-sm">07</button>
+          <button type="button" class="h-9 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm tabular-nums">08</button>
+          <button type="button" class="h-9 rounded-full bg-light-error-container text-light-on-error-container font-mono text-mono-sm tabular-nums">09</button>
+          <button type="button" class="h-9 rounded-full bg-success-container text-on-success-container font-mono text-mono-sm tabular-nums">10</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">11</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">12</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">13</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">14</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">15</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">16</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">17</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">18</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">19</button>
+          <button type="button" class="h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant font-mono text-mono-sm tabular-nums">20</button>
+        </div>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant/60 flex flex-col gap-gutter-md">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            AFCAT Rule: +3 marks per correct answer, −1 mark per wrong answer. Answered &amp; Marked responses are evaluated.
+          </p>
+          <a href="../quiz-results/QuizResults.html" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shadow-sm">
+            <span data-design-text-token="label-lg">Submit AFCAT Test</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var sections = {
+        ga: {
+          title: 'General Awareness Palette',
+          count: '25 Qs',
+          qNum: 'Question No. 18 of 25',
+          topic: '· General Awareness · Defence Exercises',
+          stem: 'Which bilateral air exercise is conducted annually between the Indian Air Force and the French Air and Space Force?',
+          opts: ['Exercise Varuna', 'Exercise Shakti', 'Exercise Garuda', 'Exercise Indra']
+        },
+        verbal: {
+          title: 'Verbal Ability Palette',
+          count: '30 Qs',
+          qNum: 'Question No. 12 of 30',
+          topic: '· Verbal Ability · Idioms & Phrases',
+          stem: 'Choose the closest meaning of the idiom: "To rest on one\'s laurels".',
+          opts: ['To work tirelessly without sleep', 'To be complacent after past success', 'To surrender in battle', 'To retire early from service']
+        },
+        num: {
+          title: 'Numerical Ability Palette',
+          count: '20 Qs',
+          qNum: 'Question No. 08 of 20',
+          topic: '· Numerical Ability · Boats & Streams',
+          stem: 'A boat travels 36 km downstream in 3 hours and 24 km upstream in 4 hours. What is the speed of the stream in km/hr?',
+          opts: ['2.5 km/hr', '3.0 km/hr', '4.5 km/hr', '6.0 km/hr']
+        },
+        reason: {
+          title: 'Reasoning & Military Aptitude',
+          count: '25 Qs',
+          qNum: 'Question No. 05 of 25',
+          topic: '· Military Aptitude · Odd One Out',
+          stem: 'Select the aircraft that is the odd one out from the given Indian Air Force fleet options:',
+          opts: ['Dassault Rafale', 'Sukhoi Su-30MKI', 'HAL Tejas', 'Boeing C-17 Globemaster III']
+        }
+      };
+
+      var tabs = document.querySelectorAll('.afcat-sec-tab');
+      var opts = document.querySelectorAll('.afcat-opt');
+      var clearBtn = document.getElementById('afcat-btn-clear');
+
+      function resetOptions() {
+        opts.forEach(function (b) {
+          b.classList.remove('border-light-primary', 'bg-light-tertiary-container/40');
+          b.classList.add('border-light-outline-variant/70', 'bg-light-surface-container-lowest/90');
+          var letter = b.querySelector('.opt-letter');
+          letter.classList.remove('bg-light-primary', 'text-light-on-primary');
+          letter.classList.add('bg-light-surface-container', 'text-light-on-surface');
+        });
+      }
+
+      opts.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          resetOptions();
+          btn.classList.remove('border-light-outline-variant/70', 'bg-light-surface-container-lowest/90');
+          btn.classList.add('border-light-primary', 'bg-light-tertiary-container/40');
+          var letter = btn.querySelector('.opt-letter');
+          letter.classList.remove('bg-light-surface-container', 'text-light-on-surface');
+          letter.classList.add('bg-light-primary', 'text-light-on-primary');
+        });
+      });
+
+      clearBtn.addEventListener('click', resetOptions);
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-sec');
+          var data = sections[key];
+          if (!data) return;
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.classList.toggle('bg-light-primary', active);
+            t.classList.toggle('text-light-on-primary', active);
+            t.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          document.getElementById('afcat-palette-title').textContent = data.title;
+          document.getElementById('afcat-palette-count').textContent = data.count;
+          document.getElementById('afcat-q-num').textContent = data.qNum;
+          document.getElementById('afcat-q-topic').textContent = data.topic;
+          document.getElementById('afcat-q-stem').textContent = data.stem;
+          opts.forEach(function (o, i) {
+            o.querySelector('.opt-text').textContent = data.opts[i];
+          });
+          resetOptions();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
