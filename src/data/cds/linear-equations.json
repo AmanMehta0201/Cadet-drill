@@ -1,0 +1,482 @@
+{
+  "chapter": "Linear Equations",
+  "slug": "linear-equations",
+  "questions": [
+    {
+      "id": "le-002",
+      "question": "A number is subtracted from three-fourth of itself, the value so obtained is $-130$. Then, what is the number?",
+      "options": ["$540$", "$560$", "$420$", "$520$"],
+      "answer": 3,
+      "explanation": "Let the number be $x$. Then $\\dfrac{3x}{4} - x = -130 \\Rightarrow -\\dfrac{x}{4} = -130 \\Rightarrow x = 520$."
+    },
+    {
+      "id": "le-003",
+      "question": "Sum of two numbers is 21 and their difference is 11, then the greatest number is",
+      "options": ["$5$", "$16$", "$9$", "$10$"],
+      "answer": 1,
+      "explanation": "$x + y = 21$ and $x - y = 11$. Adding gives $2x = 32$, so $x = 16$."
+    },
+    {
+      "id": "le-004",
+      "question": "Which of the following equations have $x = 2$ and $y = 1$ as a solution?\nI. $2x + 5y = 9$\nII. $5x + 3y = 14$\nIII. $2x + 3y = 7$\nIV. $2x - 3y = 1$",
+      "options": ["I and IV", "II and III", "Only I", "I, III and IV"],
+      "answer": 3,
+      "explanation": "Substituting $(2, 1)$: I gives $9$, III gives $7$ and IV gives $1$; II gives $5(2)+3(1) = 13 \\ne 14$."
+    },
+    {
+      "id": "le-005",
+      "question": "The solution of the pair of equations $x + 2y = 1.6$ and $x + \\dfrac{y}{2} = \\dfrac{7}{10}$ is",
+      "options": ["$x = \\dfrac{2}{5}, y = \\dfrac{3}{5}$", "$x = \\dfrac{2}{3}, y = \\dfrac{5}{3}$", "$x = \\dfrac{2}{5}, y = \\dfrac{5}{3}$", "$x = \\dfrac{3}{5}, y = \\dfrac{2}{5}$"],
+      "answer": 0,
+      "explanation": "Multiplying by 10 gives $10x + 20y = 16$ and $10x + 5y = 7$. Subtracting, $15y = 9 \\Rightarrow y = \\dfrac{3}{5}$, $x = \\dfrac{2}{5}$."
+    },
+    {
+      "id": "le-006",
+      "question": "A system of two simultaneous linear equations in two variables has a unique solution if their graphs",
+      "options": ["are coincident", "are parallel", "intersect in one point", "None of these"],
+      "answer": 2,
+      "explanation": "A unique solution corresponds to two lines intersecting at one point."
+    },
+    {
+      "id": "le-007",
+      "question": "The system of equations $6x + 5y = 11$ and $9x + \\dfrac{15}{2}y = 21$ has",
+      "options": ["a unique solution", "many solutions", "no solution", "None of these"],
+      "answer": 2,
+      "explanation": "$\\dfrac{a_1}{a_2} = \\dfrac{6}{9} = \\dfrac{2}{3}$ and $\\dfrac{b_1}{b_2} = \\dfrac{5}{15/2} = \\dfrac{2}{3}$ but $\\dfrac{c_1}{c_2} = \\dfrac{11}{21}$. Hence the system is inconsistent and has no solution."
+    },
+    {
+      "id": "le-008",
+      "question": "The sum of two numbers is 2490 and if 6.5% of one number is equal to 8.5% of the other, then numbers are",
+      "options": ["1414, 1076", "1411, 1079", "1412, 1078", "None of these"],
+      "answer": 1,
+      "explanation": "Let the numbers be $x$ and $2490 - x$. Then $\\dfrac{13x}{200} = \\dfrac{17(2490-x)}{200}$, giving $x = 1411$ and $2490 - x = 1079$."
+    },
+    {
+      "id": "le-009",
+      "question": "Given two linear equations $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$, if $\\dfrac{a_1}{a_2} \\ne \\dfrac{b_1}{b_2}$, then the graph is",
+      "options": ["parallel", "intersecting at one point", "coincident", "None of these"],
+      "answer": 1,
+      "explanation": "Unequal ratios mean exactly one solution, so the two lines intersect at one point."
+    },
+    {
+      "id": "le-010",
+      "question": "For what value of $k$, the following equations will be inconsistent? $4x + 6y = 11$ and $2x + ky = 7$",
+      "options": ["$k = -3$", "$k = \\dfrac{12}{5}$", "$k = 12$", "$k = 3$"],
+      "answer": 3,
+      "explanation": "For inconsistency, $\\dfrac{4}{2} = \\dfrac{6}{k} \\ne \\dfrac{11}{7}$, so $k = 3$."
+    },
+    {
+      "id": "le-011",
+      "question": "For what value of $k$, the system of equations has infinitely many solutions $2x - ky = 4$ and $3x + 2y = 6$?",
+      "options": ["$\\dfrac{4}{3}$", "$-\\dfrac{4}{3}$", "$\\dfrac{2}{3}$", "$\\dfrac{3}{2}$"],
+      "answer": 1,
+      "explanation": "For infinitely many solutions, $\\dfrac{2}{3} = \\dfrac{-k}{2} = \\dfrac{4}{6}$, giving $k = -\\dfrac{4}{3}$."
+    },
+    {
+      "id": "le-012",
+      "question": "For what value of $\\alpha$, the system of equations $\\alpha x + 3y = \\alpha - 3$, $12x + \\alpha y = \\alpha$ will have a unique solution?",
+      "options": ["$\\alpha = \\pm 6$", "$\\alpha = 6$", "$\\alpha \\ne \\pm 6$", "$\\alpha = -6$"],
+      "answer": 2,
+      "explanation": "For a unique solution, $\\dfrac{\\alpha}{12} \\ne \\dfrac{3}{\\alpha}$, i.e. $\\alpha^2 \\ne 36$, so $\\alpha \\ne \\pm 6$."
+    },
+    {
+      "id": "le-013",
+      "question": "Consider the following statements:\nI. The solution of equations $2x + 3y = 425$ and $3x + 2y = 350$ is a positive integral pair.\nII. For $k = -2$, the equations $x - ky = 2$ and $3x + 6y = -5$ have infinitely many solutions.\nIII. $(2, 5)$ and $(-1, 3)$ are solutions of $2x + 5y = 13$.",
+      "options": ["Only I", "Both I and II", "Both II and III", "All of these"],
+      "answer": 0,
+      "explanation": "I: solving gives $x = 40$, $y = 115$, a positive integral pair. II: with $k=-2$ the equations become inconsistent, having no solution. III: $(2,5)$ gives $2(2)+5(5) = 29 \\ne 13$. Hence only I is correct."
+    },
+    {
+      "id": "le-014",
+      "question": "A horse and two cows together cost `680. If a horse costs `80 more than a cow, then the cost of horse is",
+      "options": ["`170", "`280", "`200", "`220"],
+      "answer": 1,
+      "explanation": "$x + 2y = 680$ and $x - y = 80$. Subtracting gives $3y = 600$, $y = 200$; hence $x = `280$."
+    },
+    {
+      "id": "le-015",
+      "question": "Sunita has 10 paise and 50 paise coins in her purse. If the total number of coins is 17 and their total value is `4.50, then number of 10 paise coins is",
+      "options": ["9", "7", "10", "5"],
+      "answer": 2,
+      "explanation": "$x + y = 17$ and $10x + 50y = 450$, i.e. $x + 5y = 45$. Subtracting gives $4y = 28$, $y = 7$; so $x = 10$."
+    },
+    {
+      "id": "le-017",
+      "question": "The line $3x - 5y = -10$ cuts Y-axis at",
+      "options": ["$(0, 2)$", "$(0, 1)$", "$(0, 3)$", "$(0, 4)$"],
+      "answer": 0,
+      "explanation": "On the Y-axis, $x = 0$, so $-5y = -10 \\Rightarrow y = 2$. The point is $(0, 2)$."
+    },
+    {
+      "id": "le-018",
+      "question": "The equations $px + q = 0$ and $rx + s = 0$ are consistent, if",
+      "options": ["$ps = qr$", "$ps + qr = 0$", "$pq - rs = 0$", "$pq + rs = 0$"],
+      "answer": 0,
+      "explanation": "The roots $x = -q/p$ and $x = -s/r$ must be equal, so $-\\dfrac{q}{p} = -\\dfrac{s}{r}$, giving $ps = qr$."
+    },
+    {
+      "id": "le-019",
+      "question": "A steamer goes downstream and covers the distance between two ports in 4 h while it covers the same distance upstream in 5 h. If the speed of the stream is 2 km/h, then the speed of the steamer in still water is",
+      "options": ["20 km/h", "19 km/h", "18 km/h", "19.5 km/h"],
+      "answer": 2,
+      "explanation": "$4(x + 2) = 5(x - 2) \\Rightarrow 4x + 8 = 5x - 10 \\Rightarrow x = 18$ km/h."
+    },
+    {
+      "id": "le-020",
+      "question": "The solution of the system of linear equations $0.4x + 0.3y = 1.7$ and $0.7x - 0.2y = 0.8$ is",
+      "options": ["$x = 3, y = 2$", "$x = 2, y = -3$", "$x = 2, y = 3$", "None of these"],
+      "answer": 2,
+      "explanation": "Multiplying by 10: $4x + 3y = 17$ and $7x - 2y = 8$. Multiplying the first by 2 and the second by 3 and adding gives $29x = 58$, $x = 2$; then $y = 3$."
+    },
+    {
+      "id": "le-021",
+      "question": "If $2x - 3y = 0$ and $7x + 2y = 0$, then find the value of $x + y$.",
+      "options": ["1", "2", "3", "0"],
+      "answer": 3,
+      "explanation": "The homogeneous system has $\\dfrac{a_1}{a_2} \\ne \\dfrac{b_1}{b_2}$, so the only solution is $x = y = 0$; hence $x + y = 0$."
+    },
+    {
+      "id": "le-022",
+      "question": "A man starts his job with a certain monthly salary and earns a fixed increment every year. If his salary was `1500 after 4 yr of service and `1800 after 10 yr of service. What was his starting salary?",
+      "options": ["`1300", "`1200", "`50", "`1100"],
+      "answer": 0,
+      "explanation": "$x + 4y = 1500$ and $x + 10y = 1800$. Subtracting gives $6y = 300$, $y = 50$; hence $x = `1300$."
+    },
+    {
+      "id": "le-023",
+      "question": "If $\\dfrac{44}{x + y} + \\dfrac{30}{x - y} = 10$ and $\\dfrac{55}{x + y} + \\dfrac{40}{x - y} = 13$, then find the value of $x$ and $y$.",
+      "options": ["$x = 2, y = 8$", "$x = 8, y = 3$", "$x = 8, y = 2$", "$x = 3, y = 8$"],
+      "answer": 1,
+      "explanation": "Put $A = \\dfrac{1}{x+y}$ and $B = \\dfrac{1}{x-y}$. Solving gives $A = \\dfrac{1}{11}$, $B = \\dfrac{1}{5}$, so $x + y = 11$ and $x - y = 5$; hence $x = 8$, $y = 3$."
+    },
+    {
+      "id": "le-024",
+      "question": "Consider the following sets of equations\nI. $2x - y = 0$ and $6x - 3y = 0$\nII. $3x - 4y = 0$ and $12x - 20y = 0$\nThen,",
+      "options": ["Both sets I and II possess unique solution", "Set I possesses unique solution and set II has infinitely many solutions", "Set I possesses infinitely many solutions and set II possess unique solution", "None of the sets I and II possesses a unique solution"],
+      "answer": 2,
+      "explanation": "In set I, $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} = \\dfrac{1}{3}$, giving infinitely many solutions. In set II, $\\dfrac{3}{12} \\ne \\dfrac{4}{20}$, giving a unique solution."
+    },
+    {
+      "id": "le-025",
+      "question": "A fraction becomes $\\dfrac{4}{5}$, if 1 is added to both numerator and denominator. If however 5 is subtracted from both numerator and denominator the fraction becomes $\\dfrac{1}{2}$. Then, the fraction is",
+      "options": ["$\\dfrac{7}{9}$", "$\\dfrac{9}{7}$", "$\\dfrac{3}{5}$", "$\\dfrac{4}{3}$"],
+      "answer": 0,
+      "explanation": "$\\dfrac{x+1}{y+1} = \\dfrac{4}{5} \\Rightarrow 5x - 4y = -1$ and $\\dfrac{x-5}{y-5} = \\dfrac{1}{2} \\Rightarrow 2x - y = 5$. Solving gives $x = 7$, $y = 9$."
+    },
+    {
+      "id": "le-026",
+      "question": "For what value of $k$, the following system of equations $3x + 4y = 6$ and $6x + 8y = k$ represents coincident lines?",
+      "options": ["12", "11", "13", "10"],
+      "answer": 0,
+      "explanation": "For coincident lines, $\\dfrac{3}{6} = \\dfrac{4}{8} = \\dfrac{6}{k}$, giving $k = 12$."
+    },
+    {
+      "id": "le-027",
+      "question": "The area of a rectangle remains the same if the length is increased by 7 m and the breadth is decreased by 3 m. The area remains unaffected if the length is decreased by 7 m and the breadth is increased by 5 m, then area of rectangle is",
+      "options": ["280 m$^2$", "320 m$^2$", "420 m$^2$", "400 m$^2$"],
+      "answer": 2,
+      "explanation": "$(x+7)(y-3) = xy \\Rightarrow 3x - 7y = -21$ and $(x-7)(y+5) = xy \\Rightarrow 5x - 7y = 35$. Subtracting gives $x = 28$, $y = 15$; area $= 28 \\times 15 = 420$ m$^2$."
+    },
+    {
+      "id": "le-029",
+      "question": "A and B each have a certain number of mangoes. A says to B: \"If you give 30 of your mangoes, I will have twice as many as left with you.\" B replies \"If you give me 10, I will have thrice as many as left with you.\" How many mangoes did A have?",
+      "options": ["41", "62", "34", "32"],
+      "answer": 2,
+      "explanation": "$x + 30 = 2(y - 30) \\Rightarrow x - 2y = -90$ and $y + 10 = 3(x - 10) \\Rightarrow 3x - y = 40$. Solving gives $x = 34$."
+    },
+    {
+      "id": "le-030",
+      "question": "There are two examination rooms A and B. If 10 candidates are sent from room A to room B, the number of students in each room is the same. If 20 candidates are sent from B to A, the number of students in A is double the number of students in B. Then, number of students in room B is",
+      "options": ["40", "100", "80", "60"],
+      "answer": 2,
+      "explanation": "$x - 10 = y + 10 \\Rightarrow x - y = 20$ and $x + 20 = 2(y - 20) \\Rightarrow x - 2y = -60$. Subtracting gives $y = 80$."
+    },
+    {
+      "id": "le-031",
+      "question": "A train started from a station with a certain number of passengers. At the first halt, $\\dfrac{1}{3}$rd of its passengers got down and 120 passengers got in. At the second halt, half of the passengers got down and 100 persons got in. Then, the train left for its destination with 240 passengers. How many passengers were there in the train when it started?",
+      "options": ["540", "480", "360", "240"],
+      "answer": 3,
+      "explanation": "After first halt passengers $= \\dfrac{2x}{3} + 120$. After second halt, $\\dfrac{1}{2}\\left(\\dfrac{2x}{3} + 120\\right) + 100 = 240 \\Rightarrow x = 240$."
+    },
+    {
+      "id": "le-032",
+      "question": "The system of equations $x + 2y = 3$ and $3x + 6y = 9$ has",
+      "options": ["unique solution", "no solution", "infinitely many solutions", "finite number of solutions"],
+      "answer": 2,
+      "explanation": "$\\dfrac{1}{3} = \\dfrac{2}{6} = \\dfrac{3}{9}$, so the lines are coincident and there are infinitely many solutions."
+    },
+    {
+      "id": "le-033",
+      "question": "The sum of digits of a two-digit number is 8 and the difference between the number and that formed by reversing the digits is 18. What is the difference between the digits of the number?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "explanation": "$x + y = 8$ and $(10x + y) - (10y + x) = 18 \\Rightarrow x - y = 2$."
+    },
+    {
+      "id": "le-034",
+      "question": "If $(x, y) = (4, 1)$ is the solution of the pair of linear equations $mx + y = 5$ and $2x + ny = 5$, then what is $m + n$ equal to?",
+      "options": ["$-2$", "$-1$", "$1$", "$2$"],
+      "answer": 0,
+      "explanation": "Substituting $(4, 1)$: $4m + 1 = 5 \\Rightarrow m = 1$, and $8 + n = 5 \\Rightarrow n = -3$; so $m + n = -2$."
+    },
+    {
+      "id": "le-035",
+      "question": "If $2^a + 3^b = 17$ and $2^{a+2} - 3^{b+1} = 5$, then",
+      "options": ["$a = 2, b = 3$", "$a = -2, b = 3$", "$a = 2, b = -3$", "$a = 3, b = 2$"],
+      "answer": 3,
+      "explanation": "Let $2^a = x$ and $3^b = y$. Then $x + y = 17$ and $4x - 3y = 5$. Solving gives $x = 8$, $y = 9$, so $2^a = 8 \\Rightarrow a = 3$ and $3^b = 9 \\Rightarrow b = 2$."
+    },
+    {
+      "id": "le-036",
+      "question": "The sum of two numbers is 80. If the larger number exceeds four times the smaller by 5, what is the smaller number?",
+      "options": ["5", "15", "20", "25"],
+      "answer": 1,
+      "explanation": "$x + y = 80$ and $x = 4y + 5$. Then $5y + 5 = 80 \\Rightarrow y = 15$."
+    },
+    {
+      "id": "le-037",
+      "question": "If $3x + 2y = 9$ and $9x + 4y = 21$, then what is the value of $x + y$?",
+      "options": ["2", "3", "4", "8"],
+      "answer": 2,
+      "explanation": "Multiplying the first by 2 gives $6x + 4y = 18$. Subtracting from the second gives $3x = 3$, $x = 1$; then $y = 3$. Hence $x + y = 4$."
+    },
+    {
+      "id": "le-038",
+      "question": "Under what condition do the equation $kx - y = 2$ and $6x - 2y = 3$ have a unique solution?",
+      "options": ["$k = 3$", "$k \\ne 3$", "$k = 0$", "$k \\ne 0$"],
+      "answer": 1,
+      "explanation": "For a unique solution, $\\dfrac{k}{6} \\ne \\dfrac{-1}{-2}$, i.e. $\\dfrac{k}{6} \\ne \\dfrac{1}{2}$, so $k \\ne 3$."
+    },
+    {
+      "id": "le-039",
+      "question": "Let there be three simultaneous linear equations in two unknowns, which are non-parallel and non-collinear. What can be the number of solutions (if they do exist)?",
+      "options": ["One or infinite", "Only one", "Exactly two", "Exactly three"],
+      "answer": 1,
+      "explanation": "Three non-parallel, non-collinear lines can meet at one common point (concurrent lines), giving exactly one solution."
+    },
+    {
+      "id": "le-040",
+      "question": "A number consists of two digits, whose sum is 10. If 18 is subtracted from the number, digits of the number are reversed. What is the product of the two digits?",
+      "options": ["15", "18", "24", "32"],
+      "answer": 2,
+      "explanation": "$x + y = 10$ and $10x + y - 18 = 10y + x \\Rightarrow x - y = -2$. Solving gives $x = 4$, $y = 6$; product $= 24$."
+    },
+    {
+      "id": "le-041",
+      "question": "What is the value of $k$ for which the system of equations $x + 2y - 3 = 0$ and $5x + ky + 7 = 0$ has no solution?",
+      "options": ["$-\\dfrac{3}{14}$", "$-\\dfrac{14}{3}$", "$\\dfrac{1}{10}$", "$10$"],
+      "answer": 3,
+      "explanation": "For no solution, $\\dfrac{1}{5} = \\dfrac{2}{k} \\ne \\dfrac{-3}{7}$, giving $k = 10$."
+    },
+    {
+      "id": "le-042",
+      "question": "What is the solution of the equation $x - y = 0.9$ and $x + y = \\dfrac{11}{2}$?",
+      "options": ["$x = 3.2$ and $y = 2.3$", "$x = 1$ and $y = 0.1$", "$x = 2$ and $y = 1.1$", "$x = 1.2$ and $y = 0.3$"],
+      "answer": 0,
+      "explanation": "Adding the two equations gives $2x = 6.4$, $x = 3.2$; then $y = 3.2 - 0.9 = 2.3$."
+    },
+    {
+      "id": "le-043",
+      "question": "Pooja started her job with certain monthly salary and gets a fixed increment every year. If her salary was `4200 after 3 yr and `6800 after 8 yr of service, then what are her initial salary and the annual increment, respectively?",
+      "options": ["`2640, `320", "`2460, `320", "`2460, `520", "`2640, `520"],
+      "answer": 3,
+      "explanation": "$x + 3y = 4200$ and $x + 8y = 6800$. Subtracting gives $5y = 2600$, $y = 520$; then $x = 2640$."
+    },
+    {
+      "id": "le-044",
+      "question": "A person bought 5 tickets from the station P to a station Q and 10 tickets from the station P to a station R. He paid `350. If the sum of fare of a ticket from P to Q and a ticket from P to R is `42, then what is the fare from P to Q?",
+      "options": ["`12", "`14", "`16", "`18"],
+      "answer": 1,
+      "explanation": "$x + y = 42$ and $5x + 10y = 350$, i.e. $x + 2y = 70$. Solving gives $x = 14$ and $y = 28$."
+    },
+    {
+      "id": "le-045",
+      "question": "The Community Relief fund receives a large donation of $2800. The foundation agrees to spend the money on $20 school bags, $25 sweaters, $5 books. They want to buy 200 items and send them to schools in earthquake-hit areas. They must order as many books as school bags and sweaters combined.\nHow many of each item should they order?",
+      "options": ["$(40, 60, 100)$", "$(20, 30, 80)$", "$(50, 100, 60)$", "$(40, 80, 25)$"],
+      "answer": 0,
+      "explanation": "$x + y + z = 200$, $z = x + y$ and $20x + 25y + 5z = 2800$. Solving gives $x = 40$ bags, $y = 60$ sweaters, $z = 100$ books."
+    },
+    {
+      "id": "le-046",
+      "question": "Directions (Q. Nos. 46-47) Some money is divided among Rajesh, Sonal and Chetan in such a way that 2 times share of Rajesh, 3 times share of Sonal and 5 times share of Chetan are all equal.\nIf the sum of 6 times the share with Rajesh and 6 times the share with Sonal is `150, then find the share of Chetan?",
+      "options": ["`5", "`6", "`10", "`12"],
+      "answer": 1,
+      "explanation": "$2R = 3S = 5C$ and $6R + 6S = 150$. Writing $S = \\dfrac{5C}{3}$ and $R = \\dfrac{5C}{2}$ gives $25C = 150$, $C = `6$."
+    },
+    {
+      "id": "le-047",
+      "question": "Directions (Q. Nos. 46-47) Some money is divided among Rajesh, Sonal and Chetan in such a way that 2 times share of Rajesh, 3 times share of Sonal and 5 times share of Chetan are all equal.\nIf the sum of shares of Rajesh, Chetan and Sonal is `155, then find the share of Rajesh.",
+      "options": ["`75", "`35", "`50", "`25"],
+      "answer": 0,
+      "explanation": "$R + S + C = 155$ with $S = \\dfrac{2R}{3}$ and $C = \\dfrac{2R}{5}$. Then $\\dfrac{31R}{15} = 155 \\Rightarrow R = `75$."
+    },
+    {
+      "id": "le-048",
+      "question": "The graphs of $ax + by = c$, $dx + ey = f$ will be\nI. Parallel, if the system has no solution.\nII. Coincident, if the system has finite number of solutions.\nIII. Intersecting, if the system has only one solution.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Both I and II", "Both II and III", "Both I and III", "All of these"],
+      "answer": 2,
+      "explanation": "Statement I is correct (parallel lines give no solution) and statement III is correct (intersecting lines give one solution). Statement II is false because coincident lines give infinitely many solutions."
+    },
+    {
+      "id": "le-049",
+      "question": "The sum of two numbers is 20 and their product is 75. What is the sum of their reciprocals?",
+      "options": ["$\\dfrac{1}{15}$", "$\\dfrac{1}{5}$", "$\\dfrac{4}{15}$", "$\\dfrac{7}{15}$"],
+      "answer": 2,
+      "explanation": "$\\dfrac{1}{x} + \\dfrac{1}{y} = \\dfrac{x + y}{xy} = \\dfrac{20}{75} = \\dfrac{4}{15}$."
+    },
+    {
+      "id": "le-050",
+      "question": "If $3^{x + y} = 81$ and $81^{x - y} = 3$, then what is the value of $x$?",
+      "options": ["$\\dfrac{17}{16}$", "$\\dfrac{17}{8}$", "$\\dfrac{17}{4}$", "$\\dfrac{15}{4}$"],
+      "answer": 1,
+      "explanation": "$3^{x+y} = 3^4 \\Rightarrow x + y = 4$, and $3^{4(x-y)} = 3 \\Rightarrow x - y = \\dfrac{1}{4}$. Adding gives $2x = \\dfrac{17}{4}$, $x = \\dfrac{17}{8}$."
+    },
+    {
+      "id": "le-052",
+      "question": "The system of equations $3x + y - 4 = 0$ and $6x + 2y - 8 = 0$ has",
+      "options": ["a unique solution $x = 1, y = 1$", "a unique solution $x = 0, y = 4$", "no solution", "infinite solutions"],
+      "answer": 3,
+      "explanation": "$\\dfrac{3}{6} = \\dfrac{1}{2} = \\dfrac{4}{8}$, so the equations represent coincident lines and have infinitely many solutions."
+    },
+    {
+      "id": "le-053",
+      "question": "The sum of two numbers is 7 and the sum of their squares is 25. The product of the two numbers is",
+      "options": ["6", "10", "12", "15"],
+      "answer": 2,
+      "explanation": "$(x + y)^2 = x^2 + y^2 + 2xy \\Rightarrow 49 = 25 + 2xy \\Rightarrow xy = 12$."
+    },
+    {
+      "id": "le-054",
+      "question": "Directions (Q. Nos. 54-55) A number consists of two digits whose sum is 10. If the digits of the number are reversed, then the number is decreased by 36.\nWhich of the following is/are correct?\nI. The number is divisible by a composite number.\nII. The number is a multiple of a prime number.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "Let the number be $10x + y$. Solving $x + y = 10$ and $10y + x = 10x + y - 36$ gives $x = 7$, $y = 3$, i.e. the number is 73, which is prime. So statement I is false and II is true."
+    },
+    {
+      "id": "le-055",
+      "question": "Directions (Q. Nos. 54-55) A number consists of two digits whose sum is 10. If the digits of the number are reversed, then the number is decreased by 36.\nWhat is the product of the two digits?",
+      "options": ["21", "24", "36", "42"],
+      "answer": 0,
+      "explanation": "The number is 73, so the product of the two digits is $7 \\times 3 = 21$."
+    },
+    {
+      "id": "le-056",
+      "question": "Ten chairs and six tables together cost `6200, three chairs and two tables together cost `1900. The cost of 4 chairs and 5 tables is",
+      "options": ["`3000", "`3300", "`3500", "`3800"],
+      "answer": 0,
+      "explanation": "$10c + 6t = 6200$ and $3c + 2t = 1900$. Solving gives $c = 500$, $t = 200$; so $4 \\times 500 + 5 \\times 200 = 3000`."
+    },
+    {
+      "id": "le-057",
+      "question": "A bus starts with some passengers. At the first stop, one-fifth of the passengers gets down and 40 passengers get in. At the second stop, half of the passengers gets down and 30 get in. The number of passengers now is 70. The number of passengers with which the bus started was",
+      "options": ["40", "50", "60", "70"],
+      "answer": 1,
+      "explanation": "After the first stop passengers $= \\dfrac{4x}{5} + 40$. After the second stop, $\\dfrac{1}{2}\\left(\\dfrac{4x}{5} + 40\\right) + 30 = 70 \\Rightarrow x = 50$."
+    },
+    {
+      "id": "le-058",
+      "question": "If $x + y - 7 = 0$ and $3x + y - 13 = 0$, then what is $4x^2 + 4y^2$ equal to?",
+      "options": ["75", "85", "91", "100"],
+      "answer": 3,
+      "explanation": "Solving gives $x = 3$, $y = 4$. Hence $4x^2 + 4y^2 = 4(9) + 4(16) = 36 + 64 = 100$."
+    },
+    {
+      "id": "le-059",
+      "question": "If $\\dfrac{x}{2} + \\dfrac{y}{3} = 4$ and $\\dfrac{2}{x} + \\dfrac{3}{y} = 1$, then what is $x + y$ equal to?",
+      "options": ["11", "10", "9", "8"],
+      "answer": 1,
+      "explanation": "The first equation gives $3x + 2y = 24$; the second gives $3x + 2y = xy$. Hence $xy = 24$, and $(x, y) = (4, 6)$; so $x + y = 10$."
+    },
+    {
+      "id": "le-060",
+      "question": "If $x + y = 5$, $y + z = 10$ and $z + x = 15$, then which one of the following is correct?",
+      "options": ["$z > x > y$", "$z > y > x$", "$x > y > z$", "$x > z > y$"],
+      "answer": 0,
+      "explanation": "From $z + x = 15$ and $x + y = 5$ we get $z - y = 10$, and with $y + z = 10$, $z = 10$, $y = 0$, $x = 5$. So $z > x > y$."
+    },
+    {
+      "id": "le-061",
+      "question": "The present age of Ravi's father is 4 times Ravi's present age. 5 yr back, Ravi's father was seven times as old as Ravi was at that time. What is the present age of Ravi's father?",
+      "options": ["84 yr", "70 yr", "40 yr", "35 yr"],
+      "answer": 2,
+      "explanation": "$4x - 5 = 7(x - 5) \\Rightarrow 3x = 30$, $x = 10$; so father's age $= 4 \\times 10 = 40$ yr."
+    },
+    {
+      "id": "le-062",
+      "question": "The sum of two positive numbers $x$ and $y$ is 2.5 times their difference. If the product of numbers is 84, then what is the sum of those two numbers?",
+      "options": ["26", "24", "22", "20"],
+      "answer": 3,
+      "explanation": "$x + y = \\dfrac{5}{2}(x - y) \\Rightarrow 3x = 7y$. With $xy = 84$ we get $x = 14$, $y = 6$; hence the sum is 20."
+    },
+    {
+      "id": "le-063",
+      "question": "Two chairs and one table cost `700 and one chair and two tables cost `800. If cost of $m$ tables and $m$ chairs is `30000, then what is $m$ equal to?",
+      "options": ["60", "55", "50", "45"],
+      "answer": 0,
+      "explanation": "$2c + t = 700$, $c + 2t = 800$; adding gives $3(c + t) = 1500$, so $c + t = 500$. Then $500m = 30000 \\Rightarrow m = 60$."
+    },
+    {
+      "id": "le-064",
+      "question": "A certain number of two digits is three times the sum of its digits. If 45 is added to the number, then the digits will be reversed. What is the sum of the squares of the two digits of the number?",
+      "options": ["41", "45", "53", "64"],
+      "answer": 2,
+      "explanation": "$10x + y = 3(x + y) \\Rightarrow 7x = 2y$, and $10x + y + 45 = 10y + x \\Rightarrow y - x = 5$. Solving gives $x = 2$, $y = 7$; sum of squares $= 4 + 49 = 53$."
+    },
+    {
+      "id": "le-065",
+      "question": "A student was asked to multiply a number by 25. He instead multiplied the number by 52 and got the answer 324 more than the correct answer. The number to be multiplied was",
+      "options": ["12", "15", "25", "32"],
+      "answer": 0,
+      "explanation": "$52x - 25x = 324 \\Rightarrow 27x = 324 \\Rightarrow x = 12$."
+    },
+    {
+      "id": "le-066",
+      "question": "A tin of oil was $\\dfrac{4}{5}$ full. When 6 bottles of oil were taken out from this tin and 4 bottles of oil were poured into it, it was $\\dfrac{3}{4}$ full. Oil of how many bottles can the tin contain? (All bottles are of equal volume)",
+      "options": ["35", "40", "45", "50"],
+      "answer": 1,
+      "explanation": "$\\dfrac{4x}{5} - 6 + 4 = \\dfrac{3x}{4} \\Rightarrow \\dfrac{4x}{5} - \\dfrac{3x}{4} = 2 \\Rightarrow x = 40$ bottles."
+    },
+    {
+      "id": "le-067",
+      "question": "A number consists of two digits, whose sum is 7. If the digits are reversed, the number is increased by 27. The product of digits of the number is",
+      "options": ["6", "8", "10", "12"],
+      "answer": 2,
+      "explanation": "$x + y = 7$ and $(10y + x) - (10x + y) = 27 \\Rightarrow y - x = 3$. Solving gives $y = 5$, $x = 2$; product $= 10$."
+    },
+    {
+      "id": "le-068",
+      "question": "If $\\dfrac{p}{x} + \\dfrac{q}{y} = m$ and $\\dfrac{q}{x} + \\dfrac{p}{y} = n$, then what is $\\dfrac{x}{y}$ equal to?",
+      "options": ["$\\dfrac{np + mq}{mp - nq}$", "$\\dfrac{np + mq}{mp + nq}$", "$\\dfrac{np - mq}{mp - nq}$", "$\\dfrac{np - mq}{mp + nq}$"],
+      "answer": 2,
+      "explanation": "Solving the system in $u = \\dfrac{1}{x}$, $v = \\dfrac{1}{y}$ gives $u = \\dfrac{mp - nq}{p^2 - q^2}$ and $v = \\dfrac{np - mq}{p^2 - q^2}$. Hence $\\dfrac{x}{y} = \\dfrac{v}{u} = \\dfrac{np - mq}{mp - nq}$."
+    },
+    {
+      "id": "le-069",
+      "question": "The value of $k$, for which the system of equations $3x - ky - 20 = 0$ and $6x - 10y + 40 = 0$ has no solution, is",
+      "options": ["10", "6", "5", "3"],
+      "answer": 2,
+      "explanation": "For no solution, $\\dfrac{3}{6} = \\dfrac{-k}{-10} \\ne \\dfrac{-20}{40}$, giving $k = 5$."
+    },
+    {
+      "id": "le-070",
+      "question": "There are three brothers. The sums of ages of two of them at a time are 4 yr, 6 yr and 8 yr. The age difference between the eldest and the youngest is",
+      "options": ["3 yr", "4 yr", "5 yr", "6 yr"],
+      "answer": 1,
+      "explanation": "$a + b = 4$, $b + c = 6$, $c + a = 8$ give ages 1, 3 and 5; so the difference between the eldest and the youngest is $5 - 1 = 4$ yr."
+    },
+    {
+      "id": "le-071",
+      "question": "The annual incomes of two persons are in the ratio $9 : 7$ and their expenses are in the ratio $4 : 3$. If each of them saves `2000 per year, then what is the difference in their annual incomes?",
+      "options": ["`4000", "`4500", "`5000", "`5500"],
+      "answer": 0,
+      "explanation": "$9x - 4y = 2000$ and $7x - 3y = 2000$. From these, $y = 2x$, giving $x = 2000$; so the difference is $9x - 7x = 2x = `4000$."
+    },
+    {
+      "id": "le-072",
+      "question": "Let a two digits number be $k$ times the sum of its digits. If the number formed by interchanging the digits is $m$ times the sum of the digits, then the value of $m$ is",
+      "options": ["$9 - k$", "$10 - k$", "$11 - k$", "$k - 1$"],
+      "answer": 2,
+      "explanation": "$10x + y = k(x + y)$ and $10y + x = m(x + y)$. Adding gives $11(x + y) = (k + m)(x + y)$, so $k + m = 11$ and $m = 11 - k$."
+    }
+  ]
+}

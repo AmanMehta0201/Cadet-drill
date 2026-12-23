@@ -1,0 +1,440 @@
+{
+  "chapter": "Ratio and Proportion",
+  "slug": "ratio-and-proportion",
+  "questions": [
+    {
+      "id": "ratio-and-proportion-002",
+      "question": "The subduplicate ratio of $16x^4 : 625y^6$ is",
+      "options": ["$4x^2 : 25y^3$", "$4x^2 : 25y^2$", "$4x : 25y$", "$8x^2 : 125y^3$"],
+      "answer": 0,
+      "explanation": "The subduplicate ratio is $\\sqrt{16x^4} : \\sqrt{625y^6} = 4x^2 : 25y^3$."
+    },
+    {
+      "id": "ratio-and-proportion-003",
+      "question": "If $(x + 5) : (3x + 4)$ is the duplicate ratio of $5 : 8$, then the value of $x$ is",
+      "options": ["16", "18", "20", "22"],
+      "answer": 2,
+      "explanation": "$\\dfrac{x + 5}{3x + 4} = \\dfrac{25}{64} \\Rightarrow 64(x + 5) = 25(3x + 4) \\Rightarrow 11x = 220 \\Rightarrow x = 20$."
+    },
+    {
+      "id": "ratio-and-proportion-004",
+      "question": "If $x : 6 :: 5 : 3$, then the value of $x$ is",
+      "options": ["8", "10", "12", "13"],
+      "answer": 1,
+      "explanation": "$\\dfrac{x}{6} = \\dfrac{5}{3} \\Rightarrow 3x = 30 \\Rightarrow x = 10$."
+    },
+    {
+      "id": "ratio-and-proportion-005",
+      "question": "The third proportional to 9 and 12 is",
+      "options": ["12", "14", "16", "18"],
+      "answer": 2,
+      "explanation": "$9 : 12 :: 12 : x \\Rightarrow 9x = 144 \\Rightarrow x = 16$."
+    },
+    {
+      "id": "ratio-and-proportion-006",
+      "question": "The mean proportional between $(2 + \\sqrt{3})$ and $(8 - \\sqrt{48})$ is",
+      "options": ["2", "3", "4", "5"],
+      "answer": 0,
+      "explanation": "Mean proportional $= \\sqrt{(2 + \\sqrt{3})(8 - \\sqrt{48})} = \\sqrt{(2 + \\sqrt{3})4(2 - \\sqrt{3})} = \\sqrt{4(4 - 3)} = \\sqrt{4} = 2$."
+    },
+    {
+      "id": "ratio-and-proportion-007",
+      "question": "The fourth proportional to 7, 11, 14 is",
+      "options": ["16", "18", "20", "22"],
+      "answer": 3,
+      "explanation": "$7 : 11 :: 14 : x \\Rightarrow 7x = 154 \\Rightarrow x = 22$."
+    },
+    {
+      "id": "ratio-and-proportion-008",
+      "question": "In a ratio which is equal to $7 : 8$, if the antecedent is 35, then the consequent is",
+      "options": ["30", "32", "36", "40"],
+      "answer": 3,
+      "explanation": "$35 : x = 7 : 8 \\Rightarrow \\dfrac{35}{x} = \\dfrac{7}{8} \\Rightarrow x = 40$."
+    },
+    {
+      "id": "ratio-and-proportion-009",
+      "question": "If $x : y = 1 : 3$, $y : z = 5 : k$, $z : t = 2 : 5$ and $t : x = 3 : 4$, then what is the value of $k$?",
+      "options": ["$\\dfrac{1}{2}$", "$\\dfrac{1}{3}$", "$2$", "$3$"],
+      "answer": 0,
+      "explanation": "The product of the four ratios is 1: $\\dfrac{1}{3} \\times \\dfrac{5}{k} \\times \\dfrac{2}{5} \\times \\dfrac{3}{4} = 1 \\Rightarrow \\dfrac{1}{2k} = 1 \\Rightarrow k = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ratio-and-proportion-010",
+      "question": "If the ratio of $x$ to $y$ is 25 times the ratio of $y$ to $x$, then what is the ratio of $x$ to $y$?",
+      "options": ["1 : 5", "5 : 1", "25 : 1", "1 : 25"],
+      "answer": 1,
+      "explanation": "$\\dfrac{x}{y} = 25\\left(\\dfrac{y}{x}\\right) \\Rightarrow \\left(\\dfrac{x}{y}\\right)^2 = 25 \\Rightarrow \\dfrac{x}{y} = 5$, i.e. $5 : 1$."
+    },
+    {
+      "id": "ratio-and-proportion-011",
+      "question": "If $p\\%$ of $x$ is equal to $t$ times $q\\%$ of $y$, then what is the ratio of $x$ to $y$?",
+      "options": ["$pt : q$", "$p : qt$", "$qt : p$", "$q : pt$"],
+      "answer": 2,
+      "explanation": "$\\dfrac{p}{100}x = t \\times \\dfrac{q}{100}y \\Rightarrow \\dfrac{x}{y} = \\dfrac{tq}{p}$. Hence $x : y = qt : p$."
+    },
+    {
+      "id": "ratio-and-proportion-012",
+      "question": "If $a : b = 2 : 3$ and $x : y = 3 : 4$, then the value of $\\dfrac{4ay - 3bx}{5ax - 2by}$ is",
+      "options": ["$\\dfrac{5}{3}$", "$\\dfrac{5}{6}$", "$\\dfrac{4}{5}$", "$\\dfrac{5}{4}$"],
+      "answer": 1,
+      "explanation": "Putting $a = 2$, $b = 3$, $x = 3$, $y = 4$: $\\dfrac{4 \\times 2 \\times 4 - 3 \\times 3 \\times 3}{5 \\times 2 \\times 3 - 2 \\times 3 \\times 4} = \\dfrac{32 - 27}{30 - 24} = \\dfrac{5}{6}$."
+    },
+    {
+      "id": "ratio-and-proportion-013",
+      "question": "If $\\dfrac{x^3 + 1}{x^3 - 1} = \\dfrac{341}{91}$, then the value of $\\dfrac{x + 1}{x - 1}$ is",
+      "options": ["16", "14", "13", "11"],
+      "answer": 3,
+      "explanation": "By componendo and dividendo, $\\dfrac{2x^3}{2} = \\dfrac{341 + 91}{341 - 91} = \\dfrac{432}{250} \\Rightarrow x^3 = \\dfrac{216}{125} \\Rightarrow x = \\dfrac{6}{5}$. Hence $\\dfrac{x + 1}{x - 1} = \\dfrac{11/5}{1/5} = 11$."
+    },
+    {
+      "id": "ratio-and-proportion-014",
+      "question": "What is the number which has to be added to each term of the ratio 49 : 68, so that it becomes 3 : 4?",
+      "options": ["3", "5", "8", "9"],
+      "answer": 2,
+      "explanation": "$\\dfrac{49 + x}{68 + x} = \\dfrac{3}{4} \\Rightarrow 196 + 4x = 204 + 3x \\Rightarrow x = 8$."
+    },
+    {
+      "id": "ratio-and-proportion-015",
+      "question": "Divide 1870 into three parts in such a way that half of the first part, one-third of the second part and one-sixth of the third part are equal. Then, the third part is",
+      "options": ["340", "510", "1020", "1320"],
+      "answer": 2,
+      "explanation": "Let $\\dfrac{A}{2} = \\dfrac{B}{3} = \\dfrac{C}{6} = x$, so $A = 2x$, $B = 3x$, $C = 6x$. Then $11x = 1870 \\Rightarrow x = 170$, so $C = 1020$."
+    },
+    {
+      "id": "ratio-and-proportion-016",
+      "question": "Out of the ratios 7 : 20, 13 : 25, 17 : 30 and 11 : 15, the smallest one is",
+      "options": ["11 : 15", "7 : 20", "13 : 25", "17 : 30"],
+      "answer": 1,
+      "explanation": "Converting to a common denominator 300: $\\dfrac{7}{20} = \\dfrac{105}{300}$, $\\dfrac{13}{25} = \\dfrac{156}{300}$, $\\dfrac{17}{30} = \\dfrac{170}{300}$, $\\dfrac{11}{15} = \\dfrac{220}{300}$. Hence 7 : 20 is the smallest."
+    },
+    {
+      "id": "ratio-and-proportion-017",
+      "question": "0.5 of a number is equal to 0.07 of another number. What is the ratio of the numbers?",
+      "options": ["50 : 7", "5 : 7", "1 : 14", "7 : 50"],
+      "answer": 3,
+      "explanation": "$0.5A = 0.07B \\Rightarrow \\dfrac{A}{B} = \\dfrac{0.07}{0.5} = \\dfrac{7}{50}$. Hence the ratio is 7 : 50."
+    },
+    {
+      "id": "ratio-and-proportion-018",
+      "question": "What is the ratio whose terms differ by 40 and the measure of which is $\\dfrac{2}{7}$?",
+      "options": ["14 : 56", "15 : 56", "16 : 56", "16 : 72"],
+      "answer": 2,
+      "explanation": "Let the ratio be $x : (x + 40)$. Then $\\dfrac{x}{x + 40} = \\dfrac{2}{7} \\Rightarrow 7x = 2x + 80 \\Rightarrow x = 16$. Hence the ratio is 16 : 56."
+    },
+    {
+      "id": "ratio-and-proportion-019",
+      "question": "If $P : Q = \\dfrac{3}{5} : \\dfrac{5}{7}$ and $Q : R = \\dfrac{3}{4} : \\dfrac{2}{5}$, then what is $P : Q : R$ equal to?",
+      "options": ["$\\dfrac{3}{5} : \\dfrac{5}{7} : \\dfrac{2}{5}$", "$\\dfrac{9}{20} : \\dfrac{15}{28} : \\dfrac{2}{7}$", "$\\dfrac{3}{5} : \\dfrac{3}{4} : \\dfrac{2}{5}$", "$\\dfrac{3}{5} : \\dfrac{5}{7} : \\dfrac{3}{4}$"],
+      "answer": 1,
+      "explanation": "$P : Q = \\dfrac{3}{5} : \\dfrac{5}{7}$ and $Q : R = \\dfrac{3}{4} : \\dfrac{2}{5}$. Multiplying to equalise $Q$, $P : Q = \\dfrac{9}{20} : \\dfrac{15}{28}$ and $Q : R = \\dfrac{15}{28} : \\dfrac{2}{7}$. Hence $P : Q : R = \\dfrac{9}{20} : \\dfrac{15}{28} : \\dfrac{2}{7}$."
+    },
+    {
+      "id": "ratio-and-proportion-020",
+      "question": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from each number, then they are in the ratio of 12 : 23. What is the second number?",
+      "options": ["44", "55", "66", "77"],
+      "answer": 1,
+      "explanation": "$\\dfrac{3x - 9}{5x - 9} = \\dfrac{12}{23} \\Rightarrow 69x - 207 = 60x - 108 \\Rightarrow x = 11$. Second number $= 5x = 55$."
+    },
+    {
+      "id": "ratio-and-proportion-021",
+      "question": "The mean proportional between two numbers is 28 and their third proportional to them is 224. The two numbers are",
+      "options": ["7 and 112", "14 and 56", "28 and 28", "21 and 36"],
+      "answer": 1,
+      "explanation": "If the numbers are $a$ and $b$, then $ab = 28^2 = 784$ and $b^2 = 224a$. Solving, $b = 56$ and $a = 14$."
+    },
+    {
+      "id": "ratio-and-proportion-022",
+      "question": "Rs.770 have been divided among A, B, C in such a way that A receives $\\dfrac{2}{9}$th of what B and C together receive. What is A's share?",
+      "options": ["Rs.154", "Rs.140", "Rs.250", "Rs.254"],
+      "answer": 1,
+      "explanation": "$A : (B + C) = 2 : 9$, so A's share $= \\dfrac{2}{11} \\times 770$ = Rs.140."
+    },
+    {
+      "id": "ratio-and-proportion-023",
+      "question": "$x$ varies directly as $y$ and inversely as square of $z$. When $y = 4$ and $z = 14$, then $x = 10$. If $y = 16$ and $z = 7$, what is $x$?",
+      "options": ["180", "160", "154", "140"],
+      "answer": 1,
+      "explanation": "$x = \\dfrac{ky}{z^2}$. $10 = \\dfrac{k \\times 4}{196} \\Rightarrow k = 490$. Hence $x = \\dfrac{490 \\times 16}{49} = 160$."
+    },
+    {
+      "id": "ratio-and-proportion-025",
+      "question": "If $p + r = 2q$ and $\\dfrac{1}{q} + \\dfrac{1}{s} = \\dfrac{2}{r}$, then",
+      "options": ["$p : s = r : q$", "$p : r = q^2 : s^2$", "$p : q = r : s$", "$p^2 = r^2 + s^2$"],
+      "answer": 2,
+      "explanation": "From $p + r = 2q$, $\\dfrac{2}{r} = \\dfrac{p + r}{rq}$. So $\\dfrac{1}{q} + \\dfrac{1}{s} = \\dfrac{p + r}{rq} \\Rightarrow \\dfrac{q + s}{qs} = \\dfrac{p + r}{rq} \\Rightarrow r(q + s) = s(p + r) \\Rightarrow rq = sp \\Rightarrow p : q = r : s$."
+    },
+    {
+      "id": "ratio-and-proportion-027",
+      "question": "The monthly incomes of A and B are in the ratio 4 : 3. Each of them saves Rs.600. If the ratio of the expenditure is 3 : 2, then what is the monthly income of A?",
+      "options": ["Rs.2400", "Rs.1800", "Rs.2000", "Rs.3600"],
+      "answer": 0,
+      "explanation": "Let incomes be $4x$ and $3x$. $\\dfrac{4x - 600}{3x - 600} = \\dfrac{3}{2} \\Rightarrow 8x - 1200 = 9x - 1800 \\Rightarrow x = 600$. A's income $= 4x$ = Rs.2400."
+    },
+    {
+      "id": "ratio-and-proportion-028",
+      "question": "Three numbers are in the ratio 3 : 2 : 5 and the sum of their squares is 1862. What are the three numbers?",
+      "options": ["18, 12, 30", "24, 16, 40", "15, 10, 25", "21, 14, 35"],
+      "answer": 3,
+      "explanation": "$(3x)^2 + (2x)^2 + (5x)^2 = 1862 \\Rightarrow 38x^2 = 1862 \\Rightarrow x = 7$. The numbers are 21, 14 and 35."
+    },
+    {
+      "id": "ratio-and-proportion-029",
+      "question": "The speeds of three cars are in the ratio 4 : 3 : 2. What is the ratio between the times taken by the cars to cover the same distance?",
+      "options": ["2 : 3 : 4", "3 : 4 : 6", "1 : 2 : 3", "4 : 3 : 2"],
+      "answer": 1,
+      "explanation": "Time is inversely proportional to speed, so the required ratio is $\\dfrac{1}{4} : \\dfrac{1}{3} : \\dfrac{1}{2} = 3 : 4 : 6$."
+    },
+    {
+      "id": "ratio-and-proportion-030",
+      "question": "The ratio between the ages of A and B is 2 : 5. After 8 yr, their ages will be in the ratio 1 : 2. What is the difference between their present ages?",
+      "options": ["20 yr", "22 yr", "24 yr", "25 yr"],
+      "answer": 2,
+      "explanation": "$\\dfrac{2x + 8}{5x + 8} = \\dfrac{1}{2} \\Rightarrow 4x + 16 = 5x + 8 \\Rightarrow x = 8$. Difference of ages $= 5x - 2x = 3x = 24$ yr."
+    },
+    {
+      "id": "ratio-and-proportion-031",
+      "question": "Let $y$ be equal to the sum of two quantities of which one varies directly as $x$ and the other inversely as $x$. If $y = 6$ when $x = 4$ and $y = \\dfrac{10}{3}$, when $x = 3$, then what is the relation between $x$ and $y$?",
+      "options": ["$y = x + \\dfrac{4}{x}$", "$y = -x + \\dfrac{4}{x}$", "$y = 2x + \\dfrac{8}{x}$", "$y = 2x - \\dfrac{8}{x}$"],
+      "answer": 3,
+      "explanation": "Let $y = lx + \\dfrac{m}{x}$. Then $6 = 4l + \\dfrac{m}{4}$ and $\\dfrac{10}{3} = 3l + \\dfrac{m}{3}$, giving $16l + m = 24$ and $9l + m = 10$. Solving, $l = 2$ and $m = -8$. Hence $y = 2x - \\dfrac{8}{x}$."
+    },
+    {
+      "id": "ratio-and-proportion-032",
+      "question": "If Rs.8400 is divided among A, B and C in the ratio $\\dfrac{1}{5} : \\dfrac{1}{6} : \\dfrac{1}{10}$, what is the share of A?",
+      "options": ["Rs.1800", "Rs.3000", "Rs.3600", "Rs.4000"],
+      "answer": 2,
+      "explanation": "$\\dfrac{1}{5} : \\dfrac{1}{6} : \\dfrac{1}{10} = 6 : 5 : 3$. A's share $= \\dfrac{6}{14} \\times 8400$ = Rs.3600."
+    },
+    {
+      "id": "ratio-and-proportion-033",
+      "question": "A certain amount of money has to be divided between two persons P and Q in the ratio 3 : 5. But it was divided in the ratio of 2 : 3 and thereby Q loses Rs.10. What was the amount?",
+      "options": ["Rs.250", "Rs.300", "Rs.350", "Rs.400"],
+      "answer": 3,
+      "explanation": "Let the amount be $x$. Q loses $\\left(\\dfrac{5}{8} - \\dfrac{3}{5}\\right)x = 10 \\Rightarrow \\dfrac{x}{40} = 10 \\Rightarrow x$ = Rs.400."
+    },
+    {
+      "id": "ratio-and-proportion-034",
+      "question": "20 L of a mixture contains milk and water in the ratio 4 : 3. If 6 L of this mixture is replaced by 6 L of milk, the ratio of milk to water in the new mixture will become",
+      "options": ["7 : 3", "8 : 3", "9 : 7", "4 : 6"],
+      "answer": 0,
+      "explanation": "Remaining mixture is 14 L containing milk $= \\dfrac{4}{7} \\times 14 = 8$ L and water $= 6$ L. After adding 6 L of milk, milk $= 14$ L and water $= 6$ L, giving the ratio 14 : 6 = 7 : 3."
+    },
+    {
+      "id": "ratio-and-proportion-035",
+      "question": "Two vessels are full with milk and water in the ratios 1 : 3 and 3 : 5, respectively. If both are mixed in the ratio 3 : 2, what is the ratio of milk and water in the new mixture?",
+      "options": ["4 : 15", "3 : 7", "6 : 7", "None of these"],
+      "answer": 1,
+      "explanation": "Milk $= 3 \\times \\dfrac{1}{4} + 2 \\times \\dfrac{3}{8} = \\dfrac{3}{2}$ and water $= 3 \\times \\dfrac{3}{4} + 2 \\times \\dfrac{5}{8} = \\dfrac{7}{2}$. Required ratio $= \\dfrac{3}{2} : \\dfrac{7}{2} = 3 : 7$."
+    },
+    {
+      "id": "ratio-and-proportion-036",
+      "question": "A mixture contains milk and water in the ratio 5 : 1. On adding 5 L of water, the ratio of milk and water becomes 5 : 2. What is the quantity of milk in the original mixture?",
+      "options": ["5 L", "25 L", "27.5 L", "32.5 L"],
+      "answer": 1,
+      "explanation": "Let milk and water be $5x$ L and $x$ L. Then $\\dfrac{5x}{x + 5} = \\dfrac{5}{2} \\Rightarrow 10x = 5x + 25 \\Rightarrow x = 5$. Hence milk $= 25$ L."
+    },
+    {
+      "id": "ratio-and-proportion-037",
+      "question": "If $x$ varies as the $m$th power of $y$, $y$ varies as the $n$th power of $z$ and $x$ varies as the $p$th power of $z$, then which one of the following is correct?",
+      "options": ["$p = m + n$", "$p = m - n$", "$p = mn$", "None of these"],
+      "answer": 2,
+      "explanation": "$x \\propto y^m$ and $y \\propto z^n \\Rightarrow x \\propto z^{mn}$. Hence $p = mn$."
+    },
+    {
+      "id": "ratio-and-proportion-038",
+      "question": "The wages of labourers in a factory has increased in the ratio 22 : 25 and their number decreased in the ratio 3 : 2. What was the original wage bill of the factory, if the present bill is Rs.5000?",
+      "options": ["Rs.4000", "Rs.6000", "Rs.8000", "None of these"],
+      "answer": 3,
+      "explanation": "Original : present bill $= (22 \\times 3) : (25 \\times 2) = 66 : 50 = 33 : 25$. Original bill $= 5000 \\times \\dfrac{33}{25}$ = Rs.6600, which is not listed."
+    },
+    {
+      "id": "ratio-and-proportion-039",
+      "question": "The ratio of A to B is $x : 8$ and the ratio of B to C is $12 : z$. If the ratio of A to C is 2 : 1, then what is the ratio of $x : z$?",
+      "options": ["2 : 3", "3 : 2", "4 : 3", "3 : 4"],
+      "answer": 2,
+      "explanation": "$\\dfrac{A}{C} = \\dfrac{A}{B} \\times \\dfrac{B}{C} = \\dfrac{x}{8} \\times \\dfrac{12}{z} = \\dfrac{3x}{2z} = 2 \\Rightarrow \\dfrac{x}{z} = \\dfrac{4}{3}$."
+    },
+    {
+      "id": "ratio-and-proportion-040",
+      "question": "A bag contains Rs.112 in the form of Rs.1, 50 paise and 10 paise coins in the ratio 3 : 8 : 10. What is the number of 50 paise coins?",
+      "options": ["112", "108", "96", "84"],
+      "answer": 0,
+      "explanation": "Let the numbers be $3x$, $8x$, $10x$. Then $3x + \\dfrac{8x}{2} + \\dfrac{10x}{10} = 112 \\Rightarrow 8x = 112 \\Rightarrow x = 14$. Number of 50 paise coins $= 8x = 112$."
+    },
+    {
+      "id": "ratio-and-proportion-041",
+      "question": "In a class, the number of boys is more than the number of girls by 12% of the total students. What is the ratio of number of boys to that of girls?",
+      "options": ["11 : 14", "14 : 11", "28 : 25", "25 : 28"],
+      "answer": 1,
+      "explanation": "Let boys $= x$ and girls $= y$. Then $x = y + \\dfrac{12}{100}(x + y) \\Rightarrow 88x = 112y \\Rightarrow x : y = 14 : 11$."
+    },
+    {
+      "id": "ratio-and-proportion-042",
+      "question": "A sum of Rs.53 is divided among A, B, C in such a way that A gets Rs.7 more than what B gets and B gets Rs.8 more than what C gets. The ratio of their shares is",
+      "options": ["25 : 18 : 10", "6 : 7 : 8", "12 : 14 : 9", "15 : 8 : 30"],
+      "answer": 0,
+      "explanation": "Let C get $x$. Then B gets $x + 8$ and A gets $x + 15$. $x + (x + 8) + (x + 15) = 53 \\Rightarrow x = 10$. Shares are 25, 18 and 10, i.e. the ratio is 25 : 18 : 10."
+    },
+    {
+      "id": "ratio-and-proportion-043",
+      "question": "A person P started a business with a capital of Rs.2525 and another person Q joined P after some months with a capital of Rs.1200. Out of the total annual profit of Rs.1644, P's share was Rs.1212. When did Q join as partner?",
+      "options": ["After 2 months", "After 3 months", "After 4 months", "After 5 months"],
+      "answer": 1,
+      "explanation": "Let Q stay for $x$ months. Ratio of P's and Q's capital-months is $2525 \\times 12 : 1200x$ and of profits is $1212 : (1644 - 1212) = 1212 : 432$. Thus $\\dfrac{2525 \\times 12}{1200x} = \\dfrac{1212}{432} \\Rightarrow x = 9$. Hence Q joined after $12 - 9 = 3$ months."
+    },
+    {
+      "id": "ratio-and-proportion-044",
+      "question": "Seats for Mathematics, Physics and Biology in a school are in the ratio 5 : 7 : 8. There is a proposal to increase these seats by 40%, 50% and 75%, respectively. What will be the ratio of increased seats?",
+      "options": ["2 : 3 : 4", "6 : 7 : 8", "6 : 8 : 9", "5 : 7 : 12"],
+      "answer": 0,
+      "explanation": "Increased seats are $5 \\times 1.4 : 7 \\times 1.5 : 8 \\times 1.75 = 7 : 10.5 : 14 = 14 : 21 : 28 = 2 : 3 : 4$."
+    },
+    {
+      "id": "ratio-and-proportion-045",
+      "question": "The ratio between the number of passengers travelling by I and II class between the two railway stations is 1 : 50, whereas the ratio of I and II class fares between the same station is 3 : 1. If on a particular day, Rs.1325 were collected from the passengers travelling between these stations, then what was the amount collected from the II class passengers?",
+      "options": ["Rs.750", "Rs.1000", "Rs.850", "Rs.1250"],
+      "answer": 3,
+      "explanation": "Amounts collected from I and II class are in the ratio $3x : 50x$. Total $= 53x = 1325 \\Rightarrow x = 25$. Amount from II class $= 50 \\times 25$ = Rs.1250."
+    },
+    {
+      "id": "ratio-and-proportion-046",
+      "question": "If $x$ varies inversely as the square of $y$ in such a way that, if $x = 1$, then $y = 6$.\nI. If $y = 3$, then $x = 4$\nII. If $y = 6$, then $x = 1$\nWhich of the following options is correct?",
+      "options": ["Only II", "Both I and II", "Only I", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "$x = \\dfrac{k}{y^2}$ and $k = 36$. If $y = 3$, then $x = \\dfrac{36}{9} = 4$, so I is correct. If $y = 6$, then $x = 1$, so II is also correct."
+    },
+    {
+      "id": "ratio-and-proportion-047",
+      "question": "If $a : b = c : d = e : f = 1 : 2$, then\nI. $\\dfrac{3a + 5c + 7e}{3b + 5d + 7f} = \\dfrac{1}{3}$\nII. $\\dfrac{a^2 + c^2 + e^2}{b^2 + d^2 + f^2} = \\dfrac{1}{2}$\nWhich of the following option is correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 3,
+      "explanation": "Let each ratio be $k = \\dfrac{1}{2}$, so $a = \\dfrac{b}{2}$, $c = \\dfrac{d}{2}$, $e = \\dfrac{f}{2}$. I: the numerator $= \\dfrac{1}{2}(3b + 5d + 7f)$, so the ratio is $\\dfrac{1}{2}$, not $\\dfrac{1}{3}$. II: $\\dfrac{a^2 + c^2 + e^2}{b^2 + d^2 + f^2} = \\dfrac{1}{4}$, not $\\dfrac{1}{2}$. Hence neither is correct."
+    },
+    {
+      "id": "ratio-and-proportion-048",
+      "question": "A cat takes 5 leaps for every 4 leaps of a dog but 3 leaps of the dog are equal to 4 leaps of the cat. Now,\nI. Ratio of the speeds of the cat to that of the dog is 15 : 16.\nII. Ratio of the distance of the cat to that of the dog is 15 : 16, covered in 30 min.\nWhich of the following option is correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "1 leap of cat $= \\dfrac{3}{4}$ leap of dog. In the same time the cat covers $5 \\times \\dfrac{3}{4} = \\dfrac{15}{4}$ dog leaps and the dog covers 4, giving the ratio $\\dfrac{15}{4} : 4 = 15 : 16$. Hence both statements are correct."
+    },
+    {
+      "id": "ratio-and-proportion-049",
+      "question": "Determine the ratio of the number of people having characteristic X to the number of people having characteristic Y in a population of 100 subjects from the following table:\nHaving X and Y: 10\nHaving X but not Y: 30\nHaving Y but not X: 20\nHaving neither X nor Y: 40",
+      "options": ["4 : 3", "3 : 2", "1 : 2", "2 : 3"],
+      "answer": 0,
+      "explanation": "People having X $= 10 + 30 = 40$ and people having Y $= 10 + 20 = 30$. Required ratio $= 40 : 30 = 4 : 3$."
+    },
+    {
+      "id": "ratio-and-proportion-050",
+      "question": "Fresh grapes contain 90 percent water by weight while dried grapes contain 20 percent water by weight. What is the weight of dry grapes available from 20 kg of fresh grapes?",
+      "options": ["2 kg", "2.4 kg", "2.5 kg", "None of these"],
+      "answer": 2,
+      "explanation": "Fresh grapes contain 10% pulp $= 2$ kg. Since dry grapes contain 80% pulp, the weight of dry grapes $= \\dfrac{2}{0.8} = 2.5$ kg."
+    },
+    {
+      "id": "ratio-and-proportion-051",
+      "question": "If $x : y = 7 : 5$, then what is the value of $(5x - 2y) : (3x + 2y)$?",
+      "options": ["$\\dfrac{5}{4}$", "$\\dfrac{6}{5}$", "$\\dfrac{25}{31}$", "$\\dfrac{31}{42}$"],
+      "answer": 2,
+      "explanation": "Putting $x = 7$ and $y = 5$: $\\dfrac{5x - 2y}{3x + 2y} = \\dfrac{35 - 10}{21 + 10} = \\dfrac{25}{31}$."
+    },
+    {
+      "id": "ratio-and-proportion-052",
+      "question": "Two numbers are in the ratio 2 : 3. If 9 is added to each number, they will be in the ratio 3 : 4. What is the product of the two numbers?",
+      "options": ["360", "480", "486", "512"],
+      "answer": 2,
+      "explanation": "$\\dfrac{2x + 9}{3x + 9} = \\dfrac{3}{4} \\Rightarrow 8x + 36 = 9x + 27 \\Rightarrow x = 9$. The numbers are 18 and 27, whose product is 486."
+    },
+    {
+      "id": "ratio-and-proportion-053",
+      "question": "A milkman bought 15 kg of milk and mixed 3 kg of water in it. If the price per kg of the mixture becomes Rs.22, what is the cost price of the milk per kg?",
+      "options": ["Rs.28.00", "Rs.26.40", "Rs.24.00", "Rs.22.60"],
+      "answer": 1,
+      "explanation": "Let the price of milk be Rs.$x$ per kg. Then $\\dfrac{15x}{18} = 22 \\Rightarrow x = 22 \\times \\dfrac{18}{15}$ = Rs.26.40."
+    },
+    {
+      "id": "ratio-and-proportion-054",
+      "question": "Sex ratio is defined as the number of females per 1000 males. In a place, the total inhabitants are 1935000, out of which 935000 are females. What is the sex ratio for the place?",
+      "options": ["935", "1000", "1935", "9350"],
+      "answer": 0,
+      "explanation": "Number of males $= 1935000 - 935000 = 1000000$. Sex ratio $= \\dfrac{935000}{1000000} \\times 1000 = 935$."
+    },
+    {
+      "id": "ratio-and-proportion-055",
+      "question": "In a certain school, the ratio of boys to girls is 7 : 5. If there are 2400 students in the school, then how many girls are there?",
+      "options": ["500", "700", "800", "1000"],
+      "answer": 3,
+      "explanation": "Number of girls $= \\dfrac{5}{12} \\times 2400 = 1000$."
+    },
+    {
+      "id": "ratio-and-proportion-056",
+      "question": "If $A : B = 2 : 3$, $B : C = 5 : 7$ and $C : D = 3 : 10$, then what is $A : D$ equal to?",
+      "options": ["1 : 7", "2 : 7", "1 : 5", "5 : 1"],
+      "answer": 0,
+      "explanation": "$\\dfrac{A}{D} = \\dfrac{A}{B} \\times \\dfrac{B}{C} \\times \\dfrac{C}{D} = \\dfrac{2}{3} \\times \\dfrac{5}{7} \\times \\dfrac{3}{10} = \\dfrac{1}{7}$. Hence $A : D = 1 : 7$."
+    },
+    {
+      "id": "ratio-and-proportion-057",
+      "question": "$(x + y) : (x - y) = 3 : 5$ and $xy = $ positive imply that",
+      "options": ["x and y are both positive", "x and y are both negative", "one of them is positive and one of them is negative", "no real solution for x and y exists"],
+      "answer": 3,
+      "explanation": "By componendo and dividendo, $\\dfrac{2x}{2y} = \\dfrac{3 + 5}{3 - 5} = \\dfrac{8}{-2} \\Rightarrow \\dfrac{x}{y} = -4 \\Rightarrow x = -4y \\Rightarrow xy = -4y^2 < 0$, which contradicts $xy$ being positive. Hence no real solution exists."
+    },
+    {
+      "id": "ratio-and-proportion-058",
+      "question": "The ratio of ages of A and B is 2 : 5 and the ratio of ages of B and C is 3 : 4. What is the ratio of ages of A, B and C?",
+      "options": ["6 : 15 : 20", "8 : 5 : 3", "6 : 5 : 4", "2 : 15 : 4"],
+      "answer": 0,
+      "explanation": "$A : B : C = (2 \\times 3) : (5 \\times 3) : (5 \\times 4) = 6 : 15 : 20$."
+    },
+    {
+      "id": "ratio-and-proportion-059",
+      "question": "The height of a tree varies as the square root of its age (between 5 to 17 yr). When the age of the tree is 9 yr, its height is 4 ft. What will be the height of the tree at the age of 16 yr?",
+      "options": ["5 ft 4 inch", "5 ft 5 inch", "4 ft 4 inch", "4 ft 5 inch"],
+      "answer": 0,
+      "explanation": "$h = k\\sqrt{a}$. $4 = k\\sqrt{9} \\Rightarrow k = \\dfrac{4}{3}$. At $a = 16$, $h = \\dfrac{4}{3} \\times 4 = \\dfrac{16}{3}$ ft = 5 ft 4 inch."
+    },
+    {
+      "id": "ratio-and-proportion-060",
+      "question": "16 L of a mixture contains milk and water in the ratio 5 : 3. If 4 L of milk is added to this mixture, the ratio of milk to water in the new mixture would be",
+      "options": ["2 : 1", "7 : 3", "4 : 3", "8 : 3"],
+      "answer": 1,
+      "explanation": "Milk $= \\dfrac{5}{8} \\times 16 = 10$ L and water $= 6$ L. After adding 4 L of milk, milk $= 14$ L, giving the ratio $14 : 6 = 7 : 3$."
+    },
+    {
+      "id": "ratio-and-proportion-061",
+      "question": "If $a : b = 3 : 5$ and $b : c = 7 : 8$, then $2a : 3b : 7c$ is equal to",
+      "options": ["42 : 105 : 320", "15 : 21 : 40", "6 : 15 : 40", "30 : 21 : 350"],
+      "answer": 2,
+      "explanation": "$a : b : c = 21 : 35 : 40$. Hence $2a : 3b : 7c = 42 : 105 : 280 = 6 : 15 : 40$."
+    },
+    {
+      "id": "ratio-and-proportion-062",
+      "question": "The speeds of three buses are in the ratio 2 : 3 : 4. The time taken by these buses to travel the same distance will be in the ratio.",
+      "options": ["2 : 3 : 4", "4 : 3 : 2", "4 : 3 : 6", "6 : 4 : 3"],
+      "answer": 3,
+      "explanation": "Time is inversely proportional to speed, so the required ratio is $\\dfrac{1}{2} : \\dfrac{1}{3} : \\dfrac{1}{4} = 6 : 4 : 3$."
+    },
+    {
+      "id": "ratio-and-proportion-063",
+      "question": "In a mixture of milk and water of volume 30 L, the ratio of milk and water is 7 : 3. The quantity of water to be added to the mixture to make the ratio of milk and water 1 : 2 is",
+      "options": ["30 L", "32 L", "33 L", "35 L"],
+      "answer": 2,
+      "explanation": "Milk $= \\dfrac{7}{10} \\times 30 = 21$ L and water $= 9$ L. If $y$ L of water is added, $\\dfrac{21}{9 + y} = \\dfrac{1}{2} \\Rightarrow y = 33$ L."
+    },
+    {
+      "id": "ratio-and-proportion-064",
+      "question": "The annual incomes of two persons are in the ratio 9 : 7 and their expenses are in the ratio 4 : 3. If each of them saves Rs.2000 per year, what is the difference in their annual incomes?",
+      "options": ["Rs.4000", "Rs.4500", "Rs.5000", "Rs.5500"],
+      "answer": 0,
+      "explanation": "Let incomes be $9x$ and $7x$. $\\dfrac{9x - 2000}{7x - 2000} = \\dfrac{4}{3} \\Rightarrow 27x - 6000 = 28x - 8000 \\Rightarrow x = 2000$. Incomes are Rs.18000 and Rs.14000, so the difference is Rs.4000."
+    },
+    {
+      "id": "ratio-and-proportion-065",
+      "question": "If $\\dfrac{a}{b} = \\dfrac{b}{c} = \\dfrac{c}{d}$, then which of the following is/are correct?\nI. $\\dfrac{b^3 + c^3 + d^3}{a^3 + b^3 + c^3} = \\dfrac{d}{a}$\nII. $\\dfrac{a^2 + b^2 + c^2}{b^2 + c^2 + d^2} = \\dfrac{a}{d}$",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "Let $\\dfrac{a}{b} = \\dfrac{b}{c} = \\dfrac{c}{d} = k$, so $b = dk^2$, $c = dk$ and $a = dk^3$. I: $\\dfrac{b^3 + c^3 + d^3}{a^3 + b^3 + c^3} = \\dfrac{d^3(k^6 + k^3 + 1)}{d^3k^3(k^6 + k^3 + 1)} = \\dfrac{1}{k^3} = \\dfrac{d}{a}$, correct. II: the ratio equals $k^2$, whereas $\\dfrac{a}{d} = k^3$, so incorrect. Hence only I is correct."
+    }
+  ]
+}

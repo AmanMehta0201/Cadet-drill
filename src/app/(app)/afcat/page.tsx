@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { requireViewer } from "@/lib/session";
 import { prisma } from "@/lib/prisma";
-import { AfcatHub, type AfcatAttempt } from "./practice";
+import { AfcatHub } from "./practice";
+import type { AfcatAttempt } from "./actions";
 
 export const metadata: Metadata = { title: "AFCAT Numerical Ability" };
 

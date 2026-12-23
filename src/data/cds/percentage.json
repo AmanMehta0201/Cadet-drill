@@ -1,0 +1,349 @@
+{
+  "chapter": "Percentage",
+  "slug": "percentage",
+  "questions": [
+    {
+      "id": "percentage-001",
+      "question": "If 90% of A = 30% of B and B = x% of A, the value of x is",
+      "options": ["700", "600", "300", "1100"],
+      "answer": 2,
+      "explanation": "$\\dfrac{90}{100}A = \\dfrac{30}{100}B \\Rightarrow 3A = B$, so $B = 300\\%$ of $A$ and $x = 300$."
+    },
+    {
+      "id": "percentage-002",
+      "question": "When 40% of a number is added to 42, the result is the number itself. The number is",
+      "options": ["70", "90", "82", "72"],
+      "answer": 0,
+      "explanation": "Let the number be $x$. Then $42 + \\dfrac{40}{100}x = x \\Rightarrow \\dfrac{3}{5}x = 42 \\Rightarrow x = 70$."
+    },
+    {
+      "id": "percentage-003",
+      "question": "If x% of y is 13x, then the value of y is",
+      "options": ["880", "1300", "1200", "700"],
+      "answer": 1,
+      "explanation": "$\\dfrac{x}{100} \\times y = 13x \\Rightarrow y = 1300$."
+    },
+    {
+      "id": "percentage-004",
+      "question": "What is the number when 20% of number is 30% of 40?",
+      "options": ["90", "80", "60", "50"],
+      "answer": 2,
+      "explanation": "$\\dfrac{20}{100}x = \\dfrac{30}{100} \\times 40 \\Rightarrow x = 60$."
+    },
+    {
+      "id": "percentage-005",
+      "question": "What is the number when increased by 20% becomes 300?",
+      "options": ["250", "200", "180", "280"],
+      "answer": 0,
+      "explanation": "$x + \\dfrac{20}{100}x = 300 \\Rightarrow \\dfrac{120}{100}x = 300 \\Rightarrow x = 250$."
+    },
+    {
+      "id": "percentage-006",
+      "question": "If 50% of $(x - y) = 40\\%$ of $(x + y)$, then what per cent of x is y?",
+      "options": ["$10\\dfrac{1}{9}\\%$", "$11\\dfrac{1}{9}\\%$", "$13\\dfrac{1}{9}\\%$", "$21\\dfrac{1}{9}\\%$"],
+      "answer": 1,
+      "explanation": "$\\dfrac{50}{100}(x - y) = \\dfrac{40}{100}(x + y) \\Rightarrow 5(x - y) = 4(x + y) \\Rightarrow x = 9y$. Thus $y = \\dfrac{1}{9}x = 11\\dfrac{1}{9}\\%$ of $x$."
+    },
+    {
+      "id": "percentage-007",
+      "question": "Two candidates fought an election; one got 65% of the votes and won by 300 votes. The total number of votes polled in the election is",
+      "options": ["700", "950", "1000", "900"],
+      "answer": 2,
+      "explanation": "Winner got 65% and loser got 35% of the votes. Difference $= 30\\%$ of the total $= 300$, so total votes $= \\dfrac{300 \\times 100}{30} = 1000$."
+    },
+    {
+      "id": "percentage-008",
+      "question": "A man spends `3500 and saves $12\\dfrac{1}{2}\\%$ of his income. His monthly income (in `) is",
+      "options": ["4000", "3800", "4200", "4500"],
+      "answer": 0,
+      "explanation": "He spends $87\\dfrac{1}{2}\\% = \\dfrac{175}{2}\\%$ of his income. So $\\dfrac{175}{2 \\times 100}x = 3500 \\Rightarrow x = 4000$."
+    },
+    {
+      "id": "percentage-009",
+      "question": "In an examination 52% of the candidates failed in English, 42% in Mathematics and 17% in both. The number of those who passed in both the subjects is",
+      "options": ["23%", "40%", "53%", "33%"],
+      "answer": 0,
+      "explanation": "Passed in both $= 100\\% - (52\\% + 42\\% - 17\\%) = 100\\% - 77\\% = 23\\%$."
+    },
+    {
+      "id": "percentage-010",
+      "question": "To pass an examination, a candidate needs 40% marks. All questions carry equal marks. A candidate just passed by getting 10 answers correct by attempting 15 of the total questions. How many questions are there in the examination?",
+      "options": ["25", "30", "40", "45"],
+      "answer": 0,
+      "explanation": "Let the total number of questions be $x$. Then $40\\%$ of $x = 10$, i.e. $\\dfrac{40}{100}x = 10 \\Rightarrow x = 25$."
+    },
+    {
+      "id": "percentage-011",
+      "question": "If salary of X is 20% more than salary of Y, then by how much percentage is salary of Y less than X?",
+      "options": ["25", "20", "$\\dfrac{50}{3}$", "$\\dfrac{65}{4}$"],
+      "answer": 2,
+      "explanation": "Let the salary of Y be $x$; then salary of X $= \\dfrac{120}{100}x = \\dfrac{6}{5}x$. Difference $= \\dfrac{x}{5}$. Required percentage $= \\dfrac{x/5}{6x/5} \\times 100 = \\dfrac{50}{3}\\%$."
+    },
+    {
+      "id": "percentage-012",
+      "question": "Water contains $14\\dfrac{2}{7}\\%$ of hydrogen and the rest is oxygen. In 350 g of water, oxygen will be",
+      "options": ["300 g", "250 g", "200 g", "None of these"],
+      "answer": 0,
+      "explanation": "Oxygen $= 100 - 14\\dfrac{2}{7} = 85\\dfrac{5}{7}\\% = \\dfrac{600}{7}\\%$. Oxygen in 350 g $= \\dfrac{600}{7} \\times \\dfrac{1}{100} \\times 350 = 300$ g."
+    },
+    {
+      "id": "percentage-013",
+      "question": "The income of A is 20% higher than that of B. The income of B is 25% less than of C. What per cent less is A's income from C's income?",
+      "options": ["7%", "8%", "10%", "12.5%"],
+      "answer": 2,
+      "explanation": "If C's income is $x$, then B's income $= \\dfrac{3}{4}x$ and A's income $= \\dfrac{3}{4}x \\times \\dfrac{120}{100} = \\dfrac{9}{10}x$. Difference $= \\dfrac{x}{10}$, so A's income is 10% less than C's."
+    },
+    {
+      "id": "percentage-014",
+      "question": "38 L of milk was poured into a tub and the tub was found to be 5% empty. To completely fill the tub, what amount of additional milk must be poured?",
+      "options": ["1 L", "2 L", "3 L", "4 L"],
+      "answer": 1,
+      "explanation": "38 L is $95\\%$ of the tub capacity, so capacity $= \\dfrac{38 \\times 100}{95} = 40$ L. Additional milk $= 5\\%$ of 40 L $= 2$ L."
+    },
+    {
+      "id": "percentage-015",
+      "question": "10% of the inhabitants of a certain city left that city. Later on 10% of the remaining inhabitants of that city again left the city. What is the remaining percentage of population of that city?",
+      "options": ["80%", "80.4%", "80.4%", "81%"],
+      "answer": 3,
+      "explanation": "Remaining percentage $= \\left(1 - \\dfrac{10}{100}\\right)\\left(1 - \\dfrac{10}{100}\\right) = \\dfrac{90}{100} \\times \\dfrac{90}{100} = 81\\%$."
+    },
+    {
+      "id": "percentage-016",
+      "question": "If after 24% of wastage the net output of a coal-mine is 68400 quintals. Then, the total output of the coal-mine in quintals is",
+      "options": ["70000", "90000", "80000", "89000"],
+      "answer": 1,
+      "explanation": "Useful output $= 76\\%$ of the total output $x$, so $\\dfrac{76}{100}x = 68400 \\Rightarrow x = 90000$."
+    },
+    {
+      "id": "percentage-017",
+      "question": "A rise of 25% in the price of grapes compels a person to buy 1.5 kg of grapes less for `240. Then, the original price of grapes per kg is",
+      "options": ["`40", "`32", "`30", "`28"],
+      "answer": 1,
+      "explanation": "Increased price of 1.5 kg $= 25\\%$ of 240 $= 60$. Increased price of 1 kg $= \\dfrac{60}{1.5} = 40$. Original price: $\\dfrac{125}{100}x = 40 \\Rightarrow x = 32$."
+    },
+    {
+      "id": "percentage-018",
+      "question": "The price of an item is increased by 20% and then decreased by 20%; the final price as compared to original price is",
+      "options": ["4% less", "4% more", "20% less", "20% more"],
+      "answer": 0,
+      "explanation": "Net change $= 20 - 20 - \\dfrac{20 \\times 20}{100} = -4\\%$, i.e. the final price is 4% less than the original price."
+    },
+    {
+      "id": "percentage-019",
+      "question": "Sohan saves 14% of his salary while George saves 22%. If both gets the same salary and George saves `1540, then the salary of each of them is",
+      "options": ["`9500", "`17000", "`7000", "`7500"],
+      "answer": 2,
+      "explanation": "Let the salary of each be $x$. $\\dfrac{22}{100}x = 1540 \\Rightarrow x = 7000$."
+    },
+    {
+      "id": "percentage-020",
+      "question": "A's salary is half that of B. If A got a 50% rise in his salary and B got a 25% rise in his salary, then the percentage increase in combined salaries of both is",
+      "options": ["13%", "$33\\dfrac{1}{3}\\%$", "33%", "45%"],
+      "answer": 1,
+      "explanation": "Let A's salary be $x$ and B's be $2x$. New salaries are $\\dfrac{3}{2}x$ and $\\dfrac{5}{2}x$, total $4x$ against the old total $3x$. Increase $= \\dfrac{x}{3x} \\times 100 = 33\\dfrac{1}{3}\\%$."
+    },
+    {
+      "id": "percentage-021",
+      "question": "A man donated 4% of his salary to a charity and deposited 10% of the rest in the bank. If now he has `10800, then his income was",
+      "options": ["`13500", "`14500", "`40000", "`12500"],
+      "answer": 3,
+      "explanation": "Amount left after donation $= \\dfrac{96}{100}x$; deposit $= \\dfrac{10}{100} \\times \\dfrac{96}{100}x = \\dfrac{96}{1000}x$. Now $\\dfrac{96}{100}x - \\dfrac{96}{1000}x = \\dfrac{864}{1000}x = 10800 \\Rightarrow x = 12500$."
+    },
+    {
+      "id": "percentage-022",
+      "question": "Rohit saves 30% of his salary. When his expenses increased by 30%, he is able to save `1215 per month. His monthly salary is",
+      "options": ["`13500", "`14500", "`30000", "`12500"],
+      "answer": 0,
+      "explanation": "For a salary of `100, saving $= 30$ and expenses $= 70$. New expenses $= 130\\%$ of 70 $= 91$, so new saving $= 9$. If saving 9 corresponds to salary 100, then saving `1215 gives salary $= \\dfrac{100}{9} \\times 1215 = 13500$."
+    },
+    {
+      "id": "percentage-023",
+      "question": "A man spends 75% of his income. If his income is increased by 20% and he increased his expenditure by 10%, his savings percentage is increased by",
+      "options": ["25%", "50%", "75%", "10%"],
+      "answer": 1,
+      "explanation": "Income 100, expenditure 75, saving 25. New income 120, new expenditure 82.5, so new saving 37.5. Percentage increase in saving $= \\dfrac{12.5}{25} \\times 100 = 50\\%$."
+    },
+    {
+      "id": "percentage-024",
+      "question": "The price of wheat has increased by 60%. In order to restore to the original price, the new price must be reduced by",
+      "options": ["37.5%", "33%", "34%", "40%"],
+      "answer": 0,
+      "explanation": "Required reduction $= \\dfrac{x}{100 + x} \\times 100 = \\dfrac{60}{160} \\times 100 = 37.5\\%$."
+    },
+    {
+      "id": "percentage-025",
+      "question": "If the numerator of a fraction increased by 20% and its denominator be diminished by 10%, the value of the fraction is $\\dfrac{16}{27}$, then the fraction is",
+      "options": ["$\\dfrac{4}{9}$", "$\\dfrac{3}{2}$", "$\\dfrac{3}{8}$", "$\\dfrac{9}{4}$"],
+      "answer": 0,
+      "explanation": "New fraction $= \\dfrac{120\\% x}{90\\% y} = \\dfrac{4x}{3y} = \\dfrac{16}{27} \\Rightarrow \\dfrac{x}{y} = \\dfrac{4}{9}$."
+    },
+    {
+      "id": "percentage-026",
+      "question": "1 L of water is evaporated from 6 L of a solution having 4% of sugar. The percentage of sugar in the remaining solution is",
+      "options": ["4%", "5%", "$4\\dfrac{4}{5}\\%$", "$\\dfrac{4}{5}\\%$"],
+      "answer": 2,
+      "explanation": "Sugar $= 4\\%$ of 6 L $= 0.24$ L. After evaporation the solution is 5 L, so sugar percentage $= \\dfrac{0.24}{5} \\times 100 = 4\\dfrac{4}{5}\\%$."
+    },
+    {
+      "id": "percentage-027",
+      "question": "Two numbers are less than a third number by 30% and 40%, respectively. How much per cent is the second number less than the first?",
+      "options": ["35%", "36%", "14%", "$14\\dfrac{2}{7}\\%$"],
+      "answer": 3,
+      "explanation": "Let the third number be $z$. Then first $= \\dfrac{7}{10}z$ and second $= \\dfrac{6}{10}z$. Required percentage $= \\dfrac{z/10}{7z/10} \\times 100 = 14\\dfrac{2}{7}\\%$."
+    },
+    {
+      "id": "percentage-028",
+      "question": "A sample of 5 L of glycerine was found to be adulterated to the extent of 20%. How much glycerine should be added to bring down the percentage of impurity to 5%?",
+      "options": ["10 L", "25 L", "15 L", "20 L"],
+      "answer": 2,
+      "explanation": "Glycerine in the sample $= 80\\%$ of 5 L $= 4$ L. Let $x$ L of glycerine be added. Then $\\dfrac{4 + x}{5 + x} = \\dfrac{95}{100} \\Rightarrow 100(4 + x) = 95(5 + x) \\Rightarrow x = 15$ L."
+    },
+    {
+      "id": "percentage-029",
+      "question": "The daily wages of a worker increase by 20% but the number of hours worked by him also dropped by 20%. If originally he was getting `200 per week, his wages per week now is",
+      "options": ["`160", "`192", "`210", "`198"],
+      "answer": 1,
+      "explanation": "New wages $= 200 \\times \\dfrac{120}{100} \\times \\dfrac{80}{100} = 192$."
+    },
+    {
+      "id": "percentage-030",
+      "question": "140 L of a liquid contains 90% of acid and the rest water. How much water must be added to make the water 12.5% of the resulting mixture?",
+      "options": ["4 L", "10 L", "12 L", "3 L"],
+      "answer": 0,
+      "explanation": "Water $= 10\\%$ of 140 L $= 14$ L. Let $x$ L of water be added. Then $\\dfrac{14 + x}{140 + x} \\times 100 = 12.5 \\Rightarrow 4$ L."
+    },
+    {
+      "id": "percentage-031",
+      "question": "A person spends 30% of monthly salary on rent, 25% on food, 20% on children's education and 12% on electricity and the balance of `1040 on the remaining items. What is the monthly salary of the person?",
+      "options": ["`8000", "`9000", "`9600", "`10600"],
+      "answer": 0,
+      "explanation": "Remaining items $= (100 - 30 - 25 - 20 - 12)\\% = 13\\%$ of the salary. So $\\dfrac{13}{100}x = 1040 \\Rightarrow x = 8000$."
+    },
+    {
+      "id": "percentage-032",
+      "question": "In an office, 40% of the staff is female and rest is male. 60% of the male and 40% of female voted for Ramesh. The percentage of votes Ramesh got was",
+      "options": ["24%", "42%", "50%", "52%"],
+      "answer": 3,
+      "explanation": "Let the total staff be 100, i.e. 40 female and 60 male. Votes for Ramesh $= 60\\%$ of 60 + 40% of 40 $= 36 + 16 = 52$, i.e. 52%."
+    },
+    {
+      "id": "percentage-033",
+      "question": "In a class-X of 30 students, 24 passed in first class; in another class-Y of 35 students, 28 passed in first class. In which class was the percentage of students passed first class more?",
+      "options": ["Class-X", "Class-Y", "Both X and Y", "None of these"],
+      "answer": 2,
+      "explanation": "Class-X: $\\dfrac{24}{30} \\times 100 = 80\\%$; class-Y: $\\dfrac{28}{35} \\times 100 = 80\\%$. Both have the same percentage."
+    },
+    {
+      "id": "percentage-034",
+      "question": "The population of a town is 126800. It increases by 15% in the first year.\nWhat is the population of the town at the end of 2nd year if the population decreases by 20% in the second year?",
+      "options": ["174984", "135996", "116656", "145820"],
+      "answer": 2,
+      "explanation": "Population $= 126800 \\times \\left(1 + \\dfrac{15}{100}\\right)\\left(1 - \\dfrac{20}{100}\\right) = 126800 \\times \\dfrac{23}{20} \\times \\dfrac{4}{5} = 116656$."
+    },
+    {
+      "id": "percentage-035",
+      "question": "The population of a town is 126800. It increases by 15% in the first year.\nWhat is the population of the town at the end of 2nd year, if the population decreases by 15% in the second year?",
+      "options": ["123749", "123479", "123947", "None of these"],
+      "answer": 2,
+      "explanation": "Population $= 126800 \\times \\left(1 + \\dfrac{15}{100}\\right)\\left(1 - \\dfrac{15}{100}\\right) = 126800 \\times \\dfrac{115}{100} \\times \\dfrac{85}{100} = 123947$."
+    },
+    {
+      "id": "percentage-036",
+      "question": "The population of a town is 126800. It increases by 15% in the first year.\nWhat is the population of the town at the end of 2nd year, if the population increases by 20% in the second year?",
+      "options": ["194784", "174984", "179484", "178494"],
+      "answer": 1,
+      "explanation": "Population $= 126800 \\times \\left(1 + \\dfrac{15}{100}\\right)\\left(1 + \\dfrac{20}{100}\\right) = 126800 \\times \\dfrac{23}{20} \\times \\dfrac{6}{5} = 174984$."
+    },
+    {
+      "id": "percentage-037",
+      "question": "A man loses 20% of his money. After spending 25% of the remainder, he has `480 left. What is the amount of money he originally had?",
+      "options": ["`600", "`720", "`800", "`840"],
+      "answer": 2,
+      "explanation": "Let the original amount be $x$. $x \\times \\dfrac{80}{100} \\times \\dfrac{75}{100} = 480 \\Rightarrow x = 800$."
+    },
+    {
+      "id": "percentage-038",
+      "question": "The price of an article is `25. After two successive cuts by the same percentage, the price becomes `20.25. If each time the cut was x%, then",
+      "options": ["$x = 9$", "$x = 10$", "$x = 11$", "$x = 11.5$"],
+      "answer": 1,
+      "explanation": "$25\\left(1 - \\dfrac{x}{100}\\right)^2 = 20.25 \\Rightarrow \\left(1 - \\dfrac{x}{100}\\right)^2 = 0.81 \\Rightarrow 1 - \\dfrac{x}{100} = 0.9 \\Rightarrow x = 10$."
+    },
+    {
+      "id": "percentage-039",
+      "question": "What is 5% of 50% of 500?",
+      "options": ["12.5", "25", "1.25", "6.25"],
+      "answer": 0,
+      "explanation": "$\\dfrac{5}{100} \\times \\dfrac{50}{100} \\times 500 = 12.5$."
+    },
+    {
+      "id": "percentage-040",
+      "question": "X, Y and Z had taken a dinner together. The cost of the meal of Z was 20% more than that of Y and the cost of the meal of X was $\\dfrac{5}{6}$ as much as the cost of the meal of Z. If Y paid `100, then what was the total amount that all the three of them had paid?",
+      "options": ["`285", "`300", "`355", "None of these"],
+      "answer": 3,
+      "explanation": "Y paid 100, Z paid $100 \\times \\dfrac{120}{100} = 120$ and X paid $\\dfrac{5}{6} \\times 120 = 100$. Total $= 100 + 120 + 100 = 320$, which is not given in the options."
+    },
+    {
+      "id": "percentage-041",
+      "question": "A water pipe is cut into two pieces. The longer piece is 70% of the length of the pipe. By how much percentage is the longer piece longer than the shorter piece?",
+      "options": ["140%", "$\\dfrac{400}{3}\\%$", "40%", "None of these"],
+      "answer": 1,
+      "explanation": "Longer piece 70%, shorter piece 30%. Required percentage $= \\dfrac{70 - 30}{30} \\times 100 = \\dfrac{400}{3}\\%$."
+    },
+    {
+      "id": "percentage-042",
+      "question": "If m% of m + n% of n = 2% of $(m \\times n)$, then what percentage of m is n?",
+      "options": ["50%", "75%", "100%", "Cannot be determined"],
+      "answer": 2,
+      "explanation": "$\\dfrac{m}{100}m + \\dfrac{n}{100}n = \\dfrac{2}{100}mn \\Rightarrow m^2 + n^2 = 2mn \\Rightarrow (m - n)^2 = 0 \\Rightarrow m = n$. Hence $n = 100\\%$ of $m$."
+    },
+    {
+      "id": "percentage-043",
+      "question": "The price of a commodity increased by 5% from 2010 to 2011, 8% from 2011 to 2012 and 77% from 2012 to 2013. What is the average price increase (approximate) from 2010 to 2013?",
+      "options": ["26%", "32%", "24%", "30%"],
+      "answer": 3,
+      "explanation": "Average increase $= \\dfrac{5 + 8 + 77}{3} = \\dfrac{90}{3} = 30\\%$."
+    },
+    {
+      "id": "percentage-044",
+      "question": "A person could save 10% of his income. But 2 yr later, when his income increased by 20%, he could save the same amount only as before. By how much percentage has his expenditure increased?",
+      "options": ["$22\\dfrac{2}{9}\\%$", "$23\\dfrac{1}{3}\\%$", "$24\\dfrac{2}{9}\\%$", "$25\\dfrac{2}{9}\\%$"],
+      "answer": 0,
+      "explanation": "Income 100, saving 10, expenditure 90. New income 120 with the same saving 10, so new expenditure 110. Increase $= \\dfrac{20}{90} \\times 100 = 22\\dfrac{2}{9}\\%$."
+    },
+    {
+      "id": "percentage-045",
+      "question": "20% of a number when added to 20 becomes the number itself, then the number is",
+      "options": ["20", "25", "50", "80"],
+      "answer": 1,
+      "explanation": "$20 + \\dfrac{20}{100}x = x \\Rightarrow \\dfrac{80}{100}x = 20 \\Rightarrow x = 25$."
+    },
+    {
+      "id": "percentage-046",
+      "question": "A's salary was increased by 40% and then decreased by 20%. On the whole A's salary is increased by",
+      "options": ["60%", "40%", "20%", "12%"],
+      "answer": 3,
+      "explanation": "Net change $= 40 - 20 - \\dfrac{40 \\times 20}{100} = 20 - 8 = 12\\%$ increase."
+    },
+    {
+      "id": "percentage-047",
+      "question": "In an election 10% of the voters on the voter list did not cast their vote and 60 voters cast their ballot papers blank. There were only two candidates. The winner was supported by 47% of total voters in the voter list and he got 308 votes more than his rival. The number of voters on the voter list is",
+      "options": ["3600", "6200", "6028", "6400"],
+      "answer": 1,
+      "explanation": "Let the voters on the list be $x$. Valid votes $= 90\\% x - 60$; rival got $43\\% x - 60$. Winner's margin: $47\\%x - (43\\%x - 60) = 308 \\Rightarrow 4\\%x = 248 \\Rightarrow x = 6200$."
+    },
+    {
+      "id": "percentage-048",
+      "question": "The salary of a person is increased by 10% of his original salary. But he received the same amount even after increment. What is the percentage of his salary he did not receive?",
+      "options": ["11%", "10%", "$\\dfrac{100}{11}\\%$", "$\\dfrac{90}{11}\\%$"],
+      "answer": 2,
+      "explanation": "Let the original salary be $x$; increased salary $= \\dfrac{110}{100}x = \\dfrac{11}{10}x$. Unreceived part $= \\dfrac{x}{10}$, which as a percentage of the increased salary is $\\dfrac{x/10}{11x/10} \\times 100 = \\dfrac{100}{11}\\%$."
+    },
+    {
+      "id": "percentage-049",
+      "question": "The expenditure of a household for a certain month is `20000, out of which `8000 is spent on education, `5900 on food, `2800 on shopping and the rest on personal care. What percentage of expenditure is spent on personal care?",
+      "options": ["12%", "16.5%", "18%", "21.8%"],
+      "answer": 1,
+      "explanation": "Personal care $= 20000 - 8000 - 5900 - 2800 = 3300$. Percentage $= \\dfrac{3300}{20000} \\times 100 = 16.5\\%$."
+    }
+  ]
+}

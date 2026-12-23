@@ -1,0 +1,97 @@
+{
+  "chapter": "Sequence and Series",
+  "slug": "sequence-and-series",
+  "questions": [
+    {
+      "id": "ss-001",
+      "question": "If $3 + 5 + 7 + \\ldots$ up to $n$ terms $= 1295$, then the value of $n$ is",
+      "options": ["35", "36", "37", "40"],
+      "answer": 0,
+      "explanation": "The series is an AP with first term 3 and common difference 2, so $S_n = n(n + 2) = 1295$, giving $n = 35$."
+    },
+    {
+      "id": "ss-002",
+      "question": "If the sum of $n$ terms of an AP is $3n^2 + 5n$ and $T_m = 164$, then $m$ is equal to",
+      "options": ["26", "27", "28", "None of these"],
+      "answer": 1,
+      "explanation": "$T_m = S_m - S_{m-1} = 6m + 2 = 164$, so $6m = 162$ and $m = 27$."
+    },
+    {
+      "id": "ss-003",
+      "question": "In a GP, if the $(m + n)$th term be $p$ and the $(m - n)$th term be $q$, then its $m$th term is",
+      "options": ["$\\sqrt{pq}$", "$\\dfrac{p}{q}$", "$\\dfrac{q}{p}$", "$p + q$"],
+      "answer": 0,
+      "explanation": "$T_{m+n} \\times T_{m-n} = (ar^{m-1})^2 = pq$, so the $m$th term $ar^{m-1} = \\sqrt{pq}$."
+    },
+    {
+      "id": "ss-005",
+      "question": "An AP consists of $n$ (odd) terms and its middle term is $m$. Then, the sum of the AP is",
+      "options": ["$2mn$", "$\\dfrac{1}{2}mn$", "$mn$", "$mn^2$"],
+      "answer": 2,
+      "explanation": "The middle term is the average of the extreme terms, so the sum equals the number of terms times the middle term, i.e. $mn$."
+    },
+    {
+      "id": "ss-006",
+      "question": "The sum of $1 + \\dfrac{2}{5} + \\dfrac{3}{25} + \\ldots$ to infinity is",
+      "options": ["$\\dfrac{25}{16}$", "$\\dfrac{15}{16}$", "$\\dfrac{5}{16}$", "$\\dfrac{3}{2}$"],
+      "answer": 0,
+      "explanation": "It is an arithmetico-geometric series with $a = 1$, $d = 1$ and $r = \\dfrac{1}{5}$, so the sum is $\\dfrac{a}{1-r} + \\dfrac{dr}{(1-r)^2} = \\dfrac{25}{16}$."
+    },
+    {
+      "id": "ss-007",
+      "question": "The sum of $n$ terms of an AP is $an(n - 1)$. The sum of the squares of these terms is equal to",
+      "options": ["$a^2 n^2 (n^2 - 1)$", "$\\dfrac{a^2}{6} n(n-1)(2n-1)$", "$\\dfrac{2a^2}{3} n(n-1)(2n-1)$", "$\\dfrac{2a^2}{3} n(n+1)(2n+1)$"],
+      "answer": 2,
+      "explanation": "$T_n = S_n - S_{n-1} = 2a(n-1)$, so the sum of squares is $4a^2 \\times \\dfrac{(n-1)n(2n-1)}{6} = \\dfrac{2a^2}{3} n(n-1)(2n-1)$."
+    },
+    {
+      "id": "ss-009",
+      "question": "If the non-zero numbers $a$, $b$ and $c$ are in AP and $\\tan^{-1} a$, $\\tan^{-1} b$ and $\\tan^{-1} c$ are also in AP, then",
+      "options": ["$a = b = c$", "$b^2 = ac$", "$a^2 = bc$", "$c^2 = ab$"],
+      "answer": 0,
+      "explanation": "Combining the two AP conditions gives $(a - c)^2 = 0$, so $a = c$ and hence $a = b = c$."
+    },
+    {
+      "id": "ss-011",
+      "question": "The value of $x + y + z$ is 15, if $a$, $x$, $y$, $z$, $b$ are in AP, while the value of $\\dfrac{1}{x} + \\dfrac{1}{y} + \\dfrac{1}{z}$ is $\\dfrac{5}{3}$, if $a$, $x$, $y$, $z$, $b$ are in HP. Then, $a$ and $b$ are",
+      "options": ["1, 9", "3, 7", "7, 3", "None of these"],
+      "answer": 0,
+      "explanation": "For the AP, $x + y + z = \\dfrac{3(a + b)}{2} = 15$ gives $a + b = 10$; for the HP, $\\dfrac{3}{2}\\left(\\dfrac{1}{a} + \\dfrac{1}{b}\\right) = \\dfrac{5}{3}$ gives $ab = 9$, so $a = 1$, $b = 9$."
+    },
+    {
+      "id": "ss-012",
+      "question": "If the $m$th and $n$th terms of an HP are $n$ and $m$ respectively, then the $mn$th term is",
+      "options": ["0", "1", "2", "$\\dfrac{1}{2}$"],
+      "answer": 1,
+      "explanation": "The corresponding AP has first term and common difference both $\\dfrac{1}{mn}$, so its $mn$th term is 1 and the $mn$th term of the HP is 1."
+    },
+    {
+      "id": "ss-013",
+      "question": "If $a$, $2a + 2$, $3a + 3$ are in GP, then what is the fourth term of the GP?",
+      "options": ["$-13.5$", "$13.5$", "$-27$", "$27$"],
+      "answer": 0,
+      "explanation": "$(2a + 2)^2 = a(3a + 3)$ gives $a^2 + 5a + 4 = 0$, so $a = -4$; the terms are $-4$, $-6$, $-9$ and the fourth term is $-13.5$."
+    },
+    {
+      "id": "ss-014",
+      "question": "If the sum of the first $n$ natural numbers is $\\dfrac{n(n+1)}{2}$, then what will be the sum of the first $n$ terms of the series $1^2 - 2^2 + 3^2 - 4^2 + 5^2 - \\ldots$ when $n$ is even?\nI. $\\dfrac{n(n+1)}{2}$\nII. $\\dfrac{n^2(n+1)}{2}$\nIII. $-\\dfrac{n(n+1)}{2}$\nWhich of the above statement(s) is/are correct?",
+      "options": ["Only I", "Only III", "Only II", "None of these"],
+      "answer": 1,
+      "explanation": "Pairing the terms gives $-(1 + 2 + \\ldots + n) = -\\dfrac{n(n+1)}{2}$, so only statement III is correct."
+    },
+    {
+      "id": "ss-015",
+      "question": "If $A$, $G$ and $H$ are the arithmetic, geometric and harmonic means between $a$ and $b$ respectively, then which one of the following relations is correct?",
+      "options": ["$G$ is the geometric mean between $A$ and $H$", "$A$ is the arithmetic mean between $G$ and $H$", "$H$ is the harmonic mean between $A$ and $G$", "None of the above"],
+      "answer": 0,
+      "explanation": "Since $G^2 = AH$, $G$ is the geometric mean of $A$ and $H$."
+    },
+    {
+      "id": "ss-016",
+      "question": "Consider the following statements in respect of the expression $S_n = \\dfrac{n(n+1)}{2}$, where $n$ is an integer.\nI. There are exactly two values of $n$ for which $S_n = 861$.\nII. $S_n - S_{n-1} = n$ and hence for any integer $m$ we have two values of $n$ for which $S_n = m$.\nWhich of these statement(s) is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "$S_n = 861$ gives $n = 41$ and $n = -42$, so statement I is correct; statement II is false because $S_n = m$ has two values only for particular values of $m$."
+    }
+  ]
+}

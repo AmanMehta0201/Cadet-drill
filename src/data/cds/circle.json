@@ -1,0 +1,573 @@
+{
+  "chapter": "Circle",
+  "slug": "circle",
+  "questions": [
+    {
+      "id": "circle-001",
+      "question": "In a circle with centre $O$ and radius 5 cm, $AB$ is a chord of length 8 cm. If $OM \\perp AB$, then what is the length of $OM$?",
+      "options": ["4 cm", "5 cm", "3 cm", "None of these"],
+      "answer": 2,
+      "explanation": "The perpendicular from the centre bisects the chord, so $AM = 4$ cm. By Pythagoras, $OM = \\sqrt{5^2 - 4^2} = \\sqrt{9} = 3$ cm."
+    },
+    {
+      "id": "circle-002",
+      "question": "An equilateral $\\triangle ABC$ is inscribed in a circle with centre $O$. Then, $\\angle BOC$ is equal to",
+      "options": ["$120^{\\circ}$", "$75^{\\circ}$", "$180^{\\circ}$", "$60^{\\circ}$"],
+      "answer": 0,
+      "explanation": "The angle subtended by an arc at the centre is double the angle subtended at any point on the circumference, so $\\angle BOC = 2\\angle BAC = 2 \\times 60^{\\circ} = 120^{\\circ}$."
+    },
+    {
+      "id": "circle-003",
+      "question": "A square $ABCD$ is inscribed in a circle with centre $O$. Then, the angle subtended by each side of the square at the centre $O$ is",
+      "options": ["$120^{\\circ}$", "$180^{\\circ}$", "$45^{\\circ}$", "$90^{\\circ}$"],
+      "answer": 3,
+      "explanation": "The four equal sides subtend equal angles at the centre. Their sum is $360^{\\circ}$, so each angle is $\\dfrac{360^{\\circ}}{4} = 90^{\\circ}$."
+    },
+    {
+      "id": "circle-004",
+      "question": "The points of concurrency of the perpendicular bisectors of the sides of a triangle is called its",
+      "options": ["incentre", "circumcentre", "excentre", "orthocentre"],
+      "answer": 1,
+      "explanation": "The perpendicular bisectors of the sides of a triangle are concurrent at the circumcentre."
+    },
+    {
+      "id": "circle-005",
+      "question": "In the given figure, $PQ$ is the diameter of a circle with centre at $O$. $OS$ is perpendicular to $PR$. Then, $OS$ is equal to",
+      "options": ["$\\dfrac{1}{4} QR$", "$\\dfrac{1}{3} QR$", "$\\dfrac{1}{2} QR$", "$QR$"],
+      "answer": 2,
+      "explanation": "$\\angle PRQ = 90^{\\circ}$ (angle in a semicircle), so $OS \\parallel QR$. As $O$ is the mid-point of $PQ$, by the mid-point theorem $OS = \\dfrac{1}{2}QR$."
+    },
+    {
+      "id": "circle-006",
+      "question": "In the given figure, $OM$ and $ON$ are the perpendiculars drawn on the chords $PQ$ and $RS$. If $OM = ON = 6$ cm. Then,",
+      "options": ["$PQ \\geq RS$", "$PQ < RS$", "$PQ \\leq RS$", "$PQ = RS$"],
+      "answer": 3,
+      "explanation": "Chords equidistant from the centre of a circle are equal, so $PQ = RS$."
+    },
+    {
+      "id": "circle-007",
+      "question": "The locus of the mid-points of all radii of a circle is a",
+      "options": ["circle", "parallelogram", "rhombus", "square"],
+      "answer": 0,
+      "explanation": "The mid-points of all radii lie on a circle concentric with the given circle and of half its radius."
+    },
+    {
+      "id": "circle-008",
+      "question": "The perpendicular bisectors of the sides of a triangle pass through the",
+      "options": ["different point", "more than 2 points", "same point", "None of these"],
+      "answer": 2,
+      "explanation": "The perpendicular bisectors of the sides of a triangle are concurrent at the circumcentre."
+    },
+    {
+      "id": "circle-009",
+      "question": "If a point $P$ moves such that the sum of the squares of its distance from two fixed points $A$ and $B$ is a constant, then the locus of $P$ is",
+      "options": ["a circle", "a straight line", "an arbitrary curve", "the perpendicular bisector of $AB$"],
+      "answer": 0,
+      "explanation": "$PA^2 + PB^2 =$ constant represents a circle whose centre is the mid-point of $AB$."
+    },
+    {
+      "id": "circle-010",
+      "question": "The locus of points equidistant from two fixed points is a straight line which",
+      "options": ["is at right angles to the line joining the two fixed points", "bisects the line joining the two fixed points", "is the perpendicular bisector of the line joining the two fixed points", "None of the above"],
+      "answer": 2,
+      "explanation": "The locus of points equidistant from two fixed points is the perpendicular bisector of the line joining them."
+    },
+    {
+      "id": "circle-011",
+      "question": "Diameter $AB$ and $CD$ of a circle intersect at $O$. If $m\\angle BOD = 50^{\\circ}$, then $m\\angle AOD$ is",
+      "options": ["$50^{\\circ}$", "$180^{\\circ}$", "$130^{\\circ}$", "$310^{\\circ}$"],
+      "answer": 2,
+      "explanation": "$\\angle BOD$ and $\\angle AOD$ form a linear pair along $AB$, so $\\angle AOD = 180^{\\circ} - 50^{\\circ} = 130^{\\circ}$."
+    },
+    {
+      "id": "circle-012",
+      "question": "$CD$ is a direct common tangent to two circles intersecting each other at $A$ and $B$. Then, $\\angle CAD + \\angle CBD$ is equal to?",
+      "options": ["$180^{\\circ}$", "$90^{\\circ}$", "$360^{\\circ}$", "$120^{\\circ}$"],
+      "answer": 0,
+      "explanation": "By the alternate segment theorem, $\\angle CAB = \\angle BCD$ and $\\angle DAB = \\angle CDB$. Hence $\\angle CAD + \\angle CBD = \\angle BCD + \\angle CDB + \\angle CBD = 180^{\\circ}$ (angle sum of a triangle)."
+    },
+    {
+      "id": "circle-013",
+      "question": "In a circle of radius 17 cm, two parallel chords are drawn on opposite side of a diameter. The distance between the chords is 23 cm. If the length of one chord is 16 cm, then the length of the other chord is",
+      "options": ["34 cm", "15 cm", "23 cm", "30 cm"],
+      "answer": 3,
+      "explanation": "For the 16 cm chord, half-chord $= 8$ cm and distance from centre $= \\sqrt{17^2 - 8^2} = 15$ cm. The other chord is $23 - 15 = 8$ cm from the centre, so its half-length is $\\sqrt{17^2 - 8^2} = 15$ cm, giving length 30 cm."
+    },
+    {
+      "id": "circle-014",
+      "question": "If $AB$ is a chord of a circle, $P$ and $Q$ are the two points on the circle different from $A$ and $B$, then",
+      "options": ["the angles subtended at $P$ and $Q$ by $AB$ are always equal", "the sum of the angles subtended by $AB$ at $P$ and $Q$ is always equal to two right angles", "the angles subtended by $AB$ at $P$ and $Q$ are either equal or supplementary", "None of the above"],
+      "answer": 2,
+      "explanation": "If $P$ and $Q$ are on the same side of $AB$ the angles are equal (same segment); if they are on opposite sides, $PAQB$ is cyclic, so the angles are supplementary."
+    },
+    {
+      "id": "circle-015",
+      "question": "The locus of the centre of circles which passes through two given points is",
+      "options": ["perpendicular to the line joining the given points at one of those points", "perpendicular bisector of the line joining the given points", "parallel to the line joining the given points", "None of the above"],
+      "answer": 1,
+      "explanation": "The centre of every circle through two given points is equidistant from them, so it lies on the perpendicular bisector of the segment joining them."
+    },
+    {
+      "id": "circle-016",
+      "question": "In the adjoining figure, $POQ$ is the diameter of the circle, $R$ and $S$ are any two points on the circle. Then,",
+      "options": ["$\\angle PRQ > \\angle PSQ$", "$\\angle PRQ < \\angle PSQ$", "$\\angle PRQ = \\angle PSQ$", "$\\angle PRQ = \\dfrac{1}{2}\\angle PSQ$"],
+      "answer": 2,
+      "explanation": "Both $\\angle PRQ$ and $\\angle PSQ$ are angles in a semicircle, hence both equal $90^{\\circ}$."
+    },
+    {
+      "id": "circle-018",
+      "question": "If $S$ is a circle with centre $C$, $P$ be a movable point outside $S$, then the locus of $P$ such that the tangents from $P$ to $S$ are of constant length is",
+      "options": ["the straight line $CP$", "the circle through $P$ with centre at $C$", "a circle intersecting $S$", "a circle touching $S$"],
+      "answer": 1,
+      "explanation": "The length of the tangent from $P$ equals $\\sqrt{CP^2 - r^2}$; keeping it constant keeps $CP$ constant, so $P$ lies on a circle with centre $C$."
+    },
+    {
+      "id": "circle-021",
+      "question": "Two circles touch each other internally. Their radii are 2 cm and 3 cm. The biggest chord of the outer circle which is outside the inner circle is of length",
+      "options": ["$2\\sqrt{2}$ cm", "$3\\sqrt{2}$ cm", "$2\\sqrt{3}$ cm", "$4\\sqrt{2}$ cm"],
+      "answer": 3,
+      "explanation": "The chord touches the inner circle tangentially, so its half-length is $\\sqrt{3^2 - 1^2} = 2\\sqrt{2}$ cm. Hence the chord is $4\\sqrt{2}$ cm."
+    },
+    {
+      "id": "circle-022",
+      "question": "If two circles are such that the centre of one lies on the circumference of the other, then the ratio of the common chord of the two circles to the radius of any one of the circles is",
+      "options": ["$2 : 1$", "$\\sqrt{3} : 1$", "$\\sqrt{5} : 1$", "$4 : 1$"],
+      "answer": 1,
+      "explanation": "Both circles have the same radius $r$. Half the common chord is $\\sqrt{r^2 - \\left(\\dfrac{r}{2}\\right)^2} = \\dfrac{\\sqrt{3}r}{2}$, so the common chord is $\\sqrt{3}r$ and the ratio is $\\sqrt{3} : 1$."
+    },
+    {
+      "id": "circle-023",
+      "question": "In the given figure, $ABCD$ is a cyclic quadrilateral. $AE$ is drawn parallel to $CD$ and $BA$ is produced. If $\\angle ABC = 92^{\\circ}$ and $\\angle FAE = 20^{\\circ}$, then $\\angle BCD$ is equal to",
+      "options": ["$88^{\\circ}$", "$98^{\\circ}$", "$108^{\\circ}$", "$72^{\\circ}$"],
+      "answer": 2,
+      "explanation": "In the cyclic quadrilateral, $\\angle D = 180^{\\circ} - 92^{\\circ} = 88^{\\circ}$, and $\\angle DAE = \\angle D = 88^{\\circ}$ (alternate angles). Hence $\\angle FAD = 88^{\\circ} + 20^{\\circ} = 108^{\\circ}$, so $\\angle BCD = \\angle FAD = 108^{\\circ}$."
+    },
+    {
+      "id": "circle-024",
+      "question": "The values of $x + y$ in the figure is equal to",
+      "options": ["$90^{\\circ}$", "$85^{\\circ}$", "$75^{\\circ}$", "$65^{\\circ}$"],
+      "answer": 3,
+      "explanation": "Opposite angles of the cyclic quadrilateral sum to $180^{\\circ}$, giving $x + 5y = 165$ and $2x + 4y = 180$. Solving, $x = 40$ and $y = 25$, so $x + y = 65^{\\circ}$."
+    },
+    {
+      "id": "circle-025",
+      "question": "Let $A$ and $B$ be two points. What is the locus of the point $P$ such that $\\angle APB = 90^{\\circ}$?",
+      "options": ["The line $AB$ itself", "The point $P$ itself", "The circumference of the circle with $AB$ as diameter", "The line perpendicular to $AB$ and bisecting $AB$"],
+      "answer": 2,
+      "explanation": "The angle in a semicircle is a right angle, so the locus is the circumference of the circle with $AB$ as diameter."
+    },
+    {
+      "id": "circle-026",
+      "question": "In the adjoining figure $AD$, $AE$ and $BC$ are tangent to the circle at $D$, $E$, $F$ respectively, then",
+      "options": ["$AD = AB + BC + AC$", "$2AD = AB + BC + AC$", "$AD = \\dfrac{1}{4}(AB + BC + AC)$", "$3AD = AB + BC + AC$"],
+      "answer": 1,
+      "explanation": "Equal tangents give $AD = AE$, $BD = BF$, $CE = CF$. Adding $AD = AB + BF$ and $AD = AC + CF$ gives $2AD = AB + AC + BF + CF = AB + AC + BC$."
+    },
+    {
+      "id": "circle-027",
+      "question": "$S_1$ and $S_2$ are two circles on a plane with radii 4 cm and 2 cm, respectively and the distance between their centres is 3 cm. Which one of the following statements is true?",
+      "options": ["$S_2$ lies entirely within the circle $S_1$", "$S_1$ and $S_2$ touch each other internally", "$S_1$ and $S_2$ touch each other externally", "$S_1$ and $S_2$ intersect in two distinct points"],
+      "answer": 3,
+      "explanation": "Here $4 - 2 = 2 < 3 < 4 + 2 = 6$, so the circles neither touch nor lie inside one another; they intersect at two distinct points."
+    },
+    {
+      "id": "circle-028",
+      "question": "$ACB$ is a tangent to a circle at $C$, $CD$ and $CE$ are chords such that $\\angle ACE > \\angle ACD$. If $\\angle ACD = \\angle BCE = 50^{\\circ}$, then",
+      "options": ["$CD = CE$", "$ED$ is not parallel to $AB$", "$ED$ passes through the centre of the circle", "$\\triangle CDE$ is a right angled triangle"],
+      "answer": 0,
+      "explanation": "By the alternate segment theorem, $\\angle DEC = \\angle ACD = 50^{\\circ}$ and $\\angle EDC = \\angle BCE = 50^{\\circ}$. Thus $\\angle DEC = \\angle EDC$, so $CD = CE$."
+    },
+    {
+      "id": "circle-029",
+      "question": "A bicycle is running straight towards North. What is the locus of the centre of the front wheel of the bicycle whose diameter is $d$?",
+      "options": ["A line parallel to the path of the wheel of the bicycle at a height $d$ cm", "A line parallel to the path of the wheel of the bicycle at a height $d/2$ cm", "A circle of radius $d/2$ cm", "A circle of radius $d$ cm"],
+      "answer": 1,
+      "explanation": "The centre of the wheel stays at half its diameter above the path, so its locus is a line parallel to the path at a height $d/2$ cm."
+    },
+    {
+      "id": "circle-031",
+      "question": "If two equal circles touch each other externally, the common tangent divides the line of centres in the ratio",
+      "options": ["$1 : 1$", "$2 : 1$", "$1 : 2$", "$3 : 2$"],
+      "answer": 0,
+      "explanation": "The common tangent divides the line of centres in the ratio of the radii, which are equal here, giving $1 : 1$."
+    },
+    {
+      "id": "circle-032",
+      "question": "With the vertices of a $\\triangle ABC$ as centre three circles are described, each touching the other two circles externally. If the sides of the triangle are 9 cm, 7 cm and 6 cm, then the radii of the circles are",
+      "options": ["4, 5, 2", "4, 5, 6", "3, 2, 3", "All equal to 3 cm"],
+      "answer": 0,
+      "explanation": "Let the radii be $x, y, z$. Then $x + y = 9$, $y + z = 7$, $z + x = 6$. Solving gives $x = 4$, $y = 5$, $z = 2$ cm."
+    },
+    {
+      "id": "circle-033",
+      "question": "In the given figure $PT$ touches the circle with centre $O$ at $R$. Diameter $SQ$ when produced meets $PT$ at $P$. If $\\angle SPR = x$ and $\\angle QSR = y$, then $x + 2y$ is equal to",
+      "options": ["$180^{\\circ}$", "$90^{\\circ}$", "$135^{\\circ}$", "None of these"],
+      "answer": 1,
+      "explanation": "$\\angle QRS = 90^{\\circ}$ (angle in a semicircle) and $\\angle QRP = y$ (alternate segment). In $\\triangle PRS$, $(90^{\\circ} + y) + x + y = 180^{\\circ}$, so $x + 2y = 90^{\\circ}$."
+    },
+    {
+      "id": "circle-034",
+      "question": "What is the locus of centres of circles which touch a given line at a given point?",
+      "options": ["A line perpendicular to the given line, passing through the given point", "A line parallel to the given line", "A circle tangent to the given line at the given point", "A closed curve other than a circle"],
+      "answer": 0,
+      "explanation": "Every such circle has its centre on the perpendicular to the given line through the point of contact."
+    },
+    {
+      "id": "circle-035",
+      "question": "In the given figure, $O$ is the centre of the circle, $OA = 3$ cm, $AC = 3$ cm and $OM$ is perpendicular to $AC$. What is $\\angle ABC$ equal to?",
+      "options": ["$60^{\\circ}$", "$45^{\\circ}$", "$30^{\\circ}$", "None of these"],
+      "answer": 2,
+      "explanation": "$OA = OC = AC = 3$ cm, so $\\triangle AOC$ is equilateral and $\\angle AOC = 60^{\\circ}$. Hence $\\angle ABC = \\dfrac{1}{2} \\times 60^{\\circ} = 30^{\\circ}$."
+    },
+    {
+      "id": "circle-036",
+      "question": "The distance between the centres of two circles having radii 4.5 cm and 3.5 cm, respectively is 10 cm. What is the length of the transverse common tangent of these circles?",
+      "options": ["8 cm", "7 cm", "6 cm", "None of these"],
+      "answer": 2,
+      "explanation": "Length $= \\sqrt{d^2 - (r_1 + r_2)^2} = \\sqrt{10^2 - 8^2} = \\sqrt{36} = 6$ cm."
+    },
+    {
+      "id": "circle-037",
+      "question": "$ABC$ is an equilateral triangle inscribed in a circle with $AB = 5$ cm. Let the bisector of the angle $A$ meet $BC$ in $X$ and the circle in $Y$. What is the value of $AX \\cdot AY$?",
+      "options": ["$16$ cm$^2$", "$20$ cm$^2$", "$25$ cm$^2$", "$30$ cm$^2$"],
+      "answer": 2,
+      "explanation": "In an equilateral triangle the angle bisector is also the median, so $AX = \\dfrac{5\\sqrt{3}}{2}$ cm. For intersecting chords $AX \\cdot XY = BX \\cdot XC = \\dfrac{25}{4}$, giving $AY = AX + XY = \\dfrac{10}{\\sqrt{3}}$. Hence $AX \\cdot AY = 25$ cm$^2$."
+    },
+    {
+      "id": "circle-039",
+      "question": "$ABCD$ is a quadrilateral, the sides of which touch a circle. Which one of the following is correct?",
+      "options": ["$AB + AD = CB + CD$", "$AB : CD = AD : BC$", "$AB + CD = AD + BC$", "$AB : AD = CB : CD$"],
+      "answer": 2,
+      "explanation": "Tangents from the same external point are equal, so $(AP + PB) + (CR + DR) = (AS + DS) + (BQ + CQ)$, i.e. $AB + CD = AD + BC$."
+    },
+    {
+      "id": "circle-040",
+      "question": "Let $PAB$ be a secant to a circle intersecting at points $A$ and $B$ and $PC$ is a tangent. Which one of the following is correct?",
+      "options": ["The area of rectangle with $PA$, $PB$ as sides is equal to the area of square with $PC$ as sides", "The area of rectangle with $PA$, $PC$ as sides is equal to the area of square with $PB$ as sides", "The area of rectangle with $PC$, $PB$ as sides is equal to the area of square with $PA$ as side", "The perimeter of rectangle with $PA$, $PB$ as sides is equal to the perimeter of square with $PC$ as side"],
+      "answer": 0,
+      "explanation": "By the tangent-secant theorem, $PC^2 = PA \\times PB$, so the rectangle with sides $PA$, $PB$ has area equal to the square on $PC$."
+    },
+    {
+      "id": "circle-041",
+      "question": "In the given figure, if $\\angle BAD = 60^{\\circ}$, $\\angle ADC = 105^{\\circ}$, then what is $\\angle DPC$ equal to?",
+      "options": ["$40^{\\circ}$", "$45^{\\circ}$", "$50^{\\circ}$", "$60^{\\circ}$"],
+      "answer": 1,
+      "explanation": "$\\angle DCP = \\angle BAD = 60^{\\circ}$ and $\\angle CDP = 180^{\\circ} - 105^{\\circ} = 75^{\\circ}$. In $\\triangle CPD$, $\\angle DPC = 180^{\\circ} - 60^{\\circ} - 75^{\\circ} = 45^{\\circ}$."
+    },
+    {
+      "id": "circle-043",
+      "question": "In the given figure, $O$ is the centre of the circle. $AC$ and $BD$ intersect at $P$. If $\\angle AOB = 100^{\\circ}$ and $\\angle DAP = 30^{\\circ}$, what is $\\angle APB$?",
+      "options": ["$77^{\\circ}$", "$80^{\\circ}$", "$85^{\\circ}$", "$90^{\\circ}$"],
+      "answer": 1,
+      "explanation": "$\\angle ADB = \\dfrac{1}{2}\\angle AOB = 50^{\\circ}$. In $\\triangle DPA$, $\\angle DPA = 180^{\\circ} - 30^{\\circ} - 50^{\\circ} = 100^{\\circ}$, so $\\angle APB = 180^{\\circ} - 100^{\\circ} = 80^{\\circ}$."
+    },
+    {
+      "id": "circle-044",
+      "question": "In the given figure, $AB$ is a diameter of a circle and $CD$ is perpendicular to $AB$. If $AB = 10$ cm and $AE = 2$ cm, then what is the length of $ED$?",
+      "options": ["5 cm", "4 cm", "10 cm", "20 cm"],
+      "answer": 1,
+      "explanation": "$OE = OA - AE = 5 - 2 = 3$ cm and $OD = 5$ cm. In right triangle $OED$, $ED = \\sqrt{5^2 - 3^2} = 4$ cm."
+    },
+    {
+      "id": "circle-045",
+      "question": "In the given figure, $PT$ is a tangent to a circle of radius 6 cm. If $P$ is at a distance of 10 cm from the centre $O$ and $PB = 5$ cm, then what is the length of the chord $BC$?",
+      "options": ["7.8 cm", "8 cm", "8.4 cm", "9 cm"],
+      "answer": 0,
+      "explanation": "$PT = \\sqrt{10^2 - 6^2} = 8$ cm. By the tangent-secant theorem, $PT^2 = PB \\times PC$, so $64 = 5(5 + BC)$, giving $BC = 7.8$ cm."
+    },
+    {
+      "id": "circle-046",
+      "question": "In the given figure, $\\angle AOB = 46^{\\circ}$, $AC$ and $OB$ intersect each other at right angles. What is the measure of $\\angle OBC$? ($O$ is the centre of the circle.)",
+      "options": ["$44^{\\circ}$", "$46^{\\circ}$", "$67^{\\circ}$", "$78.5^{\\circ}$"],
+      "answer": 2,
+      "explanation": "$\\angle ACB = \\dfrac{1}{2}\\angle AOB = 23^{\\circ}$. In $\\triangle MCB$, $\\angle MBC = 180^{\\circ} - 90^{\\circ} - 23^{\\circ} = 67^{\\circ}$, so $\\angle OBC = 67^{\\circ}$."
+    },
+    {
+      "id": "circle-047",
+      "question": "In the given figure, a circle is inscribed in a quadrilateral $ABCD$. Given that, $BC = 38$ cm, $QB = 27$ cm, $DC = 25$ cm and $AD$ is perpendicular to $DC$. What is the radius of the circle?",
+      "options": ["11 cm", "14 cm", "15 cm", "16 cm"],
+      "answer": 1,
+      "explanation": "Tangents from the same point are equal: $BQ = BR = 27$ cm, so $RC = 38 - 27 = 11$ cm $= CM$. Hence $DM = 25 - 11 = 14$ cm, which equals the radius of the circle."
+    },
+    {
+      "id": "circle-049",
+      "question": "$PQ$ is a common chord of two circles. $APB$ is a secant line joining points $A$ and $B$ on the two circles. Two tangents $AC$ and $BC$ are drawn. If $\\angle ACB = 45^{\\circ}$, then what is $\\angle AQB$ equal to?",
+      "options": ["$75^{\\circ}$", "$90^{\\circ}$", "$120^{\\circ}$", "$135^{\\circ}$"],
+      "answer": 3,
+      "explanation": "In $\\triangle ACB$, $\\angle CAB + \\angle CBA = 135^{\\circ}$. By the alternate segment theorem, $\\angle AQP = \\angle CAB$ and $\\angle BQP = \\angle CBA$, so $\\angle AQB = 135^{\\circ}$."
+    },
+    {
+      "id": "circle-050",
+      "question": "$ABCD$ is a concyclic quadrilateral. The tangents at $A$ and $C$ intersect each other at $P$. If $\\angle ABC = 100^{\\circ}$, then what is $\\angle APC$ equal to?",
+      "options": ["$10^{\\circ}$", "$20^{\\circ}$", "$30^{\\circ}$", "$40^{\\circ}$"],
+      "answer": 1,
+      "explanation": "$\\angle D = 180^{\\circ} - 100^{\\circ} = 80^{\\circ}$. By the alternate segment theorem $\\angle ACP = \\angle PAC = 80^{\\circ}$, so in $\\triangle PAC$, $\\angle APC = 180^{\\circ} - 80^{\\circ} - 80^{\\circ} = 20^{\\circ}$."
+    },
+    {
+      "id": "circle-051",
+      "question": "In the given figure, quad. $ABCD$ is circumscribed, touching the circle at $P$, $Q$, $R$ and $S$ such that $\\angle DAB = 90^{\\circ}$. If $CS = 27$ cm, $CB = 38$ cm and radius of the circle is 10 cm, then $AB = ?$",
+      "options": ["28 cm", "21 cm", "19 cm", "17 cm"],
+      "answer": 1,
+      "explanation": "$CR = CS = 27$ cm, so $BR = 38 - 27 = 11$ cm $= BQ$. Since $PAQO$ is a rectangle, $AQ = OP = 10$ cm. Hence $AB = AQ + BQ = 21$ cm."
+    },
+    {
+      "id": "circle-052",
+      "question": "In the figure given below, $YAX$ is a tangent to the circle with centre $O$. If $\\angle BAX = 70^{\\circ}$ and $\\angle BAQ = 40^{\\circ}$, then what is $\\angle ABQ$ equal to?",
+      "options": ["$20^{\\circ}$", "$30^{\\circ}$", "$35^{\\circ}$", "$40^{\\circ}$"],
+      "answer": 1,
+      "explanation": "By the alternate segment theorem $\\angle BEA = 70^{\\circ}$. As $AQBE$ is cyclic, $\\angle AQB = 180^{\\circ} - 70^{\\circ} = 110^{\\circ}$. In $\\triangle ABQ$, $\\angle ABQ = 180^{\\circ} - 40^{\\circ} - 110^{\\circ} = 30^{\\circ}$."
+    },
+    {
+      "id": "circle-054",
+      "question": "In the given figure, $AD$ is a straight line, $OP$ is perpendicular to $AD$ and $O$ is the centre of both circles. If $OA = 20$ cm, $OB = 15$ cm and $OP = 12$ cm, what is $AB$ equal to?",
+      "options": ["7 cm", "8 cm", "10 cm", "12 cm"],
+      "answer": 0,
+      "explanation": "$BP = \\sqrt{15^2 - 12^2} = 9$ cm and $AP = \\sqrt{20^2 - 12^2} = 16$ cm, so $AB = AP - BP = 7$ cm."
+    },
+    {
+      "id": "circle-055",
+      "question": "In the given figure, if $\\dfrac{x}{3} = \\dfrac{y}{4} = \\dfrac{z}{5}$, where $\\angle DCQ = x$, $\\angle BPC = y$ and $\\angle DQC = z$, then what are the values of $x$, $y$, $z$, respectively?",
+      "options": ["$33^{\\circ}$, $44^{\\circ}$ and $55^{\\circ}$", "$36^{\\circ}$, $48^{\\circ}$ and $60^{\\circ}$", "$39^{\\circ}$, $52^{\\circ}$ and $65^{\\circ}$", "$42^{\\circ}$, $56^{\\circ}$ and $70^{\\circ}$"],
+      "answer": 1,
+      "explanation": "Let $x = 3k$, $y = 4k$, $z = 5k$. Using cyclic and vertically opposite angle relations, $4k + 8k + 3k = 180^{\\circ}$, so $k = 12^{\\circ}$. Hence $x = 36^{\\circ}$, $y = 48^{\\circ}$, $z = 60^{\\circ}$."
+    },
+    {
+      "id": "circle-056",
+      "question": "In the given figure, if $\\angle AOP = 75^{\\circ}$ and $\\angle AOB = 120^{\\circ}$, then what is $\\angle AQP$?",
+      "options": ["$45^{\\circ}$", "$37.5^{\\circ}$", "$30^{\\circ}$", "$22.5^{\\circ}$"],
+      "answer": 1,
+      "explanation": "The angle subtended at the circumference is half the angle subtended at the centre, so $\\angle AQP = \\dfrac{1}{2} \\times 75^{\\circ} = 37.5^{\\circ}$."
+    },
+    {
+      "id": "circle-057",
+      "question": "A circle of radius 5 cm has chord $RS$ at a distance of 3 cm from it. Chord $PQ$ intersects with chord $RS$ at $T$ such that $TS = \\dfrac{1}{3}$ of $RT$. Find minimum value of $PQ$.",
+      "options": ["$6\\sqrt{3}$", "$4\\sqrt{3}$", "$8\\sqrt{3}$", "$2\\sqrt{3}$"],
+      "answer": 1,
+      "explanation": "$RS = 8$ cm, $TS = 2$ cm and $RT = 6$ cm, so $PT \\cdot TQ = RT \\cdot TS = 12$. By AM-GM, $PQ = PT + TQ \\geq 2\\sqrt{12} = 4\\sqrt{3}$."
+    },
+    {
+      "id": "circle-058",
+      "question": "Two mutually perpendicular chords $AB$ and $CD$ intersect at $P$. $AP = 4$ cm, $PB = 6$ cm, $CP = 3$ cm. Find the radius of the circle.",
+      "options": ["$\\dfrac{5\\sqrt{5}}{2}$ cm", "$\\dfrac{3\\sqrt{5}}{4}$ cm", "$\\dfrac{6\\sqrt{5}}{2}$ cm", "$\\dfrac{2\\sqrt{5}}{3}$ cm"],
+      "answer": 0,
+      "explanation": "$AP \\cdot PB = CP \\cdot PD$, so $PD = 8$ cm. Then $AB = 10$ cm and $CD = 11$ cm; the distances of $O$ from the chords are 1 cm and $\\dfrac{11}{2}$ cm. Hence $OD = \\sqrt{1^2 + \\left(\\dfrac{11}{2}\\right)^2} = \\dfrac{5\\sqrt{5}}{2}$ cm."
+    },
+    {
+      "id": "circle-060",
+      "question": "Semi-circle $C_1$ is drawn with a line segment $PQ$ as its diameter with centre at $R$. Semicircles $C_2$ and $C_3$ are drawn with $PR$ and $QR$ as diameters respectively, both $C_2$ and $C_3$ lying inside $C_1$. A full circle $C_4$ is drawn in such a way that it is tangent to all the three semicircles $C_1$, $C_2$ and $C_3$. The radius of $C_4$ is",
+      "options": ["$\\dfrac{1}{3}PQ$", "$\\dfrac{1}{6}PQ$", "$\\dfrac{1}{2}PQ$", "$\\dfrac{1}{4}PQ$"],
+      "answer": 1,
+      "explanation": "Let $PQ = k$; then $PR = RQ = \\dfrac{k}{2}$. Applying Pythagoras in the right triangle formed by $R$, the centre $S$ of $C_4$ and the point of tangency gives $r = \\dfrac{k}{6} = \\dfrac{PQ}{6}$."
+    },
+    {
+      "id": "circle-062",
+      "question": "Consider the following statements :\nI. The opposite angles of a cyclic quadrilateral are supplementary.\nII. Angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle.\nWhich one of the following is/are correct in respect of the above statements?",
+      "options": ["Statement I $\\Rightarrow$ Statement II", "Statement II $\\Rightarrow$ Statement I", "Statement I $\\Leftrightarrow$ Statement II", "Neither Statement I $\\Rightarrow$ Statement II nor Statement II $\\Rightarrow$ Statement I"],
+      "answer": 3,
+      "explanation": "Both statements are true properties of circles, but neither implies the other."
+    },
+    {
+      "id": "circle-063",
+      "question": "Consider the following statements :\nI. Let $P$ be a point on a straight line $L$. Let $Q$, $R$ and $S$ be the points on the same plane containing the line $L$ such that $PQ$, $PR$ and $PS$ are perpendicular to $L$. Then, there exists no triangle with vertices $Q$, $R$, $S$.\nII. Let $C$ be a circle passing through three distinct points $D$, $E$ and $F$ such that the tangent at $D$ to the circle $C$ is parallel to $EF$. Then, $DEF$ is an isosceles triangle.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "I: $Q$, $R$, $S$ all lie on the perpendicular to $L$ through $P$, so they are collinear and no triangle exists. II: the tangent-chord angle theorem gives $\\angle DEF = \\angle EFD$, so the triangle is isosceles."
+    },
+    {
+      "id": "circle-064",
+      "question": "The incircle of a $\\triangle ABC$ touches the sides $AB$, $BC$ and $AC$ at the points $P$, $Q$, $R$, respectively, then which of the following statement is/are correct?\nI. $AP + BQ + CR = PB + QC + RA$\nII. $AP + BQ + CR = \\dfrac{1}{2}$ (perimeter of $\\triangle ABC$)\nIII. $AP + BQ + CR = 3(AB + BC + CA)$\nSelect the correct answer using the codes given below",
+      "options": ["I, II and III are correct", "Only I is correct", "II and III are correct", "I and II are correct"],
+      "answer": 3,
+      "explanation": "Equal tangents give statement I directly, and I implies II since $AP + BQ + CR$ is half of $AB + BC + CA$. Statement III is false."
+    },
+    {
+      "id": "circle-065",
+      "question": "Points $X$ and $Y$ are two different points on a circle. Point $M$ is located so that line segment $XM$ and line segment $YM$ have equal length. Which of the following could be true?\nI. $M$ is the centre of the circle.\nII. $M$ is on arc $XY$.\nIII. $M$ is outside of the circle.",
+      "options": ["Only I", "Only II", "I and II", "I, II and III"],
+      "answer": 3,
+      "explanation": "Each is possible: $M$ can be the centre (radii equal), a point on the arc midway between $X$ and $Y$, or an outside point from which equal tangents to $X$ and $Y$ are drawn."
+    },
+    {
+      "id": "circle-066",
+      "question": "Which of the following statement(s) are correct?\nI. A circle is the locus of points equidistant from a fixed point.\nII. The locus of the centre of a circle rolling on the circumference of a fixed circle is a circle concentric with the fixed circle.\nIII. The locus of the points which are equidistant from three distinct points on a line, is a line parallel to the given line.\nIV. If the bisectors of $\\angle B$ and $\\angle C$ of a quadrilateral $ABCD$ intersect in $P$, then $P$ is equidistant from $AB$ and $CD$.\nSelect the correct answer using the codes given below",
+      "options": ["All are correct", "Only IV", "Both I and II", "I, II and IV"],
+      "answer": 3,
+      "explanation": "III is false: no point can be equidistant from three distinct collinear points. I, II and IV are correct."
+    },
+    {
+      "id": "circle-067",
+      "question": "A square and a circle intersect at more than one point. Consider the following statements:\nI. If at least two of the intersection points are on the vertices of the square, then the square is cyclic.\nII. If there are exactly four intersection points, then the square has less area than the circle.\nIII. If there are exactly four intersection points, then the diameter of the circle is equal to the diagonal of the square.\nIV. If at least two intersection points are on the vertices of the square, then it may be possible to have the sides of the square equal to the diameter of the circle.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only IV", "Both I and II", "II, III and IV"],
+      "answer": 3,
+      "explanation": "I is false (a square touching a circle at only two vertices need not be cyclic). II, III and IV are correct."
+    },
+    {
+      "id": "circle-068",
+      "question": "Directions (Q. Nos. 68-69): $BC$ is a chord with centre $O$. $A$ is a point on an arc $BC$ as shown in the figure below.\nWhat is the value of $\\angle BAC + \\angle OBC$ if $A$ is the point on the major arc?",
+      "options": ["$110^{\\circ}$", "$70^{\\circ}$", "$90^{\\circ}$", "$60^{\\circ}$"],
+      "answer": 2,
+      "explanation": "Let $\\angle BAC = x$ and $\\angle OBC = y$. Then $\\angle BOC = 2x$, and in $\\triangle OBC$, $2y + 2x = 180^{\\circ}$, so $x + y = 90^{\\circ}$."
+    },
+    {
+      "id": "circle-069",
+      "question": "What is the value of $\\angle BAC - \\angle OBC$ if $A$ is the point on the minor arc?",
+      "options": ["$90^{\\circ}$", "$180^{\\circ}$", "$130^{\\circ}$", "$50^{\\circ}$"],
+      "answer": 0,
+      "explanation": "$\\angle BOC = 360^{\\circ} - (180^{\\circ} - 2y) = 2x$, so $2x - 2y = 180^{\\circ}$, giving $\\angle BAC - \\angle OBC = 90^{\\circ}$."
+    },
+    {
+      "id": "circle-070",
+      "question": "A circular ring with centre $O$ is kept in the vertical position by two weightless thin strings $TP$ and $TQ$ attached to the ring at $P$ and $Q$. The line $OT$ meets the ring at $E$ whereas a tangential string at $E$ meets $TP$ and $TQ$ at $A$ and $B$, respectively. If the radius of the ring is 5 cm and $OT = 13$ cm, then what is the length of $AB$?",
+      "options": ["$\\dfrac{10}{3}$ cm", "$\\dfrac{20}{3}$ cm", "10 cm", "$\\dfrac{40}{3}$ cm"],
+      "answer": 1,
+      "explanation": "$TQ = \\sqrt{13^2 - 5^2} = 12$ cm. From the right triangle relations, $EB = BQ = \\dfrac{10}{3}$ cm, so $AB = 2EB = \\dfrac{20}{3}$ cm."
+    },
+    {
+      "id": "circle-071",
+      "question": "The locus of the mid-points of all equal chords in a circle is",
+      "options": ["the circumference of the circle concentric with the given circle and having radius equal to the chords", "the circumference of the circle concentric with the given circle and having radius equal to the distance of the chords from the centre", "the circumference of the circle concentric with the given circle and having radius equal to half of the radius of the given circle", "the circumference of the circle concentric with the given circle and having radius equal to half of the distance of the chords from the centre"],
+      "answer": 1,
+      "explanation": "Equal chords are at equal distances from the centre, so the mid-points lie on a concentric circle of that radius."
+    },
+    {
+      "id": "circle-072",
+      "question": "Consider the following statements\nI. The locus of points which are equidistant from two parallel lines is a line parallel to both of them and drawn mid way between them.\nII. The perpendicular distances of any point on this locus line from two original parallel lines are equal. Further, no point outside this locus line has this property.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements correctly describe the locus of points equidistant from two parallel lines."
+    },
+    {
+      "id": "circle-073",
+      "question": "Consider a circle with centre at $O$ and radius $r$. Points $A$ and $B$ lie on its circumference and a point $M$ lies outside of it such that $M$, $A$ and $O$ lie on the same straight line. Then, the ratio of $MA$ to $MB$ is",
+      "options": ["equal to 1", "equal to $r$", "greater than 1", "less than 1"],
+      "answer": 3,
+      "explanation": "The secants $MA$ and $MB$ (with $MB$ longer) satisfy $MA \\cdot ML = MB \\cdot MN$, and along the line through $O$ we get $MB > MA$, so $\\dfrac{MA}{MB} < 1$."
+    },
+    {
+      "id": "circle-074",
+      "question": "Consider the following statements :\nI. The perpendicular bisector of a chord of a circle does not pass through the centre of the circle.\nII. The angle in a semi-circle is a right angle.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "I is false: the perpendicular bisector of a chord always passes through the centre. II is a correct theorem."
+    },
+    {
+      "id": "circle-075",
+      "question": "The diameter of a circle with centre at $C$ is 50 cm. $CP$ is a radial segment of the circle. $AB$ is a chord perpendicular to $CP$ and passes through $P$. $CP$ produced intersects the circle at $D$. If $DP = 18$ cm, then what is the length of $AB$?",
+      "options": ["24 cm", "32 cm", "40 cm", "48 cm"],
+      "answer": 3,
+      "explanation": "Radius $= 25$ cm and $CP = 25 - 18 = 7$ cm. Then $AP = \\sqrt{25^2 - 7^2} = 24$ cm, so $AB = 2 \\times 24 = 48$ cm."
+    },
+    {
+      "id": "circle-076",
+      "question": "Consider the following statements in respect of two chords $XY$ and $ZT$ of a circle intersecting at $P$.\nI. $PX \\cdot PY = PZ \\cdot PT$\nII. $PXZ$ and $PTY$ are similar triangles.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "I is the intersecting chords theorem. Also $\\triangle PXZ$ and $\\triangle PTY$ have vertically opposite and equal (same segment) angles, so II is true."
+    },
+    {
+      "id": "circle-077",
+      "question": "In a $\\triangle ABC$, $AB = BC = CA$. The ratio of the radius of the circumcircle to that of the incircle is",
+      "options": ["$2 : 1$", "$3 : 1$", "$3 : 2$", "None of these"],
+      "answer": 0,
+      "explanation": "For an equilateral triangle, circumradius $R = \\dfrac{a}{\\sqrt{3}}$ and inradius $r = \\dfrac{a}{2\\sqrt{3}}$, so $R : r = 2 : 1$."
+    },
+    {
+      "id": "circle-078",
+      "question": "$AB$ and $CD$ are two chords of a circle meeting externally at $P$. Then, which of the following is/are correct?\nI. $PA \\times PD = PC \\times PB$\nII. $\\triangle PAC$ and $\\triangle PDB$ are similar.\nSelect the correct answer using the codes given below",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "I is wrong (the correct relation is $PA \\times PB = PC \\times PD$). II is correct: $\\triangle PAC$ and $\\triangle PDB$ have equal corresponding angles."
+    },
+    {
+      "id": "circle-079",
+      "question": "For a triangle, the radius of the circumcircle is double the radius of the inscribed circle, then which one of the following is correct?",
+      "options": ["The triangle is a right angled", "The triangle is an isosceles", "The triangle is an equilateral", "None of the above"],
+      "answer": 2,
+      "explanation": "If $R = 2r$, the inradius relation shows each angle of the triangle equals $60^{\\circ}$, so the triangle is equilateral."
+    },
+    {
+      "id": "circle-081",
+      "question": "If the angle between the radii of a circle is $130^{\\circ}$, then the angle between the tangents at the ends of the radii is",
+      "options": ["$90^{\\circ}$", "$70^{\\circ}$", "$50^{\\circ}$", "$40^{\\circ}$"],
+      "answer": 2,
+      "explanation": "In the quadrilateral formed by the radii and the tangents, $90^{\\circ} + 90^{\\circ} + \\angle BAC + 130^{\\circ} = 360^{\\circ}$, so $\\angle BAC = 50^{\\circ}$."
+    },
+    {
+      "id": "circle-082",
+      "question": "Out of two concentric circles, the diameter of the outer circle is 26 cm and the chord $MN$ of length 24 cm is tangent to the inner circle. The radius of the inner circle is",
+      "options": ["5 cm", "6 cm", "8 cm", "10 cm"],
+      "answer": 0,
+      "explanation": "Outer radius is 13 cm and half of $MN$ is 12 cm. The inner radius is $\\sqrt{13^2 - 12^2} = 5$ cm."
+    },
+    {
+      "id": "circle-083",
+      "question": "$AD$ is the diameter of a circle and $AB$ is a chord. If $AD = 34$ cm, $AB = 30$ cm, then the distance of $AB$ from the centre of the circle is",
+      "options": ["17 cm", "15 cm", "13 cm", "8 cm"],
+      "answer": 3,
+      "explanation": "Radius is 17 cm and half of $AB$ is 15 cm. Distance from the centre is $\\sqrt{17^2 - 15^2} = 8$ cm."
+    },
+    {
+      "id": "circle-084",
+      "question": "From an external point $P$, tangents $PA$ and $PB$ are drawn to the circle as shown in the above figure. $CD$ is the tangent to the circle at $E$. If $AP = 16$ cm, then the perimeter of the $\\triangle PCD$ is equal to",
+      "options": ["24 cm", "28 cm", "30 cm", "32 cm"],
+      "answer": 3,
+      "explanation": "Perimeter $= PC + PD + CD = (PC + CE) + (PD + DE) = PC + CA + PD + DB = PA + PB = 2 \\times 16 = 32$ cm."
+    },
+    {
+      "id": "circle-087",
+      "question": "A boy is cycling such that the wheels of the cycle are making 140 revolutions per minute. If the radius of the wheel is 30 cm, then the speed of the cycle is",
+      "options": ["15.5 km/h", "15.84 km/h", "16 km/h", "16.36 km/h"],
+      "answer": 1,
+      "explanation": "Speed $= 140 \\times (2\\pi \\times 0.3) \\times 60$ m/h $= 15840$ m/h $= 15.84$ km/h."
+    },
+    {
+      "id": "circle-088",
+      "question": "The two adjacent sides of a cyclic quadrilateral are 2 cm and 5 cm and the angle between them is $60^{\\circ}$. If the third side is 3 cm, then the fourth side is of length",
+      "options": ["2 cm", "3 cm", "4 cm", "5 cm"],
+      "answer": 0,
+      "explanation": "By the cosine rule, the diagonal common to the two opposite angles gives $BD^2 = 19$. For the other triangle with the third side 3 cm and included angle $120^{\\circ}$, solving $y^2 + 3y - 10 = 0$ gives $y = 2$ cm."
+    },
+    {
+      "id": "circle-089",
+      "question": "$AB$ is a line segment of length $2a$, with $M$ as mid-point. Semi-circles are drawn on one side with $AM$, $MB$ and $AB$ as diameters as shown in the above figure. A circle with centre $O$ and radius $r$ is drawn such that this circle touches all the three semi-circles. The value of $r$ is",
+      "options": ["$\\dfrac{2a}{3}$", "$\\dfrac{a}{2}$", "$\\dfrac{a}{3}$", "$\\dfrac{a}{4}$"],
+      "answer": 2,
+      "explanation": "Applying Pythagoras in the right triangle formed by the two centres and a tangency point gives $3r = a$, so $r = \\dfrac{a}{3}$."
+    },
+    {
+      "id": "circle-090",
+      "question": "A tangent is drawn from an external point $O$ to a circle of radius 3 units at $P$ such that $OP = 4$ units. If $C$ is the centre of the circle, then the sine of $\\angle COP$ is",
+      "options": ["$\\dfrac{4}{5}$", "$\\dfrac{3}{4}$", "$\\dfrac{3}{5}$", "$\\dfrac{1}{2}$"],
+      "answer": 2,
+      "explanation": "$\\triangle OPC$ is right angled at $P$ with $PC = 3$ and $OP = 4$, so $OC = 5$. Hence $\\sin\\angle COP = \\dfrac{PC}{OC} = \\dfrac{3}{5}$."
+    },
+    {
+      "id": "circle-091",
+      "question": "Let $ABC$ be a triangle in which $AB = AC$. Let $L$ be the locus of points $X$ inside or on the triangle such that $BX = CX$. Which of the following statements are correct?\nI. $L$ is a straight line passing through $A$ and the incentre of $\\triangle ABC$ is on $L$.\nII. $L$ is a straight line passing through $A$ and the orthocentre of $\\triangle ABC$ is a point on $L$.\nIII. $L$ is a straight line passing through $A$ and the centroid of $\\triangle ABC$ is a point on $L$.\nSelect the correct answer using the code given below.",
+      "options": ["I and II", "II and III", "I and III", "I, II and III"],
+      "answer": 3,
+      "explanation": "Since $AB = AC$, the perpendicular bisector of $BC$ passes through $A$; being an altitude it contains the orthocentre, and being a median it contains the centroid and the incentre."
+    },
+    {
+      "id": "circle-092",
+      "question": "In a circle of radius 2 units, a diameter $AB$ intersects a chord of length 2 units perpendicularly at $P$. If $AP > BP$, then $AP$ is equal to",
+      "options": ["$(\\sqrt{5} + 2)$ units", "$(\\sqrt{3} + 2)$ units", "$(\\sqrt{2} + 2)$ units", "3 units"],
+      "answer": 1,
+      "explanation": "The chord has half-length 1, so $OP = \\sqrt{4 - 1} = \\sqrt{3}$ and $AP = AO + OP = 2 + \\sqrt{3}$ units."
+    },
+    {
+      "id": "circle-093",
+      "question": "Consider a circle with centre at $C$. Let $OP$, $OQ$ denote respectively the tangents to the circle drawn from a point $O$ outside the circle. Let $R$ be a point on $OP$ and $S$ be a point on $OQ$ such that $OR \\times SQ = OS \\times RP$.\nWhich of the following statement(s) is/are correct?\nI. If $X$ is the circle with centre at $O$ and radius $OR$ and $Y$ is the circle with centre at $O$ and radius $OS$, then $X = Y$.\nII. $\\angle POC + \\angle QCO = 90^{\\circ}$\nSelect the correct answer using the code given below.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Since $OP = OQ = t$ (equal tangents), putting $OR = a$ and $OS = b$ gives $RP = t - a$ and $SQ = t - b$. The relation $a(t - b) = b(t - a)$ gives $at = bt$, hence $a = b$, so $OR = OS$ and I is correct. Also $OP \\perp PC$ and $OQ \\perp QC$, and $OC$ bisects $\\angle POQ$, so $\\angle POC + \\angle QCO = \\angle POC + \\angle PCO = 90^{\\circ}$; thus II is correct."
+    },
+    {
+      "id": "circle-095",
+      "question": "Suppose chords $AB$ and $CD$ of a circle intersect at a point $P$ inside the circle. Two right angled triangles $A'P'B'$ and $C'Q'D'$ are formed as shown in the figures below such that $A'P' = AP$, $B'P' = BP$, $C'Q' = CP$, $D'Q' = DP$ and $\\angle A'P'B' = \\angle C'Q'D' = 90^{\\circ}$.\nWhich of the following statements are not correct?\nI. $A'P'B'$ and $C'Q'D'$ are similar triangles but need not be congruent.\nII. $A'P'B'$ and $C'Q'D'$ are congruent triangles.\nIII. $A'P'B'$ and $C'Q'D'$ are triangles of same area.\nIV. $A'P'B'$ and $C'Q'D'$ are triangles of same perimeter.\nSelect the correct answer using the code given below.",
+      "options": ["II and III", "I and III", "I, II and IV", "I, II, III and IV"],
+      "answer": 2,
+      "explanation": "$AP \\cdot PB = CP \\cdot PD$, so the two right triangles have equal areas (III is true); they need not be similar, congruent or have equal perimeters, so I, II and IV are the incorrect statements."
+    }
+  ]
+}

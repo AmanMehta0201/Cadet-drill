@@ -1,0 +1,335 @@
+{
+  "chapter": "Algebraic Operations",
+  "slug": "algebraic-operations",
+  "questions": [
+    {
+      "id": "ao-002",
+      "question": "The factors of $x^2 - 2\\sqrt{3}x + 3$ are",
+      "options": ["$(x+\\sqrt{3})^2$", "$(x-\\sqrt{3})^2$", "$(x+\\sqrt{3})(x-\\sqrt{3})$", "$(x+2)(x+3)$"],
+      "answer": 1,
+      "explanation": "$x^2 - 2\\sqrt{3}x + 3 = (x - \\sqrt{3})^2$."
+    },
+    {
+      "id": "ao-004",
+      "question": "The factors of $x^8 - y^8$ are",
+      "options": ["$(x^4+y^4)(x^2+y^2)(x+y)(x-y)$", "$(x^2-y^2)^2(x^2+y^2)$", "$(x^4-y^4)(x^2+y^2)$", "$(x^2+y^2)(x^2-y^2)$"],
+      "answer": 0,
+      "explanation": "$x^8 - y^8 = (x^4+y^4)(x^4-y^4) = (x^4+y^4)(x^2+y^2)(x^2-y^2) = (x^4+y^4)(x^2+y^2)(x+y)(x-y)$."
+    },
+    {
+      "id": "ao-007",
+      "question": "The factors of $a^2 - b^2 - 4ac + 4c^2$ are",
+      "options": ["$(a+2c+b)(a-2c-b)$", "$(a-2c+b)(a-2c-b)$", "$(a-2b+c)(a+2b-c)$", "$(a-b)(a+b+2c)$"],
+      "answer": 1,
+      "explanation": "$a^2 - 4ac + 4c^2 - b^2 = (a-2c)^2 - b^2 = (a - 2c - b)(a - 2c + b)$."
+    },
+    {
+      "id": "ao-008",
+      "question": "What are the factors of $x^2 - 4xy + 4y^2 - 2x + 4y - 8$?",
+      "options": ["$(x - 2y - 4)$ and $(x - 2y + 2)$", "$(x + 2y - 4)$ and $(x + 4y + 4)$", "$(x - 2y + 2)$ and $(x - 4y - 4)$", "$(x + 2y - 4)$ and $(x + 2y + 2)$"],
+      "answer": 0,
+      "explanation": "Let $z = x - 2y$. Then the expression becomes $z^2 - 2z - 8 = (z - 4)(z + 2) = (x - 2y - 4)(x - 2y + 2)$."
+    },
+    {
+      "id": "ao-010",
+      "question": "What are the factors of $\\dfrac{1}{3}x^2 - 2x - 9$?",
+      "options": ["$\\dfrac{1}{3}(x+3)(x-9)$", "$\\dfrac{1}{3}(x-9)(x-3)$", "$\\dfrac{1}{3}(x+9)(x+3)$", "$\\dfrac{1}{3}(x+9)(x-3)$"],
+      "answer": 0,
+      "explanation": "$\\dfrac{1}{3}x^2 - 2x - 9 = \\dfrac{1}{3}(x^2 - 6x - 27) = \\dfrac{1}{3}(x - 9)(x + 3)$."
+    },
+    {
+      "id": "ao-013",
+      "question": "If $x^{1/3} + y^{1/3} + z^{1/3} = 0$, then",
+      "options": ["$x + y + z = 0$", "$(x + y + z)^3 = 27xyz$", "$x + y + z = 3xyz$", "$x^3 + y^3 + z^3 = 0$"],
+      "answer": 1,
+      "explanation": "If $a + b + c = 0$, then $a^3 + b^3 + c^3 = 3abc$; hence $x + y + z = 3(xyz)^{1/3}$, so $(x+y+z)^3 = 27xyz$."
+    },
+    {
+      "id": "ao-014",
+      "question": "If $x + \\dfrac{1}{x} = 5$, then the value of $x^3 + \\dfrac{1}{x^3}$ is",
+      "options": ["$8\\sqrt{5}$", "$2\\sqrt{5}$", "$5\\sqrt{5}$", "$7\\sqrt{5}$"],
+      "answer": 1,
+      "explanation": "$x^3 + \\dfrac{1}{x^3} = \\left(x + \\dfrac{1}{x}\\right)^3 - 3\\left(x + \\dfrac{1}{x}\\right) = 5\\sqrt{5} - 3\\sqrt{5} = 2\\sqrt{5}$."
+    },
+    {
+      "id": "ao-015",
+      "question": "If $x + \\dfrac{1}{x} = 6$, then $x^2 + \\dfrac{1}{x^2}$ is equal to",
+      "options": ["32", "38", "34", "44"],
+      "answer": 2,
+      "explanation": "$x^2 + \\dfrac{1}{x^2} = \\left(x + \\dfrac{1}{x}\\right)^2 - 2 = 36 - 2 = 34$."
+    },
+    {
+      "id": "ao-016",
+      "question": "If $x - \\dfrac{1}{x} = \\dfrac{1}{3}$, then what is $9x^2 + \\dfrac{9}{x^2}$ equal to?",
+      "options": ["18", "19", "20", "21"],
+      "answer": 1,
+      "explanation": "$3x - \\dfrac{3}{x} = 1$; squaring gives $9x^2 + \\dfrac{9}{x^2} - 18 = 1$, so $9x^2 + \\dfrac{9}{x^2} = 19$."
+    },
+    {
+      "id": "ao-017",
+      "question": "If $a + b + c = 6$ and $a^2 + b^2 + c^2 = 26$, then what is $ab + bc + ca$ equal to?",
+      "options": ["0", "2", "4", "5"],
+      "answer": 3,
+      "explanation": "$(a+b+c)^2 = a^2 + b^2 + c^2 + 2(ab+bc+ca)$, so $36 = 26 + 2(ab+bc+ca)$, giving $ab+bc+ca = 5$."
+    },
+    {
+      "id": "ao-018",
+      "question": "If $x^4 + \\dfrac{1}{x^4} = 322$, then what is one of the values of $\\left(x - \\dfrac{1}{x}\\right)$?",
+      "options": ["18", "16", "8", "4"],
+      "answer": 3,
+      "explanation": "$\\left(x^2 + \\dfrac{1}{x^2}\\right)^2 - 2 = 322$, so $x^2 + \\dfrac{1}{x^2} = 18$; hence $\\left(x - \\dfrac{1}{x}\\right)^2 = 16$, giving $x - \\dfrac{1}{x} = 4$."
+    },
+    {
+      "id": "ao-019",
+      "question": "If $a + b + c = 0$, then what is the value of $\\dfrac{a^2}{bc} + \\dfrac{b^2}{ca} + \\dfrac{c^2}{ab}$?",
+      "options": ["$-3$", "0", "1", "3"],
+      "answer": 3,
+      "explanation": "$a^3 + b^3 + c^3 = 3abc$, so $\\dfrac{a^2}{bc} + \\dfrac{b^2}{ca} + \\dfrac{c^2}{ab} = \\dfrac{a^3+b^3+c^3}{abc} = 3$."
+    },
+    {
+      "id": "ao-020",
+      "question": "If $a + b + c = 10$ and $ab + bc + ca = 31$, then the value of $a^2 + b^2 + c^2$ is",
+      "options": ["48", "38", "28", "18"],
+      "answer": 1,
+      "explanation": "$a^2 + b^2 + c^2 = (a+b+c)^2 - 2(ab+bc+ca) = 100 - 62 = 38$."
+    },
+    {
+      "id": "ao-023",
+      "question": "If $a$ is an integer such that $a + \\dfrac{1}{a} = \\dfrac{17}{4}$, then the value of $a - \\dfrac{1}{a}$ is",
+      "options": ["4", "$\\dfrac{13}{4}$", "$\\dfrac{17}{4}$", "$\\dfrac{15}{4}$"],
+      "answer": 3,
+      "explanation": "$\\left(a - \\dfrac{1}{a}\\right)^2 = \\left(a + \\dfrac{1}{a}\\right)^2 - 4 = \\dfrac{289}{16} - 4 = \\dfrac{225}{16}$, so $a - \\dfrac{1}{a} = \\dfrac{15}{4}$."
+    },
+    {
+      "id": "ao-024",
+      "question": "$x^4 + 4y^4$ is divisible by which one of the following?",
+      "options": ["$x^2 + 2xy + 2y^2$", "$x^2 + 2y^2$", "$x^2 - 2y^2$", "None of these"],
+      "answer": 0,
+      "explanation": "$x^4 + 4y^4 = (x^2+2y^2)^2 - (2xy)^2 = (x^2 - 2xy + 2y^2)(x^2 + 2xy + 2y^2)$, so it is divisible by $x^2 + 2xy + 2y^2$."
+    },
+    {
+      "id": "ao-025",
+      "question": "If $x(x+y+z) = 9$, $y(x+y+z) = 16$ and $z(x+y+z) = 144$, then $x$ is equal to",
+      "options": ["$\\dfrac{9}{5}$", "$\\dfrac{9}{7}$", "$\\dfrac{9}{13}$", "$\\dfrac{16}{13}$"],
+      "answer": 2,
+      "explanation": "$(x+y+z)(x+y+z) = 9+16+144 = 169$, so $x+y+z = 13$; hence $13x = 9$, giving $x = \\dfrac{9}{13}$."
+    },
+    {
+      "id": "ao-026",
+      "question": "If $x = (b-c)(a-d)$, $y = (c-a)(b-d)$ and $z = (a-b)(c-d)$, then what is $x^3 + y^3 + z^3$ equal to?",
+      "options": ["$xyz$", "$2xyz$", "$3xyz$", "$-3xyz$"],
+      "answer": 2,
+      "explanation": "Here $x + y + z = 0$, so $x^3 + y^3 + z^3 = 3xyz$."
+    },
+    {
+      "id": "ao-027",
+      "question": "If the expression $px^3 + x^2 - 2x - q$ is divisible by $(x - 1)$ and $(x + 1)$, what are the values of $p$ and $q$ respectively?",
+      "options": ["$2, -1$", "$-2, 1$", "$-2, -1$", "$2, 1$"],
+      "answer": 3,
+      "explanation": "Putting $x = 1$ gives $p - 1 - q = 0$, i.e. $p - q = 1$, and putting $x = -1$ gives $-p + 3 - q = 0$, i.e. $p + q = 3$; solving gives $p = 2$, $q = 1$."
+    },
+    {
+      "id": "ao-028",
+      "question": "If the expressions $px^3 + 3x^2 - 3$ and $2x^3 - 5x + p$ when divided by $x - 4$ leave the same remainder, then what is the value of $p$?",
+      "options": ["$-1$", "1", "$-2$", "2"],
+      "answer": 1,
+      "explanation": "Remainders are $64p + 45$ and $108 + p$; equality gives $64p + 45 = 108 + p$, so $p = 1$."
+    },
+    {
+      "id": "ao-029",
+      "question": "Let $f(x) = a_0x^n + a_1x^{n-1} + \\ldots + a_{n-1}x + a_n$, where $a_0, a_1, a_2, \\ldots, a_n$ are constants. If $f(x)$ is divided by $ax - b$, the remainder is",
+      "options": ["$f\\left(\\dfrac{b}{a}\\right)$", "$f\\left(-\\dfrac{b}{a}\\right)$", "$f\\left(\\dfrac{a}{b}\\right)$", "$f\\left(-\\dfrac{a}{b}\\right)$"],
+      "answer": 0,
+      "explanation": "Since $ax - b = 0$ gives $x = \\dfrac{b}{a}$, the remainder is $f\\left(\\dfrac{b}{a}\\right)$."
+    },
+    {
+      "id": "ao-030",
+      "question": "Which one of the following statements is correct?",
+      "options": ["Remainder theorem is a special case of factor theorem", "Factor theorem is a special case of remainder theorem", "Factor theorem and remainder theorem are two independent results", "None of the above"],
+      "answer": 1,
+      "explanation": "The factor theorem follows when the remainder $f(a) = 0$; thus factor theorem is a special case of remainder theorem."
+    },
+    {
+      "id": "ao-032",
+      "question": "If the remainder of the polynomial $a_0 + a_1x + a_2x^2 + \\ldots + a_nx^n$ when divided by $(x - 1)$ is 1, then which one of the following is correct?",
+      "options": ["$a_0 + a_2 + \\ldots = a_1 + a_3 + \\ldots$", "$a_0 + a_2 + \\ldots = a_1 + a_3 + \\ldots + 1$", "$1 + a_0 + a_2 + \\ldots = -(a_1 + a_3 + \\ldots)$", "$1 - a_0 - a_2 - \\ldots = a_1 + a_3 + \\ldots$"],
+      "answer": 3,
+      "explanation": "The remainder is $f(1) = a_0 + a_1 + \\ldots + a_n = 1$, so $1 - (a_0 + a_2 + \\ldots) = a_1 + a_3 + \\ldots$."
+    },
+    {
+      "id": "ao-034",
+      "question": "The value of $(a^{1/8} + a^{-1/8})(a^{1/8} - a^{-1/8})(a^{1/4} + a^{-1/4})(a^{1/2} + a^{-1/2})$ is",
+      "options": ["$a + a^{-1}$", "$a - a^{-1}$", "$a^2 + a^{-2}$", "$a^2 - a^{-2}$"],
+      "answer": 1,
+      "explanation": "Using $(x+y)(x-y) = x^2 - y^2$ repeatedly, the product reduces to $a - a^{-1}$."
+    },
+    {
+      "id": "ao-035",
+      "question": "The polynomial $f(x) = x^4 - 2x^3 + 3x^2 - ax + b$, when divided by $(x - 1)$ and $(x + 1)$, leaves the remainders 5 and 19, respectively. The values of $a$ and $b$ are",
+      "options": ["$a = 4, b = 3$", "$a = 3, b = 4$", "$a = 5, b = 8$", "$a = 9, b = 7$"],
+      "answer": 2,
+      "explanation": "$f(1) = 2 - a + b = 5$ and $f(-1) = 6 + a + b = 19$; solving gives $a = 5$, $b = 8$."
+    },
+    {
+      "id": "ao-036",
+      "question": "If the expression $ax^2 + bx + c$ is equal to 4 when $x = 0$, leaves a remainder 4 when divided by $x + 1$ and a remainder 6 when divided by $x + 2$, then the values of $a$, $b$ and $c$ are respectively",
+      "options": ["1, 1, 4", "2, 2, 4", "3, 3, 4", "4, 4, 4"],
+      "answer": 0,
+      "explanation": "$c = 4$; $a - b + c = 4$ gives $a = b$; $4a - 2b + c = 6$ gives $2a = 2$, so $a = b = 1$ and $c = 4$."
+    },
+    {
+      "id": "ao-037",
+      "question": "If $x^{3/2} - xy^{1/2} + x^{1/2}y - y^{3/2}$ is divided by $x^{1/2} - y^{1/2}$, the quotient is",
+      "options": ["$x - y$", "$x + y$", "$x^{1/2} + y^{1/2}$", "$x^2 - y^2$"],
+      "answer": 1,
+      "explanation": "$x^{3/2} - xy^{1/2} + x^{1/2}y - y^{3/2} = (x^{1/2} - y^{1/2})(x + y)$, so the quotient is $x + y$."
+    },
+    {
+      "id": "ao-038",
+      "question": "If $9x^2 + 3px + 6q$ when divided by $3x + 1$ leaves a remainder $-\\dfrac{3}{4}$, and $qx^2 + 4px + 7$ is exactly divisible by $x + 1$, then the values of $p$ and $q$ respectively are",
+      "options": ["$0, \\dfrac{7}{4}$", "$-\\dfrac{7}{4}, 0$", "$\\dfrac{7}{4}, 0$", "None of these"],
+      "answer": 2,
+      "explanation": "$f\\left(-\\dfrac{1}{3}\\right) = 1 - p + 6q = -\\dfrac{3}{4}$ and $g(-1) = q - 4p + 7 = 0$; solving gives $p = \\dfrac{7}{4}$, $q = 0$."
+    },
+    {
+      "id": "ao-039",
+      "question": "If $a + b + c = 1$, then which of the following statements are true?\nI. $(a+b)(b+c)(c+a) = bc + ac + ab - abc$\nII. $a^2 + b^2 - c^2 + 2ab = (a + b + c)(a + b - c)$",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Since $a+b+c=1$, I becomes $(1-c)(1-a)(1-b) = ab+bc+ca-abc$; II is the identity $(a+b)^2 - c^2 = (a+b+c)(a+b-c)$. Both are correct."
+    },
+    {
+      "id": "ao-040",
+      "question": "If $x + \\dfrac{1}{x} = 4$, then consider the following statements:\nI. $x^3 + \\dfrac{1}{x^3} = 52$\nII. $x = 2 \\pm \\sqrt{3}$\nWhich of the following is correct?",
+      "options": ["Only I", "Only II", "Neither I nor II", "Both I and II"],
+      "answer": 3,
+      "explanation": "I: $x^3 + \\dfrac{1}{x^3} = 64 - 12 = 52$; II: $x^2 - 4x + 1 = 0$ gives $x = 2 \\pm \\sqrt{3}$. Both are correct."
+    },
+    {
+      "id": "ao-042",
+      "question": "The expression $x^4 + x^3y + xy^3 + xz^3 + y^4 + yz^3$ is divisible by",
+      "options": ["Only $(x - y)$", "Only $(x^3 + y^3 + z^3)$", "Both $(x + y)$ and $(x^3 + y^3 + z^3)$", "None of the above"],
+      "answer": 2,
+      "explanation": "$x^4 + x^3y + xy^3 + xz^3 + y^4 + yz^3 = (x+y)(x^3 + y^3 + z^3)$, so it is divisible by both $(x+y)$ and $(x^3+y^3+z^3)$."
+    },
+    {
+      "id": "ao-049",
+      "question": "One of the factors of the polynomial $x^4 - 7x^3 + 5x^2 - 6x + 81$ is",
+      "options": ["$x + 2$", "$x - 2$", "$x + 3$", "$x - 3$"],
+      "answer": 3,
+      "explanation": "$f(3) = 81 - 189 + 45 - 18 + 81 = 0$, so $(x - 3)$ is a factor."
+    },
+    {
+      "id": "ao-050",
+      "question": "If the expression $x^3 + 3x^2 + 4x + k$ has a factor $x + 5$, then what is the value of $k$?",
+      "options": ["$-70$", "70", "48", "$-48$"],
+      "answer": 1,
+      "explanation": "$f(-5) = -125 + 75 - 20 + k = 0$, so $k = 70$."
+    },
+    {
+      "id": "ao-051",
+      "question": "The quantity which must be added to $(1 - x)(1 + x^2)$ to obtain $x^3$ is",
+      "options": ["$2x^3 - 3x^2 + x + 1$", "$2x^3 + x^2 + x - 1$", "$2x^3 - x^2 + x - 1$", "$-x^3 + x - 1$"],
+      "answer": 2,
+      "explanation": "$(1-x)(1+x^2) + p(x) = x^3$, so $p(x) = x^3 - (1 + x^2 - x - x^3) = 2x^3 - x^2 + x - 1$."
+    },
+    {
+      "id": "ao-052",
+      "question": "$x^2(y-z) + y^2(z-x) + z^2(x-y)$ is divisible by",
+      "options": ["Only $(y - z)$", "Only $(z - x)$", "Both $(y - z)$ and $(z - x)$", "Neither $(y - z)$ nor $(z - x)$"],
+      "answer": 2,
+      "explanation": "Putting $y = z$ and $z = x$ each make the expression zero, so $(y-z)$ and $(z-x)$ are both factors."
+    },
+    {
+      "id": "ao-053",
+      "question": "Consider the following statements:\nI. $x + 3$ is the factor of $x^3 + 2x^2 + 3x + 8$.\nII. $x - 2$ is the factor of $x^3 + 2x^2 + 3x + 8$.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 3,
+      "explanation": "$f(-3) = -27 + 18 - 9 + 8 = -10 \\neq 0$ and $f(2) = 8 + 8 + 6 + 8 = 30 \\neq 0$, so neither is a factor."
+    },
+    {
+      "id": "ao-054",
+      "question": "$x^3 + 6x^2 + 11x + 6$ is divisible by",
+      "options": ["Only $(x + 1)$", "Only $(x + 2)$", "Only $(x + 3)$", "All of these"],
+      "answer": 3,
+      "explanation": "$x^3 + 6x^2 + 11x + 6 = (x+1)(x+2)(x+3)$, so it is divisible by all of these."
+    },
+    {
+      "id": "ao-055",
+      "question": "What should be added to $x(x+a)(x+2a)(x+3a)$, so that the sum is a perfect square?",
+      "options": ["$9a^2$", "$4a^2$", "$a^4$", "None of these"],
+      "answer": 2,
+      "explanation": "With $t = x^2 + 3ax$, the product equals $t^2 + 2a^2t$; adding $a^4$ gives $(t + a^2)^2$, a perfect square."
+    },
+    {
+      "id": "ao-056",
+      "question": "If $x^2 + \\dfrac{1}{x^2} = \\dfrac{17}{4}$, then what is $x^3 - \\dfrac{1}{x^3}$ equal to?",
+      "options": ["$\\dfrac{75}{16}$", "$\\dfrac{63}{8}$", "$\\dfrac{95}{8}$", "None of these"],
+      "answer": 1,
+      "explanation": "$\\left(x - \\dfrac{1}{x}\\right)^2 = \\dfrac{17}{4} - 2 = \\dfrac{9}{4}$, so $x - \\dfrac{1}{x} = \\dfrac{3}{2}$; hence $x^3 - \\dfrac{1}{x^3} = \\dfrac{27}{8} + 3 \\cdot \\dfrac{3}{2} = \\dfrac{63}{8}$."
+    },
+    {
+      "id": "ao-057",
+      "question": "What is the remainder when $x^5 - 5x^2 + 125$ is divided by $x + 5$?",
+      "options": ["0", "125", "$-3125$", "3125"],
+      "answer": 2,
+      "explanation": "Remainder $= f(-5) = (-5)^5 - 5(25) + 125 = -3125 - 125 + 125 = -3125$."
+    },
+    {
+      "id": "ao-059",
+      "question": "If $(x + k)$ is the common factor of $x^2 + ax + b$ and $x^2 + cx + d$, then what is $k$ equal to?",
+      "options": ["$\\dfrac{d - b}{c - a}$", "$\\dfrac{d - b}{a - c}$", "$\\dfrac{d + b}{c + a}$", "$\\dfrac{d - b}{c + a}$"],
+      "answer": 0,
+      "explanation": "Putting $x = -k$ in both gives $k^2 - ka + b = k^2 - kc + d$; hence $k(c - a) = d - b$, so $k = \\dfrac{d-b}{c-a}$."
+    },
+    {
+      "id": "ao-060",
+      "question": "Consider the following statements:\nI. $(a - b - c)$ is one of the factors of $3abc + b^3 + c^3 - a^3$.\nII. $(b + c - 1)$ is one of the factors of $3bc + b^3 + c^3 - 1$.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "$a^3 - b^3 - c^3 - 3abc = (a-b-c)(a^2+b^2+c^2+ab+bc-ca)$, and $b^3+c^3-1+3bc$ has factor $(b+c-1)$. Both statements are correct."
+    },
+    {
+      "id": "ao-061",
+      "question": "For what value of $k$ is $(x - 5)$ a factor of $x^3 - 3x^2 + kx - 10$?",
+      "options": ["$-8$", "4", "2", "1"],
+      "answer": 0,
+      "explanation": "$f(5) = 125 - 75 + 5k - 10 = 0$, so $5k = -40$ and $k = -8$."
+    },
+    {
+      "id": "ao-062",
+      "question": "If $x + y + z = 0$, then $x^3 + y^3 + z^3 + 3xyz$ is equal to",
+      "options": ["0", "$6xyz$", "$12xyz$", "$xyz$"],
+      "answer": 1,
+      "explanation": "Since $x^3+y^3+z^3 = 3xyz$, we get $x^3+y^3+z^3+3xyz = 6xyz$."
+    },
+    {
+      "id": "ao-064",
+      "question": "Which one of the following is correct?",
+      "options": ["$(x+2)$ is a factor of $x^4 - 6x^3 + 12x^2 - 24x + 32$", "$(x+2)$ is a factor of $x^4 + 6x^3 - 12x^2 + 24x - 32$", "$(x-2)$ is a factor of $x^4 - 6x^3 + 12x^2 - 24x + 32$", "$(x-2)$ is a factor of $x^4 + 6x^3 - 12x^2 + 24x - 32$"],
+      "answer": 2,
+      "explanation": "$f(2) = 16 - 48 + 48 - 48 + 32 = 0$, so $(x-2)$ is a factor of $x^4 - 6x^3 + 12x^2 - 24x + 32$."
+    },
+    {
+      "id": "ao-065",
+      "question": "For what value of $k$ is $(x + 1)$ a factor of $x^3 + kx^2 - x + 2$?",
+      "options": ["4", "3", "1", "$-2$"],
+      "answer": 3,
+      "explanation": "Let $f(x) = x^3 + kx^2 - x + 2$. If $(x+1)$ is a factor, then $f(-1) = -1 + k + 1 + 2 = 0$, so $k = -2$."
+    },
+    {
+      "id": "ao-067",
+      "question": "If the linear factors of $ax^2 - (a^2 + 1)x + a$ are $p$ and $q$, then $p + q$ is equal to",
+      "options": ["$(x - 1)(a + 1)$", "$(x + 1)(a + 1)$", "$(x - 1)(a - 1)$", "$(x + 1)(a - 1)$"],
+      "answer": 0,
+      "explanation": "$ax^2 - (a^2+1)x + a = (ax-1)(x-a)$, so $p + q = (ax-1) + (x-a) = (x-1)(a+1)$."
+    },
+    {
+      "id": "ao-068",
+      "question": "If $\\dfrac{x}{y} + \\dfrac{y}{x} = \\dfrac{10}{3}$ and $x - y = 8$, then the value of $xy$ is equal to",
+      "options": ["36", "24", "16", "9"],
+      "answer": 3,
+      "explanation": "Squaring, $\\left(\\dfrac{x}{y} + \\dfrac{y}{x}\\right)^2 = \\dfrac{100}{9}$. Since $\\left(\\dfrac{x}{y} + \\dfrac{y}{x}\\right)^2 - \\left(\\dfrac{x}{y} - \\dfrac{y}{x}\\right)^2 = 4$, we get $\\left(\\dfrac{x}{y} - \\dfrac{y}{x}\\right)^2 = \\dfrac{64}{9}$. As $(x - y)^2 = \\dfrac{64}{9} \\cdot xy = 64$, we get $xy = 9$."
+    }
+  ]
+}

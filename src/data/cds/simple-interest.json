@@ -1,0 +1,209 @@
+{
+  "chapter": "Simple Interest",
+  "slug": "simple-interest",
+  "questions": [
+    {
+      "id": "simple-interest-001",
+      "question": "Find the amount on a sum of `400 for 3 yr at simple interest at 5% per annum.",
+      "options": ["`460", "`415", "`435", "`412"],
+      "answer": 0,
+      "explanation": "SI $= \\dfrac{400 \\times 5 \\times 3}{100} = 60$. Amount $= P + \\text{SI} = 400 + 60 = 460$."
+    },
+    {
+      "id": "simple-interest-002",
+      "question": "Find what sum of money will amount to `900 in 4 yr at 5% per annum on simple interest?",
+      "options": ["`750", "`650", "`500", "`550"],
+      "answer": 0,
+      "explanation": "Let the sum be $x$. $x + \\dfrac{x \\times 5 \\times 4}{100} = 900 \\Rightarrow \\dfrac{6}{5}x = 900 \\Rightarrow x = 750$."
+    },
+    {
+      "id": "simple-interest-003",
+      "question": "If a certain sum is doubled in 8 yr on simple interest, in how many years will it be four times?",
+      "options": ["24 yr", "16 yr", "32 yr", "12 yr"],
+      "answer": 0,
+      "explanation": "Rate $= \\dfrac{100 \\times \\text{SI}}{P \\times T} = \\dfrac{100x}{x \\times 8} = \\dfrac{25}{2}\\%$. To become four times, SI $= 3x$, so $T = \\dfrac{100 \\times 3x}{x \\times 25/2} = 24$ yr."
+    },
+    {
+      "id": "simple-interest-004",
+      "question": "A sum of money at simple interest amounts to `1260 in 2 yr and `1350 in 5 yr, then the rate per cent per annum is",
+      "options": ["30%", "10%", "2.5%", "5%"],
+      "answer": 2,
+      "explanation": "SI for 3 yr $= 1350 - 1260 = 90$, so SI for 2 yr $= \\dfrac{2}{3} \\times 90 = 60$. Principal $= 1260 - 60 = 1200$. Rate $= \\dfrac{100 \\times 60}{1200 \\times 2} = 2.5\\%$."
+    },
+    {
+      "id": "simple-interest-005",
+      "question": "The difference of 13% per annum and 12% of a sum in 1 yr is `110. Then, the sum is",
+      "options": ["`12000", "`13000", "`11000", "`16000"],
+      "answer": 2,
+      "explanation": "$\\dfrac{x \\times 13 \\times 1}{100} - \\dfrac{x \\times 12 \\times 1}{100} = 110 \\Rightarrow \\dfrac{x}{100} = 110 \\Rightarrow x = 11000$."
+    },
+    {
+      "id": "simple-interest-006",
+      "question": "The simple interest on a sum of money at 10% per annum for 6 yr is half the sum. Then, the sum is",
+      "options": ["`5000", "not possible", "`4000", "`6000"],
+      "answer": 1,
+      "explanation": "For principal $x$, SI $= \\dfrac{x \\times 10 \\times 6}{100} = \\dfrac{3}{5}x$. But the given SI is $\\dfrac{x}{2}$, so $\\dfrac{3}{5} = \\dfrac{1}{2}$, which is not possible."
+    },
+    {
+      "id": "simple-interest-008",
+      "question": "A certain sum at simple interest amounts to `1040 in 3 yr and to `1360 in 7 yr. Then, the sum is",
+      "options": ["`750", "`800", "`900", "`1000"],
+      "answer": 1,
+      "explanation": "SI for 4 yr $= 1360 - 1040 = 320$, so SI for 3 yr $= \\dfrac{3}{4} \\times 320 = 240$. Sum $= 1040 - 240 = 800$."
+    },
+    {
+      "id": "simple-interest-009",
+      "question": "A sum becomes 6 fold at 5% per annum. At what rate, the sum becomes 12 fold?",
+      "options": ["10%", "12%", "9%", "11%"],
+      "answer": 3,
+      "explanation": "SI for 6 fold $= 5P$, so $T = \\dfrac{100 \\times 5P}{P \\times 5} = 100$ yr. For 12 fold, SI $= 11P$, so $R = \\dfrac{100 \\times 11P}{P \\times 100} = 11\\%$."
+    },
+    {
+      "id": "simple-interest-010",
+      "question": "A man borrowed `40000 at 8% simple interest per year. At the end of second year he paid back certain amount and at the end of fifth year he paid back `35960 and cleared the debt. What is the amount did he pay back after the second year?",
+      "options": ["`16200", "`17400", "`18600", "None of these"],
+      "answer": 1,
+      "explanation": "Interest for 2 yr $= \\dfrac{40000 \\times 8 \\times 2}{100} = 6400$. If he pays $x$ after 2 yr, the balance $46400 - x$ earns interest for the next 3 yr, so $(46400 - x)\\left(1 + \\dfrac{24}{100}\\right) = 35960 \\Rightarrow x = 17400$."
+    },
+    {
+      "id": "simple-interest-011",
+      "question": "A sum of `1550 was lent partly at 5% and partly at 8% simple interest. The total interest received after 3 yr was `300. The ratio of money lent at 5% to 8% is",
+      "options": ["11 : 12", "16 : 15", "12 : 21", "11 : 13"],
+      "answer": 1,
+      "explanation": "Let $x$ be lent at 5% and $1550 - x$ at 8%. $\\dfrac{x \\times 5 \\times 3}{100} + \\dfrac{(1550 - x) \\times 8 \\times 3}{100} = 300 \\Rightarrow x = 800$. Money at 8% $= 750$. Ratio $= 800 : 750 = 16 : 15$."
+    },
+    {
+      "id": "simple-interest-012",
+      "question": "Rahim buys a house and pays `8000 cash and `9600 at 5 yr credit at 4% per annum simple interest. Then, the cash price of the house is",
+      "options": ["`10000", "`9600", "`17000", "`16000"],
+      "answer": 3,
+      "explanation": "Let the deferred amount be $x$. $x + \\dfrac{x \\times 4 \\times 5}{100} = 9600 \\Rightarrow x = 8000$. Cash price $= 8000 + 8000 = 16000$."
+    },
+    {
+      "id": "simple-interest-013",
+      "question": "At what rate per cent per annum simple interest, will a sum of money triple itself in 25 yr?",
+      "options": ["8%", "9%", "10%", "12%"],
+      "answer": 0,
+      "explanation": "Here SI $= 3P - P = 2P$. Rate $= \\dfrac{100 \\times 2P}{P \\times 25} = 8\\%$."
+    },
+    {
+      "id": "simple-interest-014",
+      "question": "A man invested `1000 on a simple interest at a certain rate and `1500 at 2% higher rate. The total interest in 3 yr is `390. What is the rate of interest for `1000?",
+      "options": ["4%", "5%", "6%", "8%"],
+      "answer": 0,
+      "explanation": "$\\dfrac{1000 \\times R \\times 3}{100} + \\dfrac{1500 \\times (R + 2) \\times 3}{100} = 390 \\Rightarrow 30R + 45(R + 2) = 390 \\Rightarrow R = 4\\%$."
+    },
+    {
+      "id": "simple-interest-015",
+      "question": "In what time the simple interest on a sum of money be $\\dfrac{3}{8}$ of the principal with rate of interest $3\\dfrac{1}{8}\\%$?",
+      "options": ["9 yr", "6 yr", "12 yr", "15 yr"],
+      "answer": 2,
+      "explanation": "Rate $= 3\\dfrac{1}{8}\\% = \\dfrac{25}{8}\\%$. $\\dfrac{3}{8}x = \\dfrac{x \\times 25 \\times T}{8 \\times 100} \\Rightarrow T = 12$ yr."
+    },
+    {
+      "id": "simple-interest-016",
+      "question": "If the rate of simple interest is 12% per annum the amount that would fetch interest of `6000 per annum is",
+      "options": ["`7200", "`72000", "`50000", "`48543.69"],
+      "answer": 2,
+      "explanation": "$\\dfrac{P \\times 12 \\times 1}{100} = 6000 \\Rightarrow P = 50000$."
+    },
+    {
+      "id": "simple-interest-017",
+      "question": "A lends a sum of money for 10 yr at 5% simple interest, B lends double that amount for 5 yr at the same rate of interest. Which of the following statement is true in this regard?",
+      "options": ["A will get twice the amount of interest that B would get", "B will get twice the amount of interest that A would get", "A and B will get the same amount as interest", "B will get four times the amount of interest that A would get"],
+      "answer": 2,
+      "explanation": "Interest for A $= \\dfrac{x \\times 5 \\times 10}{100} = \\dfrac{x}{2}$; for B, $= \\dfrac{2x \\times 5 \\times 5}{100} = \\dfrac{x}{2}$. Hence A and B get the same amount as interest."
+    },
+    {
+      "id": "simple-interest-018",
+      "question": "Out of a sum of `625 a part was lent at 5% and the other at 10% simple interest. If the interest on the first part after 2 yr is equal to the interest on the second part after 4 yr, then the second sum (in `) is",
+      "options": ["`125", "`200", "`250", "`300"],
+      "answer": 0,
+      "explanation": "Let the parts be $x$ and $625 - x$. $\\dfrac{x \\times 5 \\times 2}{100} = \\dfrac{(625 - x) \\times 10 \\times 4}{100} \\Rightarrow x = 500$. Second part $= 625 - 500 = 125$."
+    },
+    {
+      "id": "simple-interest-019",
+      "question": "A man invests an amount of `15860 in the names of his three sons A, B and C in such a way that they get the same interest after 2, 3 and 4 yr, respectively. If the rate of simple interest is 5%, then the ratio of the amounts invested among A, B and C will be",
+      "options": ["10 : 15 : 20", "$\\dfrac{1}{10} : \\dfrac{1}{15} : \\dfrac{1}{20}$", "110 : 115 : 120", "$\\dfrac{1}{110} : \\dfrac{1}{115} : \\dfrac{1}{120}$"],
+      "answer": 1,
+      "explanation": "Interests being equal, $\\dfrac{a \\times 2 \\times 5}{100} = \\dfrac{b \\times 3 \\times 5}{100} = \\dfrac{c \\times 4 \\times 5}{100}$, which gives $a : b : c = \\dfrac{1}{10} : \\dfrac{1}{15} : \\dfrac{1}{20}$."
+    },
+    {
+      "id": "simple-interest-020",
+      "question": "A sum was put at simple interest at a certain rate for 2 yr. Had it been put at 3% higher rate, it would have fetched `72 more. The sum is",
+      "options": ["`1200", "`1600", "`1900", "`1400"],
+      "answer": 0,
+      "explanation": "$\\dfrac{x \\times (r + 3) \\times 2}{100} - \\dfrac{x \\times r \\times 2}{100} = 72 \\Rightarrow \\dfrac{6x}{100} = 72 \\Rightarrow x = 1200$."
+    },
+    {
+      "id": "simple-interest-021",
+      "question": "Harsha makes a fixed deposit of `20000 in Bank of India for a period of 3 yr. If the rate of interest be 13% SI per annum charged half yearly, what amount will he get after 42 months?",
+      "options": ["`27800", "`28100", "`29100", "`30000"],
+      "answer": 2,
+      "explanation": "Rate per half-year $= \\dfrac{13}{2}\\%$ and 42 months $= 7$ half-years. SI $= \\dfrac{20000 \\times 13 \\times 7}{100 \\times 2} = 9100$. Amount $= 20000 + 9100 = 29100$."
+    },
+    {
+      "id": "simple-interest-022",
+      "question": "A sum of money lent on simple interest triples itself in 15 yr and 6 months. In how many years will it be doubled?",
+      "options": ["6 yr and 3 months", "7 yr and 9 months", "8 yr and 3 months", "9 yr and 6 months"],
+      "answer": 1,
+      "explanation": "Time for tripling $= 15\\dfrac{1}{2}$ yr $= \\dfrac{31}{2}$ yr with SI $= 2P$, so $R = \\dfrac{100 \\times 2P}{P \\times 31/2} = \\dfrac{400}{31}\\%$. To double, SI $= P$, giving $T = \\dfrac{31}{4}$ yr $= 7$ yr 9 months."
+    },
+    {
+      "id": "simple-interest-023",
+      "question": "Mr Pawan invests an amount of `24200 at the rate of 4% per annum for 6 yr to obtain a simple interest, later he invests the principal amount as well as the amount obtained as simple interest for another 4 yr at the same rate of interest. What amount of simple interest will be obtained at the end of the last 4 yr?",
+      "options": ["`4800", "`4850.32", "`4801.28", "`4700"],
+      "answer": 2,
+      "explanation": "First SI $= \\dfrac{24200 \\times 4 \\times 6}{100} = 5808$. Amount $= 24200 + 5808 = 30008$. SI for the last 4 yr $= \\dfrac{30008 \\times 4 \\times 4}{100} = 4801.28$."
+    },
+    {
+      "id": "simple-interest-024",
+      "question": "A person invested some amount at the rate of 12% simple interest and the remaining at 10%. He received yearly an interest of `130. Had he interchanged the amounts invested, he would have received an interest of `134. How much money did he invest at different rates?",
+      "options": ["`500 at the rate of 10%, `800 at the rate of 12%", "`700 at the rate of 10%, `600 at the rate of 12%", "`800 at the rate of 10%, `400 at the rate of 12%", "`700 at the rate of 10%, `500 at the rate of 12%"],
+      "answer": 3,
+      "explanation": "Let the amounts at 12% and 10% be $x$ and $y$. $12x + 10y = 13000 \\text{ and } 10x + 12y = 13400$. Solving gives $x = 500$ and $y = 700$, i.e. `500 at 12% and `700 at 10%."
+    },
+    {
+      "id": "simple-interest-025",
+      "question": "Simple interest for the sum of `1500 is `50 in 4 yr and `80 in 8 yr, the rate of SI is",
+      "options": ["0.6%", "5%", "0.05%", "0.5%"],
+      "answer": 3,
+      "explanation": "Using $I_2 - I_1 = \\dfrac{P R (T_2 - T_1)}{100}$: $80 - 50 = \\dfrac{1500 \\times R \\times (8 - 4)}{100} \\Rightarrow R = 0.5\\%$."
+    },
+    {
+      "id": "simple-interest-026",
+      "question": "Simple interest for the sum of `1230 for 2 yr is `10 more than the simple interest for `1130 for the same duration. Find the rate of interest.",
+      "options": ["5%", "6%", "8%", "2%"],
+      "answer": 0,
+      "explanation": "$\\dfrac{(1230 - 1130) \\times R \\times 2}{100} = 10 \\Rightarrow 2R = 10 \\Rightarrow R = 5\\%$."
+    },
+    {
+      "id": "simple-interest-027",
+      "question": "If the annual payment of `A will discharge a debt of `1092 due in 2 yr at 12% simple interest, then\nI. A will be `515 (approx.).\nII. A will be `530 (approx.), if interest rate is 6%.",
+      "options": ["Only I", "Both I and II", "Only II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "Annual payment $= \\dfrac{P \\times 100}{100T + \\frac{RT(T-1)}{2}}$. For 12%: $\\dfrac{1092 \\times 100}{2 \\times 100 + 12} = \\dfrac{109200}{212} = 515.09 \\approx 515$. For 6%: $\\dfrac{109200}{206} = 530.09 \\approx 530$. Both statements are correct."
+    },
+    {
+      "id": "simple-interest-028",
+      "question": "The principal on which a simple interest of `55 will be obtained after 9 months at the rate of $3\\dfrac{2}{3}\\%$ per annum is",
+      "options": ["`1000", "`1500", "`2000", "`2500"],
+      "answer": 2,
+      "explanation": "Rate $= 3\\dfrac{2}{3}\\% = \\dfrac{11}{3}\\%$ and time $= \\dfrac{9}{12} = \\dfrac{3}{4}$ yr. $55 = \\dfrac{P \\times 11 \\times 3}{3 \\times 100 \\times 4} = \\dfrac{11P}{400} \\Rightarrow P = 2000$."
+    },
+    {
+      "id": "simple-interest-029",
+      "question": "In how much time would the simple interest on a principal amount be 0.125 times the principal amount at 10% per annum?",
+      "options": ["$1\\dfrac{1}{4}$ yr", "$1\\dfrac{3}{4}$ yr", "$2\\dfrac{1}{4}$ yr", "$2\\dfrac{3}{4}$ yr"],
+      "answer": 0,
+      "explanation": "$0.125 P = \\dfrac{P \\times 10 \\times T}{100} \\Rightarrow T = \\dfrac{125}{100} = 1\\dfrac{1}{4}$ yr."
+    },
+    {
+      "id": "simple-interest-030",
+      "question": "If a sum of money at a certain rate of simple interest per year doubles in 5 yr and at a different rate of simple interest per year becomes three times in 12 yr, then the difference in the two rates of simple interest per year is",
+      "options": ["2%", "3%", "$3\\dfrac{1}{3}\\%$", "$4\\dfrac{1}{3}\\%$"],
+      "answer": 2,
+      "explanation": "First rate $= \\dfrac{100 \\times P}{P \\times 5} = 20\\%$; second rate $= \\dfrac{100 \\times 2P}{P \\times 12} = \\dfrac{50}{3}\\%$. Difference $= 20 - \\dfrac{50}{3} = \\dfrac{10}{3} = 3\\dfrac{1}{3}\\%$."
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "chapter": "Profit and Loss",
+  "slug": "profit-and-loss",
+  "questions": [
+    {
+      "id": "profit-and-loss-001",
+      "question": "By selling an article for Rs.247.50, Sonu gets a profit of 12.5%. The cost of the article is",
+      "options": ["Rs.220", "Rs.205", "Rs.210", "Rs.200"],
+      "answer": 0,
+      "explanation": "Cost price = SP × 100/(100 + Profit%) = 247.50 × 100/112.5 = Rs.220."
+    },
+    {
+      "id": "profit-and-loss-002",
+      "question": "If cost price of a fan is Rs.720 and its SP is Rs.840, find the gain percent.",
+      "options": ["16\\%", "16 \\dfrac{2}{3}\\%", "16 \\dfrac{1}{3}\\%", "16 \\dfrac{7}{3}\\%"],
+      "answer": 1,
+      "explanation": "Total gain = SP − CP = 840 − 720 = Rs.120. Gain% = 120/720 × 100 = 16 \\dfrac{2}{3}\\%."
+    },
+    {
+      "id": "profit-and-loss-003",
+      "question": "By selling an article for Rs.110, a man loses 12%. For how much should he sell it to gain 8%?",
+      "options": ["Rs.120", "Rs.125", "Rs.135", "Rs.140"],
+      "answer": 2,
+      "explanation": "CP = 110 × 100/(100 − 12) = Rs.125. Required SP = 125 × (100 + 8)/100 = Rs.135."
+    },
+    {
+      "id": "profit-and-loss-004",
+      "question": "A man buys 4 tables and 5 chairs for Rs.1000. If he sells the tables at 10% profit and chairs at 20% profit, he earns a profit of Rs.120. Then, what is the cost of one table?",
+      "options": ["Rs.200", "Rs.220", "Rs.240", "Rs.260"],
+      "answer": 0,
+      "explanation": "Let cost of one table be Rs.x and one chair be Rs.y. Then 4x + 5y = 1000 and 10% of 4x + 20% of 5y = 120 ⇒ 0.4x + y = 120. On solving, x = Rs.200."
+    },
+    {
+      "id": "profit-and-loss-005",
+      "question": "If selling price of 8 articles is equal to the cost price of 10 articles, then per cent gain or loss is",
+      "options": ["20\\%", "25\\%", "30\\%", "35\\%"],
+      "answer": 1,
+      "explanation": "Gain% = (n − m)/m × 100 = (10 − 8)/8 × 100 = 25%."
+    },
+    {
+      "id": "profit-and-loss-006",
+      "question": "A man sells fans at the same price; on one he gains 20% and loses 20% on the other. His gain or loss is",
+      "options": ["4\\% loss", "4\\% gain", "Neither gain nor loss", "1\\% loss"],
+      "answer": 0,
+      "explanation": "When two articles are sold at the same price with equal gain and loss of x%, there is always a loss of x²/100 = 20²/100 = 4% loss."
+    },
+    {
+      "id": "profit-and-loss-007",
+      "question": "Sneha gains 10% on selling a pen. If she sells it at double the price, the profit per cent is",
+      "options": ["120\\%", "60\\%", "100\\%", "200\\%"],
+      "answer": 0,
+      "explanation": "Let SP = Rs.100. Then CP = 100 × 100/110 = Rs.1000/11. Now if SP is Rs.200, gain = 200 − 1000/11 = Rs.1200/11. Gain% = (1200/11)/(1000/11) × 100 = 120%."
+    },
+    {
+      "id": "profit-and-loss-008",
+      "question": "On selling an article for Rs.240, a trader loses 4%. In order to gain 10%, he must sell the article for",
+      "options": ["Rs.275", "Rs.280", "Rs.285", "Rs.300"],
+      "answer": 0,
+      "explanation": "CP = 240 × 100/(100 − 4) = Rs.250. Required SP = 250 × (100 + 10)/100 = Rs.275."
+    },
+    {
+      "id": "profit-and-loss-009",
+      "question": "By selling 8 dozen pencils, a shopkeeper gains the selling price of 1 dozen pencils. What is the gain?",
+      "options": ["12 \\dfrac{1}{2}\\%", "13 \\dfrac{1}{7}\\%", "14 \\dfrac{2}{7}\\%", "87 \\dfrac{1}{2}\\%"],
+      "answer": 2,
+      "explanation": "Let SP of 1 dozen pencils be Rs.x. SP of 8 dozen = Rs.8x and profit = Rs.x, so CP = 8x − x = 7x. Gain% = x/7x × 100 = 14 \\dfrac{2}{7}\\%."
+    },
+    {
+      "id": "profit-and-loss-010",
+      "question": "A man purchased a watch for Rs.400 and sold it at a gain of 20% of the selling price. The selling price of the watch is",
+      "options": ["Rs.300", "Rs.320", "Rs.440", "Rs.500"],
+      "answer": 3,
+      "explanation": "Let SP = Rs.x. Then x = 400 + 20% of x ⇒ x = 400 + x/5 ⇒ 4x/5 = 400 ⇒ x = Rs.500."
+    },
+    {
+      "id": "profit-and-loss-011",
+      "question": "A person A sells a table costing Rs.2000 to a person B and earns a profit of 6%. The person B sells it to another person C at a loss of 5%. At what price did B sell the table?",
+      "options": ["Rs.2054", "Rs.2050", "Rs.2024", "Rs.2014"],
+      "answer": 3,
+      "explanation": "CP for B = 2000 + 6% of 2000 = Rs.2120. SP for B = 2120 − 5% of 2120 = Rs.2014."
+    },
+    {
+      "id": "profit-and-loss-012",
+      "question": "What price did the seller mark on the printed price of a watch purchased at Rs.380, so that after giving 5% discount, there is 25% profit?",
+      "options": ["Rs.400", "Rs.450", "Rs.500", "Rs.600"],
+      "answer": 2,
+      "explanation": "SP = 380 × 125/100 = Rs.475. Since this is 95% of the marked price, MP = 475 × 100/95 = Rs.500."
+    },
+    {
+      "id": "profit-and-loss-013",
+      "question": "A discount series of 10%, 20% and 40% is equal to a single discount of",
+      "options": ["50\\%", "60\\%", "56.8\\%", "70.28\\%"],
+      "answer": 2,
+      "explanation": "Single discount = 100 − 100(1 − 10/100)(1 − 20/100)(1 − 40/100) = 100 − 100 × 0.9 × 0.8 × 0.6 = 56.8%."
+    },
+    {
+      "id": "profit-and-loss-014",
+      "question": "Successive discounts of 12 1/2% and 7 1/2% are given on the marked price of a cupboard. If the customer pays Rs.2590, then what is the marked price?",
+      "options": ["Rs.3108", "Rs.3148", "Rs.3200", "Rs.3600"],
+      "answer": 2,
+      "explanation": "MP × (1 − 1/8)(1 − 3/40) = 2590 ⇒ MP × 7/8 × 37/40 = 2590 ⇒ MP = 2590 × 8/7 × 40/37 = Rs.3200."
+    },
+    {
+      "id": "profit-and-loss-015",
+      "question": "The difference between a discount of 40% on Rs.1000 and two successive discounts of 35% and 5% on the same amount is",
+      "options": ["Rs.15.50", "Rs.16.50", "Rs.17.50", "Rs.18.00"],
+      "answer": 2,
+      "explanation": "After 40% discount, SP = 60% of 1000 = Rs.600. After 35% and 5% successive discounts, SP = 1000 × 65/100 × 95/100 = Rs.617.50. Difference = 617.50 − 600 = Rs.17.50."
+    },
+    {
+      "id": "profit-and-loss-016",
+      "question": "A dealer buys an article listed at Rs.100 and gets two successive discounts of 10% and 20%. He spends 10% of the cost price on transport etc. At what price should he sell the article to earn a profit of 15%?",
+      "options": ["Rs.90", "Rs.91", "Rs.91.08", "Rs.91.10"],
+      "answer": 2,
+      "explanation": "CP for dealer = 100 × 90/100 × 80/100 = Rs.72. Transport = 10% of 72 = Rs.7.20, so total CP = Rs.79.20. SP = 79.20 × 115/100 = Rs.91.08."
+    },
+    {
+      "id": "profit-and-loss-017",
+      "question": "An item costing Rs.200 is being sold at 10% loss. If the price is further reduced by 5%, then the selling price will be",
+      "options": ["Rs.170", "Rs.171", "Rs.175", "Rs.179"],
+      "answer": 1,
+      "explanation": "SP = 200 × 90/100 × 95/100 = Rs.171."
+    },
+    {
+      "id": "profit-and-loss-018",
+      "question": "A man bought a number of oranges at 3 for a rupee and an equal number at 2 for a rupee. At what price per dozen should he sell them to make a profit of 20%?",
+      "options": ["Rs.4", "Rs.5", "Rs.6", "Rs.7"],
+      "answer": 2,
+      "explanation": "CP of one orange of the first variety and one of the second = 1/3 + 1/2 = 5/6. For 20% profit, SP of these 2 oranges = 5/6 × 120/100 = Rs.1. Hence SP of 12 oranges = Rs.6."
+    },
+    {
+      "id": "profit-and-loss-019",
+      "question": "A milk vendor bought 28 L of milk at the cost of Rs.8.50 per L. After adding some water, he sold the mixture at the same price. If he gains 12.5%, then how much water did he add?",
+      "options": ["5.5 L", "4.5 L", "3.5 L", "2.5 L"],
+      "answer": 2,
+      "explanation": "Total CP of milk = 28 × 8.50 = Rs.238. Profit = 12.5% of 238 = Rs.29.75. If x L of water is added, profit = 8.50x ⇒ x = 29.75/8.50 = 3.5 L."
+    },
+    {
+      "id": "profit-and-loss-020",
+      "question": "A man sold two watches, each for Rs.495. If he gained 10% on one watch and suffered a loss of 10% on the other, then what is the loss or gain percentage in the transaction?",
+      "options": ["1\\% gain", "1\\% loss", "\\dfrac{100}{99}\\% loss", "No gain no loss"],
+      "answer": 1,
+      "explanation": "When two articles are sold at the same price with equal gain and loss of x%, the overall loss is x²/100 = 100/100 = 1% loss."
+    },
+    {
+      "id": "profit-and-loss-021",
+      "question": "Jyoti bought a computer system for Rs.40000. She sold it to Brajesh at a loss of 4%. If Brajesh sells it for Rs.40320 to Yash, then the profit per cent earned by Brajesh is",
+      "options": ["3\\%", "5\\%", "7\\%", "10\\%"],
+      "answer": 1,
+      "explanation": "CP of computer for Brajesh = 40000 − 4% of 40000 = Rs.38400. Profit = 40320 − 38400 = Rs.1920. Profit% = 1920/38400 × 100 = 5%."
+    },
+    {
+      "id": "profit-and-loss-022",
+      "question": "List price of a video cassette is Rs.100. A dealer sells three video cassettes for Rs.274.50 after allowing discount at a certain rate. The rate of discount allowed is",
+      "options": ["7\\%", "7.5\\%", "8\\%", "8.5\\%"],
+      "answer": 3,
+      "explanation": "SP of one cassette = 274.50/3 = Rs.91.50. Discount = 100 − 91.50 = Rs.8.50, so discount% = 8.50/100 × 100 = 8.5%."
+    },
+    {
+      "id": "profit-and-loss-023",
+      "question": "A fruit-seller buys lemons at 2 for a rupee and sells them at 5 for three rupees. What is his gain per cent?",
+      "options": ["10\\%", "15\\%", "20\\%", "25\\%"],
+      "answer": 2,
+      "explanation": "CP of 1 lemon = Rs.1/2 and SP of 1 lemon = Rs.3/5. Gain% = (3/5 − 1/2)/(1/2) × 100 = (1/10)/(1/2) × 100 = 20%."
+    },
+    {
+      "id": "profit-and-loss-024",
+      "question": "A trader marks 10% higher than the cost price. He gives a discount of 10% on the marked price. In this kind of sales how much per cent does the trader gain or lose?",
+      "options": ["5\\% gain", "2\\% gain", "1\\% loss", "3\\% loss"],
+      "answer": 2,
+      "explanation": "Let CP = Rs.x. MP = 11x/10 and SP = 11x/10 × 90/100 = 99x/100. Loss = (x − 99x/100)/x × 100 = 1% loss."
+    },
+    {
+      "id": "profit-and-loss-025",
+      "question": "One saree was purchased for Rs.564 after getting a discount of 6% and another saree was purchased for Rs.396 after getting a discount of 1%. Taking both the items as a single transaction, what is the percentage of discount?",
+      "options": ["3.5\\%", "4\\%", "7\\%", "7.5\\%"],
+      "answer": 1,
+      "explanation": "Marked prices are 564 × 100/94 = Rs.600 and 396 × 100/99 = Rs.400. Total MP = Rs.1000, total SP = Rs.960. Discount = 40/1000 × 100 = 4%."
+    },
+    {
+      "id": "profit-and-loss-026",
+      "question": "A dishonest dealer professes to sell his goods at cost price but uses a false weight and thus gains 25%. For a kilogram he uses a weight of",
+      "options": ["700 g", "750 g", "800 g", "850 g"],
+      "answer": 2,
+      "explanation": "Gain% = (true weight − false weight)/false weight × 100 ⇒ 25 = (1000 − false weight)/false weight × 100 ⇒ false weight = 800 g."
+    },
+    {
+      "id": "profit-and-loss-027",
+      "question": "A person bought two old scooters for Rs.9000. By selling one at a profit of 25% and the other at a loss of 20%, he neither gains nor loses. The cost of each scooter is",
+      "options": ["Rs.3500, Rs.5000", "Rs.4500, Rs.4500", "Rs.4000, Rs.5000", "Rs.5300, Rs.3700"],
+      "answer": 2,
+      "explanation": "Let CP of first scooter be Rs.x. 125x/100 + 80(9000 − x)/100 = 9000 ⇒ 45x/100 = 1800 ⇒ x = 4000. Hence the CPs are Rs.4000 and Rs.5000."
+    },
+    {
+      "id": "profit-and-loss-028",
+      "question": "The manufacturer of a certain item can sell all he can produce at the selling price of Rs.60 each. It costs him Rs.40 in materials and labour to produce each item and he has overhead expenses of Rs.3000 per week in order to operate the plant. The number of items he should produce and sell in order to make a profit of at least Rs.1000 per week is",
+      "options": ["400", "300", "250", "200"],
+      "answer": 3,
+      "explanation": "Let the number of items be x. 60x − 40x − 3000 ≥ 1000 ⇒ 20x ≥ 4000 ⇒ x ≥ 200."
+    },
+    {
+      "id": "profit-and-loss-029",
+      "question": "A person sold a table at a profit of 6 1/2%. If he had sold it for Rs.1250 more, he would have gained 19%.\nI. The CP of the table is Rs.10000.\nII. CP will be Rs.19000, if he had sold it for Rs.2400 more and gained same profit.\nWhich one is correct?",
+      "options": ["Only II", "Only I", "Neither I nor II", "Both I and II"],
+      "answer": 1,
+      "explanation": "An extra 12.5% of CP equals the extra amount Rs.1250, so CP = 1250 × 100/12.5 = Rs.10000. Hence I is correct. For statement II, 12.5% of CP = 2400 ⇒ CP = Rs.19200, not Rs.19000. Hence only I is correct."
+    },
+    {
+      "id": "profit-and-loss-030",
+      "question": "A bookseller sells a book at a gain of 10%. If he had bought it at 4% less and sold it for Rs.6 more, he would have gained 18 3/4%.\nI. The SP of the book is Rs.165.\nII. The CP of the book is Rs.150.\nWhich one is correct?",
+      "options": ["Neither I nor II", "Both I and II", "Only I", "Only II"],
+      "answer": 1,
+      "explanation": "Let CP = Rs.x. Then SP = 11x/10. New CP = 96x/100 = 24x/25 and new SP = 11x/10 + 6. Since the new gain is 18 3/4%, 11x/10 + 6 = (24x/25)(475/100) = 57x/50 ⇒ x = 150. Hence CP = Rs.150 and SP = Rs.165, so both statements are correct."
+    },
+    {
+      "id": "profit-and-loss-031",
+      "question": "A person bought 8 quintal of rice for certain rupees. After a week, he sold 3 quintal of rice at 10% profit, 3 quintal of rice with neither profit nor loss and 2 quintal at 5% loss. In this transaction, what is the profit?",
+      "options": ["10\\%", "20\\%", "25\\%", "None of these"],
+      "answer": 3,
+      "explanation": "Let CP of 8 quintal be Rs.x. Total SP = 33x/80 + 3x/8 + 19x/80 = 82x/80 = 41x/40. Profit% = (41/40 − 1) × 100 = 2.5%. Hence none of these."
+    },
+    {
+      "id": "profit-and-loss-032",
+      "question": "The cost of two articles are in the ratio 3 : 5. If there is 30% loss on the first article and 20% gain on the second article, then what is the overall percentage of loss or gain?",
+      "options": ["2.25\\% gain", "5.25\\% loss", "2\\% loss", "None of these"],
+      "answer": 3,
+      "explanation": "Let CPs be 3x and 5x. SPs: 3x × 70/100 = 21x/10 and 5x × 120/100 = 6x. Total SP = 81x/10, total CP = 8x. Gain% = (x/10)/(8x) × 100 = 1.25%. Hence none of these."
+    },
+    {
+      "id": "profit-and-loss-033",
+      "question": "A cloth store is offering Buy 3, get 1 free. What is the net percentage discount being offered by the store?",
+      "options": ["20\\%", "25\\%", "30\\%", "33 \\dfrac{1}{3}\\%"],
+      "answer": 1,
+      "explanation": "The customer gets 4 articles for the price of 3, so the net discount is 1/4 × 100 = 25%."
+    },
+    {
+      "id": "profit-and-loss-034",
+      "question": "A person sold an article for Rs.136 and got 15% loss. Had he sold it for Rs.x, he would have got a profit of 15%. Which one of the following is correct?",
+      "options": ["190 < x < 200", "180 < x < 190", "170 < x < 180", "160 < x < 170"],
+      "answer": 1,
+      "explanation": "CP = 136 × 100/(100 − 15) = Rs.160. SP for 15% profit = 160 × 115/100 = Rs.184. Hence 180 < x < 190."
+    },
+    {
+      "id": "profit-and-loss-035",
+      "question": "A man buys a television set which lists for Rs.5000 at 10% discount. He gets an additional 2% discount (after the first discount) for paying cash. What does he actually pay for the set?",
+      "options": ["Rs.4410", "Rs.4400", "Rs.4000", "Rs.4500"],
+      "answer": 0,
+      "explanation": "Price after first discount = 5000 − 10% of 5000 = Rs.4500. Price after additional 2% discount = 4500 − 2% of 4500 = Rs.4410."
+    },
+    {
+      "id": "profit-and-loss-036",
+      "question": "A merchant earns a profit of 20% by selling a basket containing 80 apples which costs Rs.240 but he gives one-fourth of it to his friend at cost price and sells the remaining apples. In order to earn the same profit, at what price must he sell each apple?",
+      "options": ["Rs.3.00", "Rs.3.60", "Rs.3.80", "Rs.4.80"],
+      "answer": 2,
+      "explanation": "CP of 80 apples = Rs.240, so CP of 1 apple = Rs.3. To earn 20% profit, total SP must be Rs.288. The 20 apples given to the friend fetch 20 × 3 = Rs.60. Remaining 60 apples must fetch 288 − 60 = Rs.228, i.e. 228/60 = Rs.3.80 each."
+    },
+    {
+      "id": "profit-and-loss-037",
+      "question": "A person sold an article for Rs.3600 and got a profit of 20%. Had he sold the article for Rs.3150, how much profit would he have got?",
+      "options": ["4\\%", "5\\%", "6\\%", "10\\%"],
+      "answer": 1,
+      "explanation": "CP = 3600 × 100/120 = Rs.3000. Profit on selling at Rs.3150 = (3150 − 3000)/3000 × 100 = 5%."
+    },
+    {
+      "id": "profit-and-loss-038",
+      "question": "Two lots of onions with equal quantity, one costing Rs.10 per kg and the other costing Rs.15 per kg, are mixed together and the whole lot is sold at Rs.15 per kg. What is the profit or loss?",
+      "options": ["10\\% loss", "10\\% profit", "20\\% profit", "20\\% loss"],
+      "answer": 2,
+      "explanation": "Let each lot contain x kg. Total CP = 10x + 15x = 25x and total SP = 15 × 2x = 30x. Profit% = (30x − 25x)/25x × 100 = 20%."
+    },
+    {
+      "id": "profit-and-loss-039",
+      "question": "On a 20% discount sale, an article costs Rs.596. What was the original price of the article?",
+      "options": ["Rs.720", "Rs.735", "Rs.745", "Rs.775"],
+      "answer": 2,
+      "explanation": "Original price × 80/100 = 596 ⇒ Original price = 596 × 100/80 = Rs.745."
+    },
+    {
+      "id": "profit-and-loss-040",
+      "question": "A man buys 200 oranges for Rs.1000. How many oranges for Rs.100 can be sold, so that his profit percentage is 25%?",
+      "options": ["10", "14", "16", "20"],
+      "answer": 2,
+      "explanation": "CP of 1 orange = 1000/200 = Rs.5. SP of 1 orange = 5 × 125/100 = Rs.6.25. Number of oranges sold in Rs.100 = 100/6.25 = 16."
+    },
+    {
+      "id": "profit-and-loss-041",
+      "question": "When an article is sold at 20% discount, the selling price is Rs.24. What will be the selling price when the discount is 30%?",
+      "options": ["Rs.25", "Rs.23", "Rs.21", "Rs.20"],
+      "answer": 2,
+      "explanation": "Marked price × 80/100 = 24 ⇒ Marked price = Rs.30. Selling price at 30% discount = 30 × 70/100 = Rs.21."
+    },
+    {
+      "id": "profit-and-loss-042",
+      "question": "A shopkeeper sells his articles at their cost price but uses a faulty balance which reads 1000 g for 800 g. What is his actual profit percentage?",
+      "options": ["25\\%", "20\\%", "40\\%", "30\\%"],
+      "answer": 0,
+      "explanation": "Profit% = (1000 − 800)/800 × 100 = 25%."
+    },
+    {
+      "id": "profit-and-loss-043",
+      "question": "A person selling an article for Rs.96 finds that his loss per cent is one-fourth of the amount of rupees that he had paid for the article. What can be the cost price?",
+      "options": ["Only Rs.160", "Only Rs.240", "Either Rs.160 or Rs.240", "Neither Rs.160 nor Rs.240"],
+      "answer": 2,
+      "explanation": "Let CP = Rs.x. Loss% = x/4, so (x − 96)/x × 100 = x/4 ⇒ x² − 400x + 38400 = 0 ⇒ (x − 160)(x − 240) = 0 ⇒ x = 160 or 240."
+    },
+    {
+      "id": "profit-and-loss-044",
+      "question": "A milkman claims to sell milk at its cost price but he is making a profit of 20% since he has mixed some amount of water in the milk. What is the percentage of milk in the mixture?",
+      "options": ["80\\%", "\\dfrac{250}{3}\\%", "75\\%", "\\dfrac{200}{3}\\%"],
+      "answer": 1,
+      "explanation": "His SP equals 120% of CP, so in the money received for 1 L he actually sells 100/120 = 5/6 L of milk. Hence the percentage of milk = 5/6 × 100 = 250/3%."
+    },
+    {
+      "id": "profit-and-loss-045",
+      "question": "The value of a single discount on some amount which is equivalent to a series of discounts of 10%, 20% and 40% on the same amount, is equal to",
+      "options": ["43.2\\%", "50\\%", "56.8\\%", "70\\%"],
+      "answer": 2,
+      "explanation": "Single discount = 100 − 100 × 90/100 × 80/100 × 60/100 = 100 − 43.2 = 56.8%."
+    },
+    {
+      "id": "profit-and-loss-046",
+      "question": "A cloth merchant buys cloth from a weaver and cheats him by using a scale which is 10 cm longer than a normal metre scale. He claims to sell cloth at the cost price to his customers, but while selling uses a scale which is 10 cm shorter than a normal metre scale. What is his gain?",
+      "options": ["20\\%", "21\\%", "22 \\dfrac{2}{9}\\%", "23 \\dfrac{1}{3}\\%"],
+      "answer": 0,
+      "explanation": "Let the amount of cloth be 100 cm. The amount of cloth purchased = 110 cm and the amount sold = 90 cm. Gain% = (110 − 90)/100 × 100 = 20%."
+    }
+  ]
+}

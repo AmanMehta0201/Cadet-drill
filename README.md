@@ -1,15 +1,17 @@
 # CadetDrill
 
-CadetDrill is a standalone AFCAT Numerical Ability practice app built with the same core stack as the Kaiseki project: Next.js App Router, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL, and NextAuth.
+CadetDrill is an AFCAT and CDS practice app built with Next.js App Router, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL, and NextAuth.
 
 ## Features
 
-- 190 structured questions across 17 topics, with PYQ and practice-set labels.
-- Topic-wise drills and a mixed 50-question Numerical Ability mock.
+- 328 maths questions from 17 AFCAT papers and practice sets, organized by topic.
+- 18 source cards for full tests; each usable test contains questions from one PDF only.
+- The 2026 candidate response is listed separately because it contains no maths questions.
 - Question palette, review marks, saved answers, and session review.
 - Guest practice saved in browser localStorage.
 - Optional Google and GitHub sign-in; signed-in attempts are saved to PostgreSQL.
-- No answer scoring until the question bank has a complete answer key.
+- AFCAT practice tracks answers without scoring because that bank has no complete answer key.
+- 1,667 CDS Elementary Mathematics questions across 28 chapters, with timed chapter tests and answer explanations.
 
 ## Run locally
 
@@ -20,7 +22,9 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000), choose **Use guest mode**, and open AFCAT practice. Guest practice does not need a database or OAuth credentials.
+Open [http://localhost:3000](http://localhost:3000), choose guest mode, and open either AFCAT practice or CDS maths. Guest practice does not need a database or OAuth credentials.
+
+The public home page showcases the available tracks. Use `/practice` to choose an exam.
 
 ## Signed-in progress
 

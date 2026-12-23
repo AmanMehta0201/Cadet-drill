@@ -1,0 +1,762 @@
+{
+  "chapter": "Number System",
+  "slug": "number-system",
+  "questions": [
+    {
+      "id": "ns-001",
+      "question": "Let $a$ and $b$ be natural numbers, not necessarily distinct. For all values of $a$ and $b$, the natural number would be",
+      "options": ["$a+b$", "$\\dfrac{a}{b}$", "$a-b$", "$\\log(ab)$"],
+      "answer": 0,
+      "explanation": "The sum of two natural numbers is always a natural number."
+    },
+    {
+      "id": "ns-002",
+      "question": "$x$ and $y$ are two natural numbers such that $x$ is less than $y$, $q$ is the quotient and $r$ is the remainder when $y$ is divided by $x$. Therefore,",
+      "options": ["$r = 0$", "$r < 0$", "$r > x$", "$0 \\leq r < x$"],
+      "answer": 3,
+      "explanation": "By the division algorithm, $y = xq + r$ with $0 \\leq r < x$."
+    },
+    {
+      "id": "ns-003",
+      "question": "If $p$ is a prime number and $p$ divides $ab$, i.e. $p \\mid ab$, where $a$ and $b$ are integers, then",
+      "options": ["$p \\mid a$ or $p \\mid b$", "$p \\mid a$ and $p \\mid b$", "$p \\mid (a-b)$", "None of these"],
+      "answer": 0,
+      "explanation": "A prime dividing a product must divide at least one of the factors."
+    },
+    {
+      "id": "ns-004",
+      "question": "Which one of the following is a prime number?",
+      "options": ["161", "171", "173", "221"],
+      "answer": 2,
+      "explanation": "161 is divisible by 7, 171 by 3, 221 by 13, whereas 173 is not divisible by 2, 3, 5, 7, 11 or 13."
+    },
+    {
+      "id": "ns-005",
+      "question": "If $n$ is a natural number, then $\\sqrt{n}$ is",
+      "options": ["always a whole number", "always a natural number", "sometimes a natural number and sometimes an irrational number", "always an irrational number"],
+      "answer": 2,
+      "explanation": "For $n = 4$, $\\sqrt{4} = 2$ is a natural number, while $\\sqrt{2}$ is irrational."
+    },
+    {
+      "id": "ns-006",
+      "question": "The product of a rational number and an irrational number is",
+      "options": ["a natural number", "an irrational number", "a composite number", "a rational number"],
+      "answer": 1,
+      "explanation": "The product of a rational and an irrational number is always irrational."
+    },
+    {
+      "id": "ns-007",
+      "question": "What is the value of $x$ for which $x$, $x + 1$, $x + 3$ are all prime numbers?",
+      "options": ["0", "1", "2", "101"],
+      "answer": 2,
+      "explanation": "If $x = 2$, then $2$, $3$ and $5$ are all primes."
+    },
+    {
+      "id": "ns-008",
+      "question": "In a division operation, the divisor is 5 times the quotient and twice the remainder. If the remainder is 15, then what is the dividend?",
+      "options": ["175", "185", "195", "250"],
+      "answer": 2,
+      "explanation": "Remainder $= 15$, so divisor $= 2 \\times 15 = 30$; quotient $= 30/5 = 6$. Dividend $= 30 \\times 6 + 15 = 195$."
+    },
+    {
+      "id": "ns-009",
+      "question": "If $42\\ast 8$ is a multiple of 9, then the digit represented by $\\ast$ is",
+      "options": ["0", "1", "2", "4"],
+      "answer": 3,
+      "explanation": "Sum of digits $= 14 + \\ast$. For divisibility by 9, $14 + \\ast = 18$, so $\\ast = 4$."
+    },
+    {
+      "id": "ns-012",
+      "question": "If $\\dfrac{a}{4} = \\dfrac{b}{5} = \\dfrac{c}{6}$, then the value of $\\dfrac{a + b + c}{b}$ is",
+      "options": ["3", "2", "6", "4"],
+      "answer": 0,
+      "explanation": "Let $a=4k$, $b=5k$, $c=6k$. Then $\\dfrac{a+b+c}{b} = \\dfrac{15k}{5k} = 3$."
+    },
+    {
+      "id": "ns-014",
+      "question": "If $3.325 \\times 10^k = 0.0003325$, the value of $k$ is",
+      "options": ["4", "-4", "-3", "-2"],
+      "answer": 1,
+      "explanation": "$0.0003325 = 3.325 \\times 10^{-4}$, so $k = -4$."
+    },
+    {
+      "id": "ns-017",
+      "question": "The unit digit in the product $7^{71} \\times 6^{59} \\times 3^{65}$ is",
+      "options": ["6", "2", "4", "1"],
+      "answer": 2,
+      "explanation": "Unit digits: $7^{71} \\to 3$, $6^{59} \\to 6$, $3^{65} \\to 3$. So unit digit of the product is the unit digit of $3 \\times 6 \\times 3 = 54$, i.e. 4."
+    },
+    {
+      "id": "ns-018",
+      "question": "When $n$ is divided by 4, the remainder is 3. What is the remainder when $2n$ is divided by 4?",
+      "options": ["0", "2", "6", "3"],
+      "answer": 1,
+      "explanation": "$n = 4q + 3 \\Rightarrow 2n = 8q + 6 = 4(2q+1) + 2$, so the remainder is 2."
+    },
+    {
+      "id": "ns-020",
+      "question": "If $x$ is a negative real number, then $|x|$ is equal to",
+      "options": ["$x$", "$-x$", "$1$", "$-1$"],
+      "answer": 1,
+      "explanation": "The absolute value of a negative number is its negation, $|x| = -x$."
+    },
+    {
+      "id": "ns-021",
+      "question": "If $\\dfrac{x}{y} = \\dfrac{3}{5}$, then the value of $\\dfrac{x - y}{x + y}$ is",
+      "options": ["$-\\dfrac{1}{4}$", "$\\dfrac{1}{4}$", "$\\dfrac{1}{6}$", "$-6$"],
+      "answer": 0,
+      "explanation": "$\\dfrac{x-y}{x+y} = \\dfrac{3 - 5}{3 + 5} = -\\dfrac{2}{8} = -\\dfrac{1}{4}$."
+    },
+    {
+      "id": "ns-023",
+      "question": "A number is divisible by 25 only, if",
+      "options": ["the last digit of the number is zero", "the last digit of the number is 5", "the last two digits of the number are divisible by 15", "the last two digits of the number are divisible by 25"],
+      "answer": 3,
+      "explanation": "A number is divisible by 25 when its last two digits are 00, 25, 50 or 75."
+    },
+    {
+      "id": "ns-024",
+      "question": "The value of $\\dfrac{2.48^2 - 1.52^2}{0.96}$ is",
+      "options": ["4", "0.96", "16", "15.04"],
+      "answer": 0,
+      "explanation": "$\\dfrac{(2.48-1.52)(2.48+1.52)}{0.96} = \\dfrac{0.96 \\times 4}{0.96} = 4$."
+    },
+    {
+      "id": "ns-025",
+      "question": "Which one of the following is correct regarding the number 222222?",
+      "options": ["It is divisible by 3 but not divisible by 7", "It is divisible by 3 and 7 but not divisible by 11", "It is divisible by 2 and 7 but not divisible by 11", "It is divisible by 3, 7 and 11"],
+      "answer": 3,
+      "explanation": "Digit sum is 12 (divisible by 3); odd/even digit sum difference is 0 (divisible by 11); a six-times repeated digit is divisible by 7, 11 and 13."
+    },
+    {
+      "id": "ns-026",
+      "question": "What is the sum of positive integers less than 100 which leave a remainder 1 when divided by 3 and leave a remainder 2 when divided by 4?",
+      "options": ["416", "620", "1250", "1314"],
+      "answer": 0,
+      "explanation": "Such numbers are 10, 22, 34, 46, 58, 70, 82, 94. Sum $= 416$."
+    },
+    {
+      "id": "ns-027",
+      "question": "What is the last digit in the expansion of $(2457)^{754}$?",
+      "options": ["3", "7", "8", "9"],
+      "answer": 3,
+      "explanation": "Last digit of $7^{754} = (7^2)^{377} = 49^{377}$, whose last digit is 9."
+    },
+    {
+      "id": "ns-028",
+      "question": "A three-digit number is divisible by 11 and has its digit in the unit's place equal to 1. The number is 297 more than the number obtained by reversing the digits. What is the number?",
+      "options": ["121", "231", "561", "451"],
+      "answer": 3,
+      "explanation": "$154 + 297 = 451$, equal to the original number, and 451 is divisible by 11."
+    },
+    {
+      "id": "ns-029",
+      "question": "The remainders on dividing given integers $a$ and $b$ by 7 are, respectively, 5 and 4. What is the remainder when $ab$ is divided by 7?",
+      "options": ["3", "4", "5", "6"],
+      "answer": 3,
+      "explanation": "$a = 7p + 5$, $b = 7q + 4$; then $ab = 49pq + 35q + 28p + 20$, giving remainder 6."
+    },
+    {
+      "id": "ns-030",
+      "question": "If $k$ is any even positive integer, then $(k^2 + k^2)$ is",
+      "options": ["divisible by 24", "divisible by 8 but may not be divisible by 24", "divisible by 4 but may not be divisible by 8", "divisible by 2 but may not be divisible by 4"],
+      "answer": 1,
+      "explanation": "Let $k = 2m$ where $m$ is a positive integer. Then $k^2 + k^2 = (2m)^2 + (2m)^2 = 8m^2$, which is always divisible by 8. It is divisible by 24 only when $m$ is a multiple of 3, which need not hold (e.g. $k = 2$ gives 8). Hence it is divisible by 8 but may not be divisible by 24."
+    },
+    {
+      "id": "ns-031",
+      "question": "The number 2784936 is divisible by which one of the following numbers?",
+      "options": ["86", "87", "88", "89"],
+      "answer": 2,
+      "explanation": "Sum of digits at odd places = 25, at even places = 14; difference = 11 (divisible by 11). Last three digits 936 are divisible by 8. Hence divisible by $8 \\times 11 = 88$."
+    },
+    {
+      "id": "ns-032",
+      "question": "Which among the following is the largest four-digit number that is divisible by 88?",
+      "options": ["9988", "9966", "9944", "8888"],
+      "answer": 2,
+      "explanation": "9944 and 8888 are divisible by 88; the larger is 9944."
+    },
+    {
+      "id": "ns-033",
+      "question": "The pair of rational numbers that lies between $\\dfrac{1}{4}$ and $\\dfrac{3}{4}$ is",
+      "options": ["$\\dfrac{262}{1000}, \\dfrac{752}{1000}$", "$\\dfrac{24}{100}, \\dfrac{74}{100}$", "$\\dfrac{9}{40}, \\dfrac{31}{40}$", "$\\dfrac{252}{1000}, \\dfrac{748}{1000}$"],
+      "answer": 3,
+      "explanation": "$0.25$ and $0.75$; only $\\dfrac{252}{1000} = 0.252$ and $\\dfrac{748}{1000} = 0.748$ lie between them."
+    },
+    {
+      "id": "ns-034",
+      "question": "By adding $x$ to 1254934, the resulting number becomes divisible by 11, while adding $y$ to 1254934 makes the resulting number divisible by 3. Which one of the following is the set of values for $x$ and $y$?",
+      "options": ["$x = 1, y = 1$", "$x = 1, y = -1$", "$x = -1, y = 1$", "$x = -1, y = -1$"],
+      "answer": 1,
+      "explanation": "Odd/even digit sum difference is 10, so $x = 1$ makes it divisible by 11; digit sum is 28, so $y = -1$ makes it divisible by 3."
+    },
+    {
+      "id": "ns-035",
+      "question": "What is the last digit in the expansion of $347^{98}$?",
+      "options": ["1", "3", "7", "9"],
+      "answer": 3,
+      "explanation": "The last digit of $3^{98} = (3^4)^{24} \\cdot 3^2$, whose last digit is $1 \\times 9 = 9$."
+    },
+    {
+      "id": "ns-036",
+      "question": "What least value must be given to $\\otimes$, so that the number $84705\\otimes2$ is divisible by 9?",
+      "options": ["0", "1", "2", "3"],
+      "answer": 1,
+      "explanation": "Sum of digits $= 26 + \\otimes$; for divisibility by 9, $\\otimes = 1$ gives 27."
+    },
+    {
+      "id": "ns-037",
+      "question": "What is the total number of three-digit numbers with unit digit 7 and divisible by 11?",
+      "options": ["6", "7", "8", "9"],
+      "answer": 2,
+      "explanation": "The numbers are 187, 297, 407, 517, 627, 737, 847, 957 — 8 numbers."
+    },
+    {
+      "id": "ns-039",
+      "question": "If $a$, $b$ and $c$ are real numbers such that $a < b < c$ and $c < 0$, then which of the statements is true?",
+      "options": ["$\\dfrac{a}{c} < \\dfrac{b}{c}$", "$ac < bc$", "$\\dfrac{c}{a} > \\dfrac{c}{b}$", "$ac > bc$"],
+      "answer": 3,
+      "explanation": "$a < b$ and $c < 0$ gives $ac > bc$."
+    },
+    {
+      "id": "ns-040",
+      "question": "If we divide a positive integer by another positive integer, what is the resulting number?",
+      "options": ["It is always a natural number", "It is always an integer", "It is a rational number", "It is an irrational number"],
+      "answer": 2,
+      "explanation": "It can be expressed as $p/q$ with integers $p, q \\ne 0$, hence rational."
+    },
+    {
+      "id": "ns-041",
+      "question": "What can be said about the expansion of $2^{6n} - 4^n$, where $n$ is a positive integer?",
+      "options": ["Last digit is 4", "Last digit is 8", "Last digit is 2", "Last two digits are zero"],
+      "answer": 3,
+      "explanation": "$2^{6n} - 4^n = 64^n - 4^n$ is always divisible by $64 - 4 = 60$, so the last two digits are zero."
+    },
+    {
+      "id": "ns-042",
+      "question": "If $p$ is an integer, then every square integer is of the form",
+      "options": ["$2p$ or $(4p - 1)$", "$4p$ or $(4p - 1)$", "$3p$ or $(3p + 1)$", "$4p$ or $(4p + 1)$"],
+      "answer": 2,
+      "explanation": "Squares of integers are either multiples of 3 or of the form $3p+1$."
+    },
+    {
+      "id": "ns-043",
+      "question": "If $r$ and $s$ are any real numbers such that $0 \\leq s \\leq 1$ and $r + s = 1$, then what is the maximum value of the product $rs$?",
+      "options": ["$1$", "$\\dfrac{3}{4}$", "$\\dfrac{1}{2}$", "$\\dfrac{1}{4}$"],
+      "answer": 3,
+      "explanation": "The product is maximum when $r = s = \\dfrac{1}{2}$, giving $\\dfrac{1}{4}$."
+    },
+    {
+      "id": "ns-044",
+      "question": "A number when divided by 2, 3 or 5 gives remainder 1. The number is",
+      "options": ["31", "47", "49", "53"],
+      "answer": 0,
+      "explanation": "The number is $[LCM(2,3,5)] + 1 = 30 + 1 = 31$."
+    },
+    {
+      "id": "ns-045",
+      "question": "The largest integer that divides the product of any four consecutive integers is",
+      "options": ["4", "6", "12", "24"],
+      "answer": 3,
+      "explanation": "The product of four consecutive integers is always divisible by $4! = 24$."
+    },
+    {
+      "id": "ns-046",
+      "question": "Which one of the following three-digit numbers divides 9238 and 7091 with the same remainder in each case?",
+      "options": ["113", "209", "317", "191"],
+      "answer": 0,
+      "explanation": "When 9238 and 7091 are divided by 113, the same remainder 85 is obtained."
+    },
+    {
+      "id": "ns-047",
+      "question": "For a positive integer $n$, define $d(n) =$ the number of positive divisors of $n$. What is the value of $d(d(d(12)))$?",
+      "options": ["1", "2", "4", "None of these"],
+      "answer": 3,
+      "explanation": "$d(12) = 6$, $d(6) = 4$, $d(4) = 3$; since 3 is not in the options, answer is None of these."
+    },
+    {
+      "id": "ns-048",
+      "question": "If three sides of a right-angled triangle are integers in their lowest form, then one of its sides is always divisible by",
+      "options": ["6", "5", "7", "None of these"],
+      "answer": 1,
+      "explanation": "In a Pythagorean triple like 3, 4, 5, one side is always a multiple of 5."
+    },
+    {
+      "id": "ns-049",
+      "question": "If $-1 \\leq x \\leq 3$ and $1 \\leq y \\leq 3$, then the maximum value of $(3y - 4x)$ is",
+      "options": ["18", "13", "5", "-6"],
+      "answer": 1,
+      "explanation": "From $y \\leq 3$, we get $3y \\leq 9$; from $x \\geq -1$, we get $-4x \\leq 4$. Hence $3y - 4x \\leq 9 + 4 = 13$, the maximum being attained at $y = 3$ and $x = -1$."
+    },
+    {
+      "id": "ns-050",
+      "question": "If $p$ is an integer greater than 3, then on dividing $p^{11} + 1$ by $p - 1$, we would get the remainder as",
+      "options": ["2", "0", "-2", "-1"],
+      "answer": 0,
+      "explanation": "By the remainder theorem, the remainder is $1^{11} + 1 = 2$."
+    },
+    {
+      "id": "ns-051",
+      "question": "If $A$ is the set of squares of natural numbers and $x$ and $y$ are any two elements of $A$, then the correct statement is",
+      "options": ["$x + y$ belongs to $A$", "$x - y$ belongs to $A$", "$\\dfrac{x}{y}$ belongs to $A$", "$xy$ belongs to $A$"],
+      "answer": 3,
+      "explanation": "If $x = a^2$ and $y = b^2$, then $xy = (ab)^2$ belongs to $A$."
+    },
+    {
+      "id": "ns-052",
+      "question": "A ten-digit number is divisible by 4 as well as by 5. What could be the possible digit at the ten's place in the given number?",
+      "options": ["0, 1, 2, 4 or 6", "1, 2, 4, 6 or 8", "2, 3, 4, 6 or 8", "0, 2, 4, 6 or 8"],
+      "answer": 3,
+      "explanation": "The number is divisible by 20, so the ten's place digit may be 0, 2, 4, 6 or 8."
+    },
+    {
+      "id": "ns-054",
+      "question": "What will be the remainder when $19^{100}$ is divided by 20?",
+      "options": ["19", "20", "3", "1"],
+      "answer": 3,
+      "explanation": "Last digit of $19^{100}$ is 1, so the remainder is 1."
+    },
+    {
+      "id": "ns-055",
+      "question": "$7^{12} - 4^{12}$ is exactly divisible by which of the following numbers?",
+      "options": ["34", "33", "36", "35"],
+      "answer": 1,
+      "explanation": "$x^n - y^n$ is divisible by $x - y = 3$ and, for even $n$, by $x + y = 11$; hence divisible by 33."
+    },
+    {
+      "id": "ns-057",
+      "question": "If $\\dfrac{49}{15} = 3 + \\dfrac{1}{x + \\dfrac{1}{y + \\dfrac{1}{z}}}$, where $x$, $y$ and $z$ are natural numbers, then what is $z$ equal to?",
+      "options": ["1", "2", "3", "Cannot be determined due to insufficient data"],
+      "answer": 2,
+      "explanation": "$\\dfrac{49}{15} = 3 + \\dfrac{1}{3 + \\dfrac{1}{1 + \\dfrac{1}{3}}}$, so $x=3$, $y=1$, $z=3$."
+    },
+    {
+      "id": "ns-058",
+      "question": "The least number which is a perfect square and has 540 as a factor is",
+      "options": ["8100", "6400", "4900", "3600"],
+      "answer": 0,
+      "explanation": "$540 = 2^2 \\cdot 3^3 \\cdot 5$; multiply by $3 \\cdot 5 = 15$ to make it a square: $540 \\times 15 = 8100$."
+    },
+    {
+      "id": "ns-059",
+      "question": "If $A$ is real and $1 + A + A^2 + A^3 = 40$, then $A$ is equal to",
+      "options": ["-3", "-1", "1", "3"],
+      "answer": 3,
+      "explanation": "Only $A = 3$ satisfies $1 + 3 + 9 + 27 = 40$."
+    },
+    {
+      "id": "ns-060",
+      "question": "How many factors of 1080 are perfect squares?",
+      "options": ["4", "6", "8", "5"],
+      "answer": 0,
+      "explanation": "$1080 = 2^3 \\cdot 3^3 \\cdot 5$; even powers only: $2^0, 2^2; 3^0, 3^2; 5^0$ gives $2 \\times 2 \\times 1 = 4$."
+    },
+    {
+      "id": "ns-061",
+      "question": "Consider the following statements:\nI. In a given whole number, if the sum of the odd-numbered digits is equal to the sum of even-numbered digits, then the number is divisible by 11.\nII. In a given whole number, if the difference of sum of odd-numbered digits and even-numbered digits is divisible by 11, then the number is divisible by 11.",
+      "options": ["Only I", "Both I and II", "Only II", "None of these"],
+      "answer": 1,
+      "explanation": "Both statements correctly describe the divisibility rule of 11."
+    },
+    {
+      "id": "ns-062",
+      "question": "Consider the following statements.\nA number $a_1 a_2 a_3 a_4 a_5$ is divisible by 9, if\nI. $a_1 + a_2 + a_3 + a_4 + a_5$ is divisible by 9.\nII. $a_1 - a_2 + a_3 - a_4 + a_5$ is divisible by 9.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "Only the sum of the digits (statement I) decides divisibility by 9."
+    },
+    {
+      "id": "ns-063",
+      "question": "Consider the following statements.\nIf $p$ is a prime such that $p + 2$ is also a prime, then\nI. $p(p + 2) + 1$ is a perfect square.\nII. 12 is a divisor of $p(p + 2)$, if $p > 3$.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "For $p = 11$: $11 \\times 13 + 1 = 144$ is a perfect square. Also $p + (p+2) = 24$ is divisible by 12."
+    },
+    {
+      "id": "ns-064",
+      "question": "Consider the following statements:\nI. If $x$ and $y$ are composite integers, so also is $x + y$.\nII. If $x$ and $y$ are composite integers and $x > y$, then $x - y$ is also a composite integer.\nIII. If $x$ and $y$ are composite integers, so also is $xy$.",
+      "options": ["I, II and III", "I and II", "Only III", "None of these"],
+      "answer": 2,
+      "explanation": "Only III is always true; $x+y$ and $x-y$ may not be composite."
+    },
+    {
+      "id": "ns-065",
+      "question": "Consider the following statements:\nI. The product of any three consecutive integers is divisible by 6.\nII. Any integer can be expressed in one of the three forms $3k$, $3k + 1$, $3k + 2$, where $k$ is an integer.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements are correct."
+    },
+    {
+      "id": "ns-066",
+      "question": "Consider the following statements:\nI. A natural number is divisible by 2, if its last digit is divisible by 2.\nII. A natural number is divisible by 2, if its last digit is either zero or 2.\nIII. A natural number is divisible by 2, if its last digit is even.",
+      "options": ["I and II", "I and III", "II and III", "All of these"],
+      "answer": 3,
+      "explanation": "All three statements are true."
+    },
+    {
+      "id": "ns-067",
+      "question": "Consider the following statements for natural numbers $a$, $b$ and $c$:\nI. If $a$ is divisible by $b$ and $b$ is divisible by $c$, then $a$ must be divisible by $c$.\nII. If $a$ is a factor of both $b$ and $c$, then $a$ must be a factor of $b + c$.\nIII. If $a$ is a factor of both $b$ and $c$, then $a$ must be a factor of $b - c$.",
+      "options": ["I, II and III", "I and II", "II and III", "None of these"],
+      "answer": 0,
+      "explanation": "All three statements are correct by the properties of divisibility."
+    },
+    {
+      "id": "ns-068",
+      "question": "Consider the following statements:\nI. Set of positive powers of 2 is closed under multiplication.\nII. The set $\\{1, 0, -1\\}$ is closed under multiplication.\nIII. The number 35 has exactly four divisors.\nIV. The set $\\{1, 0, -1\\}$ is closed under addition.",
+      "options": ["I, II and III are true", "Only III", "Only IV", "All of these"],
+      "answer": 0,
+      "explanation": "I, II and III are true; IV is false since $1 + 1 = 2$ is not in the set."
+    },
+    {
+      "id": "ns-069",
+      "question": "What number should be added to 231228 to make it exactly divisible by 33?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2,
+      "explanation": "$33 \\times 7007 = 231231$, so add $231231 - 231228 = 3$."
+    },
+    {
+      "id": "ns-070",
+      "question": "If a positive integer leaves remainder 28 when divided by 143, then what is the remainder obtained on dividing the same number by 13?",
+      "options": ["0", "2", "9", "10"],
+      "answer": 1,
+      "explanation": "$N = 143k + 28 = 13(11k + 2) + 2$, so the remainder is 2."
+    },
+    {
+      "id": "ns-071",
+      "question": "Which one of the following is neither a prime number nor a composite number?",
+      "options": ["1", "2", "3", "None of these"],
+      "answer": 0,
+      "explanation": "1 is neither prime nor composite."
+    },
+    {
+      "id": "ns-072",
+      "question": "Which one of the following has the least number of divisors?",
+      "options": ["88", "91", "96", "99"],
+      "answer": 1,
+      "explanation": "91 has only 4 divisors; 88 has 8, 96 has 12, 99 has 6."
+    },
+    {
+      "id": "ns-073",
+      "question": "How many numbers between $-11$ and $11$ are multiples of 2 or 3?",
+      "options": ["11", "14", "15", "None of these"],
+      "answer": 2,
+      "explanation": "These are $-10, -9, -8, -6, -4, -3, -2, 0, 2, 3, 4, 6, 8, 9, 10$ — 15 numbers."
+    },
+    {
+      "id": "ns-074",
+      "question": "Consider the following statements:\nI. If $n$ is a prime number greater than 5, then $n^4 - 1$ is divisible by 2400.\nII. Every square number is of the form $5n$ or $(5n \\pm 1)$ or $(5n \\pm 4)$, where $n$ is a whole number.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "For $n = 11$, $11^4 - 1 = 14640$ is not divisible by 2400; statement II is true."
+    },
+    {
+      "id": "ns-075",
+      "question": "If $N$, $(N + 2)$ and $(N + 4)$ are prime numbers, then the number of possible solutions for $N$ are",
+      "options": ["1", "2", "3", "None of these"],
+      "answer": 0,
+      "explanation": "Only $N = 3$ gives 3, 5, 7 — all prime."
+    },
+    {
+      "id": "ns-076",
+      "question": "The two-digit number, which when divided by the sum of the digits and the product of the digits, respectively, leaves the same remainder, and the difference of quotients is one. What is the number?",
+      "options": ["14", "23", "32", "41"],
+      "answer": 2,
+      "explanation": "$32 \\div 5$ gives quotient 6, remainder 2; $32 \\div 6$ gives quotient 5, remainder 2. Same remainder, quotients differ by 1."
+    },
+    {
+      "id": "ns-077",
+      "question": "If $x$ is a positive even integer and $y$ is a negative odd integer, then $x^y$ is",
+      "options": ["an odd integer", "an even integer", "a rational number", "None of these"],
+      "answer": 2,
+      "explanation": "A positive integer with a negative exponent is a fraction, hence a rational number."
+    },
+    {
+      "id": "ns-078",
+      "question": "Consider the following statements:\nI. There is a finite number of rational numbers between any two rational numbers.\nII. There is an infinite number of rational numbers between any two rational numbers.\nIII. There is a finite number of irrational numbers between any two rational numbers.",
+      "options": ["Only I", "Only II", "Only III", "Both II and III"],
+      "answer": 1,
+      "explanation": "Between two rationals there are infinitely many rationals and infinitely many irrationals; so only II is correct."
+    },
+    {
+      "id": "ns-079",
+      "question": "If $k$ is a positive integer, then every square integer is of the form",
+      "options": ["$4k$", "$4k$ or $4k + 3$", "$4k + 1$ or $4k + 3$", "$4k$ or $4k + 1$"],
+      "answer": 3,
+      "explanation": "Every square is a multiple of 4 or exceeds a multiple of 4 by unity."
+    },
+    {
+      "id": "ns-080",
+      "question": "If $b$ is the largest square divisor of $c$ and $a^2$ divides $c$, then which one of the following is correct (where $a$, $b$ and $c$ are integers)?",
+      "options": ["$b$ divides $a$", "$a$ does not divide $b$", "$a$ divides $b$", "$a$ and $b$ are coprime"],
+      "answer": 2,
+      "explanation": "Since $b$ is the largest square divisor and $a^2$ divides $c$, it follows that $a$ divides $b$."
+    },
+    {
+      "id": "ns-081",
+      "question": "Every prime number of the form $3k + 1$ can be represented in the form $6m + 1$ (where $k$ and $m$ are integers), when",
+      "options": ["$k$ is odd", "$k$ is even", "$k$ can be both odd and even", "No such form is possible"],
+      "answer": 1,
+      "explanation": "For $k$ even the number is odd and of the form $6m+1$."
+    },
+    {
+      "id": "ns-082",
+      "question": "Consider the following statements:\nI. 7710312401 is divisible by 11.\nII. 173 is a prime number.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Difference of even and odd place digit sums is 0 (divisible by 11); 173 is not divisible by 2, 3, 5, 7, 11 or 13."
+    },
+    {
+      "id": "ns-083",
+      "question": "Consider the following statements:\nI. To obtain prime numbers less than 121, we are to reject all the multiples of 2, 3, 5 and 7.\nII. Every composite number less than 121 is divisible by a prime number less than 11.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements are correct since 121 is the square of 11."
+    },
+    {
+      "id": "ns-084",
+      "question": "Consider the following statements:\nI. No integer of the form $4k + 3$, where $k$ is an integer, can be expressed as the sum of two squares.\nII. The square of an odd integer can be expressed in the form $8k + 1$, where $k$ is an integer.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "I is correct; II holds only for some values of $k$ (e.g. $17 = 8 \\times 2 + 1$ is not a square)."
+    },
+    {
+      "id": "ns-085",
+      "question": "What is $26^2 + 97^2$ equal to?",
+      "options": ["$27^2 + 93^2$", "$34^2 + 93^2$", "$82^2 + 41^2$", "$79^2 + 62^2$"],
+      "answer": 3,
+      "explanation": "$26^2 + 97^2 = 676 + 9409 = 10085 = 6241 + 3844 = 79^2 + 62^2$."
+    },
+    {
+      "id": "ns-086",
+      "question": "If $n$ is a whole number greater than 1, then $n^2(n^2 - 1)$ is always divisible by",
+      "options": ["12", "24", "48", "60"],
+      "answer": 0,
+      "explanation": "For $n=2$, $4 \\times 3 = 12$; for $n=3$, $9 \\times 8 = 72$; both divisible by 12."
+    },
+    {
+      "id": "ns-087",
+      "question": "What is the remainder when $17^{23} + 29^{23} + 23^{23}$ is divided by 23?",
+      "options": ["0", "1", "2", "3"],
+      "answer": 0,
+      "explanation": "$23^{23}$ is divisible by 23, and $17 \\equiv -6 \\pmod{23}$, $29 \\equiv 6 \\pmod{23}$; odd power gives $(-6)^{23} + 6^{23} = 0$."
+    },
+    {
+      "id": "ns-088",
+      "question": "What is the remainder when $1235 \\times 4523 \\times 2451$ is divided by 12?",
+      "options": ["1", "3", "5", "7"],
+      "answer": 1,
+      "explanation": "$1235 \\equiv 11$, $4523 \\equiv 11$, $2451 \\equiv 3 \\pmod{12}$; $11 \\times 11 \\times 3 = 363 \\equiv 3$."
+    },
+    {
+      "id": "ns-089",
+      "question": "What is the number of divisors of 360?",
+      "options": ["12", "18", "24", "None of these"],
+      "answer": 2,
+      "explanation": "$360 = 2^3 \\cdot 3^2 \\cdot 5$, so divisors $= (3+1)(2+1)(1+1) = 24$."
+    },
+    {
+      "id": "ns-090",
+      "question": "The multiplication of a three-digit number $XY5$ with digit $Z$ yields $X215$. What is $X + Y + Z$ equal to?",
+      "options": ["13", "15", "17", "18"],
+      "answer": 0,
+      "explanation": "$135 \\times 9 = 1215$, so $X=1$, $Y=3$, $Z=9$ and $X+Y+Z = 13$."
+    },
+    {
+      "id": "ns-091",
+      "question": "How many pairs of $X$ and $Y$ are possible in the number $763X4Y2$, if the number is divisible by 9?",
+      "options": ["8", "9", "10", "11"],
+      "answer": 3,
+      "explanation": "$X + Y = 5$ gives 6 pairs and $X+Y = 14$ gives 5 pairs; total 11 pairs."
+    },
+    {
+      "id": "ns-093",
+      "question": "Consider all those two-digit positive integers less than 50, which when divided by 4 yield unity as remainder. What is their sum?",
+      "options": ["310", "314", "218", "323"],
+      "answer": 0,
+      "explanation": "The numbers are 13, 17, ..., 49 (10 terms, $a=13$, $d=4$); sum $= \\frac{10}{2}(13+49) = 310$."
+    },
+    {
+      "id": "ns-094",
+      "question": "$p$, $q$ and $r$ are prime numbers such that $p < q < r < 13$. In how many cases would $(p + q + r)$ also be a prime number?",
+      "options": ["1", "2", "3", "None of these"],
+      "answer": 1,
+      "explanation": "The cases are $(3, 5, 11)$ and $(5, 7, 11)$ — 2 cases."
+    },
+    {
+      "id": "ns-095",
+      "question": "The digit in the units place of the product $81 \\times 82 \\times 83 \\times 84 \\times \\ldots \\times 99$ is",
+      "options": ["0", "4", "6", "8"],
+      "answer": 0,
+      "explanation": "The product includes multiples of 10, so the unit digit is 0."
+    },
+    {
+      "id": "ns-096",
+      "question": "What is the remainder obtained when $1421 \\times 1423 \\times 1425$ is divided by 12?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2,
+      "explanation": "$1421 \\equiv 5$, $1423 \\equiv 7$, $1425 \\equiv 9 \\pmod{12}$; $5 \\times 7 \\times 9 = 315 \\equiv 3$."
+    },
+    {
+      "id": "ns-097",
+      "question": "What is the remainder when $4^{96}$ is divided by 6?",
+      "options": ["4", "3", "2", "1"],
+      "answer": 0,
+      "explanation": "Every power of 4 leaves remainder 4 when divided by 6."
+    },
+    {
+      "id": "ns-098",
+      "question": "What is the maximum value of $m$, if the number $N = 35 \\times 45 \\times 55 \\times 60 \\times 124 \\times 75$ is divisible by $5^m$?",
+      "options": ["4", "5", "6", "7"],
+      "answer": 2,
+      "explanation": "The number of 5s is $1+1+1+1+2 = 6$, so the maximum value of $m$ is 6."
+    },
+    {
+      "id": "ns-099",
+      "question": "If $a - b = 4$ and $a^2 + b^2 = 40$, where $a$ and $b$ are positive integers, then $a^3 + b^6$ is equal to",
+      "options": ["264", "280", "300", "324"],
+      "answer": 1,
+      "explanation": "$ab = 12$, $a = 6$, $b = 2$; then $a^3 + b^6 = 216 + 64 = 280$."
+    },
+    {
+      "id": "ns-100",
+      "question": "If $n$ is a natural number and $n = p_1^{x_1} p_2^{x_2} p_3^{x_3}$, where $p_1, p_2, p_3$ are distinct prime factors, then the number of divisors of $n$ is",
+      "options": ["$x_1 + x_2 + x_3$", "$x_1 x_2 x_3$", "$(x_1+1)(x_2+1)(x_3+1)$", "None of these"],
+      "answer": 2,
+      "explanation": "The number of divisors of $p_1^{x_1} p_2^{x_2} p_3^{x_3}$ is $(x_1+1)(x_2+1)(x_3+1)$."
+    },
+    {
+      "id": "ns-101",
+      "question": "If $\\dfrac{37}{13} = 2 + \\dfrac{1}{x + \\dfrac{1}{y + \\dfrac{1}{z}}}$, where $x$, $y$ and $z$ are natural numbers, then what is $z$ equal to?",
+      "options": ["1", "2", "3", "Cannot be determined due to insufficient data"],
+      "answer": 1,
+      "explanation": "$\\dfrac{37}{13} = 2 + \\dfrac{1}{1 + \\dfrac{1}{5 + \\dfrac{1}{2}}}$, so $x=1$, $y=5$, $z=2$."
+    },
+    {
+      "id": "ns-102",
+      "question": "A student was asked to multiply a number by 25. He instead multiplied the number by 52 and got the answer 324 more than the correct answer. The number to be multiplied was",
+      "options": ["12", "15", "25", "32"],
+      "answer": 0,
+      "explanation": "$52x - 25x = 324 \\Rightarrow 27x = 324 \\Rightarrow x = 12$."
+    },
+    {
+      "id": "ns-103",
+      "question": "The number of pairs $(x, y)$, where $x$, $y$ are integers satisfying the equation $21x + 48y = 5$, is",
+      "options": ["Zero", "One", "Two", "Infinity"],
+      "answer": 0,
+      "explanation": "The LHS is always a multiple of 3, but 5 is not; hence no integer solutions exist."
+    },
+    {
+      "id": "ns-104",
+      "question": "The largest natural number which divides every natural number of the form $(n^3 - n)(n - 2)$, where $n$ is a natural number greater than 2, is",
+      "options": ["6", "12", "24", "48"],
+      "answer": 2,
+      "explanation": "For $n=3$: $24$; $n=4$: $120$; $n=5$: $360$; all divisible by 24."
+    },
+    {
+      "id": "ns-105",
+      "question": "The digit in the units place of the resulting number of the expression $234^{100} + 234^{101}$ is",
+      "options": ["6", "4", "2", "0"],
+      "answer": 3,
+      "explanation": "$234^{100}(1 + 234) = 235 \\cdot 234^{100}$; $235 \\times (\\ldots 6) = \\ldots 0$."
+    },
+    {
+      "id": "ns-106",
+      "question": "A number when divided by 7 leaves a remainder 3 and the resulting quotient, when divided by 11, leaves a remainder 6. If the same number when divided by 11 leaves a remainder $m$ and the resulting quotient when divided by 7 leaves a remainder $n$, what are the values of $m$ and $n$, respectively?",
+      "options": ["1 and 4", "4 and 1", "3 and 6", "6 and 3"],
+      "answer": 0,
+      "explanation": "The number is $77p + 45$. Remainder on dividing by 11 is 1; the quotient $7p+4$ gives remainder 4 when divided by 7."
+    },
+    {
+      "id": "ns-107",
+      "question": "The seven-digit number $876p37q$ is divisible by 225. The values of $p$ and $q$ can be respectively",
+      "options": ["9, 0", "0, 0", "0, 5", "5, 9"],
+      "answer": 2,
+      "explanation": "For divisibility by 25, $q = 5$; digit sum $31 + p + q$ must be divisible by 9, giving $p = 0$."
+    },
+    {
+      "id": "ns-108",
+      "question": "Let $x$ and $y$ be positive integers such that $x > y$. The expressions $3x + 2y$ and $2x + 3y$, when divided by 5, leave remainders 2 and 3, respectively. What is the remainder when $(x - y)$ is divided by 5?",
+      "options": ["4", "2", "1", "0"],
+      "answer": 0,
+      "explanation": "Subtracting the congruences gives $x - y \\equiv -1 \\equiv 4 \\pmod{5}$."
+    },
+    {
+      "id": "ns-110",
+      "question": "The value of the expression $\\dfrac{(243+647)^2 + (243-647)^2}{243^2 + 647^2}$ is equal to",
+      "options": ["0", "1", "2", "3"],
+      "answer": 2,
+      "explanation": "The numerator is $2(243^2 + 647^2)$, so the value is 2."
+    },
+    {
+      "id": "ns-111",
+      "question": "What is the maximum value of $m$, if the number $N = 90 \\times 42 \\times 324 \\times 55$ is divisible by $3^m$?",
+      "options": ["8", "7", "6", "5"],
+      "answer": 1,
+      "explanation": "Prime factorisation gives $3^7$, so the maximum value of $m$ is 7."
+    },
+    {
+      "id": "ns-112",
+      "question": "$7^{10} - 5^{10}$ is divisible by",
+      "options": ["5", "7", "10", "11"],
+      "answer": 3,
+      "explanation": "$7^{10} - 5^{10} = (7^5 - 5^5)(7^5 + 5^5)$ and $7^5 + 5^5 = 16807 + 3125 = 19932 = 11 \\times 1812$, so the product is divisible by 11."
+    },
+    {
+      "id": "ns-113",
+      "question": "If $a^3 - b^3 = 117$ and $a - b = 3$, then the value of $a + b$ is (given that $a > 0$ and $b > 0$)",
+      "options": ["7", "9", "11", "13"],
+      "answer": 0,
+      "explanation": "$(a-b)^3 + 3ab(a-b) = 117 \\Rightarrow ab = 10$; then $(a+b)^2 = 9 + 40 = 49$, so $a+b = 7$."
+    },
+    {
+      "id": "ns-114",
+      "question": "Let $m$ be a non-zero integer and $n$ be a positive integer. Let $R$ be the remainder obtained on dividing the polynomial $x^n + m^n$ by $(x - m)$. Then,",
+      "options": ["$R$ is a non-zero even integer", "$R$ is odd, if $m$ is odd", "$R = 2^s$ for some integer $s$, if $n$ is even", "$R = 3^t$ for some integer $t$, if 3 divides $n$"],
+      "answer": 0,
+      "explanation": "Remainder $= m^n + m^n = 2m^n$, a non-zero even integer."
+    },
+    {
+      "id": "ns-115",
+      "question": "If $\\dfrac{61}{19} = 3 + \\dfrac{1}{x + \\dfrac{1}{y + \\dfrac{1}{z}}}$, where $x$, $y$ and $z$ are natural numbers, then what is $z$ equal to?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2,
+      "explanation": "$\\dfrac{61}{19} = 3 + \\dfrac{1}{4 + \\dfrac{1}{1 + \\dfrac{1}{3}}}$, so $x=4$, $y=1$, $z=3$."
+    },
+    {
+      "id": "ns-116",
+      "question": "Let $x$ and $y$ be positive integers such that $x$ is prime and $y$ is composite. Which of the following statements are correct?\nI. $(y - x)$ can be an even integer.\nII. $xy$ can be an even integer.\nIII. $0.5(x + y)$ can be an even integer.",
+      "options": ["I and II", "II and III", "I and III", "All of these"],
+      "answer": 3,
+      "explanation": "Each can hold: e.g. $x=3, y=9$ for I and III; $x=2, y=4$ for II."
+    },
+    {
+      "id": "ns-117",
+      "question": "Consider the following statements:\nI. Every natural number is a real number.\nII. Every real number is a rational number.\nIII. Every integer is a real number.\nIV. Every rational number is a real number.",
+      "options": ["I, II and III", "I, III and IV", "II and III", "III and IV"],
+      "answer": 1,
+      "explanation": "Statement II is false (irrationals are real but not rational); I, III, IV are correct."
+    },
+    {
+      "id": "ns-118",
+      "question": "Consider the following statements in respect of two different non-zero integers $p$ and $q$:\nI. For $(p + q)$ to be less than $(p - q)$, $q$ must be negative.\nII. For $(p + q)$ to be greater than $(p - q)$, both $p$ and $q$ must be positive.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "I is correct ($q < 0$); II is incorrect because $q > 0$ suffices."
+    },
+    {
+      "id": "ns-119",
+      "question": "If $a$ and $b$ are negative real numbers and $c$ is a positive real number, then which of the following is/are correct?\nI. $a - b < a - c$\nII. If $a < b$, then $\\dfrac{a}{c} < \\dfrac{b}{c}$\nIII. $\\dfrac{1}{b} < \\dfrac{1}{c}$",
+      "options": ["Only I", "Only II", "Only III", "II and III"],
+      "answer": 3,
+      "explanation": "I is false; II is true, and III is always true."
+    },
+    {
+      "id": "ns-120",
+      "question": "If $m$ and $n$ are distinct natural numbers, then which of the following is/are integer/integers?\nI. $\\dfrac{m}{n + m}$\nII. $\\dfrac{mn + m^2}{m + n} + \\dfrac{mn + n^2}{m + n}$\nIII. $\\dfrac{mn}{m^2 + n^2}$",
+      "options": ["I and II", "Only II", "II and III", "Only III"],
+      "answer": 1,
+      "explanation": "II $= \\dfrac{(m+n)^2}{m+n} = m+n$, an integer; I needs $m=n$; III is a fraction."
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "chapter": "Area and Perimeter of Plane Figures",
+  "slug": "area-perimeter-plane-figures",
+  "questions": [
+    {
+      "id": "area-perimeter-plane-figures-001",
+      "question": "The diagonal of a square field measures 50 m. The area of the square field is",
+      "options": ["$1250$ m$^2$", "$1200$ m$^2$", "$1205$ m$^2$", "$1025$ m$^2$"],
+      "answer": 0,
+      "explanation": "Area of a square $= \\dfrac{1}{2}(\\text{Diagonal})^2 = \\dfrac{1}{2} \\times 50 \\times 50 = 1250$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-002",
+      "question": "The length of a rectangle is 2 cm more than its breadth. The perimeter is 48 cm. The area of the rectangle (in cm$^2$) is",
+      "options": ["96", "128", "143", "144"],
+      "answer": 2,
+      "explanation": "Let length $= x$ cm and breadth $= (x-2)$ cm. Then $2(x + x - 2) = 48 \\Rightarrow x = 13$, so area $= 13 \\times 11 = 143$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-003",
+      "question": "In a circle of radius 42 cm, an arc subtends an angle of $72^{\\circ}$ at the centre. The length of the arc is",
+      "options": ["$52.8$ cm", "$53.8$ cm", "$72.8$ cm", "$79.8$ cm"],
+      "answer": 0,
+      "explanation": "Arc length $= \\dfrac{2\\pi r \\theta}{360^{\\circ}} = 2 \\times \\dfrac{22}{7} \\times 42 \\times \\dfrac{72}{360} = 52.8$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-005",
+      "question": "Within a rectangular garden 10 m wide and 20 m long, we wish to pave a walk around the borders of uniform width so as to leave an area of 96 m$^2$ for flowers. The width of the walk is",
+      "options": ["1 m", "2 m", "2.5 m", "2.56 m"],
+      "answer": 1,
+      "explanation": "For walk width $a$ m, $(20-2a)(10-2a) = 96 \\Rightarrow a^2 - 15a + 26 = 0 \\Rightarrow a = 2$ m."
+    },
+    {
+      "id": "area-perimeter-plane-figures-006",
+      "question": "The least number of square slabs that can be fitted in a room 10.5 m long and 3 m wide, is",
+      "options": ["12", "13", "14", "15"],
+      "answer": 2,
+      "explanation": "Largest slab side $= $ HCF of 10.5 and 3 $= 1.5$ m; number $= \\dfrac{10.5 \\times 3}{1.5^2} = 14$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-007",
+      "question": "If the side of a square be increased by 50%, the percent increase in area is",
+      "options": ["$50\\%$", "$100\\%$", "$125\\%$", "$150\\%$"],
+      "answer": 2,
+      "explanation": "Net effect on area $= 50 + 50 + \\dfrac{50 \\times 50}{100} = 125\\%$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-008",
+      "question": "The area of the largest circle that can be drawn inside a square of side 14 cm in length, is",
+      "options": ["$84$ cm$^2$", "$96$ cm$^2$", "$104$ cm$^2$", "$154$ cm$^2$"],
+      "answer": 3,
+      "explanation": "Diameter $= 14$ cm, so $r = 7$ cm; area $= \\pi r^2 = \\dfrac{22}{7} \\times 49 = 154$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-009",
+      "question": "If the radius of a circle is decreased by 50%, its area will decrease by",
+      "options": ["$25\\%$", "$50\\%$", "$75\\%$", "$100\\%$"],
+      "answer": 2,
+      "explanation": "Decrease in area $= 2x - \\dfrac{x^2}{100} = 100 - 25 = 75\\%$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-010",
+      "question": "The area of the circle whose circumference is equal to the perimeter of a square of side 11 cm is",
+      "options": ["$154$ cm$^2$", "$144$ cm$^2$", "$134$ cm$^2$", "$124$ cm$^2$"],
+      "answer": 0,
+      "explanation": "Perimeter of square $= 44$ cm $= 2\\pi r \\Rightarrow r = 7$ cm; area $= \\pi r^2 = 154$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-011",
+      "question": "A wire is in the form of a circle of radius 42 cm. It is bent into a square. The side of the square is",
+      "options": ["$33$ cm", "$66$ cm", "$78$ cm", "$112$ cm"],
+      "answer": 1,
+      "explanation": "Length of wire $=$ circumference $= 2 \\times \\dfrac{22}{7} \\times 42 = 264$ cm; side of square $= \\dfrac{264}{4} = 66$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-012",
+      "question": "A horse is tied to a pole with 28 m long string. The area which the horse can graze is equal to",
+      "options": ["$246$ m$^2$", "$2404$ m$^2$", "$2464$ m$^2$", "$2164$ m$^2$"],
+      "answer": 2,
+      "explanation": "Grazing area $= \\pi r^2 = \\dfrac{22}{7} \\times 28 \\times 28 = 2464$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-013",
+      "question": "The area of a ring is 418 cm$^2$. If the radius of the smaller circle is 6 cm, the radius of the bigger circle is",
+      "options": ["$18$ cm", "$16$ cm", "$13$ cm", "$10$ cm"],
+      "answer": 2,
+      "explanation": "Area of ring $= \\pi(R^2 - 6^2) = 418 \\Rightarrow R^2 - 36 = 133 \\Rightarrow R = 13$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-014",
+      "question": "The length of a rectangle is increased by 60%. By what per cent would the width have to be decreased to maintain the same area?",
+      "options": ["$37\\dfrac{1}{2}\\%$", "$60\\%$", "$75\\%$", "$120\\%$"],
+      "answer": 0,
+      "explanation": "Required decrease $= \\dfrac{60}{160} \\times 100 = 37\\dfrac{1}{2}\\%$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-015",
+      "question": "The perimeter of a rectangular field is 240 m and the ratio between the length and breadth is $5:3$. The area of the field is",
+      "options": ["$33750$ m$^2$", "$3375$ m$^2$", "$3500$ m$^2$", "$3950$ m$^2$"],
+      "answer": 1,
+      "explanation": "Let sides be $5x$ and $3x$; $2(5x + 3x) = 240 \\Rightarrow x = 15$, so sides are 75 m and 45 m; area $= 3375$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-016",
+      "question": "The inner circumference of a circular park is 440 m. The track is 14 m wide. The diameter of the outer circle of the track is",
+      "options": ["$168$ m", "$169$ m", "$144$ m", "$108$ m"],
+      "answer": 0,
+      "explanation": "Inner radius $= \\dfrac{440}{2\\pi} = 70$ m; outer radius $= 84$ m; diameter $= 168$ m."
+    },
+    {
+      "id": "area-perimeter-plane-figures-017",
+      "question": "If the length and breadth of a rectangular plot are increased by 50% and 20% respectively, then the new area is how many times the original area?",
+      "options": ["$\\dfrac{5}{9}$", "$10$", "$\\dfrac{9}{5}$", "None of these"],
+      "answer": 2,
+      "explanation": "New area $= \\dfrac{3}{2}x \\times \\dfrac{6}{5}y = \\dfrac{9}{5}xy$, i.e. $\\dfrac{9}{5}$ times the original area."
+    },
+    {
+      "id": "area-perimeter-plane-figures-018",
+      "question": "The area of an isosceles triangle, each of whose equal sides is 13 cm and whose base is 24 cm, is",
+      "options": ["$60$ cm$^2$", "$55$ cm$^2$", "$50$ cm$^2$", "$40$ cm$^2$"],
+      "answer": 0,
+      "explanation": "Area $= \\dfrac{1}{4}b\\sqrt{4a^2 - b^2} = \\dfrac{1}{4} \\times 24 \\times \\sqrt{4 \\times 169 - 576} = 60$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-019",
+      "question": "The difference between the sides at right angles in a right angled triangle is 14 cm. The area of the triangle is 120 cm$^2$. The perimeter of the triangle is",
+      "options": ["$68$ cm", "$64$ cm", "$60$ cm", "$58$ cm"],
+      "answer": 2,
+      "explanation": "Sides containing the right angle are 24 cm and 10 cm; hypotenuse $= 26$ cm; perimeter $= 24 + 10 + 26 = 60$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-020",
+      "question": "In a four sided field, the length of the longer diagonal is 128 m. The lengths of the perpendiculars from the opposite vertices upon this diagonal are 22.7 m and 17.3 m. The area of the field is",
+      "options": ["$2246$ m$^2$", "$2460$ m$^2$", "$2540$ m$^2$", "$2560$ m$^2$"],
+      "answer": 3,
+      "explanation": "Area $= \\dfrac{1}{2} \\times d \\times (h_1 + h_2) = \\dfrac{1}{2} \\times 128 \\times (22.7 + 17.3) = 2560$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-021",
+      "question": "The adjacent sides of a parallelogram are 36 cm and 27 cm in length. If the distance between the shorter sides is 12 cm, the distance between the longer sides is",
+      "options": ["$9$ cm", "$10$ cm", "$11$ cm", "$12$ cm"],
+      "answer": 0,
+      "explanation": "Area $= 36x = 27 \\times 12 \\Rightarrow x = 9$ cm, the distance between the longer sides."
+    },
+    {
+      "id": "area-perimeter-plane-figures-022",
+      "question": "The area of the quadrilateral whose sides measure 9 cm, 40 cm, 28 cm and 15 cm and in which the angle between the first two sides is a right angle is",
+      "options": ["$206$ cm$^2$", "$306$ cm$^2$", "$356$ cm$^2$", "$380$ cm$^2$"],
+      "answer": 1,
+      "explanation": "Diagonal joining these sides $= \\sqrt{9^2 + 40^2} = 41$ cm. Area $= \\dfrac{1}{2} \\times 9 \\times 40 + \\sqrt{42(1)(14)(27)} = 180 + 126 = 306$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-023",
+      "question": "A bicycle wheel makes 5000 revolutions in moving 11 km. The diameter of the wheel is",
+      "options": ["$50$ cm", "$60$ cm", "$70$ cm", "$80$ cm"],
+      "answer": 2,
+      "explanation": "Distance per revolution $= \\dfrac{1100000}{5000} = 220$ cm; diameter $= \\dfrac{220}{\\pi} = 70$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-024",
+      "question": "Two circles touch externally. The sum of their areas is $130\\pi$ cm$^2$ and the distance between their centres is 14 cm. The radii of the circles are",
+      "options": ["$11$ cm, $3$ cm", "$10$ cm, $4$ cm", "$9$ cm, $5$ cm", "$8$ cm, $6$ cm"],
+      "answer": 0,
+      "explanation": "If radii are $x$ and $14-x$, then $x^2 + (14-x)^2 = 130 \\Rightarrow x = 11$ or 3, so the radii are 11 cm and 3 cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-025",
+      "question": "The minute hand of a clock is 12 cm long. The area of the face of the clock described by the minute hand in 35 min.",
+      "options": ["$284$ cm$^2$", "$294$ cm$^2$", "$274$ cm$^2$", "$264$ cm$^2$"],
+      "answer": 3,
+      "explanation": "Angle in 35 min $= 210^{\\circ}$; area $= \\pi \\times 12^2 \\times \\dfrac{210}{360} = 264$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-026",
+      "question": "In the given figure, sectors of two concentric circles of radii 7 cm and 3.5 cm are shown. The area of the shaded region is",
+      "options": ["$\\dfrac{77}{4}$ cm$^2$", "$\\dfrac{77}{8}$ cm$^2$", "$\\dfrac{77}{2}$ cm$^2$", "None of these"],
+      "answer": 1,
+      "explanation": "Shaded area $= \\dfrac{30}{360}\\pi(7^2 - 3.5^2) = \\dfrac{1}{12} \\times \\dfrac{22}{7} \\times 36.75 = \\dfrac{77}{8}$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-027",
+      "question": "Of the two square fields, the area of one is 1 hectare, while the other one is broader by 2%. The difference in their areas is",
+      "options": ["$104$ m$^2$", "$200$ m$^2$", "$204$ m$^2$", "$404$ m$^2$"],
+      "answer": 3,
+      "explanation": "Side of the larger field $= 102$ m, its area $= 10404$ m$^2$; difference $= 10404 - 10000 = 404$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-028",
+      "question": "If the diameter of the circle is increased by 100%, its area is increased by",
+      "options": ["$100\\%$", "$200\\%$", "$300\\%$", "$400\\%$"],
+      "answer": 2,
+      "explanation": "New diameter $= 4r$, new area $= 4\\pi r^2$; increase $= 3\\pi r^2$, i.e. $300\\%$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-029",
+      "question": "If the two parallel sides of a trapezium are 15 cm and 25 cm respectively and the distance between them is 7 cm, then the area of the trapezium is",
+      "options": ["$105$ cm$^2$", "$125$ cm$^2$", "$140$ cm$^2$", "None of these"],
+      "answer": 2,
+      "explanation": "Area $= \\dfrac{1}{2}(15 + 25) \\times 7 = 140$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-030",
+      "question": "The diagonals of a rhombus are 24 cm and 10 cm, respectively. The perimeter of the rhombus is",
+      "options": ["$50$ cm", "$52$ cm", "$60$ cm", "$68$ cm"],
+      "answer": 1,
+      "explanation": "Side $= \\sqrt{12^2 + 5^2} = 13$ cm; perimeter $= 4 \\times 13 = 52$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-031",
+      "question": "In the given figure, OABC is a rhombus whose three vertices A, B, C lie on a circle of radius 10 cm. The area of the rhombus is",
+      "options": ["$50\\sqrt{3}$ cm$^2$", "$100\\sqrt{3}$ cm$^2$", "$75\\sqrt{3}$ cm$^2$", "$125\\sqrt{3}$ cm$^2$"],
+      "answer": 0,
+      "explanation": "OB $= 10$ cm and $CP = \\sqrt{10^2 - 5^2} = 5\\sqrt{3}$ cm, so the other diagonal $AC = 10\\sqrt{3}$ cm; area $= \\dfrac{1}{2} \\times 10 \\times 10\\sqrt{3} = 50\\sqrt{3}$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-033",
+      "question": "A garden is in the form of a rectangle with semi-circular ends on either side as shown in the diagram. The length and breadth of the rectangle are 20 m and 14 m, respectively. The cost of levelling the plot at ` 25",
+      "options": ["` 10850", "` 5425", "` 8510", "` 4255"],
+      "answer": 0,
+      "explanation": "Area $= 20 \\times 14 + 2\\left(\\dfrac{1}{2}\\pi \\times 7^2\\right) = 280 + 154 = 434$ m$^2$; cost $= 434 \\times 25 =$ ` 10850."
+    },
+    {
+      "id": "area-perimeter-plane-figures-034",
+      "question": "Consider the adjoining figure, let AB = 4 cm, BC = 14 cm, then the area (shaded) bounded by three semi-circles as shown in the adjoining figure in cm$^2$, is $\\pi$ times",
+      "options": ["48", "24", "14", "12"],
+      "answer": 2,
+      "explanation": "Shaded area $= \\dfrac{1}{2}\\pi(9^2) - \\left[\\dfrac{1}{2}\\pi(2^2) + \\dfrac{1}{2}\\pi(7^2)\\right] = \\dfrac{1}{2}\\pi(81 - 4 - 49) = 14\\pi$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-035",
+      "question": "Area of shaded portion as shown in the figure is",
+      "options": ["$10$ m$^2$", "$12$ m$^2$", "$14$ m$^2$", "$16$ m$^2$"],
+      "answer": 1,
+      "explanation": "Shaded area $= 5 \\times 1 + (8 - 1) \\times 1 = 5 + 7 = 12$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-036",
+      "question": "The boundary of the shaded region in the adjoining diagram consists of three semi-circular arcs, the smaller two being equal. If the diameter of the large one is 10 cm, then the length of the boundary is",
+      "options": ["$31$ cm", "$10\\pi$ cm", "$20\\pi$ cm", "$19\\pi$ cm"],
+      "answer": 1,
+      "explanation": "Boundary $= \\dfrac{\\pi}{2}(5 + 5 + 10) = 10\\pi$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-037",
+      "question": "In the adjoining figure, the larger circle with radius 4 cm is touched internally by two smaller circles which also touch each other externally at the centre O of the larger circle. The area of the shaded region is (in cm$^2$)",
+      "options": ["$\\pi$", "$2\\pi$", "$3\\pi$", "$4\\pi$"],
+      "answer": 3,
+      "explanation": "Shaded area $= \\dfrac{1}{2}\\left[4^2\\pi - 2(2^2\\pi)\\right] = \\dfrac{1}{2}(16\\pi - 8\\pi) = 4\\pi$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-039",
+      "question": "A grassy field has the shape of an equilateral triangle of side 6 m. A horse is tied to one of its vertices with a rope of length 4.2 m. The percentage of the total area of the field which is available for grazing is best approximated by",
+      "options": ["$50\\%$", "$55\\%$", "$59\\%$", "$62\\%$"],
+      "answer": 2,
+      "explanation": "Grazing area $= \\dfrac{60}{360}\\pi(4.2)^2 = 9.24$ m$^2$; triangle area $= \\dfrac{\\sqrt{3}}{4}(6)^2 = 15.57$ m$^2$; percentage $= \\dfrac{9.24}{15.57} \\times 100 \\approx 59\\%$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-041",
+      "question": "In a circle with radius 2 cm, on its chord $2\\sqrt{2}$ cm long taken as a diameter, another circle is constructed. The area of the part of that circle which is outside the greater circle is",
+      "options": ["$1$ cm$^2$", "$2$ cm$^2$", "$6$ cm$^2$", "$10$ cm$^2$"],
+      "answer": 1,
+      "explanation": "The chord subtends $90^{\\circ}$ at the centre. Required area $= \\dfrac{1}{2}\\pi(\\sqrt{2})^2 - \\left[\\dfrac{1}{4}\\pi(2)^2 - \\dfrac{1}{2}(2)(2)\\right] = 2$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-043",
+      "question": "A regular polygon with number of sides 12 is inscribed in a circle of area $9\\pi$ cm$^2$. If $r$ is the radius of a circle inscribed in the polygon, then consider the following statements.\nI. Radius of circumcircle is 3 cm.\nII. Radius of incircle is $3\\cos 15^{\\circ}$.\nIII. Ratio of area of circumcircle to area of polygon is $\\pi : 3$.\nWhich of the following statement(s) are correct?",
+      "options": ["I and II", "II and III", "I and III", "All of these"],
+      "answer": 3,
+      "explanation": "$\\pi R^2 = 9\\pi \\Rightarrow R = 3$ cm, so I is correct; $r = R\\cos\\dfrac{180^{\\circ}}{12} = 3\\cos 15^{\\circ}$, so II is correct; area of polygon $= \\dfrac{1}{2} \\times 12 \\times R^2 \\sin 30^{\\circ} = 3R^2$, so the ratio is $\\pi R^2 : 3R^2 = \\pi : 3$, so III is correct."
+    },
+    {
+      "id": "area-perimeter-plane-figures-044",
+      "question": "What is the area of rectangle R?\nI. The length of rectangle R is twice the width.\nII. The area of rectangle R is twice the perimeter.",
+      "options": ["Statement I alone is sufficient but statement II alone is not sufficient", "Statement II alone is sufficient but statement I alone is not sufficient", "Both statements together are sufficient", "Neither statement I nor II is sufficient"],
+      "answer": 2,
+      "explanation": "From I and II, $2w^2 = 4(2w + w) \\Rightarrow w = 6$ units, so both statements together are sufficient."
+    },
+    {
+      "id": "area-perimeter-plane-figures-045",
+      "question": "A cow is tethered at point A by a rope. Neither the rope nor the cow is allowed to enter the triangle ABC, i.e. $\\angle BAC = 30^{\\circ}$ and $AB = AC = 10$ m. What is the area that can be grazed by the cow if the length of the rope is 8 m?",
+      "options": ["$134\\dfrac{1}{3}\\pi$ m$^2$", "$121\\pi$ m$^2$", "$132\\pi$ m$^2$", "$\\dfrac{176}{3}\\pi$ m$^2$"],
+      "answer": 3,
+      "explanation": "Grazing area $= \\pi(8)^2 - \\dfrac{30}{360}\\pi(8)^2 = 64\\pi\\left(1 - \\dfrac{1}{12}\\right) = \\dfrac{176}{3}\\pi$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-046",
+      "question": "A cow is tethered at point A by a rope. Neither the rope nor the cow is allowed to enter the triangle ABC, i.e. $\\angle BAC = 30^{\\circ}$ and $AB = AC = 10$ m. What is the area that can be grazed by the cow if the length of the rope is 12 m?",
+      "options": ["$133\\dfrac{1}{6}\\pi$ m$^2$", "$121\\pi$ m$^2$", "$132\\pi$ m$^2$", "$\\dfrac{176}{3}\\pi$ m$^2$"],
+      "answer": 2,
+      "explanation": "Grazing area $= \\pi(12)^2 - \\dfrac{30}{360}\\pi(12)^2 = 144\\pi\\left(1 - \\dfrac{1}{12}\\right) = 132\\pi$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-047",
+      "question": "If the outer and inner diameters of a stone parapet around a well are 112 cm and 70 cm, respectively, then what is the area of the parapet?",
+      "options": ["$264$ cm$^2$", "$3003$ cm$^2$", "$6006$ cm$^2$", "$24024$ cm$^2$"],
+      "answer": 2,
+      "explanation": "Area $= \\dfrac{\\pi}{4}(112^2 - 70^2) = \\dfrac{1}{4} \\times \\dfrac{22}{7} \\times 7644 = 6006$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-048",
+      "question": "The area of a rectangle whose one side is $a$ is $2a^2$. What is the area of the square having one of the diagonals of the rectangle as its side?",
+      "options": ["$2a^2$", "$3a^2$", "$4a^2$", "$5a^2$"],
+      "answer": 3,
+      "explanation": "If the other side is $b$, then $ab = 2a^2 \\Rightarrow b = 2a$; the diagonal $= \\sqrt{a^2 + (2a)^2} = \\sqrt{5}a$, so the square has area $5a^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-050",
+      "question": "If the area of a rectangle whose length is 5 more than twice its width is 75 sq units, what is the perimeter of the rectangle?",
+      "options": ["$40$ units", "$30$ units", "$24$ units", "$20$ units"],
+      "answer": 0,
+      "explanation": "Let width $= x$; then $2x^2 + 5x = 75 \\Rightarrow x = 5$, length $= 15$; perimeter $= 2(15 + 5) = 40$ units."
+    },
+    {
+      "id": "area-perimeter-plane-figures-051",
+      "question": "A square, a circle and an equilateral triangle have the same perimeter. Consider the following statements.\nI. The area of the square is greater than the area of the triangle.\nII. The area of the circle is less than the area of the triangle.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "For a fixed perimeter, area of circle $>$ area of square $>$ area of triangle; hence only statement I is correct."
+    },
+    {
+      "id": "area-perimeter-plane-figures-053",
+      "question": "In the $\\triangle ABC$, the base $BC$ is trisected at $D$ and $E$. The line through $D$, parallel to $AB$, meets $AC$ at $F$ and the line through $E$ parallel to $AC$ meets $AB$ at $G$. If $EG$ and $DF$ intersect at $H$, then what is the ratio of the sum of the area of parallelogram $AGHF$ and the area of the $\\triangle DHE$ to the area of the $\\triangle ABC$?",
+      "options": ["$\\dfrac{1}{2}$", "$\\dfrac{1}{3}$", "$\\dfrac{1}{4}$", "$\\dfrac{1}{6}$"],
+      "answer": 1,
+      "explanation": "Each small triangle has side $x/3$, where $x$ is the side of $\\triangle ABC$. Sum of the areas $= 3 \\times \\dfrac{\\sqrt{3}}{4}\\left(\\dfrac{x}{3}\\right)^2 = \\dfrac{1}{3} \\times \\dfrac{\\sqrt{3}}{4}x^2 = \\dfrac{1}{3}$ of the area of $\\triangle ABC$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-054",
+      "question": "If the area of a circle inscribed in an equilateral triangle is 154 cm$^2$, then what is the perimeter of the triangle?",
+      "options": ["$21$ cm", "$42\\sqrt{3}$ cm", "$21\\sqrt{3}$ cm", "$42$ cm"],
+      "answer": 1,
+      "explanation": "For side $a$, inradius $= \\dfrac{a}{2\\sqrt{3}}$; $\\pi\\left(\\dfrac{a}{2\\sqrt{3}}\\right)^2 = 154 \\Rightarrow a = 14\\sqrt{3}$ cm; perimeter $= 3a = 42\\sqrt{3}$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-055",
+      "question": "If the circumferences of two circles are in the ratio $2:3$, then what is the ratio of their areas?",
+      "options": ["$2 : 3$", "$4 : 9$", "$1 : 3$", "$8 : 27$"],
+      "answer": 1,
+      "explanation": "Radii are in the ratio $2:3$, so areas are in the ratio $2^2 : 3^2 = 4 : 9$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-056",
+      "question": "If the circumference of a circle is equal to the perimeter of a square, then which one of the following is correct?",
+      "options": ["Area of circle $=$ Area of square", "Area of circle $\\geq$ Area of square", "Area of circle $>$ Area of square", "Area of circle $<$ Area of square"],
+      "answer": 2,
+      "explanation": "For equal perimeter, the circle encloses the larger area, so area of circle $>$ area of square."
+    },
+    {
+      "id": "area-perimeter-plane-figures-057",
+      "question": "The area enclosed between the circumferences of two concentric circles is $16\\pi$ cm$^2$ and their radii are in the ratio $5:3$. What is the area of the outer circle?",
+      "options": ["$9\\pi$ cm$^2$", "$16\\pi$ cm$^2$", "$25\\pi$ cm$^2$", "$36\\pi$ cm$^2$"],
+      "answer": 2,
+      "explanation": "If radii are $5x$ and $3x$, then $\\pi(25x^2 - 9x^2) = 16\\pi \\Rightarrow x = 1$; outer area $= \\pi(5)^2 = 25\\pi$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-058",
+      "question": "The perimeter of a rectangle is 82 m and its area is 400 m$^2$. What is the breadth of the rectangle?",
+      "options": ["$18$ m", "$16$ m", "$14$ m", "$12$ m"],
+      "answer": 1,
+      "explanation": "$l + b = 41$ and $lb = 400 \\Rightarrow l = 25$ m and $b = 16$ m."
+    },
+    {
+      "id": "area-perimeter-plane-figures-059",
+      "question": "Consider the following statements.\nI. Area of a segment of a circle is less than area of its corresponding sector.\nII. Distance travelled by a circular wheel of diameter $2d$ cm in one revolution is greater than $6d$ cm.\nWhich of the above statement(s) is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "A segment is always smaller than its corresponding sector, and one revolution covers $2\\pi d \\approx 6.28d$ cm $> 6d$ cm; both statements are correct."
+    },
+    {
+      "id": "area-perimeter-plane-figures-060",
+      "question": "The minute hand of a watch is 2.5 cm long. The distance its extreme end traverses in 40 min is",
+      "options": ["$\\dfrac{10\\pi}{3}$ cm", "$\\dfrac{3\\pi}{10}$ cm", "$\\dfrac{10}{3}$ cm", "$10$ cm"],
+      "answer": 0,
+      "explanation": "Angle in 40 min $= 240^{\\circ}$; distance $= \\dfrac{240}{360} \\times 2\\pi \\times 2.5 = \\dfrac{10\\pi}{3}$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-061",
+      "question": "The short and long hands of a clock are 4 cm and 6 cm long, respectively. Then, the ratio of distances travelled by tips of the short hand in 2 days and the long hand in 3 days is",
+      "options": ["$4 : 9$", "$2 : 9$", "$2 : 3$", "$1 : 27$"],
+      "answer": 3,
+      "explanation": "Short hand in 2 days $= 4$ rotations, distance $= 4 \\times 2\\pi \\times 4 = 32\\pi$; long hand in 3 days $= 72$ rotations, distance $= 72 \\times 2\\pi \\times 6 = 864\\pi$; ratio $= 32\\pi : 864\\pi = 1 : 27$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-062",
+      "question": "The area of a square inscribed in a circle of radius 8 cm is",
+      "options": ["$32$ cm$^2$", "$64$ cm$^2$", "$128$ cm$^2$", "$256$ cm$^2$"],
+      "answer": 2,
+      "explanation": "Diagonal of the square $= 16$ cm $= a\\sqrt{2} \\Rightarrow a = 8\\sqrt{2}$ cm; area $= a^2 = 128$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-063",
+      "question": "A circular water fountain 6.6 m in diameter is surrounded by a path of width 1.5 m. The area of this path (in m$^2$) is",
+      "options": ["$13.62\\pi$", "$13.15\\pi$", "$12.15\\pi$", "None of these"],
+      "answer": 2,
+      "explanation": "Path area $= \\pi[(3.3 + 1.5)^2 - (3.3)^2] = \\pi(23.04 - 10.89) = 12.15\\pi$ m$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-064",
+      "question": "If an isosceles right angled triangle has area 1 sq unit, then what is its perimeter?",
+      "options": ["$3$ units", "$2\\sqrt{2} + 1$ units", "$\\sqrt{2} + 1$ units", "$2(\\sqrt{2} + 1)$ units"],
+      "answer": 3,
+      "explanation": "$\\dfrac{a^2}{2} = 1 \\Rightarrow a = \\sqrt{2}$; hypotenuse $= a\\sqrt{2} = 2$; perimeter $= 2\\sqrt{2} + 2 = 2(\\sqrt{2} + 1)$ units."
+    },
+    {
+      "id": "area-perimeter-plane-figures-065",
+      "question": "In the figure given below, the area of rectangle ABCD is 100 cm$^2$, O is any point on AB and CD = 20 cm. Then, the area of $\\triangle COD$ is",
+      "options": ["$40$ cm$^2$", "$45$ cm$^2$", "$50$ cm$^2$", "$80$ cm$^2$"],
+      "answer": 2,
+      "explanation": "$AD \\times CD = 100 \\Rightarrow AD = 5$ cm; area of $\\triangle COD = \\dfrac{1}{2} \\times CD \\times AD = \\dfrac{1}{2} \\times 20 \\times 5 = 50$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-066",
+      "question": "One side of a parallelogram is 8.06 cm and its perpendicular distance from the opposite side is 2.08 cm. What is the approximate area of the parallelogram?",
+      "options": ["$12.56$ cm$^2$", "$14.56$ cm$^2$", "$16.76$ cm$^2$", "$22.56$ cm$^2$"],
+      "answer": 2,
+      "explanation": "Area $= 8.06 \\times 2.08 = 16.76$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-067",
+      "question": "The perimeter of a rectangle having area equal to 144 cm$^2$ and sides in the ratio $4:9$ is",
+      "options": ["$52$ cm", "$56$ cm", "$60$ cm", "$64$ cm"],
+      "answer": 0,
+      "explanation": "$4x \\times 9x = 144 \\Rightarrow x = 2$, so sides are 8 cm and 18 cm; perimeter $= 2(8 + 18) = 52$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-068",
+      "question": "What is the area between a square of side 10 cm and two inverted semi-circular cross-sections each of radius 5 cm inscribed in the square?",
+      "options": ["$17.5$ cm$^2$", "$18.5$ cm$^2$", "$20.5$ cm$^2$", "$21.5$ cm$^2$"],
+      "answer": 3,
+      "explanation": "Required area $= 10^2 - 2\\left(\\dfrac{1}{2}\\pi \\times 5^2\\right) = 100 - 78.5 = 21.5$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-069",
+      "question": "How many 200 mm lengths can be cut from 10 m of ribbon?",
+      "options": ["50", "40", "30", "20"],
+      "answer": 0,
+      "explanation": "$10$ m $= 10000$ mm; number $= \\dfrac{10000}{200} = 50$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-070",
+      "question": "The area of an isosceles $\\triangle ABC$ with $AB = AC$ and altitude $AD = 3$ cm is 12 cm$^2$. What is its perimeter?",
+      "options": ["$18$ cm", "$16$ cm", "$14$ cm", "$12$ cm"],
+      "answer": 0,
+      "explanation": "$\\dfrac{1}{2} \\times BC \\times 3 = 12 \\Rightarrow BC = 8$ cm, so each equal side $= \\sqrt{4^2 + 3^2} = 5$ cm; perimeter $= 5 + 5 + 8 = 18$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-071",
+      "question": "If the area of an equilateral triangle is $x$ and its perimeter is $y$, then which one of the following is correct?",
+      "options": ["$y^4 = 432x^2$", "$y^4 = 216x^2$", "$y^2 = 432x^2$", "None of these"],
+      "answer": 0,
+      "explanation": "$x = \\dfrac{\\sqrt{3}}{4}a^2$ and $y = 3a$; eliminating $a$ gives $y^4 = 432x^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-072",
+      "question": "What is the area of a circle whose area is equal to that of a triangle with sides 7 cm, 24 cm and 25 cm?",
+      "options": ["$80$ cm$^2$", "$84$ cm$^2$", "$88$ cm$^2$", "$90$ cm$^2$"],
+      "answer": 1,
+      "explanation": "Semi-perimeter $s = 28$ cm; triangle area $= \\sqrt{28(28-7)(28-24)(28-25)} = \\sqrt{28 \\times 21 \\times 4 \\times 3} = 84$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-073",
+      "question": "If AB and CD are two diameters of a circle of radius $r$ and they are mutually perpendicular, then what is the ratio of the area of the circle to the area of the $\\triangle ACD$?",
+      "options": ["$\\dfrac{\\pi}{2}$", "$\\pi$", "$\\dfrac{\\pi}{4}$", "$2\\pi$"],
+      "answer": 1,
+      "explanation": "Area of circle $= \\pi r^2$ and area of $\\triangle ACD = \\dfrac{1}{2} \\times 2r \\times r = r^2$; hence the ratio is $\\pi$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-076",
+      "question": "Consider an equilateral triangle of side of unit length. A new equilateral triangle is formed by joining the mid-points of the first, then a third equilateral triangle is formed by joining the mid-points of the second. The process is continued. The perimeter of all triangles thus formed is",
+      "options": ["$2$ units", "$3$ units", "$6$ units", "Infinity"],
+      "answer": 2,
+      "explanation": "Perimeters form the GP $3, \\dfrac{3}{2}, \\dfrac{3}{4}, \\ldots$, whose sum is $\\dfrac{3}{1 - 1/2} = 6$ units."
+    },
+    {
+      "id": "area-perimeter-plane-figures-077",
+      "question": "ABC is a triangle right angled at A, AB = 6 cm and AC = 8 cm. Semi-circles drawn (outside the triangle) on AB, AC and BC as diameters enclose areas $x$, $y$ and $z$ square units respectively. What is $x + y - z$ equal to?",
+      "options": ["$48$ cm$^2$", "$32$ cm$^2$", "$0$", "None of these"],
+      "answer": 2,
+      "explanation": "By Pythagoras the semi-circle on the hypotenuse has area equal to the sum of the areas on the legs, so $x + y - z = 0$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-078",
+      "question": "A square is inscribed in a circle of diameter $2a$ and another square circumscribes the circle. The difference between the areas of the outer and inner squares is",
+      "options": ["$a^2$", "$2a^2$", "$3a^2$", "$4a^2$"],
+      "answer": 1,
+      "explanation": "Inner square area $= 2a^2$ and outer square area $= 4a^2$; difference $= 2a^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-079",
+      "question": "The area of a sector of a circle of radius 36 cm is $72\\pi$ cm$^2$. The length of the corresponding arc of the sector is",
+      "options": ["$\\pi$ cm", "$3\\pi$ cm", "$3\\pi$ cm", "$4\\pi$ cm"],
+      "answer": 3,
+      "explanation": "Angle of sector $= \\dfrac{72\\pi \\times 360^{\\circ}}{\\pi \\times 36^2} = 20^{\\circ}$; arc length $= \\dfrac{20}{180} \\times \\pi \\times 36 = 4\\pi$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-080",
+      "question": "What is the total area of three equilateral triangles inscribed in a semi-circle of radius 2 cm?",
+      "options": ["$12$ cm$^2$", "$\\dfrac{3\\sqrt{3}}{4}$ cm$^2$", "$\\dfrac{9\\sqrt{3}}{4}$ cm$^2$", "$3\\sqrt{3}$ cm$^2$"],
+      "answer": 3,
+      "explanation": "Each small triangle is equilateral with side 2 cm; total area $= 3 \\times \\dfrac{\\sqrt{3}}{4} \\times 2^2 = 3\\sqrt{3}$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-081",
+      "question": "How many circular plates of diameter $d$ can be taken out of a square plate of side $2d$ with minimum loss of material?",
+      "options": ["8", "6", "4", "2"],
+      "answer": 2,
+      "explanation": "Four circular plates of diameter $d$ fit into a square plate of side $2d$ with minimum loss of material."
+    },
+    {
+      "id": "area-perimeter-plane-figures-082",
+      "question": "The sides of a triangle are in the ratio $\\dfrac{1}{2}:\\dfrac{1}{3}:\\dfrac{1}{4}$. If its perimeter is 52 cm, then what is the length of the smallest side?",
+      "options": ["$9$ cm", "$10$ cm", "$11$ cm", "$12$ cm"],
+      "answer": 3,
+      "explanation": "The ratio is $6:4:3$; sides are $6x, 4x, 3x$ with $13x = 52 \\Rightarrow x = 4$; smallest side $= 12$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-083",
+      "question": "The sides of a triangle are 25 cm, 39 cm and 56 cm. The perpendicular from the opposite vertex on the side of 56 cm is",
+      "options": ["$10$ cm", "$12$ cm", "$15$ cm", "$16$ cm"],
+      "answer": 2,
+      "explanation": "$s = 60$; area $= \\sqrt{60(35)(21)(4)} = 420$ cm$^2$; altitude $= \\dfrac{2 \\times 420}{56} = 15$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-084",
+      "question": "The area of the largest triangle that can be inscribed in a semi-circle of radius $r$ is",
+      "options": ["$r^2$", "$2r^2$", "$3r^2$", "$4r^2$"],
+      "answer": 0,
+      "explanation": "The largest triangle has base $2r$ and height $r$, so its area $= \\dfrac{1}{2} \\times 2r \\times r = r^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-085",
+      "question": "The area of a rhombus with side 13 cm and one diagonal 10 cm will be",
+      "options": ["$140$ cm$^2$", "$130$ cm$^2$", "$120$ cm$^2$", "$110$ cm$^2$"],
+      "answer": 2,
+      "explanation": "Half of the other diagonal $= \\sqrt{13^2 - 5^2} = 12$ cm, so the other diagonal is 24 cm; area $= \\dfrac{1}{2} \\times 10 \\times 24 = 120$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-086",
+      "question": "Four equal-sized maximum circular plates are cut off from a square paper sheet of area 784 cm$^2$. The circumference of each plate is",
+      "options": ["$11$ cm", "$22$ cm", "$33$ cm", "$44$ cm"],
+      "answer": 3,
+      "explanation": "Side of the sheet $= 28$ cm, so each plate has diameter 14 cm and radius 7 cm; circumference $= 2 \\times \\dfrac{22}{7} \\times 7 = 44$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-087",
+      "question": "From a circular piece of cardboard of radius 3 cm, two sectors of $40^{\\circ}$ each have been cut off. The area of the remaining portion is",
+      "options": ["$11$ cm$^2$", "$22$ cm$^2$", "$33$ cm$^2$", "$44$ cm$^2$"],
+      "answer": 1,
+      "explanation": "Remaining area $= \\pi(3)^2\\left(1 - \\dfrac{80}{360}\\right) = \\dfrac{22}{7} \\times 9 \\times \\dfrac{7}{9} = 22$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-089",
+      "question": "The angles of a triangle are in the ratio $4:1:1$. Then, the ratio of the largest side to the perimeter is",
+      "options": ["$\\dfrac{2}{3}$", "$\\dfrac{1}{2 + \\sqrt{3}}$", "$\\dfrac{\\sqrt{3}}{2 + \\sqrt{3}}$", "$\\dfrac{2}{1 + \\sqrt{3}}$"],
+      "answer": 2,
+      "explanation": "Angles are $120^{\\circ}, 30^{\\circ}, 30^{\\circ}$, so the equal sides are $a$ and the largest is $b = \\sqrt{3}a$; ratio $= \\dfrac{\\sqrt{3}a}{2a + \\sqrt{3}a} = \\dfrac{\\sqrt{3}}{2 + \\sqrt{3}}$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-090",
+      "question": "Let $a$, $b$, $c$ be the sides of a right triangle, where $c$ is the hypotenuse. The radius of the circle which touches the sides of the triangle is",
+      "options": ["$\\dfrac{a+b-c}{2}$", "$\\dfrac{a+b+c}{2}$", "$\\dfrac{a+b+c}{2\\sqrt{2}}$", "$\\dfrac{a^2+b^2-c^2}{2}$"],
+      "answer": 0,
+      "explanation": "Inradius $r = \\dfrac{\\text{area}}{s} = \\dfrac{ab/2}{(a+b+c)/2} = \\dfrac{ab}{a+b+c} = \\dfrac{a+b-c}{2}$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-091",
+      "question": "The ratio of the outer and inner perimeters of a circular path is $23:22$. If the path is 5 m wide, the diameter of the inner circle is",
+      "options": ["$55$ m", "$110$ m", "$220$ m", "$230$ m"],
+      "answer": 2,
+      "explanation": "$\\dfrac{R}{r} = \\dfrac{23}{22}$ with $R - r = 5 \\Rightarrow r = 110$ m; diameter of the inner circle $= 220$ m."
+    },
+    {
+      "id": "area-perimeter-plane-figures-092",
+      "question": "The sides of a triangular field are 41 m, 40 m and 9 m. The number of rose beds that can be prepared in the field if each rose bed, on an average, needs 900 cm$^2$ space, is",
+      "options": ["2000", "1800", "900", "800"],
+      "answer": 0,
+      "explanation": "Semi-perimeter $s = 45$; area $= \\sqrt{45(4)(5)(36)} = 180$ m$^2 = 1800000$ cm$^2$; number $= \\dfrac{1800000}{900} = 2000$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-094",
+      "question": "From a rectangular sheet of sides 18 cm and 14 cm, a semi-circular portion with the smaller side as diameter is taken out. Then, the area of the remaining sheet will be",
+      "options": ["$98$ cm$^2$", "$100$ cm$^2$", "$108$ cm$^2$", "$175$ cm$^2$"],
+      "answer": 3,
+      "explanation": "Remaining area $= 18 \\times 14 - \\dfrac{1}{2}\\pi \\times 7^2 = 252 - 77 = 175$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-095",
+      "question": "A square and an equilateral triangle have equal perimeter. If the diagonal of the square is $12\\sqrt{2}$ cm, then the area of the triangle is",
+      "options": ["$24\\sqrt{2}$ cm$^2$", "$24\\sqrt{3}$ cm$^2$", "$48\\sqrt{3}$ cm$^2$", "$64\\sqrt{3}$ cm$^2$"],
+      "answer": 3,
+      "explanation": "Square side $= 12$ cm, its perimeter $= 48$ cm, so the triangle side $= 16$ cm; area $= \\dfrac{\\sqrt{3}}{4} \\times 16^2 = 64\\sqrt{3}$ cm$^2$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-096",
+      "question": "ABCD is a square. If the sides AB and CD are increased by 30% and the sides BC and AD are increased by 20%, then the area of the resulting rectangle exceeds the area of the square by",
+      "options": ["$50\\%$", "$52\\%$", "$54\\%$", "$56\\%$"],
+      "answer": 3,
+      "explanation": "Net effect $= 30 + 20 + \\dfrac{30 \\times 20}{100} = 56\\%$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-097",
+      "question": "The area of a trapezium is 336 cm$^2$. If its parallel sides are in the ratio $5:7$ and the perpendicular distance between them is 14 cm, then the smaller of the parallel sides is",
+      "options": ["$20$ cm", "$22$ cm", "$24$ cm", "$26$ cm"],
+      "answer": 0,
+      "explanation": "$\\dfrac{1}{2}(5x + 7x) \\times 14 = 336 \\Rightarrow x = 4$; smaller side $= 5 \\times 4 = 20$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-099",
+      "question": "There are 437 fruit plants in an orchard planted in rows. The distance between any two adjacent rows is 2 m and the distance between any two adjacent plants is 2 m. Each row has the same number of plants. There is 1 m clearance on all sides of the orchard. What is the cost of fencing the area at the rate of ` 100 per metre?",
+      "options": ["` 15600", "` 16800", "` 18200", "More information is required"],
+      "answer": 1,
+      "explanation": "$437 = 19 \\times 23$; the orchard is 46 m by 38 m, so perimeter $= 168$ m; cost $= 168 \\times 100 =$ ` 16800."
+    },
+    {
+      "id": "area-perimeter-plane-figures-101",
+      "question": "A circle of radius $r$ is inscribed in a regular polygon with $n$ sides (the circle touches all sides of the polygon). If the perimeter of the polygon is $p$, then the area of the polygon is",
+      "options": ["$(p + n)r$", "$(2p - n)r$", "$\\dfrac{pr}{2}$", "None of these"],
+      "answer": 2,
+      "explanation": "Area of a polygon $= \\dfrac{1}{2} \\times$ perimeter $\\times$ inradius $= \\dfrac{1}{2}pr$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-102",
+      "question": "A circular path is made from two concentric circular rings in such a way that the smaller ring when allowed to roll over the circumference of the bigger ring, it takes three full revolutions. If the area of the pathway is equal to $n$ times the area of the smaller ring, then $n$ is equal to",
+      "options": ["4", "6", "8", "10"],
+      "answer": 2,
+      "explanation": "Bigger radius $= 3r_1$; pathway area $= \\pi(9r_1^2 - r_1^2) = 8\\pi r_1^2$, which is 8 times the area of the smaller ring."
+    },
+    {
+      "id": "area-perimeter-plane-figures-103",
+      "question": "The number of rounds that a wheel of diameter $\\dfrac{7}{11}$ m will make in traversing 4 km will be",
+      "options": ["500", "1000", "1700", "2000"],
+      "answer": 3,
+      "explanation": "$n \\times \\dfrac{22}{7} \\times \\dfrac{7}{11} = 4000 \\Rightarrow 2n = 4000$, so $n = 2000$."
+    },
+    {
+      "id": "area-perimeter-plane-figures-104",
+      "question": "The base of an isosceles triangle is 300 units and each of its equal sides is 170 units. Then, the area of the triangle is",
+      "options": ["9600 sq units", "10000 sq units", "12000 sq units", "None of these"],
+      "answer": 2,
+      "explanation": "Height $= \\sqrt{170^2 - 150^2} = \\sqrt{28900 - 22500} = 80$ units; area $= \\dfrac{1}{2} \\times 300 \\times 80 = 12000$ sq units."
+    },
+    {
+      "id": "area-perimeter-plane-figures-105",
+      "question": "Four equal discs are placed such that each one touches two others. If the area of empty space enclosed by them is $\\dfrac{150}{847}$ cm$^2$, then the radius of each disc is equal to",
+      "options": ["$\\dfrac{7}{6}$ cm", "$\\dfrac{5}{6}$ cm", "$\\dfrac{1}{2}$ cm", "$\\dfrac{5}{11}$ cm"],
+      "answer": 3,
+      "explanation": "Empty space $= (2r)^2 - 4\\left(\\dfrac{\\pi r^2}{4}\\right) = r^2\\left(4 - \\dfrac{22}{7}\\right) = \\dfrac{6}{7}r^2 = \\dfrac{150}{847} \\Rightarrow r = \\dfrac{5}{11}$ cm."
+    },
+    {
+      "id": "area-perimeter-plane-figures-106",
+      "question": "AD is the diameter of a circle with area 707 m$^2$ and AB = BC = CD as shown in the figure. All curves inside the circle are semicircles with their diameters on AD. What is the cost of levelling the shaded region at the rate of ` 63 per m$^2$?",
+      "options": ["` 29700", "` 22400", "` 14847", "None of these"],
+      "answer": 2,
+      "explanation": "Shaded area $= \\dfrac{707}{3}$ m$^2$; cost $= \\dfrac{707}{3} \\times 63 =$ ` 14847."
+    },
+    {
+      "id": "area-perimeter-plane-figures-107",
+      "question": "A rhombus is formed by joining the mid-points of the sides of a rectangle in the suitable order. If the area of the rhombus is 2 sq units, then the area of the rectangle is",
+      "options": ["$2\\sqrt{2}$ sq units", "$4$ sq units", "$4\\sqrt{2}$ sq units", "$8$ sq units"],
+      "answer": 1,
+      "explanation": "Each side of the rectangle is a diagonal of the rhombus, so rectangle area $= 2 \\times$ rhombus area $= 4$ sq units."
+    },
+    {
+      "id": "area-perimeter-plane-figures-108",
+      "question": "A circle of 3 m radius is divided into three areas by semi-circles of radii 1 m and 2 m as shown in the figure. The ratio of the three areas A, B and C will be",
+      "options": ["$2 : 3 : 2$", "$1 : 1 : 1$", "$4 : 3 : 4$", "$1 : 2 : 1$"],
+      "answer": 1,
+      "explanation": "Area A $= \\dfrac{1}{2}\\pi(3^2) - \\dfrac{1}{2}\\pi(2^2) + \\dfrac{1}{2}\\pi(1^2) = 3\\pi$ m$^2$; area B $= 2\\left[\\dfrac{1}{2}\\pi(2^2) - \\dfrac{1}{2}\\pi(1^2)\\right] = 3\\pi$ m$^2$; area C $= 3\\pi$ m$^2$; so the ratio is $1:1:1$."
+    }
+  ]
+}

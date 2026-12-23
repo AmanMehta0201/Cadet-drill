@@ -1,0 +1,286 @@
+{
+  "chapter": "HCF and LCM of Numbers",
+  "slug": "hcf-lcm-of-numbers",
+  "questions": [
+    {
+      "id": "hl-001",
+      "question": "If $x = 2^3 \\times 3^2 \\times 5^4$ and $y = 2^2 \\times 3^2 \\times 5 \\times 7$, then HCF of x and y is",
+      "options": ["180", "360", "540", "35"],
+      "answer": 0,
+      "explanation": "HCF is the product of the least powers of the common prime factors, i.e. $2^2 \\times 3^2 \\times 5 = 180$."
+    },
+    {
+      "id": "hl-002",
+      "question": "LCM of $2^3 \\times 3 \\times 5$ and $2^4 \\times 5 \\times 7$ is",
+      "options": ["$2^{12} \\times 3^2 \\times 5^7$", "$2^9 \\times 5^4 \\times 7$", "$2^4 \\times 3 \\times 5 \\times 7$", "$2^3 \\times 3 \\times 5 \\times 7$"],
+      "answer": 2,
+      "explanation": "LCM is the product of the highest powers of all the prime factors, i.e. $2^4 \\times 3 \\times 5 \\times 7$."
+    },
+    {
+      "id": "hl-003",
+      "question": "LCM of $\\dfrac{4}{5}$, $\\dfrac{3}{10}$ and $\\dfrac{7}{15}$ is",
+      "options": ["$8\\dfrac{2}{3}$", "$\\dfrac{8}{15}$", "20", "$16\\dfrac{4}{5}$"],
+      "answer": 3,
+      "explanation": "LCM of fractions = $\\dfrac{\\text{LCM of numerators}}{\\text{HCF of denominators}} = \\dfrac{84}{5} = 16\\dfrac{4}{5}$."
+    },
+    {
+      "id": "hl-004",
+      "question": "What is the HCF of $\\dfrac{3}{2}$, $\\dfrac{9}{7}$ and $\\dfrac{15}{14}$?",
+      "options": ["$\\dfrac{3}{7}$", "$\\dfrac{3}{14}$", "$\\dfrac{3}{2}$", "3"],
+      "answer": 1,
+      "explanation": "HCF of fractions = $\\dfrac{\\text{HCF of numerators}}{\\text{LCM of denominators}} = \\dfrac{3}{14}$."
+    },
+    {
+      "id": "hl-005",
+      "question": "The least number divisible by 12, 15, 20 and is a perfect square is",
+      "options": ["900", "400", "36", "256"],
+      "answer": 0,
+      "explanation": "LCM of 12, 15 and 20 is 60. To make it a perfect square, multiply by 15, giving 900."
+    },
+    {
+      "id": "hl-006",
+      "question": "The least number which when divided by 5, 6, 7 and 8 leaves a remainder 3 is",
+      "options": ["423", "843", "1683", "2523"],
+      "answer": 1,
+      "explanation": "LCM of 5, 6, 7 and 8 is 840. Required number = 840 + 3 = 843."
+    },
+    {
+      "id": "hl-007",
+      "question": "The HCF of two numbers is $\\dfrac{1}{5}$th of their LCM. If the product of the two numbers is 720, then the HCF of the numbers is",
+      "options": ["13", "12", "14", "18"],
+      "answer": 1,
+      "explanation": "Let LCM = 5x and HCF = x. Then product = 5x × x = 720, so x² = 144 and x = 12."
+    },
+    {
+      "id": "hl-008",
+      "question": "The LCM of two numbers is 39780 and their ratio is 13 : 15. Then, the numbers are",
+      "options": ["273, 315", "2652, 3060", "516, 685", "None of these"],
+      "answer": 1,
+      "explanation": "Let the numbers be 13x and 15x. Since HCF × LCM = product, we get 13x × 15x = x × 39780, giving x = 204. Thus the numbers are 2652 and 3060."
+    },
+    {
+      "id": "hl-009",
+      "question": "If the highest common factor of two positive integers is 24, then their least common multiple cannot be",
+      "options": ["72", "216", "372", "600"],
+      "answer": 2,
+      "explanation": "The LCM of two numbers is always divisible by their HCF. Since 372 is not divisible by 24, it cannot be the LCM."
+    },
+    {
+      "id": "hl-010",
+      "question": "If the HCF of three numbers 144, x and 192 is 12, then the number x cannot be",
+      "options": ["180", "84", "60", "48"],
+      "answer": 3,
+      "explanation": "If x = 48, then 48 divides both 144 and 192, so the HCF of the three numbers would be at least 48, not 12."
+    },
+    {
+      "id": "hl-011",
+      "question": "Consider those numbers between 300 and 400 such that when each number is divided by 6, 9 and 12, it leaves 4 as remainder in each case. What is the sum of the numbers?",
+      "options": ["692", "764", "1080", "1092"],
+      "answer": 0,
+      "explanation": "LCM of 6, 9 and 12 is 36, so the numbers are of the form 36p + 4. For 300 < 36p + 4 < 400, p = 9 and 10, giving 328 and 364. Their sum is 692."
+    },
+    {
+      "id": "hl-012",
+      "question": "What is the smallest positive integer which when divided by 4, 5, 8 and 9 leaves remainder 3, 4, 7 and 8, respectively?",
+      "options": ["119", "319", "359", "719"],
+      "answer": 2,
+      "explanation": "Each divisor and the corresponding remainder differ by 1. LCM of 4, 5, 8 and 9 is 360, so the required number is 360 − 1 = 359."
+    },
+    {
+      "id": "hl-014",
+      "question": "If a number is exactly divisible by 11 and 13, which of the following types the number must be?",
+      "options": ["Divisible by (11 + 13)", "Divisible by (13 − 11)", "Divisible by (11 × 13)", "Divisible by (13 ÷ 11)"],
+      "answer": 2,
+      "explanation": "A number divisible by both 11 and 13 must be divisible by their LCM, which is 11 × 13."
+    },
+    {
+      "id": "hl-015",
+      "question": "What is the sum of the digits of the least number which, when divided by 52, leaves 33 as remainder, when divided by 78 leaves 59 and when divided by 117, leaves 98 as remainder?",
+      "options": ["17", "18", "19", "21"],
+      "answer": 0,
+      "explanation": "Each remainder is 19 less than the corresponding divisor. LCM of 52, 78 and 117 is 468, so the number is 468 − 19 = 449, whose digits sum to 4 + 4 + 9 = 17."
+    },
+    {
+      "id": "hl-016",
+      "question": "For any integer n, what is the HCF of integers $m = 2n + 1$ and $k = 4n + 9$?",
+      "options": ["3", "1", "2", "4"],
+      "answer": 1,
+      "explanation": "m is odd and k is odd. Since HCF(2n + 1, 4n + 9) = HCF(2n + 1, 7), which divides their combination, the HCF is always 1."
+    },
+    {
+      "id": "hl-017",
+      "question": "For any three natural numbers a, b and c, if HCF(a, b) = c, then HCF$\\left(\\dfrac{a}{c}, \\dfrac{b}{c}\\right)$ is",
+      "options": ["$\\dfrac{a}{c}$", "$\\dfrac{b}{c}$", "c", "Always 1"],
+      "answer": 3,
+      "explanation": "Dividing both numbers by their HCF leaves no common factor, so the HCF of the quotients is always 1."
+    },
+    {
+      "id": "hl-018",
+      "question": "Raj, Rachit and Asha begin to run around a circular stadium. They complete their revolutions in 42 s, 56 s and 63 s, respectively. After how many seconds will they be together at the starting point?",
+      "options": ["366", "252", "504", "605"],
+      "answer": 2,
+      "explanation": "Required time = LCM of 42, 56 and 63 = 504 s."
+    },
+    {
+      "id": "hl-019",
+      "question": "Find the side of the largest possible square slabs which can be paved on the floor of a room 2 m 50 cm long and 1 m 50 cm broad. Also, find the number of such slabs to pave the floor.",
+      "options": ["25, 20", "30, 15", "50, 15", "55, 10"],
+      "answer": 2,
+      "explanation": "Side of the largest slab = HCF of 250 and 150 = 50 cm. Number of slabs = $\\dfrac{250 \\times 150}{50 \\times 50} = 15$."
+    },
+    {
+      "id": "hl-020",
+      "question": "Four bells begin to toll together and toll, respectively at intervals of 5, 6, 8 and 12 s. How many times will they toll together in an hour excluding the one at the start?",
+      "options": ["10", "19", "13", "9"],
+      "answer": 0,
+      "explanation": "The bells toll together after every 360 s (the LCM of 5, 6, 8 and 12), so in an hour they toll together $\\dfrac{3600}{360} = 10$ times."
+    },
+    {
+      "id": "hl-021",
+      "question": "21 mango trees, 42 apple trees and 56 orange trees have to be planted in rows such that each row contains the same number of trees of one variety only. What is the minimum number of rows in which the above trees may be planted?",
+      "options": ["3", "15", "17", "20"],
+      "answer": 2,
+      "explanation": "HCF of 21, 42 and 56 is 7, so the minimum number of rows is $\\dfrac{21}{7} + \\dfrac{42}{7} + \\dfrac{56}{7} = 3 + 6 + 8 = 17$."
+    },
+    {
+      "id": "hl-022",
+      "question": "A person has four iron bars whose lengths are 24 m, 36 m, 48 m and 72 m, respectively. This person wants to cut pieces of same length from each of four bars. What is the least number of total pieces, if he is to cut without any wastage?",
+      "options": ["10", "15", "20", "25"],
+      "answer": 1,
+      "explanation": "Length of each piece = HCF of 24, 36, 48 and 72 = 12 m. Total pieces = $\\dfrac{24}{12} + \\dfrac{36}{12} + \\dfrac{48}{12} + \\dfrac{72}{12} = 2 + 3 + 4 + 6 = 15$."
+    },
+    {
+      "id": "hl-024",
+      "question": "Consider the following in respect of integers a and b:\nI. HCF(a, b) = HCF(a + b, b)\nII. HCF(a, b) = HCF(a, b − a) for b > a\nWhich of the above statement(s) is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "None of these"],
+      "answer": 2,
+      "explanation": "Adding b to a does not change their common divisors, and neither does subtracting a from b, so both statements are correct."
+    },
+    {
+      "id": "hl-025",
+      "question": "The HCF and LCM of two natural numbers are 12 and 72, respectively. What is the difference between the two numbers, if one of the numbers is 24?",
+      "options": ["12", "18", "21", "24"],
+      "answer": 0,
+      "explanation": "Second number = $\\dfrac{72 \\times 12}{24} = 36$. Difference = 36 − 24 = 12."
+    },
+    {
+      "id": "hl-026",
+      "question": "The sum of two numbers is 232 and their HCF is 29. What is the number of such pairs of numbers satisfying the above condition?",
+      "options": ["One", "Two", "Four", "None of these"],
+      "answer": 1,
+      "explanation": "Let the numbers be 29x and 29y with x, y coprime. Then x + y = 8. The coprime pairs are (1, 7) and (3, 5), giving two pairs."
+    },
+    {
+      "id": "hl-027",
+      "question": "The product of HCF and LCM of 18 and 15 is",
+      "options": ["120", "150", "175", "270"],
+      "answer": 3,
+      "explanation": "HCF of 18 and 15 is 3 and LCM is 90, so their product is 3 × 90 = 270."
+    },
+    {
+      "id": "hl-028",
+      "question": "Three planets revolve round the Sun once in 200, 250 and 300 days, respectively in their own orbits. When do they all come relatively to the same position at a certain point of time in their orbits?",
+      "options": ["After 3000 days", "After 2000 days", "After 1500 days", "After 1200 days"],
+      "answer": 0,
+      "explanation": "Required time = LCM of 200, 250 and 300 = 3000 days."
+    },
+    {
+      "id": "hl-029",
+      "question": "The LCM of two numbers is 2376 while their HCF is 33. If one of the numbers is 297, then the other number is",
+      "options": ["216", "264", "642", "792"],
+      "answer": 1,
+      "explanation": "Other number = $\\dfrac{33 \\times 2376}{297} = 264$."
+    },
+    {
+      "id": "hl-030",
+      "question": "The HCF of two numbers is 98 and their LCM is 2352. The sum of the numbers may be",
+      "options": ["1372", "1398", "1426", "1484"],
+      "answer": 0,
+      "explanation": "Both numbers are multiples of 98, so their sum must also be a multiple of 98. Among the given options, only 1372 satisfies this condition."
+    },
+    {
+      "id": "hl-031",
+      "question": "If for integers a, b and c, HCF(a, b) = 1 and HCF(a, c) = 1, then which one of the following is correct?",
+      "options": ["HCF(a, bc) = 1", "HCF(a, bc) = a", "HCF(a, bc) = b", "None of these"],
+      "answer": 0,
+      "explanation": "If a is coprime to both b and c, then a is also coprime to their product bc."
+    },
+    {
+      "id": "hl-032",
+      "question": "What is the number of integral solutions of the equations HCF(a, b) = 5 and a + b = 65?",
+      "options": ["Less than 65", "Infinitely many", "Exactly one", "None of these"],
+      "answer": 0,
+      "explanation": "Let a = 5x and b = 5y. Then x + y = 13, giving six coprime pairs. Hence the number of solutions is less than 65."
+    },
+    {
+      "id": "hl-033",
+      "question": "For any integer n, HCF of (22n + 7, 33n + 10) is equal to",
+      "options": ["n", "1", "11", "None of these"],
+      "answer": 1,
+      "explanation": "For n = 1, HCF(29, 43) = 1; similarly, the HCF is always 1."
+    },
+    {
+      "id": "hl-034",
+      "question": "In a fire range, 4 shooters are firing at their respective targets. The first, the second, the third and the fourth shooter hit the target once in every 5 s, 6 s, 7 s and 8 s, respectively. If all of them hit their target at 9 : 00 am, when will they hit their target together again?",
+      "options": ["9 : 04 am", "9 : 08 am", "9 : 14 am", "None of these"],
+      "answer": 2,
+      "explanation": "They hit together after LCM of 5, 6, 7 and 8, i.e. 840 s = 14 min. Hence they will hit together again at 9 : 14 am."
+    },
+    {
+      "id": "hl-035",
+      "question": "If a and b be positive integers, then HCF$\\left(\\dfrac{a}{\\text{HCF}(a, b)}, \\dfrac{b}{\\text{HCF}(a, b)}\\right)$ is equal to",
+      "options": ["a", "b", "1", "$\\dfrac{a}{\\text{HCF}(a, b)}$"],
+      "answer": 2,
+      "explanation": "After dividing both numbers by their HCF, the quotients have no common factor, so the HCF is always 1."
+    },
+    {
+      "id": "hl-036",
+      "question": "The HCF of two natural numbers m and n is 24 and their product is 552. How many sets of values of m and n are possible?",
+      "options": ["1", "2", "4", "No set of m and n is possible satisfying the given conditions"],
+      "answer": 3,
+      "explanation": "HCF × LCM = product, so LCM = 552 ÷ 24 = 23. But the LCM must be a multiple of the HCF; since 23 is not a multiple of 24, no such pair exists."
+    },
+    {
+      "id": "hl-037",
+      "question": "The LCM of two integers is 1237. What is their HCF?",
+      "options": ["37", "19", "1", "Cannot be determined"],
+      "answer": 2,
+      "explanation": "1237 is a prime number, so the two integers are coprime and their HCF is 1."
+    },
+    {
+      "id": "hl-038",
+      "question": "There are 48 cricket balls, 72 hockey balls and 84 tennis balls and they have to be arranged in several rows in such a way that every row contains the same number of balls of one type. What is the minimum number of rows required for this to happen?",
+      "options": ["12", "16", "17", "19"],
+      "answer": 2,
+      "explanation": "Maximum balls per row = HCF of 48, 72 and 84 = 12. Number of rows = $\\dfrac{48}{12} + \\dfrac{72}{12} + \\dfrac{84}{12} = 4 + 6 + 7 = 17$."
+    },
+    {
+      "id": "hl-039",
+      "question": "Consider all positive two digit numbers each of which when divided by 7 leaves a remainder 3. What is their sum?",
+      "options": ["661", "666", "676", "777"],
+      "answer": 2,
+      "explanation": "The numbers are 10, 17, 24, …, 94 (13 terms), forming an AP. Sum = $\\dfrac{13}{2}(10 + 94) = 676$."
+    },
+    {
+      "id": "hl-040",
+      "question": "What is the sum of digits of the least multiple of 13, which when divided by 6, 8 and 12 leaves 5, 7 and 11, respectively, as the remainders?",
+      "options": ["5", "6", "7", "8"],
+      "answer": 3,
+      "explanation": "Each remainder is 1 less than the corresponding divisor, so the number is of the form 24k − 1. For k = 6, the number is 143, which is a multiple of 13; the sum of its digits is 1 + 4 + 3 = 8."
+    },
+    {
+      "id": "hl-041",
+      "question": "The LCM of two numbers is 12 times their HCF. The sum of HCF and LCM is 403. If one of the numbers is 93, then the other number is",
+      "options": ["124", "128", "134", "138"],
+      "answer": 0,
+      "explanation": "Let HCF = x, then LCM = 12x. So 13x = 403, giving x = 31 and LCM = 372. Other number = $\\dfrac{31 \\times 372}{93} = 124$."
+    },
+    {
+      "id": "hl-042",
+      "question": "Consider the following in respect of natural numbers a, b and c:\nI. LCM(ab, ac) = a × LCM(b, c)\nII. HCF(ab, ac) = a × HCF(b, c)\nIII. HCF(a, b) < LCM(a, b)\nIV. HCF(a, b) divides LCM(a, b)\nWhich of the above statement(s) is/are correct?",
+      "options": ["II and III", "III and IV", "I, II and IV", "All of these"],
+      "answer": 3,
+      "explanation": "All four statements are correct for natural numbers: the factor a scales the LCM and the HCF of the pairs, HCF is always less than LCM, and HCF always divides LCM."
+    }
+  ]
+}

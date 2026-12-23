@@ -1,0 +1,251 @@
+{
+  "chapter": "Square Roots and Cube Roots",
+  "slug": "square-roots-cube-roots",
+  "questions": [
+    {
+      "id": "sr-001",
+      "question": "If $\\sqrt{49} \\times \\sqrt{x} = 4 \\times 7$, then the value of x is",
+      "options": ["9", "25", "16", "8"],
+      "answer": 2,
+      "explanation": "$7\\sqrt{x} = 28$, so $\\sqrt{x} = 4$ and $x = 16$."
+    },
+    {
+      "id": "sr-002",
+      "question": "Which of the following cannot be a digit in the unit place of a perfect square?",
+      "options": ["1", "5", "7", "0"],
+      "answer": 2,
+      "explanation": "The digits 2, 3, 7 and 8 cannot occur at the unit place of a perfect square."
+    },
+    {
+      "id": "sr-003",
+      "question": "The number $\\sqrt{0.0001}$ is",
+      "options": ["a rational number less than 0.01", "a rational number", "an irrational number", "Neither a rational number nor an irrational number"],
+      "answer": 1,
+      "explanation": "$\\sqrt{0.0001} = 0.01$, which is a rational number."
+    },
+    {
+      "id": "sr-005",
+      "question": "What is that fraction which when multiplied by itself gives 227.798649?",
+      "options": ["15.093", "15.099", "14.093", "9.0019"],
+      "answer": 0,
+      "explanation": "The required fraction is $\\sqrt{227.798649} = 15.093$."
+    },
+    {
+      "id": "sr-006",
+      "question": "If $x = \\sqrt{3018 + \\sqrt{36 + \\sqrt{169}}}$, then the value of x is",
+      "options": ["55", "44", "63", "42"],
+      "answer": 0,
+      "explanation": "$x = \\sqrt{3018 + \\sqrt{36 + 13}} = \\sqrt{3018 + \\sqrt{49}} = \\sqrt{3018 + 7} = \\sqrt{3025} = 55$."
+    },
+    {
+      "id": "sr-008",
+      "question": "What is the value of $\\sqrt{29.16} + \\sqrt{0.2916} + \\sqrt{0.002916} + \\sqrt{0.00002916}$?",
+      "options": ["5.9949", "5.9894", "5.9984", "5.9994"],
+      "answer": 3,
+      "explanation": "$5.4 + 0.54 + 0.054 + 0.0054 = 5.9994$."
+    },
+    {
+      "id": "sr-009",
+      "question": "$(5^{-5/2}) \\times (5^{-3/2})$",
+      "options": ["$\\dfrac{1}{625}$", "$\\dfrac{1}{25}$", "$\\dfrac{1}{125}$", "None of these"],
+      "answer": 0,
+      "explanation": "$5^{-5/2 - 3/2} = 5^{-4} = \\dfrac{1}{625}$."
+    },
+    {
+      "id": "sr-012",
+      "question": "$\\sqrt{2} \\cdot \\sqrt[4]{2} \\cdot \\sqrt[8]{2} \\cdot \\sqrt[16]{2} \\cdot \\sqrt[32]{2}$ is equal to",
+      "options": ["0", "2", "1", "$2^{31/32}$"],
+      "answer": 3,
+      "explanation": "$2^{1/2 + 1/4 + 1/8 + 1/16 + 1/32} = 2^{31/32}$."
+    },
+    {
+      "id": "sr-013",
+      "question": "If $\\sqrt{35} = 5.9160$, then the value of $\\dfrac{\\sqrt{7} + \\sqrt{5}}{\\sqrt{7} - \\sqrt{5}}$ is",
+      "options": ["9.1060", "10.9160", "11.9160", "12"],
+      "answer": 2,
+      "explanation": "$\\dfrac{\\sqrt{7} + \\sqrt{5}}{\\sqrt{7} - \\sqrt{5}} = \\dfrac{(\\sqrt{7} + \\sqrt{5})^2}{2} = 6 + \\sqrt{35} = 6 + 5.9160 = 11.9160$."
+    },
+    {
+      "id": "sr-015",
+      "question": "What is $\\dfrac{1}{\\sqrt{9} - \\sqrt{8}} - \\dfrac{1}{\\sqrt{8} - \\sqrt{7}} + \\dfrac{1}{\\sqrt{7} - \\sqrt{6}} - \\dfrac{1}{\\sqrt{6} - \\sqrt{5}} + \\dfrac{1}{\\sqrt{5} - \\sqrt{4}}$ equal to?",
+      "options": ["0", "1", "5", "$\\dfrac{1}{3}$"],
+      "answer": 2,
+      "explanation": "On rationalising, $\\dfrac{1}{\\sqrt{n} - \\sqrt{n-1}} = \\sqrt{n} + \\sqrt{n-1}$. The alternating sum telescopes to $\\sqrt{9} + \\sqrt{4} = 3 + 2 = 5$."
+    },
+    {
+      "id": "sr-016",
+      "question": "What is one of the square roots of $9 - 2\\sqrt{14}$?",
+      "options": ["$\\sqrt{7} - \\sqrt{3}$", "$\\sqrt{6} - \\sqrt{3}$", "$\\sqrt{7} - \\sqrt{5}$", "$\\sqrt{7} - \\sqrt{2}$"],
+      "answer": 3,
+      "explanation": "$(\\sqrt{7} - \\sqrt{2})^2 = 7 + 2 - 2\\sqrt{14} = 9 - 2\\sqrt{14}$, so one square root is $\\sqrt{7} - \\sqrt{2}$."
+    },
+    {
+      "id": "sr-018",
+      "question": "If $a^x = b^y = c^z$ and $abc = 1$, then what is $\\dfrac{1}{x} + \\dfrac{1}{y} + \\dfrac{1}{z}$ equal to?",
+      "options": ["xyz", "$x + y + z$", "0", "1"],
+      "answer": 2,
+      "explanation": "Let $a^x = b^y = c^z = k$. Then $a = k^{1/x}$, $b = k^{1/y}$, $c = k^{1/z}$, so $abc = k^{1/x + 1/y + 1/z} = 1$, giving $\\dfrac{1}{x} + \\dfrac{1}{y} + \\dfrac{1}{z} = 0$."
+    },
+    {
+      "id": "sr-019",
+      "question": "If $a = \\dfrac{\\sqrt{5} + 1}{\\sqrt{5} - 1}$ and $b = \\dfrac{\\sqrt{5} - 1}{\\sqrt{5} + 1}$, then the value of $\\dfrac{a^2 + ab + b^2}{a^2 - ab + b^2}$ is",
+      "options": ["$\\dfrac{3}{4}$", "$\\dfrac{4}{3}$", "$\\dfrac{3}{5}$", "$\\dfrac{5}{3}$"],
+      "answer": 1,
+      "explanation": "$a = \\dfrac{3 + \\sqrt{5}}{2}$ and $b = \\dfrac{3 - \\sqrt{5}}{2}$, so $a + b = 3$ and $ab = 1$. Hence $\\dfrac{a^2 + ab + b^2}{a^2 - ab + b^2} = \\dfrac{(a + b)^2 - ab}{(a + b)^2 - 3ab} = \\dfrac{8}{6} = \\dfrac{4}{3}$."
+    },
+    {
+      "id": "sr-020",
+      "question": "If $3\\sqrt{5} + \\sqrt{125} = 17.88$, then what will be the value of $\\sqrt{80} + 6\\sqrt{5}$?",
+      "options": ["13.41", "20.46", "21.66", "22.35"],
+      "answer": 3,
+      "explanation": "$3\\sqrt{5} + 5\\sqrt{5} = 8\\sqrt{5} = 17.88$, so $\\sqrt{5} = 2.235$. Then $\\sqrt{80} + 6\\sqrt{5} = 4\\sqrt{5} + 6\\sqrt{5} = 10\\sqrt{5} = 22.35$."
+    },
+    {
+      "id": "sr-021",
+      "question": "If $N = 2^{0.15}$ and $N^b = 16$, then b is equal to",
+      "options": ["$\\dfrac{80}{3}$", "$\\dfrac{5}{3}$", "4", "$\\dfrac{3}{5}$"],
+      "answer": 0,
+      "explanation": "$N = 2^{3/20}$, so $N^b = 2^{3b/20} = 2^4$, giving $\\dfrac{3b}{20} = 4$ and $b = \\dfrac{80}{3}$."
+    },
+    {
+      "id": "sr-023",
+      "question": "Arrange $\\sqrt[6]{10}$, $\\sqrt[4]{3}$, $\\sqrt[12]{25}$ in descending order.",
+      "options": ["$\\sqrt[6]{10} > \\sqrt[4]{3} > \\sqrt[12]{25}$", "$\\sqrt[12]{25} > \\sqrt[4]{3} > \\sqrt[6]{10}$", "$\\sqrt[6]{10} > \\sqrt[12]{25} > \\sqrt[4]{3}$", "$\\sqrt[4]{3} > \\sqrt[12]{25} > \\sqrt[6]{10}$"],
+      "answer": 0,
+      "explanation": "LCM of 6, 4 and 12 is 12, so $\\sqrt[6]{10} = \\sqrt[12]{100}$, $\\sqrt[4]{3} = \\sqrt[12]{27}$ and $\\sqrt[12]{25}$. Hence $\\sqrt[6]{10} > \\sqrt[4]{3} > \\sqrt[12]{25}$."
+    },
+    {
+      "id": "sr-024",
+      "question": "If $(3.7)^x = (0.037)^y = 10^4$, then what is the value of $\\dfrac{1}{x} - \\dfrac{1}{y}$?",
+      "options": ["1", "2", "$\\dfrac{1}{2}$", "$\\dfrac{1}{4}$"],
+      "answer": 2,
+      "explanation": "$3.7 = 10^{4/x}$ and $0.037 = 10^{4/y}$. Since $0.037 = \\dfrac{3.7}{100}$, we have $10^{4/y} = 10^{4/x - 2}$, so $\\dfrac{4}{y} = \\dfrac{4}{x} - 2$ and $\\dfrac{1}{x} - \\dfrac{1}{y} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "sr-025",
+      "question": "The greatest six digit number which is a perfect square is",
+      "options": ["998004", "998006", "998049", "998001"],
+      "answer": 3,
+      "explanation": "$999^2 = 998001$, so the greatest six-digit perfect square is 998001."
+    },
+    {
+      "id": "sr-026",
+      "question": "What is the smallest number by which 26244 must be divided to get a perfect cube?",
+      "options": ["4", "6", "36", "16"],
+      "answer": 2,
+      "explanation": "$26244 = 2^2 \\times 3^8$. Dividing by $2^2 \\times 3^2 = 36$ leaves $3^6$, which is a perfect cube."
+    },
+    {
+      "id": "sr-027",
+      "question": "What is the smallest number that must be added to 1780 to make it a perfect square?",
+      "options": ["39", "49", "59", "69"],
+      "answer": 3,
+      "explanation": "1780 lies between $42^2 = 1764$ and $43^2 = 1849$, so the number to be added is $1849 - 1780 = 69$."
+    },
+    {
+      "id": "sr-028",
+      "question": "A gardener plants 17956 trees in such a way that there are as many rows as there are trees in a row. The number of trees in a row are",
+      "options": ["136", "164", "134", "166"],
+      "answer": 2,
+      "explanation": "The number of trees in a row is $\\sqrt{17956} = 134$."
+    },
+    {
+      "id": "sr-029",
+      "question": "A group of student decided to collect as many paise from each member of the group as is the number of members. If the total collection amounts to Rs. 32.49, then the number of members in the group is",
+      "options": ["37", "47", "57", "27"],
+      "answer": 2,
+      "explanation": "Total collection = 32.49 × 100 = 3249 paise. Number of members = $\\sqrt{3249} = 57$."
+    },
+    {
+      "id": "sr-030",
+      "question": "A general arranges his soldiers in rows to form a perfect square. He find that in doing, so 60 soldiers are left out. If the total number of soldiers be 8160, then the number of soldiers in each row is",
+      "options": ["90", "91", "92", "80"],
+      "answer": 0,
+      "explanation": "Soldiers arranged in the square = 8160 − 60 = 8100, so soldiers per row = $\\sqrt{8100} = 90$."
+    },
+    {
+      "id": "sr-031",
+      "question": "A ball is dropped from a height 64 m above the ground and every time it hits the ground it rises to a height equal to half of the previous. What is the height attained after it hits the ground for the 16th time?",
+      "options": ["$2^{-12}$ m", "$2^{-11}$ m", "$2^{-10}$ m", "$2^{-9}$ m"],
+      "answer": 2,
+      "explanation": "Height after the 16th hit = $64 \\times \\left(\\dfrac{1}{2}\\right)^{16} = 2^6 \\times 2^{-16} = 2^{-10}$ m."
+    },
+    {
+      "id": "sr-034",
+      "question": "If $x = \\sqrt{196}$, then $x^3$ is equal to which one of the following?",
+      "options": ["$\\dfrac{x^6}{14}$", "$14x^4$", "$\\dfrac{x^2}{14}$", "$14x^2$"],
+      "answer": 3,
+      "explanation": "Since $x = 14$, $x^3 = 14 \\times 14^2 = 14x^2$."
+    },
+    {
+      "id": "sr-035",
+      "question": "If $\\sqrt{x + 10} = 4$, then what is the value of $x^3$?",
+      "options": ["150", "216", "316", "450"],
+      "answer": 1,
+      "explanation": "Squaring both sides, $x + 10 = 16$, so $x = 6$ and $x^3 = 216$."
+    },
+    {
+      "id": "sr-037",
+      "question": "If $16 \\times 8^{n + 2} = 2^m$, then m is equal to",
+      "options": ["$n + 8$", "$2n + 10$", "$3n + 2$", "$3n + 10$"],
+      "answer": 3,
+      "explanation": "$2^4 \\times 2^{3(n + 2)} = 2^{3n + 10}$, so $m = 3n + 10$."
+    },
+    {
+      "id": "sr-038",
+      "question": "When a ball bounces, it rises to $\\dfrac{2}{3}$ of the height from which it fell. If the ball is dropped from a height of 36 m, how high will it rise at the third bounce?",
+      "options": ["$10\\dfrac{1}{3}$ m", "$10\\dfrac{2}{3}$ m", "$10\\dfrac{1}{3}$ m", "$12\\dfrac{2}{3}$ m"],
+      "answer": 1,
+      "explanation": "Height at the third bounce = $36 \\times \\left(\\dfrac{2}{3}\\right)^3 = 36 \\times \\dfrac{8}{27} = \\dfrac{32}{3} = 10\\dfrac{2}{3}$ m."
+    },
+    {
+      "id": "sr-039",
+      "question": "The product of four consecutive natural numbers plus one is",
+      "options": ["a non-square", "always sum of two square numbers", "a square", "None of the above"],
+      "answer": 2,
+      "explanation": "For example, $3 \\times 4 \\times 5 \\times 6 + 1 = 361 = 19^2$. The product of four consecutive natural numbers plus one is always a square."
+    },
+    {
+      "id": "sr-040",
+      "question": "The difference of two consecutive cubes",
+      "options": ["is odd or even", "is never divisible by 2", "is always even", "None of these"],
+      "answer": 1,
+      "explanation": "$m^3 - (m - 1)^3 = 3m(m - 1) + 1$, which is always odd, so it is never divisible by 2."
+    },
+    {
+      "id": "sr-041",
+      "question": "The square root of $\\dfrac{(0.75)^3}{1 - 0.75} + 0.75 + (0.75)^2 + 1$ is",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "explanation": "$\\dfrac{(0.75)^3}{0.25} = 1.6875$ and $0.75 + 0.5625 + 1 = 2.3125$, so the expression equals $\\sqrt{4} = 2$."
+    },
+    {
+      "id": "sr-045",
+      "question": "If $x = \\sqrt{3} + \\sqrt{2}$, then the value of $x^3 + \\dfrac{1}{x^3}$ is",
+      "options": ["$10\\sqrt{3}$", "$20\\sqrt{3}$", "$10\\sqrt{2}$", "$20\\sqrt{2}$"],
+      "answer": 1,
+      "explanation": "$\\dfrac{1}{x} = \\sqrt{3} - \\sqrt{2}$, so $x + \\dfrac{1}{x} = 2\\sqrt{3}$. Cubing gives $x^3 + \\dfrac{1}{x^3} = 24\\sqrt{3} - 4\\sqrt{3} = 20\\sqrt{3}$."
+    },
+    {
+      "id": "sr-046",
+      "question": "If $x = 2^{1/3} + 2^{-1/3}$, then the value of $2x^3 - 6x - 5$ is equal to",
+      "options": ["0", "1", "2", "3"],
+      "answer": 0,
+      "explanation": "$x^3 = 2 + \\dfrac{1}{2} + 3x = \\dfrac{5}{2} + 3x$, so $2x^3 = 5 + 6x$ and hence $2x^3 - 6x - 5 = 0$."
+    },
+    {
+      "id": "sr-047",
+      "question": "If $4^x \\times 2^y = 128$ and $3^{3x} \\times 3^{2y} = 9^{xy}$, then the value of $x + y$ can be equal to",
+      "options": ["7", "5", "3", "1"],
+      "answer": 1,
+      "explanation": "$2^{2x + y} = 2^7$, so $2x + y = 7$, and $3^{3x + 2y} = 3^{2xy}$, so $3x + 2y = 2xy$. Solving gives $(x, y) = \\left(\\dfrac{7}{4}, \\dfrac{7}{2}\\right)$ or $(2, 3)$, hence $x + y = 5$."
+    },
+    {
+      "id": "sr-048",
+      "question": "If $x = \\dfrac{\\sqrt[3]{a + b} + \\sqrt[3]{a - b}}{\\sqrt[3]{a + b} - \\sqrt[3]{a - b}}$, then $bx^3 - 3ax^2 + 3bx - a$ is equal to (given that $b \\neq 0$)",
+      "options": ["0", "1", "ab", "$2ab$"],
+      "answer": 0,
+      "explanation": "We have $\\dfrac{x + 1}{x - 1} = \\dfrac{\\sqrt[3]{a + b}}{\\sqrt[3]{a - b}}$. Cubing and simplifying gives $(a - b)(x + 1)^3 = (a + b)(x - 1)^3$, which reduces to $bx^3 - 3ax^2 + 3bx - a = 0$."
+    }
+  ]
+}

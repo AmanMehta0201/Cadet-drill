@@ -13,8 +13,8 @@ export default function SignInPage({ searchParams }: { searchParams: { callbackU
     <main className="grid min-h-screen lg:grid-cols-2">
       <aside className="hidden flex-col justify-between bg-cadet-ink p-12 text-white lg:flex">
         <Link href="/" className="flex items-center gap-2.5 font-semibold"><span className="grid h-9 w-9 place-items-center rounded-full bg-cadet-blue">✦</span>CadetDrill</Link>
-        <div><p className="font-mono text-xs uppercase tracking-[0.22em] text-blue-200">AFCAT · NUMERICAL ABILITY</p><h1 className="mt-4 max-w-md font-display text-4xl leading-tight">One clear question at a time.</h1><p className="mt-4 max-w-md text-sm leading-relaxed text-slate-300">Guest practice saves on this device. Sign in when you want your attempts stored with your account.</p></div>
-        <p className="font-mono text-xs text-slate-400">TOPIC DRILLS · MIXED MOCKS · REVIEW</p>
+        <div><p className="font-mono text-xs uppercase tracking-[0.22em] text-blue-200">AFCAT · CDS · MORE TO COME</p><h1 className="mt-4 max-w-md font-display text-4xl leading-tight">One clear question at a time.</h1><p className="mt-4 max-w-md text-sm leading-relaxed text-slate-300">Guest practice saves on this device. Sign in when you want your AFCAT attempts stored with your account.</p></div>
+        <p className="font-mono text-xs text-slate-400">EXAM TRACKS · FOCUSED PRACTICE · REVIEW</p>
       </aside>
       <section className="flex items-center justify-center px-5 py-12 sm:px-10">
         <div className="w-full max-w-md">

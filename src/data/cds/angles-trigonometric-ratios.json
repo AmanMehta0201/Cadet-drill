@@ -1,0 +1,1674 @@
+{
+  "chapter": "Measurements of Angles and Trigonometric Ratios",
+  "slug": "angles-trigonometric-ratios",
+  "questions": [
+    {
+      "id": "atr-001",
+      "question": "A unit radian is approximately equal to",
+      "options": [
+        "$57^{\\circ}17'43''$",
+        "$57^{\\circ}16'22''$",
+        "$57^{\\circ}17'47''$",
+        "$57^{\\circ}17'49''$"
+      ],
+      "answer": 1,
+      "explanation": "$1$ radian $= \\dfrac{180^{\\circ}}{\\pi} \\approx 57^{\\circ}16'22''$."
+    },
+    {
+      "id": "atr-002",
+      "question": "Find the radian measure corresponding to the degree $-47^{\\circ}30'$.",
+      "options": [
+        "$-\\dfrac{19\\pi}{72}$ rad",
+        "$\\dfrac{17\\pi}{72}$ rad",
+        "$\\dfrac{13\\pi}{72}$ rad",
+        "$-\\dfrac{15\\pi}{72}$ rad"
+      ],
+      "answer": 0,
+      "explanation": "$-47^{\\circ}30' = -\\dfrac{95}{2}^{\\circ} = -\\dfrac{95}{2} \\times \\dfrac{\\pi}{180} = -\\dfrac{19\\pi}{72}$ rad."
+    },
+    {
+      "id": "atr-003",
+      "question": "The length of a pendulum is 60 cm. The angle through which it swings when its tip describes an arc of length 16.5 cm is",
+      "options": [
+        "$15^{\\circ}30'$",
+        "$15^{\\circ}45'$",
+        "$16^{\\circ}15'$",
+        "$16^{\\circ}45'$"
+      ],
+      "answer": 1,
+      "explanation": "$\\theta = \\dfrac{l}{r} = \\dfrac{16.5}{60}$ rad $= \\dfrac{165}{600} \\times \\dfrac{180}{\\pi} \\approx 15^{\\circ}45'$."
+    },
+    {
+      "id": "atr-004",
+      "question": "A railway train is moving on a circular curve of radius 1500 m at a speed of 90 km/h. Through what angle has it turned in 11 seconds?",
+      "options": [
+        "$12^{\\circ}$",
+        "$16^{\\circ}30'$",
+        "$10^{\\circ}30'$",
+        "$11^{\\circ}40'$"
+      ],
+      "answer": 2,
+      "explanation": "Speed $= 25$ m/s, so arc $l = 275$ m; $\\theta = \\dfrac{275}{1500}$ rad $= \\dfrac{11}{60}$ rad $= 10^{\\circ}30'$."
+    },
+    {
+      "id": "atr-005",
+      "question": "The angle between the minute hand and the hour hand of a clock when the time is 7:35 pm is",
+      "options": [
+        "$16^{\\circ}45'$",
+        "$17^{\\circ}30'$",
+        "$18^{\\circ}15'$",
+        "$19^{\\circ}30'$"
+      ],
+      "answer": 1,
+      "explanation": "Hour hand traces $227^{\\circ}30'$ and the minute hand traces $210^{\\circ}$; difference $= 17^{\\circ}30'$."
+    },
+    {
+      "id": "atr-006",
+      "question": "When do the hands of a clock coincide between 5 pm and 6 pm?",
+      "options": [
+        "5:30 pm",
+        "5:27:16 pm",
+        "5:32:16 pm",
+        "5:28:56 pm"
+      ],
+      "answer": 1,
+      "explanation": "Let hands coincide after $t$ minutes; $6t - \\dfrac{t}{2} = 150$ gives $t = \\dfrac{300}{11} = 27$ min 16 s, i.e. 5:27:16 pm."
+    },
+    {
+      "id": "atr-008",
+      "question": "The value of $\\cos 15^{\\circ} - \\sin 15^{\\circ}$ is equal to",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{3}}$",
+        "$\\dfrac{1}{\\sqrt{2}}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{\\sqrt{3}}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\cos 15^{\\circ} - \\sin 15^{\\circ} = \\cos 15^{\\circ} - \\cos 75^{\\circ} = 2\\sin 45^{\\circ}\\sin 30^{\\circ} = \\dfrac{\\sqrt{2}}{2} = \\dfrac{1}{\\sqrt{2}}$."
+    },
+    {
+      "id": "atr-010",
+      "question": "If $\\tan A = 1$ and $\\tan B = \\sqrt{3}$, then $\\cos A\\cos B - \\sin A\\sin B$ is equal to",
+      "options": [
+        "$\\dfrac{1 + \\sqrt{3}}{2\\sqrt{2}}$",
+        "$\\dfrac{1 - \\sqrt{3}}{2\\sqrt{2}}$",
+        "$\\dfrac{2\\sqrt{2}}{3}$",
+        "$1$"
+      ],
+      "answer": 1,
+      "explanation": "$A = 45^{\\circ}$, $B = 60^{\\circ}$; $\n\\cos A\\cos B - \\sin A\\sin B = \\dfrac{1}{\\sqrt{2}} \\cdot \\dfrac{1}{2} - \\dfrac{1}{\\sqrt{2}} \\cdot \\dfrac{\\sqrt{3}}{2} = \\dfrac{1 - \\sqrt{3}}{2\\sqrt{2}}$."
+    },
+    {
+      "id": "atr-011",
+      "question": "The value of $\\cosec^2\\theta + \\sin^2\\theta - 2$ is always",
+      "options": [
+        "less than zero",
+        "non-negative",
+        "zero",
+        "$1$"
+      ],
+      "answer": 1,
+      "explanation": "$\\cosec^2\\theta + \\sin^2\\theta - 2 = (\\cosec\\theta - \\sin\\theta)^2 \\geq 0$."
+    },
+    {
+      "id": "atr-012",
+      "question": "What is the value of $\\sin^2 15^{\\circ} + \\sin^2 20^{\\circ} + \\sin^2 25^{\\circ} + \\ldots + \\sin^2 75^{\\circ}$?",
+      "options": [
+        "$0$",
+        "$\\dfrac{13}{2}$",
+        "$6$",
+        "$\\dfrac{11}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "Pairs $(15^{\\circ}, 75^{\\circ}), (20^{\\circ}, 70^{\\circ}), \\ldots$ each give $1$, and $\n\\sin^2 45^{\\circ} = \\dfrac{1}{2}$; hence $6 + \\dfrac{1}{2} = \\dfrac{13}{2}$."
+    },
+    {
+      "id": "atr-014",
+      "question": "What is $\\log(\\tan 1^{\\circ}) + \\log(\\tan 2^{\\circ}) + \\log(\\tan 3^{\\circ}) + \\ldots + \\log(\\tan 89^{\\circ})$ equal to?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$-1$"
+      ],
+      "answer": 0,
+      "explanation": "$\\tan 1^{\\circ}\\tan 2^{\\circ} \\cdots \\tan 89^{\\circ} = 1$ (paired products equal $1$), so the sum of logs is $\\log 1 = 0$."
+    },
+    {
+      "id": "atr-016",
+      "question": "If $\\sec\\theta = \\dfrac{13}{5}$, then $\\dfrac{2\\sin\\theta - 3\\cos\\theta}{4\\sin\\theta - 9\\cos\\theta}$ is equal to",
+      "options": [
+        "$\\dfrac{1}{3}$",
+        "$-3$",
+        "$3$",
+        "$\\sqrt{3}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan\\theta = \\dfrac{12}{5}$. Dividing numerator and denominator by $\\cos\\theta$: $\n\\dfrac{2\\tan\\theta - 3}{4\\tan\\theta - 9} = \\dfrac{24/5 - 3}{48/5 - 9} = 3$."
+    },
+    {
+      "id": "atr-017",
+      "question": "$\\sin(45^{\\circ} + A) - \\cos(45^{\\circ} - A)$ is equal to",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$1$",
+        "$0$",
+        "$\\sqrt{2}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\cos(45^{\\circ} - A) = \\sin(45^{\\circ} + A)$, so the expression is $0$."
+    },
+    {
+      "id": "atr-018",
+      "question": "What is $\\sqrt{\\dfrac{1 + \\sin\\theta}{1 - \\sin\\theta}}$ equal to?",
+      "options": [
+        "$\\sec\\theta - \\tan\\theta$",
+        "$\\sec\\theta + \\tan\\theta$",
+        "$\\cosec\\theta + \\cot\\theta$",
+        "$\\cosec\\theta - \\cot\\theta$"
+      ],
+      "answer": 1,
+      "explanation": "$\\sqrt{\\dfrac{1 + \\sin\\theta}{1 - \\sin\\theta}} = \\dfrac{1 + \\sin\\theta}{\\cos\\theta} = \\sec\\theta + \\tan\\theta$."
+    },
+    {
+      "id": "atr-019",
+      "question": "$\\cos(n + 1)A\\cos(n - 1)A + \\sin(n + 1)A\\sin(n - 1)A$ is equal to",
+      "options": [
+        "$\\sin 2A$",
+        "$\\cos 2A$",
+        "$\\tan 2A$",
+        "$\\cot 2A$"
+      ],
+      "answer": 1,
+      "explanation": "Using $\\cos X\\cos Y + \\sin X\\sin Y = \\cos(X - Y)$ gives $\\cos[(n+1)A - (n-1)A] = \\cos 2A$."
+    },
+    {
+      "id": "atr-020",
+      "question": "$\\dfrac{\\cos 11^{\\circ} + \\sin 11^{\\circ}}{\\cos 11^{\\circ} - \\sin 11^{\\circ}}$ is",
+      "options": [
+        "$\\tan 56^{\\circ}$",
+        "$\\tan 34^{\\circ}$",
+        "$\\cot 56^{\\circ}$",
+        "$\\tan 11^{\\circ}$"
+      ],
+      "answer": 0,
+      "explanation": "Dividing by $\\cos 11^{\\circ}$ gives $\\dfrac{1 + \\tan 11^{\\circ}}{1 - \\tan 11^{\\circ}} = \\tan(45^{\\circ} + 11^{\\circ}) = \\tan 56^{\\circ}$."
+    },
+    {
+      "id": "atr-022",
+      "question": "If $\\cos\\theta = 0.96$, then $\\dfrac{1}{\\sin\\theta} + \\dfrac{1}{\\tan\\theta}$ is equal to",
+      "options": [
+        "$0.98$",
+        "$3$",
+        "$4$",
+        "$7$"
+      ],
+      "answer": 3,
+      "explanation": "$\\sin\\theta = 0.28$ and $\\tan\\theta = \\dfrac{7}{24}$. Then $\\dfrac{1}{\\sin\\theta} + \\dfrac{1}{\\tan\\theta} = \\dfrac{25}{7} + \\dfrac{24}{7} = 7$."
+    },
+    {
+      "id": "atr-023",
+      "question": "If $0 < x < 45^{\\circ}$ and $45^{\\circ} < y < 90^{\\circ}$, then which one of the following is correct?",
+      "options": [
+        "$\\sin x = \\sin y$",
+        "$\\sin x < \\sin y$",
+        "$\\sin x > \\sin y$",
+        "$\\sin x \\leq \\sin y$"
+      ],
+      "answer": 1,
+      "explanation": "Since $\\sin$ increases from $0^{\\circ}$ to $90^{\\circ}$, $\\sin y > \\sin x$."
+    },
+    {
+      "id": "atr-024",
+      "question": "For what value of $\\theta$ is $(\\sin\\theta + \\cosec\\theta) = 2.5$, where $0 < \\theta \\leq 90^{\\circ}$?",
+      "options": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$90^{\\circ}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin\\theta + \\dfrac{1}{\\sin\\theta} = \\dfrac{5}{2}$ gives $(2\\sin\\theta - 1)(\\sin\\theta - 2) = 0$, so $\\sin\\theta = \\dfrac{1}{2}$, i.e. $\\theta = 30^{\\circ}$."
+    },
+    {
+      "id": "atr-025",
+      "question": "If $\\dfrac{\\cos x}{\\cos y} = n$ and $\\dfrac{\\sin x}{\\sin y} = m$, then $(m^2 - n^2)\\sin^2 y$ is equal to",
+      "options": [
+        "$1 - n^2$",
+        "$1 + n^2$",
+        "$m^2$",
+        "$n^2$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin^2 x + \\cos^2 x = 1$ gives $m^2\\sin^2 y + n^2\\cos^2 y = 1$, so $(m^2 - n^2)\\sin^2 y = 1 - n^2$."
+    },
+    {
+      "id": "atr-026",
+      "question": "If $p = \\tan^2 x + \\cot^2 x$, then which one of the following is correct?",
+      "options": [
+        "$p \\leq 2$",
+        "$p \\geq 2$",
+        "$p < 2$",
+        "$p > 2$"
+      ],
+      "answer": 1,
+      "explanation": "By AM-GM, $\\tan^2 x + \\cot^2 x \\geq 2\\sqrt{\\tan^2 x \\cdot \\cot^2 x} = 2$, so $p \\geq 2$."
+    },
+    {
+      "id": "atr-027",
+      "question": "The difference of the two angles in degree measure is 1 and their sum in circular measure is 1. What are the angles in circular measure?",
+      "options": [
+        "$\\left(\\dfrac{1}{2} - \\dfrac{\\pi}{360}, \\dfrac{1}{2} + \\dfrac{\\pi}{360}\\right)$",
+        "$\\left(\\dfrac{1}{2} - \\dfrac{\\pi}{90}, \\dfrac{1}{2} + \\dfrac{\\pi}{90}\\right)$",
+        "$\\left(\\dfrac{1}{2} - \\dfrac{\\pi}{180}, \\dfrac{1}{2} + \\dfrac{\\pi}{180}\\right)$",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "$A + B = 1$ and $A - B = \\dfrac{\\pi}{180}$, so $A = \\dfrac{1}{2} + \\dfrac{\\pi}{360}$ and $B = \\dfrac{1}{2} - \\dfrac{\\pi}{360}$."
+    },
+    {
+      "id": "atr-028",
+      "question": "What is the value of $[(1 - \\sin^2\\theta)\\sec^2\\theta + \\tan^2\\theta](\\cos^2\\theta + 1)$ when $0 < \\theta < 90^{\\circ}$?",
+      "options": [
+        "$2$",
+        "$> 2$",
+        "$\\geq 2$",
+        "$< 2$"
+      ],
+      "answer": 1,
+      "explanation": "The expression simplifies to $\\sec^2\\theta(1 + \\cos^2\\theta) = 1 + \\sec^2\\theta$, which is $> 2$ since $\\sec^2\\theta > 1$."
+    },
+    {
+      "id": "atr-030",
+      "question": "If $\\cos 1^{\\circ} = p$ and $\\cos 89^{\\circ} = q$, then which one of the following is correct?",
+      "options": [
+        "$p$ is close to 0 and $q$ is close to 1",
+        "$p < q$",
+        "$p = q$",
+        "$p$ is close to 1 and $q$ is close to 0"
+      ],
+      "answer": 3,
+      "explanation": "$\\cos\\theta$ decreases on $[0^{\\circ}, 90^{\\circ}]$; $\\cos 1^{\\circ} > \\cos 89^{\\circ}$, with $\\cos 1^{\\circ}$ near 1 and $\\cos 89^{\\circ}$ near 0."
+    },
+    {
+      "id": "atr-031",
+      "question": "If $0 \\leq \\theta < \\dfrac{\\pi}{2}$ and $p = \\sec^2\\theta$, then which one of the following is correct?",
+      "options": [
+        "$p < 1$",
+        "$p = 1$",
+        "$p > 1$",
+        "$p \\geq 1$"
+      ],
+      "answer": 3,
+      "explanation": "In $\\left[0, \\dfrac{\\pi}{2}\\right)$, $\\sec^2\\theta$ increases from $1$ to $\\infty$, so $p \\geq 1$."
+    },
+    {
+      "id": "atr-032",
+      "question": "What is the value of $\\cos 1^{\\circ}\\cos 2^{\\circ}\\cos 3^{\\circ} \\ldots \\cos 90^{\\circ}$?",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$0$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 1,
+      "explanation": "The product contains $\\cos 90^{\\circ} = 0$, hence the product is $0$."
+    },
+    {
+      "id": "atr-033",
+      "question": "If $\\tan A = \\dfrac{1 - \\cos B}{\\sin B}$, then what is $\\dfrac{2\\tan A}{1 - \\tan^2 A}$ equal to?",
+      "options": [
+        "$\\tan\\dfrac{B}{2}$",
+        "$2\\tan B$",
+        "$\\tan B$",
+        "$4\\tan B$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan A = \\dfrac{1 - \\cos B}{\\sin B} = \\tan\\dfrac{B}{2}$, so $\\dfrac{2\\tan A}{1 - \\tan^2 A} = \\tan 2A = \\tan B$."
+    },
+    {
+      "id": "atr-034",
+      "question": "What is $\\cot 15^{\\circ}\\cot 20^{\\circ}\\cot 70^{\\circ}\\cot 75^{\\circ}$ equal to?",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 2,
+      "explanation": "$\\cot 15^{\\circ} = \\tan 75^{\\circ}$ and $\\cot 20^{\\circ} = \\tan 70^{\\circ}$, so the product is $\\tan 75^{\\circ}\\tan 70^{\\circ}\\cot 70^{\\circ}\\cot 75^{\\circ} = 1$."
+    },
+    {
+      "id": "atr-035",
+      "question": "If $\\dfrac{\\sin\\theta}{\\cos\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = 2$ with $0 < \\theta < 90^{\\circ}$, then what is $\\theta$ equal to?",
+      "options": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$75^{\\circ}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{1}{\\sin\\theta\\cos\\theta} = 2$, so $\\sin 2\\theta = 1$; hence $2\\theta = 90^{\\circ}$ and $\\theta = 45^{\\circ}$."
+    },
+    {
+      "id": "atr-036",
+      "question": "In a right $\\triangle ABC$, right angled at $B$, the ratio of $AB$ to $AC$ is $1 : \\sqrt{2}$. Then $\\dfrac{2\\tan A}{1 - \\tan^2 A}$ is equal to",
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "undefined"
+      ],
+      "answer": 3,
+      "explanation": "$AB = x$, $AC = \\sqrt{2}x$ gives $BC = x$, so $\\tan A = 1$ and $1 - \\tan^2 A = 0$; the ratio is undefined."
+    },
+    {
+      "id": "atr-038",
+      "question": "If $0^{\\circ} \\leq x \\leq 90^{\\circ}$ and $\\sin x + \\sqrt{3}\\cos x = 1$, then what is the value of $x$?",
+      "options": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$90^{\\circ}$"
+      ],
+      "answer": 3,
+      "explanation": "Dividing by 2: $\\cos(x - 30^{\\circ}) = \\dfrac{1}{2}$, so $x - 30^{\\circ} = 60^{\\circ}$ and $x = 90^{\\circ}$."
+    },
+    {
+      "id": "atr-039",
+      "question": "If $\\tan A = \\sqrt{2} - 1$, then the value of $\\cosec A \\cdot \\sec A$ is equal to",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{2}}$",
+        "$\\dfrac{\\sqrt{2}}{2}$",
+        "$2\\sqrt{2}$",
+        "$\\dfrac{\\sqrt{3}}{2}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\cosec A\\sec A = \\dfrac{1 + \\tan^2 A}{\\tan A} = \\dfrac{4 - 2\\sqrt{2}}{\\sqrt{2} - 1} = 2\\sqrt{2}$."
+    },
+    {
+      "id": "atr-040",
+      "question": "If $\\tan\\theta = 3$ and $\\theta$ lies in the third quadrant, then the value of $\\sin\\theta$ is",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{10}}$",
+        "$-\\dfrac{1}{\\sqrt{10}}$",
+        "$-\\dfrac{3}{\\sqrt{10}}$",
+        "$\\dfrac{3}{\\sqrt{10}}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\sin\\theta = \\pm \\dfrac{3}{\\sqrt{10}}$; in the third quadrant $\\sin\\theta$ is negative, so $\\sin\\theta = -\\dfrac{3}{\\sqrt{10}}$."
+    },
+    {
+      "id": "atr-041",
+      "question": "The value of $\\sin 20^{\\circ}\\cos 70^{\\circ} + \\cos 20^{\\circ}\\sin 70^{\\circ}$ is",
+      "options": [
+        "$1$",
+        "$0$",
+        "$-1$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin 20^{\\circ}\\cos 70^{\\circ} + \\cos 20^{\\circ}\\sin 70^{\\circ} = \\sin(20^{\\circ} + 70^{\\circ}) = \\sin 90^{\\circ} = 1$."
+    },
+    {
+      "id": "atr-042",
+      "question": "If $\\theta$ and $\\phi$ are supplementary angles, then",
+      "options": [
+        "$\\sin\\theta = \\sin\\phi$",
+        "$\\cos\\theta = \\cos\\phi$",
+        "$\\tan\\theta = \\tan\\phi$",
+        "$\\sec\\phi = \\cosec\\theta$"
+      ],
+      "answer": 0,
+      "explanation": "$\\theta = 180^{\\circ} - \\phi$, so $\\sin\\theta = \\sin(180^{\\circ} - \\phi) = \\sin\\phi$."
+    },
+    {
+      "id": "atr-044",
+      "question": "The value of $\\sqrt{2 + \\sqrt{2 + 2\\cos 4\\theta}}$ is",
+      "options": [
+        "$2\\cos^2\\theta$",
+        "$2\\sqrt{2}\\cos\\theta$",
+        "$2\\cos\\theta$",
+        "$2$"
+      ],
+      "answer": 2,
+      "explanation": "$\\sqrt{2 + 2\\cos 4\\theta} = 2\\cos 2\\theta$, then $\\sqrt{2 + 2\\cos 2\\theta} = 2\\cos\\theta$."
+    },
+    {
+      "id": "atr-045",
+      "question": "If $\\tan A = \\dfrac{5}{6}$ and $\\tan B = \\dfrac{1}{11}$, then $A + B$ is equal to",
+      "options": [
+        "$\\dfrac{\\pi}{2}$",
+        "$\\dfrac{\\pi}{4}$",
+        "$\\dfrac{3\\pi}{4}$",
+        "$\\pi$"
+      ],
+      "answer": 1,
+      "explanation": "$\\tan(A + B) = \\dfrac{5/6 + 1/11}{1 - 5/66} = 1$, so $A + B = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "id": "atr-046",
+      "question": "The value of $\\dfrac{1}{\\sqrt{2}}(\\cos A - \\sin A)$ is",
+      "options": [
+        "$\\cos\\left(A + \\dfrac{\\pi}{3}\\right)$",
+        "$\\cos\\left(A + \\dfrac{\\pi}{2}\\right)$",
+        "$\\cos\\left(A + \\dfrac{\\pi}{4}\\right)$",
+        "$\\sin\\left(A + \\dfrac{\\pi}{4}\\right)$"
+      ],
+      "answer": 2,
+      "explanation": "$\\dfrac{1}{\\sqrt{2}}(\\cos A - \\sin A) = \\cos A\\cos\\dfrac{\\pi}{4} - \\sin A\\sin\\dfrac{\\pi}{4} = \\cos\\left(A + \\dfrac{\\pi}{4}\\right)$."
+    },
+    {
+      "id": "atr-047",
+      "question": "$\\sin\\dfrac{\\pi}{4}\\cos\\dfrac{\\pi}{12} - \\cos\\dfrac{\\pi}{4}\\sin\\dfrac{\\pi}{12}$ is equal to",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{2}}$",
+        "$\\sqrt{3}$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "answer": 3,
+      "explanation": "$\\sin\\dfrac{\\pi}{4}\\cos\\dfrac{\\pi}{12} - \\cos\\dfrac{\\pi}{4}\\sin\\dfrac{\\pi}{12} = \\sin\\left(\\dfrac{\\pi}{4} - \\dfrac{\\pi}{12}\\right) = \\sin\\dfrac{\\pi}{6} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "atr-052",
+      "question": "If $x = r\\sin\\theta\\cos\\phi$, $y = r\\sin\\theta\\sin\\phi$ and $z = r\\cos\\theta$, then $x^2 + y^2 + z^2$ is equal to",
+      "options": [
+        "$r^2\\cos\\phi$",
+        "$r^2\\sin^2\\theta\\cos^2\\phi + r^2$",
+        "$r^2$",
+        "$\\dfrac{1}{2}r$"
+      ],
+      "answer": 2,
+      "explanation": "$x^2 + y^2 + z^2 = r^2\\sin^2\\theta(\\cos^2\\phi + \\sin^2\\phi) + r^2\\cos^2\\theta = r^2$."
+    },
+    {
+      "id": "atr-054",
+      "question": "If $\\alpha + \\beta = \\dfrac{\\pi}{2}$ and $\\sin\\alpha = \\dfrac{1}{2}$, then $\\beta$ is",
+      "options": [
+        "$30^{\\circ}$",
+        "$60^{\\circ}$",
+        "$45^{\\circ}$",
+        "$22\\dfrac{1}{2}^{\\circ}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\alpha = 30^{\\circ}$, so $\\beta = 90^{\\circ} - 30^{\\circ} = 60^{\\circ}$."
+    },
+    {
+      "id": "atr-055",
+      "question": "If $\\sin x - \\cos x = 0$, then what is the value of $\\sin^4 x + \\cos^4 x$?",
+      "options": [
+        "$1$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{4}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\sin x = \\cos x$ gives $x = 45^{\\circ}$, so $\\sin^4 x + \\cos^4 x = 2 \\times \\dfrac{1}{4} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "atr-057",
+      "question": "$\\sqrt{\\dfrac{1 + \\cos x}{1 - \\cos x}}$ is equal to",
+      "options": [
+        "$\\sec x + \\tan x$",
+        "$\\cosec x + \\cot x$",
+        "$\\sec x - \\tan x$",
+        "$\\cosec x - \\cot x$"
+      ],
+      "answer": 1,
+      "explanation": "$\\sqrt{\\dfrac{1 + \\cos x}{1 - \\cos x}} = \\dfrac{1 + \\cos x}{\\sin x} = \\cosec x + \\cot x$."
+    },
+    {
+      "id": "atr-058",
+      "question": "$\\cos^4 x - \\sin^4 x$ is equal to",
+      "options": [
+        "$2\\cos^2 x - 1$",
+        "$2\\sin^2 x - 1$",
+        "$\\sin^2 x - \\cos^2 x$",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos^4 x - \\sin^4 x = (\\cos^2 x - \\sin^2 x)(\\cos^2 x + \\sin^2 x) = \\cos^2 x - \\sin^2 x = 2\\cos^2 x - 1$."
+    },
+    {
+      "id": "atr-061",
+      "question": "If $\\cos(\\alpha + \\beta) = \\dfrac{4}{5}$ and $\\sin(\\alpha - \\beta) = \\dfrac{5}{13}$, where $\\alpha, \\beta$ lie between $0$ and $\\dfrac{\\pi}{4}$, then the value of $\\tan 2\\alpha$ is",
+      "options": [
+        "$\\dfrac{56}{33}$",
+        "$\\dfrac{56}{23}$",
+        "$\\dfrac{43}{33}$",
+        "$\\dfrac{34}{33}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\tan(\\alpha + \\beta) = \\dfrac{3}{4}$ and $\\tan(\\alpha - \\beta) = \\dfrac{5}{12}$; using $\\tan 2\\alpha = \\tan[(\\alpha + \\beta) + (\\alpha - \\beta)]$ gives $\\dfrac{56}{33}$."
+    },
+    {
+      "id": "atr-064",
+      "question": "If $A + B = 45^{\\circ}$, then $(1 + \\tan A)(1 + \\tan B)$ is equal to",
+      "options": [
+        "$1$",
+        "$-1$",
+        "$2$",
+        "$-2$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan(A + B) = 1$ gives $\\tan A + \\tan B + \\tan A\\tan B = 1$, so $(1 + \\tan A)(1 + \\tan B) = 2$."
+    },
+    {
+      "id": "atr-066",
+      "question": "If $\\sec^2 x + \\tan^2 x = 7$, the value of $x$ is",
+      "options": [
+        "$15^{\\circ}$",
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$"
+      ],
+      "answer": 3,
+      "explanation": "$1 + 2\\tan^2 x = 7$, so $\\tan x = \\sqrt{3}$ and $x = 60^{\\circ}$."
+    },
+    {
+      "id": "atr-067",
+      "question": "$\\sin 3\\theta + \\cos 3\\theta$ is maximum, when $\\theta$ is",
+      "options": [
+        "$15^{\\circ}$",
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin 3\\theta + \\cos 3\\theta = \\sqrt{2}\\sin(45^{\\circ} + 3\\theta)$ is maximum when $45^{\\circ} + 3\\theta = 90^{\\circ}$, i.e. $\\theta = 15^{\\circ}$."
+    },
+    {
+      "id": "atr-068",
+      "question": "If $\\sin^2 x + \\sin^2 y + \\sin^2 z = (\\sin x + \\sin y + \\sin z)^2$, then which of the following expressions must necessarily vanish?",
+      "options": [
+        "$\\tan x + \\tan y + \\tan z$",
+        "$\\cos x + \\cos y + \\cos z$",
+        "$\\dfrac{1}{\\sin x} + \\dfrac{1}{\\sin y} + \\dfrac{1}{\\sin z}$",
+        "$\\dfrac{1}{\\cos x} + \\dfrac{1}{\\cos y} + \\dfrac{1}{\\cos z}$"
+      ],
+      "answer": 2,
+      "explanation": "The equality forces $\\sin x\\sin y + \\sin y\\sin z + \\sin z\\sin x = 0$; dividing by $\\sin x\\sin y\\sin z$ gives the required sum as $0$."
+    },
+    {
+      "id": "atr-069",
+      "question": "If $\\sin x + \\sin^2 x = 1$, then the value of $\\cos^2 x + \\cos^4 x$ is equal to",
+      "options": [
+        "$-1$",
+        "$2$",
+        "$-2$",
+        "$1$"
+      ],
+      "answer": 3,
+      "explanation": "$\\cos^2 x = 1 - \\sin^2 x = \\sin x$, so $\\cos^2 x + \\cos^4 x = \\sin x + \\sin^2 x = 1$."
+    },
+    {
+      "id": "atr-070",
+      "question": "$\\cos 35^{\\circ} + \\cos 85^{\\circ} + \\cos 155^{\\circ}$ is",
+      "options": [
+        "$0$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{2}$",
+        "$\\cos 275^{\\circ}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos 35^{\\circ} + \\cos 85^{\\circ} = 2\\cos 60^{\\circ}\\cos 25^{\\circ} = \\cos 25^{\\circ}$ and $\\cos 155^{\\circ} = -\\cos 25^{\\circ}$; the sum is $0$."
+    },
+    {
+      "id": "atr-074",
+      "question": "If $\\sin\\theta + \\cos\\theta = m$ and $\\sec\\theta + \\cosec\\theta = n$, then $n(m^2 - 1)$ is equal to",
+      "options": [
+        "$\\dfrac{1}{2m}$",
+        "$m$",
+        "$2m$",
+        "$\\dfrac{m}{2}$"
+      ],
+      "answer": 2,
+      "explanation": "$n = \\dfrac{m}{\\sin\\theta\\cos\\theta}$ and $m^2 = 1 + 2\\sin\\theta\\cos\\theta$, so $n(m^2 - 1) = 2m$."
+    },
+    {
+      "id": "atr-075",
+      "question": "If $\\cosec\\theta - \\sin\\theta = a^3$ and $\\sec\\theta - \\cos\\theta = b^3$, then $a^2b^2(a^2 + b^2)$ is equal to",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$2$",
+        "$-2$"
+      ],
+      "answer": 1,
+      "explanation": "The given conditions give $\\sin\\theta = ab^2$ and $\\cos\\theta = a^2b$; squaring and adding yields $a^2b^2(a^2 + b^2) = 1$."
+    },
+    {
+      "id": "atr-077",
+      "question": "If $\\tan\\theta + \\tan\\phi = a$ and $\\cot\\theta + \\cot\\phi = b$, then $\\cot(\\theta + \\phi)$ is equal to",
+      "options": [
+        "$\\dfrac{1}{a} + \\dfrac{1}{b}$",
+        "$\\dfrac{1}{a} - \\dfrac{1}{b}$",
+        "$a - b$",
+        "$a + b$"
+      ],
+      "answer": 1,
+      "explanation": "$\\tan\\theta\\tan\\phi = \\dfrac{a}{b}$, so $\\cot(\\theta + \\phi) = \\dfrac{1 - \\tan\\theta\\tan\\phi}{\\tan\\theta + \\tan\\phi} = \\dfrac{1}{a} - \\dfrac{1}{b}$."
+    },
+    {
+      "id": "atr-078",
+      "question": "$\\tan 75^{\\circ} - \\tan 30^{\\circ} - \\tan 75^{\\circ}\\tan 30^{\\circ}$ is equal to",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$0$",
+        "$2$"
+      ],
+      "answer": 1,
+      "explanation": "Writing $\\tan(45^{\\circ} + 30^{\\circ})$ and simplifying gives $\\tan 75^{\\circ} - \\tan 30^{\\circ} - \\tan 75^{\\circ}\\tan 30^{\\circ} = 1$."
+    },
+    {
+      "id": "atr-079",
+      "question": "The value of $\\sin^2(15^{\\circ} + A) - \\sin^2(15^{\\circ} - A)$ is equal to",
+      "options": [
+        "$\\dfrac{1}{2}\\cos 2A$",
+        "$\\dfrac{1}{2}\\sin 2A$",
+        "$\\dfrac{1}{2}\\tan 2A$",
+        "$\\cot 2A$"
+      ],
+      "answer": 1,
+      "explanation": "$\\sin^2(15^{\\circ} + A) - \\sin^2(15^{\\circ} - A) = \\sin 30^{\\circ}\\sin 2A = \\dfrac{1}{2}\\sin 2A$."
+    },
+    {
+      "id": "atr-081",
+      "question": "$2\\cos x - \\cos 3x - \\cos 5x$ is equal to",
+      "options": [
+        "$8\\cos^3 x\\sin^2 x$",
+        "$12\\cos^2 x\\sin^3 x$",
+        "$16\\cos^3 x\\sin^2 x$",
+        "$32\\cos^3 x\\sin x$"
+      ],
+      "answer": 2,
+      "explanation": "$2\\cos x - (\\cos 3x + \\cos 5x) = 2\\cos x(1 - \\cos 4x) = 4\\cos x\\sin^2 2x = 16\\cos^3 x\\sin^2 x$."
+    },
+    {
+      "id": "atr-082",
+      "question": "$\\cos 4x$ is equal to",
+      "options": [
+        "$1 + 2\\sin^2 2x$",
+        "$2\\cos^2 x$",
+        "$1 - 8\\sin^2 x\\cos^2 x$",
+        "$1 + 8\\sin^2 x\\cos^2 x$"
+      ],
+      "answer": 2,
+      "explanation": "$\\cos 4x = 1 - 2\\sin^2 2x = 1 - 2(2\\sin x\\cos x)^2 = 1 - 8\\sin^2 x\\cos^2 x$."
+    },
+    {
+      "id": "atr-084",
+      "question": "If $a\\cos\\theta - b\\sin\\theta = c$, then what is the value of $a\\sin\\theta + b\\cos\\theta$?",
+      "options": [
+        "$\\pm\\sqrt{a^2 + b^2 + c^2}$",
+        "$\\pm\\sqrt{a^2 - b^2 + c^2}$",
+        "$\\pm\\sqrt{a^2 + b^2 - c^2}$",
+        "$\\pm\\sqrt{a^2 - b^2 - c^2}$"
+      ],
+      "answer": 2,
+      "explanation": "$(a\\cos\\theta - b\\sin\\theta)^2 + (a\\sin\\theta + b\\cos\\theta)^2 = a^2 + b^2$, so $a\\sin\\theta + b\\cos\\theta = \\pm\\sqrt{a^2 + b^2 - c^2}$."
+    },
+    {
+      "id": "atr-086",
+      "question": "If $m = \\cosec x - \\sin x$ and $n = \\sec x - \\cos x$, then $\\tan x$ is equal to",
+      "options": [
+        "$\\left(\\dfrac{n}{m}\\right)^{2/3}$",
+        "$\\left(\\dfrac{n}{m}\\right)^{1/3}$",
+        "$\\left(\\dfrac{n}{m}\\right)^2$",
+        "$\\dfrac{n}{m}$"
+      ],
+      "answer": 1,
+      "explanation": "$m = \\dfrac{\\cos^2 x}{\\sin x}$ and $n = \\dfrac{\\sin^2 x}{\\cos x}$, so $\\dfrac{n}{m} = \\tan^3 x$, giving $\\tan x = \\left(\\dfrac{n}{m}\\right)^{1/3}$."
+    },
+    {
+      "id": "atr-088",
+      "question": "If $\\cos\\theta \\geq \\dfrac{1}{2}$ in the first quadrant, then which one of the following is correct?",
+      "options": [
+        "$\\theta \\leq \\dfrac{\\pi}{3}$",
+        "$\\theta \\geq \\dfrac{\\pi}{3}$",
+        "$\\theta \\leq \\dfrac{\\pi}{6}$",
+        "$\\theta \\geq \\dfrac{\\pi}{6}$"
+      ],
+      "answer": 0,
+      "explanation": "Since $\\cos\\theta$ decreases in the first quadrant, $\\cos\\theta \\geq \\dfrac{1}{2}$ gives $\\theta \\leq \\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "atr-089",
+      "question": "If $\\sin A = \\dfrac{3}{5}$ and $\\cos B = \\dfrac{12}{13}$, then the value of $\\dfrac{\\tan A - \\tan B}{1 + \\tan A\\tan B}$ is equal to",
+      "options": [
+        "$\\dfrac{23}{16}$",
+        "$\\dfrac{16}{63}$",
+        "$\\dfrac{1}{63}$",
+        "$\\dfrac{13}{63}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\tan A = \\dfrac{3}{4}$ and $\\tan B = \\dfrac{5}{12}$; the expression is $\\dfrac{3/4 - 5/12}{1 + (3/4)(5/12)} = \\dfrac{16}{63}$."
+    },
+    {
+      "id": "atr-091",
+      "question": "What is the value of $x$ in the equation $x \\cdot \\dfrac{\\cosec^2 30^{\\circ}\\sec^2 45^{\\circ}}{8\\cos^2 45^{\\circ}\\sin^2 60^{\\circ}} = \\tan^2 60^{\\circ} - \\tan^2 30^{\\circ}$?",
+      "options": [
+        "$x = 1$",
+        "$x = 2$",
+        "$x = \\dfrac{1}{2}$",
+        "$x = \\dfrac{3}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "The coefficient of $x$ is $\\dfrac{4 \\times 2}{8 \\times (1/2) \\times (3/4)} = \\dfrac{8}{3}$ and the RHS is $3 - \\dfrac{1}{3} = \\dfrac{8}{3}$, so $x = 1$."
+    },
+    {
+      "id": "atr-092",
+      "question": "Under which one of the following conditions is the trigonometrical identity $\\dfrac{\\sin x}{1 + \\cos x} = \\dfrac{1 - \\cos x}{\\sin x}$ true?",
+      "options": [
+        "$x$ is not a multiple of $360^{\\circ}$",
+        "$x$ is not an odd multiple of $180^{\\circ}$",
+        "$x$ is not a multiple of $180^{\\circ}$",
+        "None of the above"
+      ],
+      "answer": 2,
+      "explanation": "For $x = 180^{\\circ}$, $\\sin x = 0$ and $1 + \\cos x = 0$, so the identity holds for all $x$ that are not multiples of $180^{\\circ}$."
+    },
+    {
+      "id": "atr-094",
+      "question": "The value of $\\dfrac{\\sin(x + y) + \\sin(x - y) - \\sin x}{\\cos(x + y) + \\cos(x - y) - \\cos x}$ is",
+      "options": [
+        "$\\cot x$",
+        "$\\tan x$",
+        "$\\sin x$",
+        "$\\cosec x$"
+      ],
+      "answer": 1,
+      "explanation": "The numerator is $2\\sin x\\cos y - \\sin x = \\sin x(2\\cos y - 1)$ and the denominator is $2\\cos x\\cos y - \\cos x = \\cos x(2\\cos y - 1)$, giving $\\tan x$."
+    },
+    {
+      "id": "atr-096",
+      "question": "The largest hand of a clock is 42 cm long, then the distance covered by the extremity in 20 min is",
+      "options": [
+        "$88$ cm",
+        "$80$ cm",
+        "$82$ cm",
+        "$84$ cm"
+      ],
+      "answer": 0,
+      "explanation": "Angle in 20 min is $120^{\\circ} = \\dfrac{2\\pi}{3}$; $l = 42 \\times \\dfrac{2\\pi}{3} = 28\\pi = 88$ cm."
+    },
+    {
+      "id": "atr-099",
+      "question": "If $\\dfrac{x}{a} = \\sec\\theta\\cos\\phi$, $\\dfrac{y}{b} = \\sec\\theta\\sin\\phi$ and $\\dfrac{z}{c} = \\tan\\theta$, then the value of $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} - \\dfrac{z^2}{c^2}$ is",
+      "options": [
+        "$9$",
+        "$0$",
+        "$1$",
+        "$4$"
+      ],
+      "answer": 2,
+      "explanation": "$\\sec^2\\theta(\\cos^2\\phi + \\sin^2\\phi) - \\tan^2\\theta = \\sec^2\\theta - \\tan^2\\theta = 1$."
+    },
+    {
+      "id": "atr-100",
+      "question": "Which one of the following statements is correct?",
+      "options": [
+        "The squares of the tangents of the angles $30^{\\circ}$, $45^{\\circ}$, $60^{\\circ}$ are in G.P.",
+        "The squares of the sines of the angles $30^{\\circ}$, $45^{\\circ}$, $60^{\\circ}$ are in G.P.",
+        "The squares of the secants of the angles $30^{\\circ}$, $45^{\\circ}$, $60^{\\circ}$ are in A.P.",
+        "The squares of the tangents of the angles $30^{\\circ}$, $45^{\\circ}$, $60^{\\circ}$ are in A.P."
+      ],
+      "answer": 0,
+      "explanation": "$\\tan^2 30^{\\circ} = \\dfrac{1}{3}$, $\\tan^2 45^{\\circ} = 1$, $\\tan^2 60^{\\circ} = 3$ are in G.P."
+    },
+    {
+      "id": "atr-101",
+      "question": "If $A$, $B$, $C$ and $D$ are the successive angles of a cyclic quadrilateral, then what is $\\cos A + \\cos B + \\cos C + \\cos D$ equal to?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$1$",
+        "$0$"
+      ],
+      "answer": 3,
+      "explanation": "In a cyclic quadrilateral $A + C = 180^{\\circ}$ and $B + D = 180^{\\circ}$, so $\\cos C = -\\cos A$ and $\\cos D = -\\cos B$; the sum is $0$."
+    },
+    {
+      "id": "atr-102",
+      "question": "Which one of the following is correct?",
+      "options": [
+        "There is only one $\\theta$ with $0^{\\circ} < \\theta < 90^{\\circ}$ such that $\\sin\\theta = a$, where $a$ is a real number",
+        "There is more than one $\\theta$ with $0^{\\circ} < \\theta < 90^{\\circ}$ such that $\\sin\\theta = a$, where $a$ is a real number",
+        "There is no $\\theta$ with $0^{\\circ} < \\theta < 90^{\\circ}$ such that $\\sin\\theta = a$, where $a$ is a real number",
+        "There are exactly two $\\theta$'s with $0^{\\circ} < \\theta < 90^{\\circ}$ such that $\\sin\\theta = a$, where $a$ is a real number"
+      ],
+      "answer": 0,
+      "explanation": "Since $\\sin\\theta$ increases from $0$ to $1$ on $(0^{\\circ}, 90^{\\circ})$, there exists only one such $\\theta$."
+    },
+    {
+      "id": "atr-103",
+      "question": "If $\\sin(B + C - A) = \\cos(C + A - B) = \\tan(A + B - C) = 1$, then the angles $A$, $B$, $C$, which are positive acute angles, are respectively",
+      "options": [
+        "$45^{\\circ}, 80^{\\circ}, 105^{\\circ}$",
+        "$22\\dfrac{1}{2}^{\\circ}, 67\\dfrac{1}{2}^{\\circ}, 45^{\\circ}$",
+        "$20^{\\circ}, 70^{\\circ}, 90^{\\circ}$",
+        "$30^{\\circ}, 60^{\\circ}, 90^{\\circ}$"
+      ],
+      "answer": 1,
+      "explanation": "Solving $B + C - A = 90^{\\circ}$, $C + A - B = 0^{\\circ}$ and $A + B - C = 45^{\\circ}$ gives $A = 22\\dfrac{1}{2}^{\\circ}$, $B = 67\\dfrac{1}{2}^{\\circ}$, $C = 45^{\\circ}$."
+    },
+    {
+      "id": "atr-104",
+      "question": "If $A$, $B$, $C$ and $D$ be the angles of a cyclic quadrilateral taken in order, then $\\cos(180^{\\circ} + A) + \\cos(180^{\\circ} + B) + \\cos(180^{\\circ} + C) + \\cos(180^{\\circ} + D)$ is equal to",
+      "options": [
+        "$2(\\cos A + \\cos B)$",
+        "$2(\\cos A + \\cos D)$",
+        "$0$",
+        "$4\\cos A$"
+      ],
+      "answer": 2,
+      "explanation": "$\\cos(180^{\\circ} + A) = -\\cos A$ etc., so the sum is $- (\\cos A + \\cos B + \\cos C + \\cos D) = 0$."
+    },
+    {
+      "id": "atr-106",
+      "question": "The Earth takes 24 h to rotate about its own axis. Through what angle will it turn in 4 h and 12 min?",
+      "options": [
+        "$63^{\\circ}$",
+        "$64^{\\circ}$",
+        "$65^{\\circ}$",
+        "$70^{\\circ}$"
+      ],
+      "answer": 0,
+      "explanation": "Earth turns $15^{\\circ}$ per hour; in 4.2 h it turns $15 \\times 4.2 = 63^{\\circ}$."
+    },
+    {
+      "id": "atr-107",
+      "question": "Assume the Earth to be a sphere of radius $R$. What is the radius of the circle of latitude $40^{\\circ}$S?",
+      "options": [
+        "$R\\cos 40^{\\circ}$",
+        "$R\\sin 80^{\\circ}$",
+        "$R\\sin 40^{\\circ}$",
+        "$R\\tan 40^{\\circ}$"
+      ],
+      "answer": 0,
+      "explanation": "The radius of a circle of latitude equals $R\\cos$ (latitude), hence $R\\cos 40^{\\circ}$."
+    },
+    {
+      "id": "atr-108",
+      "question": "If $\\sin 3\\theta = \\cos(\\theta - 2^{\\circ})$, where $3\\theta$ and $(\\theta - 2^{\\circ})$ are acute angles, then what is the value of $\\theta$?",
+      "options": [
+        "$22^{\\circ}$",
+        "$23^{\\circ}$",
+        "$24^{\\circ}$",
+        "$25^{\\circ}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\sin 3\\theta = \\cos(\\theta - 2^{\\circ}) = \\sin(92^{\\circ} - \\theta)$, so $3\\theta = 92^{\\circ} - \\theta$ and $\\theta = 23^{\\circ}$."
+    },
+    {
+      "id": "atr-110",
+      "question": "If $A = \\dfrac{\\pi}{6}$ and $B = \\dfrac{\\pi}{3}$, then which of the following is/are correct?\nI. $\\sin A + \\sin B = \\cos A + \\cos B$\nII. $\\tan A + \\tan B = \\cot A + \\cot B$",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 2,
+      "explanation": "Both sides of I equal $\\dfrac{1 + \\sqrt{3}}{2}$ and both sides of II equal $\\dfrac{4}{\\sqrt{3}}$; hence both statements are correct."
+    },
+    {
+      "id": "atr-111",
+      "question": "For any quadrilateral $ABCD$, which of the following statements are true?\nI. $\\sin(A + B) + \\sin(C + D) = 0$\nII. $\\cos(A + B) + \\cos(C + D) = 0$",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "$A + B + C + D = 360^{\\circ}$, so $\\sin(A + B) = -\\sin(C + D)$ but $\\cos(A + B) = \\cos(C + D)$; only I is true."
+    },
+    {
+      "id": "atr-112",
+      "question": "Consider the following statements:\nI. $1^{\\circ}$ in radian measure is less than 0.03 radians.\nII. 1 radian in degree measure is greater than $45^{\\circ}$.",
+      "options": [
+        "Only II",
+        "Only I",
+        "Neither I nor II",
+        "Both I and II"
+      ],
+      "answer": 3,
+      "explanation": "$1^{\\circ} = \\dfrac{\\pi}{180} \\approx 0.017 < 0.03$, and $1$ radian $\\approx 57.3^{\\circ} > 45^{\\circ}$; hence both statements are correct."
+    },
+    {
+      "id": "atr-114",
+      "question": "If $ABC$ is a right angled triangle, then which of the following statements are correct?\nI. $\\sin(A + B) = \\sin C$\nII. $\\sin\\left(\\dfrac{A + B}{2}\\right) = \\cos\\dfrac{C}{2}$\nIII. $\\tan\\left(\\dfrac{A + B - C}{2}\\right) = \\cot C$\nIV. $\\tan\\left(\\dfrac{A - B - C}{2}\\right) = -\\cot A$",
+      "options": [
+        "I and II",
+        "I, II and III",
+        "I, II and IV",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "Using $A + B + C = 180^{\\circ}$, each statement reduces to a standard identity, so all four are correct."
+    },
+    {
+      "id": "atr-115",
+      "question": "Let $\\sin(A + B) = 1$ and $\\sin(A - B) = \\dfrac{1}{2}$, where $A, B \\in \\left[0, \\dfrac{\\pi}{2}\\right]$. What is the value of $A$?",
+      "options": [
+        "$\\dfrac{\\pi}{6}$",
+        "$\\dfrac{\\pi}{3}$",
+        "$\\dfrac{\\pi}{4}$",
+        "$\\dfrac{\\pi}{8}$"
+      ],
+      "answer": 1,
+      "explanation": "$A + B = \\dfrac{\\pi}{2}$ and $A - B = \\dfrac{\\pi}{6}$, so $2A = \\dfrac{2\\pi}{3}$ and $A = \\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "atr-116",
+      "question": "Let $\\sin(A + B) = 1$ and $\\sin(A - B) = \\dfrac{1}{2}$, where $A, B \\in \\left[0, \\dfrac{\\pi}{2}\\right]$. What is the value of $\\tan(2A + B)\\tan(2B + A)$?",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 2,
+      "explanation": "With $A = \\dfrac{\\pi}{3}$ and $B = \\dfrac{\\pi}{6}$, $\\tan(2A + B) = \\tan\\dfrac{5\\pi}{6} = -\\dfrac{1}{\\sqrt{3}}$ and $\\tan(2B + A) = \\tan\\dfrac{2\\pi}{3} = -\\sqrt{3}$; the product is $1$."
+    },
+    {
+      "id": "atr-117",
+      "question": "Let $\\sin(A + B) = 1$ and $\\sin(A - B) = \\dfrac{1}{2}$, where $A, B \\in \\left[0, \\dfrac{\\pi}{2}\\right]$. What is the value of $\\sin^2 A - \\sin^2 B$?",
+      "options": [
+        "$0$",
+        "$\\dfrac{1}{2}$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 1,
+      "explanation": "$\\sin^2\\dfrac{\\pi}{3} - \\sin^2\\dfrac{\\pi}{6} = \\dfrac{3}{4} - \\dfrac{1}{4} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "atr-118",
+      "question": "$ABC$ is an obtuse triangle and $\\tan A$, $\\tan B$ are the roots of the equation $3x^2 - 2\\sqrt{3}x + 1 = 0$. The measure of angle $C$ is",
+      "options": [
+        "$\\dfrac{\\pi}{3}$",
+        "$\\dfrac{\\pi}{2}$",
+        "$\\dfrac{2\\pi}{3}$",
+        "$\\dfrac{5\\pi}{6}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan A + \\tan B = \\dfrac{2\\sqrt{3}}{3}$ and $\\tan A\\tan B = \\dfrac{1}{3}$, so $\\tan(A + B) = \\sqrt{3}$; hence $A + B = \\dfrac{\\pi}{3}$ and $C = \\dfrac{2\\pi}{3}$."
+    },
+    {
+      "id": "atr-121",
+      "question": "The expression $\\sin^2 x + \\cos^2 x - 1 = 0$ is satisfied by how many values of $x$?",
+      "options": [
+        "Only one value of $x$",
+        "Two values of $x$",
+        "Infinite values of $x$",
+        "No value of $x$"
+      ],
+      "answer": 2,
+      "explanation": "The equation is the Pythagorean identity, valid for every value of $x$, so there are infinitely many solutions."
+    },
+    {
+      "id": "atr-122",
+      "question": "If $3\\sin x + 5\\cos x = 5$, then what is the value of $(3\\cos x - 5\\sin x)$?",
+      "options": [
+        "$0$",
+        "$2$",
+        "$3$",
+        "$5$"
+      ],
+      "answer": 2,
+      "explanation": "$(3\\sin x + 5\\cos x)^2 + (3\\cos x - 5\\sin x)^2 = 9 + 25 = 34$, so $(3\\cos x - 5\\sin x)^2 = 34 - 25 = 9$; the value is $3$."
+    },
+    {
+      "id": "atr-123",
+      "question": "If $p = a\\sin x + b\\cos x$ and $q = a\\cos x - b\\sin x$, then what is the value of $p^2 + q^2$?",
+      "options": [
+        "$a + b$",
+        "$ab$",
+        "$a^2 + b^2$",
+        "$a^2 - b^2$"
+      ],
+      "answer": 2,
+      "explanation": "$p^2 + q^2 = a^2(\\sin^2 x + \\cos^2 x) + b^2(\\cos^2 x + \\sin^2 x) = a^2 + b^2$."
+    },
+    {
+      "id": "atr-126",
+      "question": "Consider the following statements:\nI. $\\sin^2 1^{\\circ} + \\cos^2 1^{\\circ} = 1$\nII. $\\sec^2 33^{\\circ} - \\cot^2 57^{\\circ} = \\cosec^2 37^{\\circ} - \\tan^2 53^{\\circ}$",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 2,
+      "explanation": "I is the Pythagorean identity. Both sides of II equal $1$ (since $\\cot 57^{\\circ} = \\tan 33^{\\circ}$ and $\\tan 53^{\\circ} = \\cot 37^{\\circ}$)."
+    },
+    {
+      "id": "atr-127",
+      "question": "Consider the following statements:\nI. There is only one value of $x$ in the first quadrant that satisfies $\\sin x + \\cos x = 2$.\nII. There is only one value of $x$ in the first quadrant that satisfies $\\sin x - \\cos x = 0$.",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 1,
+      "explanation": "$\\sin x + \\cos x \\leq \\sqrt{2} < 2$, so I is false; $\\sin x = \\cos x$ gives only $x = \\dfrac{\\pi}{4}$, so II is true."
+    },
+    {
+      "id": "atr-129",
+      "question": "If the angle $\\theta$ is in the first quadrant and $\\tan\\theta = 3$, then what is the value of $(\\sin\\theta + \\cos\\theta)$?",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{10}}$",
+        "$\\dfrac{2}{\\sqrt{10}}$",
+        "$\\dfrac{3}{\\sqrt{10}}$",
+        "$\\dfrac{4}{\\sqrt{10}}$"
+      ],
+      "answer": 3,
+      "explanation": "$\\sin\\theta = \\dfrac{3}{\\sqrt{10}}$ and $\\cos\\theta = \\dfrac{1}{\\sqrt{10}}$, so the sum is $\\dfrac{4}{\\sqrt{10}}$."
+    },
+    {
+      "id": "atr-130",
+      "question": "If $0^{\\circ} < \\theta < 90^{\\circ}$, then all the trigonometric ratios can be obtained when",
+      "options": [
+        "only $\\sin\\theta$ is given",
+        "only $\\cos\\theta$ is given",
+        "only $\\tan\\theta$ is given",
+        "any one of the six ratios is given"
+      ],
+      "answer": 3,
+      "explanation": "For an acute angle, every ratio determines a right triangle, so any one of the six ratios suffices."
+    },
+    {
+      "id": "atr-131",
+      "question": "What is the value of $\\sin A\\cos A\\tan A + \\cos A\\sin A\\cot A$?",
+      "options": [
+        "$\\sin^2 A + \\cos^2 A$",
+        "$\\sin^2 A + \\tan^2 A$",
+        "$\\sin^2 A + \\cot^2 A$",
+        "$\\cosec^2 A + \\cot^2 A$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin A\\cos A\\tan A = \\sin^2 A$ and $\\cos A\\sin A\\cot A = \\cos^2 A$; the sum is $\\sin^2 A + \\cos^2 A$."
+    },
+    {
+      "id": "atr-132",
+      "question": "What is the value of $\\dfrac{\\sin\\theta}{1 + \\cos\\theta} + \\dfrac{1 + \\cos\\theta}{\\sin\\theta}$?",
+      "options": [
+        "$2\\cosec\\theta$",
+        "$2\\sec\\theta$",
+        "$\\sec\\theta$",
+        "$\\cosec\\theta$"
+      ],
+      "answer": 0,
+      "explanation": "$\\dfrac{2 + 2\\cos\\theta}{\\sin\\theta(1 + \\cos\\theta)} = \\dfrac{2}{\\sin\\theta} = 2\\cosec\\theta$."
+    },
+    {
+      "id": "atr-133",
+      "question": "What is the value of $\\sec^2 D - \\tan^2 D$?",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{2}{3}$",
+        "$1$",
+        "None of these"
+      ],
+      "answer": 2,
+      "explanation": "$\\sec^2 D - \\tan^2 D = 1$, by the Pythagorean identity."
+    },
+    {
+      "id": "atr-134",
+      "question": "If $\\cos A + \\cos^2 A = 1$, then what is the value of $2(\\sin^2 A + \\sin^4 A)$?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$1$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\sin^2 A = 1 - \\cos^2 A = \\cos A$, so $\\sin^2 A + \\sin^4 A = \\cos A + \\cos^2 A = 1$; the value is $2$."
+    },
+    {
+      "id": "atr-136",
+      "question": "If $a^2 = \\dfrac{1 + 2\\sin\\theta\\cos\\theta}{1 - 2\\sin\\theta\\cos\\theta}$, then what is the value of $\\dfrac{a + 1}{a - 1}$?",
+      "options": [
+        "$\\sec\\theta$",
+        "$1$",
+        "$0$",
+        "$\\tan\\theta$"
+      ],
+      "answer": 3,
+      "explanation": "$a = \\dfrac{\\sin\\theta + \\cos\\theta}{\\sin\\theta - \\cos\\theta}$, so $\\dfrac{a + 1}{a - 1} = \\dfrac{2\\sin\\theta}{2\\cos\\theta} = \\tan\\theta$."
+    },
+    {
+      "id": "atr-138",
+      "question": "Consider the following statements for $0 \\leq \\theta \\leq 90^{\\circ}$:\nI. The value of $\\sin\\theta + \\cos\\theta$ is always greater than 1.\nII. The value of $\\tan\\theta + \\cot\\theta$ is always greater than 1.",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 1,
+      "explanation": "$\\sin\\theta + \\cos\\theta = 1$ at $\\theta = 0^{\\circ}$, so I is false; by AM-GM, $\\tan\\theta + \\cot\\theta \\geq 2 > 1$, so II is true."
+    },
+    {
+      "id": "atr-139",
+      "question": "The angles $A$, $B$, $C$ and $D$ of a quadrilateral $ABCD$ are in the ratio $1 : 2 : 4 : 5$. What is the value of $\\cos(A + B)$?",
+      "options": [
+        "$0$",
+        "$\\dfrac{1}{2}$",
+        "$1$",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "The angles are $30^{\\circ}, 60^{\\circ}, 120^{\\circ}, 150^{\\circ}$, so $\\cos(A + B) = \\cos 90^{\\circ} = 0$."
+    },
+    {
+      "id": "atr-140",
+      "question": "The angles $A$, $B$, $C$ and $D$ of a quadrilateral $ABCD$ are in the ratio $1 : 2 : 4 : 5$. What is the value of $\\cosec(C - D + B)$?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 1,
+      "explanation": "$\\cosec(120^{\\circ} - 150^{\\circ} + 60^{\\circ}) = \\cosec 30^{\\circ} = 2$."
+    },
+    {
+      "id": "atr-141",
+      "question": "The angles $A$, $B$, $C$ and $D$ of a quadrilateral $ABCD$ are in the ratio $1 : 2 : 4 : 5$. Consider the following statements:\nI. $ABCD$ is a cyclic quadrilateral.\nII. $\\sin(B - A) = \\cos(D - C)$",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 3,
+      "explanation": "$A + C = 150^{\\circ} \\neq 180^{\\circ}$, so I is false; $\\sin 30^{\\circ} \\neq \\cos 30^{\\circ}$, so II is also false."
+    },
+    {
+      "id": "atr-142",
+      "question": "If $\\sin\\theta + \\cos\\theta = \\sqrt{3}$, then what is $\\tan\\theta + \\cot\\theta$ equal to?",
+      "options": [
+        "$1$",
+        "$\\sqrt{2}$",
+        "$2$",
+        "$\\sqrt{3}$"
+      ],
+      "answer": 0,
+      "explanation": "Squaring gives $\\sin\\theta\\cos\\theta = 1$, so $\\tan\\theta + \\cot\\theta = \\dfrac{1}{\\sin\\theta\\cos\\theta} = 1$."
+    },
+    {
+      "id": "atr-143",
+      "question": "What is $\\cosec(75^{\\circ} + \\theta) - \\sec(15^{\\circ} - \\theta)$ equal to?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2\\sin\\theta$",
+        "$2\\cos\\theta$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sec(15^{\\circ} - \\theta) = \\cosec(75^{\\circ} + \\theta)$, so the difference is $0$."
+    },
+    {
+      "id": "atr-144",
+      "question": "If $5\\sin\\theta + 12\\cos\\theta = 13$, then what is $5\\cos\\theta - 12\\sin\\theta$ equal to?",
+      "options": [
+        "$-2$",
+        "$-1$",
+        "$0$",
+        "$1$"
+      ],
+      "answer": 2,
+      "explanation": "$(5\\cos\\theta - 12\\sin\\theta)^2 = 5^2 + 12^2 - 13^2 = 0$, so the value is $0$."
+    },
+    {
+      "id": "atr-145",
+      "question": "If $\\sin\\theta - \\cos\\theta = 0$, then what is $\\sin^4\\theta + \\cos^4\\theta$ equal to?",
+      "options": [
+        "$1$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{4}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\theta = 45^{\\circ}$, so $\\sin^4\\theta + \\cos^4\\theta = \\dfrac{1}{4} + \\dfrac{1}{4} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "atr-148",
+      "question": "If $\\alpha$, $\\beta$ and $\\gamma$ are acute angles such that $\\sin\\alpha = \\dfrac{\\sqrt{3}}{2}$, $\\cos\\beta = \\dfrac{\\sqrt{3}}{2}$ and $\\tan\\gamma = 1$, then what is $\\alpha + \\beta + \\gamma$ equal to?",
+      "options": [
+        "$105^{\\circ}$",
+        "$120^{\\circ}$",
+        "$135^{\\circ}$",
+        "$150^{\\circ}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\alpha = 60^{\\circ}$, $\\beta = 30^{\\circ}$, $\\gamma = 45^{\\circ}$; the sum is $135^{\\circ}$."
+    },
+    {
+      "id": "atr-150",
+      "question": "If $\\triangle ABC$ is right angled at $C$, then what is $\\cos(A + B) + \\sin(A + B)$ equal to?",
+      "options": [
+        "$0$",
+        "$\\dfrac{1}{2}$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 2,
+      "explanation": "$A + B = 90^{\\circ}$, so $\\cos(A + B) + \\sin(A + B) = \\cos 90^{\\circ} + \\sin 90^{\\circ} = 1$."
+    },
+    {
+      "id": "atr-151",
+      "question": "Consider the following statements:\nI. $\\tan\\theta$ increases faster than $\\sin\\theta$ as $\\theta$ increases.\nII. The value of $\\sin\\theta + \\cos\\theta$ is always greater than 1.",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 0,
+      "explanation": "I is true; II is false since $\\sin\\theta + \\cos\\theta$ may equal 1."
+    },
+    {
+      "id": "atr-152",
+      "question": "The value of $\\cos 25^{\\circ} - \\sin 25^{\\circ}$ is",
+      "options": [
+        "positive but less than 1",
+        "positive but greater than 1",
+        "negative",
+        "$0$"
+      ],
+      "answer": 0,
+      "explanation": "Since $25^{\\circ} < 45^{\\circ}$, $\\sin 25^{\\circ} < \\cos 25^{\\circ}$, and both $\\sin 25^{\\circ}$ and $\\cos 25^{\\circ}$ are less than $1$. Hence $\\cos 25^{\\circ} - \\sin 25^{\\circ}$ is positive but less than $1$."
+    },
+    {
+      "id": "atr-153",
+      "question": "In a right angled $\\triangle ABC$, right angle at $B$, if $\\cos A = \\dfrac{4}{5}$, then what is $\\sin C$ equal to?",
+      "options": [
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{4}{5}$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{2}{5}$"
+      ],
+      "answer": 1,
+      "explanation": "In the right angled triangle, $A + C = 90^{\\circ}$, so $\\sin C = \\cos A = \\dfrac{4}{5}$."
+    },
+    {
+      "id": "atr-155",
+      "question": "If $\\sec \\theta + \\tan \\theta = 2$, then what is the value of $\\sec \\theta$?",
+      "options": [
+        "$\\dfrac{3}{2}$",
+        "$2$",
+        "$\\dfrac{5}{2}$",
+        "$\\dfrac{5}{4}$"
+      ],
+      "answer": 3,
+      "explanation": "Using $\\sec^2\\theta - \\tan^2\\theta = 1$, $\\sec\\theta - \\tan\\theta = \\dfrac{1}{\\sec\\theta + \\tan\\theta} = \\dfrac{1}{2}$. Adding the two relations, $2\\sec\\theta = \\dfrac{5}{2}$, so $\\sec\\theta = \\dfrac{5}{4}$."
+    },
+    {
+      "id": "atr-156",
+      "question": "What is $\\cosec (75^{\\circ} + \\theta) - \\sec (\\theta - 15^{\\circ}) - \\tan (55^{\\circ} + \\theta) + \\cot (35^{\\circ} - \\theta)$ equal to?",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "$\\dfrac{3}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\sec(\\theta - 15^{\\circ}) = \\sec(15^{\\circ} - \\theta) = \\cosec(90^{\\circ} - (75^{\\circ} + \\theta)) = \\cosec(75^{\\circ} + \\theta)$ and $\\cot(35^{\\circ} - \\theta) = \\tan(90^{\\circ} - (35^{\\circ} - \\theta)) = \\tan(55^{\\circ} + \\theta)$. Hence all the terms cancel and the value is $0$."
+    },
+    {
+      "id": "atr-157",
+      "question": "What is $\\sin 25^{\\circ} \\sin 35^{\\circ} \\sec 65^{\\circ} \\sec 55^{\\circ}$ equal to?",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$\\dfrac{1}{2}$",
+        "$1$"
+      ],
+      "answer": 3,
+      "explanation": "Since $25^{\\circ} + 65^{\\circ} = 90^{\\circ}$ and $35^{\\circ} + 55^{\\circ} = 90^{\\circ}$, $\\sin 25^{\\circ} = \\cos 65^{\\circ}$ and $\\sin 35^{\\circ} = \\cos 55^{\\circ}$. Hence the product is $\\cos 65^{\\circ} \\sec 65^{\\circ} \\cdot \\cos 55^{\\circ} \\sec 55^{\\circ} = 1$."
+    },
+    {
+      "id": "atr-158",
+      "question": "If $2\\cot\\theta = 3$, then what is $\\dfrac{2\\cos\\theta - \\sin\\theta}{2\\cos\\theta + \\sin\\theta}$ equal to?",
+      "options": [
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{3}{4}$"
+      ],
+      "answer": 2,
+      "explanation": "$2\\cot\\theta = 3 \\Rightarrow \\cot\\theta = \\dfrac{3}{2}$. Dividing numerator and denominator by $\\sin\\theta$, $\\dfrac{2\\cos\\theta - \\sin\\theta}{2\\cos\\theta + \\sin\\theta} = \\dfrac{2\\cot\\theta - 1}{2\\cot\\theta + 1} = \\dfrac{3 - 1}{3 + 1} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "atr-159",
+      "question": "If $\\sin\\theta \\cos\\theta = \\dfrac{1}{2}$, then what is $\\sin^6\\theta + \\cos^6\\theta$ equal to?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{1}{4}$"
+      ],
+      "answer": 3,
+      "explanation": "$\\sin^6\\theta + \\cos^6\\theta = (\\sin^2\\theta + \\cos^2\\theta)^3 - 3\\sin^2\\theta\\cos^2\\theta(\\sin^2\\theta + \\cos^2\\theta) = 1 - 3\\left(\\dfrac{1}{2}\\right)^2 = \\dfrac{1}{4}$."
+    },
+    {
+      "id": "atr-160",
+      "question": "If $\\cos x + \\sec x = 2$, then what is $\\cos^n x + \\sec^n x$ equal to, where $n$ is a positive integer?",
+      "options": [
+        "$2$",
+        "$2^{n - 2}$",
+        "$2^{n - 1}$",
+        "$2n$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos x + \\dfrac{1}{\\cos x} = 2 \\Rightarrow (\\cos x - 1)^2 = 0 \\Rightarrow \\cos x = 1$. Hence $\\cos^n x + \\sec^n x = 1 + 1 = 2$."
+    },
+    {
+      "id": "atr-162",
+      "question": "If $\\tan 8\\theta = \\cot 2\\theta$, where $0 < \\theta < \\dfrac{\\pi}{8}$, then what is the value of $\\tan 5\\theta$?",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{3}}$",
+        "$1$",
+        "$\\sqrt{3}$",
+        "$0$"
+      ],
+      "answer": 1,
+      "explanation": "$\\tan 8\\theta = \\cot 2\\theta = \\tan(90^{\\circ} - 2\\theta)$, so $8\\theta = 90^{\\circ} - 2\\theta$, giving $\\theta = 9^{\\circ}$. Hence $\\tan 5\\theta = \\tan 45^{\\circ} = 1$."
+    },
+    {
+      "id": "atr-163",
+      "question": "If $\\sin(A + B) = 1$, where $0 < B < 45^{\\circ}$, then what is $\\cos(A - B)$ equal to?",
+      "options": [
+        "$\\sin 2B$",
+        "$\\sin B$",
+        "$\\cos 2B$",
+        "$\\cos B$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin(A + B) = 1 \\Rightarrow A + B = 90^{\\circ} \\Rightarrow A = 90^{\\circ} - B$, so $\\cos(A - B) = \\cos(90^{\\circ} - 2B) = \\sin 2B$."
+    },
+    {
+      "id": "atr-164",
+      "question": "At what point of time after $3$ O'clock, hour hand and the minute hand of a clock occur at right angles for the first time?",
+      "options": [
+        "$9$ O'clock",
+        "$4$ h $37\\dfrac{1}{6}$ min",
+        "$3$ h $30\\dfrac{8}{11}$ min",
+        "$3$ h $32\\dfrac{8}{11}$ min"
+      ],
+      "answer": 3,
+      "explanation": "After $n$ O'clock, the hands are at right angles at $(5n + 15) \\times \\dfrac{12}{11}$ minutes past $n$. For $n = 3$, this gives $30 \\times \\dfrac{12}{11} = \\dfrac{360}{11} = 32\\dfrac{8}{11}$ min past $3$, i.e. $3$ h $32\\dfrac{8}{11}$ min."
+    },
+    {
+      "id": "atr-165",
+      "question": "If $\\tan\\theta + \\cot\\theta = 2$, then what is $\\sin\\theta + \\cos\\theta$ equal to?",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{\\sqrt{3}}$",
+        "$\\sqrt{2}$",
+        "$1$"
+      ],
+      "answer": 2,
+      "explanation": "$\\dfrac{\\sin\\theta}{\\cos\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = 2 \\Rightarrow \\sin\\theta\\cos\\theta = \\dfrac{1}{2}$. Hence $(\\sin\\theta + \\cos\\theta)^2 = 1 + 2\\sin\\theta\\cos\\theta = 2$, so $\\sin\\theta + \\cos\\theta = \\sqrt{2}$."
+    },
+    {
+      "id": "atr-168",
+      "question": "What is $(\\cosec x - \\sin x)(\\sec x - \\cos x)(\\tan x + \\cot x)$ equal to?",
+      "options": [
+        "$\\sin x + \\cos x$",
+        "$\\sin x - \\cos x$",
+        "$2$",
+        "$1$"
+      ],
+      "answer": 3,
+      "explanation": "$(\\cosec x - \\sin x)(\\sec x - \\cos x)(\\tan x + \\cot x) = \\dfrac{\\cos^2 x}{\\sin x} \\cdot \\dfrac{\\sin^2 x}{\\cos x} \\cdot \\dfrac{1}{\\sin x \\cos x} = 1$."
+    },
+    {
+      "id": "atr-170",
+      "question": "What is $(\\sin^2 x - \\cos^2 x)(1 - \\sin^2 x \\cos^2 x)$ equal to?",
+      "options": [
+        "$\\sin^4 x - \\cos^4 x$",
+        "$\\sin^6 x - \\cos^6 x$",
+        "$\\cos^8 x - \\sin^8 x$",
+        "$\\sin^8 x - \\cos^8 x$"
+      ],
+      "answer": 1,
+      "explanation": "Since $\\sin^6 x - \\cos^6 x = (\\sin^2 x - \\cos^2 x)(\\sin^4 x + \\sin^2 x \\cos^2 x + \\cos^4 x) = (\\sin^2 x - \\cos^2 x)(1 - \\sin^2 x \\cos^2 x)$, the given expression is equal to $\\sin^6 x - \\cos^6 x$."
+    },
+    {
+      "id": "atr-171",
+      "question": "What is $(\\sin x \\cos y + \\cos x \\sin y)(\\sin x \\cos y - \\cos x \\sin y)$ equal to?",
+      "options": [
+        "$\\cos^2 x - \\cos^2 y$",
+        "$\\cos^2 x - \\sin^2 y$",
+        "$\\sin^2 x - \\cos^2 y$",
+        "$\\sin^2 x - \\sin^2 y$"
+      ],
+      "answer": 3,
+      "explanation": "Using $(a + b)(a - b) = a^2 - b^2$ with $a = \\sin x \\cos y$ and $b = \\cos x \\sin y$, the expression is $\\sin^2 x \\cos^2 y - \\cos^2 x \\sin^2 y = \\sin^2 x(1 - \\sin^2 y) - (1 - \\sin^2 x)\\sin^2 y = \\sin^2 x - \\sin^2 y$."
+    },
+    {
+      "id": "atr-172",
+      "question": "If $A + B + C = 180^{\\circ}$, then $\\cot A \\cot B + \\cot B \\cot C + \\cot C \\cot A$ is equal to",
+      "options": [
+        "$-1$",
+        "$2$",
+        "$\\pi$",
+        "$1$"
+      ],
+      "answer": 3,
+      "explanation": "Since $A + B = 180^{\\circ} - C$, $\\cot(A + B) = \\dfrac{\\cot A \\cot B - 1}{\\cot A + \\cot B} = -\\cot C$, which simplifies to $\\cot A \\cot B + \\cot B \\cot C + \\cot C \\cot A = 1$."
+    },
+    {
+      "id": "atr-173",
+      "question": "If $\\sin x + \\cosec x = 2$, then what is $\\sin^9 x + \\cosec^9 x$ equal to?",
+      "options": [
+        "$2$",
+        "$18$",
+        "$512$",
+        "$1024$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin x + \\dfrac{1}{\\sin x} = 2 \\Rightarrow (\\sin x - 1)^2 = 0 \\Rightarrow \\sin x = 1$. Hence $\\sin^9 x + \\cosec^9 x = 1 + 1 = 2$."
+    },
+    {
+      "id": "atr-174",
+      "question": "If $\\sin x + \\cos x = p$ and $\\sin^3 x + \\cos^3 x = q$, then what is $p^3 - 3p$ equal to?",
+      "options": [
+        "$0$",
+        "$-2q$",
+        "$2q$",
+        "$4q$"
+      ],
+      "answer": 1,
+      "explanation": "$p^3 = (\\sin x + \\cos x)^3 = \\sin^3 x + \\cos^3 x + 3\\sin x \\cos x(\\sin x + \\cos x) = q + 3p\\sin x \\cos x$. Also $p^2 = 1 + 2\\sin x \\cos x$, so $\\sin x \\cos x = \\dfrac{p^2 - 1}{2}$. Hence $p^3 = q + \\dfrac{3p(p^2 - 1)}{2}$, which gives $p^3 - 3p = -2q$."
+    },
+    {
+      "id": "atr-175",
+      "question": "Consider the following statements:\nI. $\\sin 1^{\\circ} > \\sin 1$\nII. $\\cos 1^{\\circ} < \\cos 1$\nWhich of the statement(s) given above is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 3,
+      "explanation": "Since $1$ radian $= 57^{\\circ}16'22''$, we have $\\sin 1^{\\circ} < \\sin 1$ and $\\cos 1^{\\circ} > \\cos 1$. Hence neither statement is correct."
+    },
+    {
+      "id": "atr-176",
+      "question": "The value of $\\cosec^2 67^{\\circ} + \\sec^2 57^{\\circ} - \\cot^2 33^{\\circ} - \\tan^2 23^{\\circ}$ is",
+      "options": [
+        "$2\\sqrt{2}$",
+        "$2$",
+        "$\\sqrt{2}$",
+        "$0$"
+      ],
+      "answer": 1,
+      "explanation": "$\\cosec^2 67^{\\circ} = \\sec^2 23^{\\circ}$ and $\\sec^2 57^{\\circ} = \\cosec^2 33^{\\circ} = 1 + \\cot^2 33^{\\circ}$, so the expression is $(\\sec^2 23^{\\circ} - \\tan^2 23^{\\circ}) + (1 + \\cot^2 33^{\\circ} - \\cot^2 33^{\\circ}) = 1 + 1 = 2$."
+    },
+    {
+      "id": "atr-177",
+      "question": "If $\\tan(A + B) = \\sqrt{3}$ and $\\tan A = 1$, then $\\tan(A - B)$ is equal to",
+      "options": [
+        "$0$",
+        "$1$",
+        "$\\dfrac{1}{\\sqrt{3}}$",
+        "$\\sqrt{2}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan(A + B) = \\sqrt{3} \\Rightarrow A + B = 60^{\\circ}$, and $\\tan A = 1 \\Rightarrow A = 45^{\\circ}$, so $B = 15^{\\circ}$ and $\\tan(A - B) = \\tan 30^{\\circ} = \\dfrac{1}{\\sqrt{3}}$."
+    },
+    {
+      "id": "atr-178",
+      "question": "If $\\tan A + \\cot A = 4$, then $\\tan^4 A + \\cot^4 A$ is equal to",
+      "options": [
+        "$110$",
+        "$191$",
+        "$80$",
+        "$194$"
+      ],
+      "answer": 3,
+      "explanation": "$\\tan A + \\cot A = 4 \\Rightarrow \\tan^2 A + \\cot^2 A = 16 - 2 = 14$. Squaring again, $\\tan^4 A + \\cot^4 A = 14^2 - 2 = 194$."
+    },
+    {
+      "id": "atr-179",
+      "question": "$ABC$ is a triangle right angled at $B$ and $AB : BC = 3 : 4$. What is $\\sin A + \\sin B + \\sin C$ equal to?",
+      "options": [
+        "$2$",
+        "$\\dfrac{11}{5}$",
+        "$\\dfrac{12}{5}$",
+        "$3$"
+      ],
+      "answer": 2,
+      "explanation": "$AC = \\sqrt{3^2 + 4^2} = 5$, so $\\sin A = \\dfrac{4}{5}$, $\\sin B = 1$ and $\\sin C = \\dfrac{3}{5}$, giving $\\dfrac{4}{5} + 1 + \\dfrac{3}{5} = \\dfrac{12}{5}$."
+    },
+    {
+      "id": "atr-186",
+      "question": "If $\\tan\\theta + \\sec\\theta = 2$, then $\\tan\\theta$ is equal to",
+      "options": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{5}{4}$",
+        "$\\dfrac{3}{2}$",
+        "$\\dfrac{5}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sec\\theta - \\tan\\theta = \\dfrac{1}{\\sec\\theta + \\tan\\theta} = \\dfrac{1}{2}$. Hence $2\\tan\\theta = 2 - \\dfrac{1}{2} = \\dfrac{3}{2}$, so $\\tan\\theta = \\dfrac{3}{4}$."
+    },
+    {
+      "id": "atr-187",
+      "question": "$\\dfrac{\\cos\\theta}{1 - \\sin\\theta}$, where $\\theta \\neq \\dfrac{\\pi}{2}$, is equal to",
+      "options": [
+        "$\\tan(45^{\\circ} - \\theta/2)$",
+        "$\\dfrac{1 + \\sin\\theta}{\\cos\\theta}$",
+        "$\\tan\\dfrac{\\theta}{2}$",
+        "$\\dfrac{1 + \\cos\\theta}{\\sin\\theta}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{\\cos\\theta}{1 - \\sin\\theta} \\times \\dfrac{1 + \\sin\\theta}{1 + \\sin\\theta} = \\dfrac{\\cos\\theta(1 + \\sin\\theta)}{1 - \\sin^2\\theta} = \\dfrac{\\cos\\theta(1 + \\sin\\theta)}{\\cos^2\\theta} = \\dfrac{1 + \\sin\\theta}{\\cos\\theta}$."
+    },
+    {
+      "id": "atr-188",
+      "question": "If $\\tan(x + 40^{\\circ}) \\tan(x + 20^{\\circ}) \\tan 3x \\tan(70^{\\circ} - x) \\tan(50^{\\circ} - x) = 1$, then the value of $x$ is equal to",
+      "options": [
+        "$30$",
+        "$20$",
+        "$15$",
+        "$10$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan(70^{\\circ} - x) = \\cot(x + 20^{\\circ})$ and $\\tan(50^{\\circ} - x) = \\cot(x + 40^{\\circ})$, so these two factors cancel with $\\tan(x + 20^{\\circ})$ and $\\tan(x + 40^{\\circ})$. Then $\\tan 3x = 1 = \\tan 45^{\\circ}$, giving $3x = 45^{\\circ}$, i.e. $x = 15$."
+    },
+    {
+      "id": "atr-192",
+      "question": "A clock is started at noon. By $10$ minutes past $5$, through what angle has the hour hand moved?",
+      "options": [
+        "$160^{\\circ}$",
+        "$145^{\\circ}$",
+        "$150^{\\circ}$",
+        "$155^{\\circ}$"
+      ],
+      "answer": 3,
+      "explanation": "From noon to $5{:}10$ the time elapsed is $5$ h $10$ min $= \\dfrac{31}{6}$ h. The hour hand moves $30^{\\circ}$ per hour, so the angle is $\\dfrac{31}{6} \\times 30 = 155^{\\circ}$."
+    },
+    {
+      "id": "atr-193",
+      "question": "Consider the following statements:\nI. $\\sin 66^{\\circ}$ is less than $\\cos 66^{\\circ}$.\nII. $\\sin 26^{\\circ}$ is less than $\\cos 26^{\\circ}$.\nWhich of the above statement(s) is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 1,
+      "explanation": "For $45^{\\circ} < \\theta < 90^{\\circ}$, $\\sin\\theta > \\cos\\theta$, so $\\sin 66^{\\circ} > \\cos 66^{\\circ}$ and statement I is false. For $0 < \\theta < 45^{\\circ}$, $\\cos\\theta > \\sin\\theta$, so $\\sin 26^{\\circ} < \\cos 26^{\\circ}$ and statement II is true."
+    },
+    {
+      "id": "atr-195",
+      "question": "In a $\\triangle ABC$, if $A - B = \\dfrac{\\pi}{2}$, then $C + 2B$ is equal to",
+      "options": [
+        "$\\dfrac{2\\pi}{3}$",
+        "$\\dfrac{3\\pi}{4}$",
+        "$\\pi$",
+        "$\\dfrac{\\pi}{2}$"
+      ],
+      "answer": 3,
+      "explanation": "$A - B = \\dfrac{\\pi}{2} \\Rightarrow A = B + \\dfrac{\\pi}{2}$. Since $A + B + C = \\pi$, we get $B + \\dfrac{\\pi}{2} + B + C = \\pi$, so $C + 2B = \\dfrac{\\pi}{2}$."
+    },
+    {
+      "id": "atr-197",
+      "question": "If $\\tan\\theta + \\cot\\theta = \\dfrac{4}{\\sqrt{3}}$, where $0 < \\theta < \\dfrac{\\pi}{2}$, then $\\sin\\theta + \\cos\\theta$ is equal to",
+      "options": [
+        "$1$",
+        "$\\dfrac{\\sqrt{3} - 1}{2}$",
+        "$\\dfrac{\\sqrt{3} + 1}{2}$",
+        "$\\sqrt{2}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan\\theta + \\cot\\theta = \\dfrac{1}{\\sin\\theta\\cos\\theta} = \\dfrac{4}{\\sqrt{3}} \\Rightarrow \\sin\\theta\\cos\\theta = \\dfrac{\\sqrt{3}}{4}$. Hence $(\\sin\\theta + \\cos\\theta)^2 = 1 + 2\\sin\\theta\\cos\\theta = 1 + \\dfrac{\\sqrt{3}}{2} = \\dfrac{(\\sqrt{3} + 1)^2}{4}$, so $\\sin\\theta + \\cos\\theta = \\dfrac{\\sqrt{3} + 1}{2}$."
+    },
+    {
+      "id": "atr-201",
+      "question": "A person goes to a market between $4$ pm and $5$ pm. When he comes back, he finds that the hour hand and the minute hand of the clock have interchanged their positions. For how much time (approximately) was he out of his house?",
+      "options": [
+        "$55.38$ min",
+        "$55.48$ min",
+        "$55.57$ min",
+        "$55.67$ min"
+      ],
+      "answer": 0,
+      "explanation": "For the positions to interchange, the two hands together must cover $360^{\\circ}$. The hour hand moves $\\dfrac{1}{2}^{\\circ}$ per minute and the minute hand $6^{\\circ}$ per minute, so $\\left(6 + \\dfrac{1}{2}\\right)t = 360 \\Rightarrow t = \\dfrac{720}{13} \\approx 55.38$ minutes."
+    },
+    {
+      "id": "atr-202",
+      "question": "Consider the following:\nI. $\\sqrt{\\dfrac{1 - \\cos\\theta}{1 + \\cos\\theta}} = \\cosec\\theta - \\cot\\theta$\nII. $\\sqrt{\\dfrac{1 + \\cos\\theta}{1 - \\cos\\theta}} = \\cosec\\theta + \\cot\\theta$\nWhich of the above is/are identity/identities?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 2,
+      "explanation": "$\\dfrac{1 - \\cos\\theta}{1 + \\cos\\theta} = \\dfrac{(1 - \\cos\\theta)^2}{1 - \\cos^2\\theta} = \\left(\\dfrac{1 - \\cos\\theta}{\\sin\\theta}\\right)^2 = (\\cosec\\theta - \\cot\\theta)^2$, so I is an identity. Similarly, $\\dfrac{1 + \\cos\\theta}{1 - \\cos\\theta} = \\left(\\dfrac{1 + \\cos\\theta}{\\sin\\theta}\\right)^2 = (\\cosec\\theta + \\cot\\theta)^2$, so II is also an identity."
+    },
+    {
+      "id": "atr-204",
+      "question": "Consider the following statements:\nI. There exists a positive real number $m$ such that $\\cos x = m^2 + 1$.\nII. $mn \\geq m + n$, for all $m$, $n$ belonging to set of natural numbers.\nWhich of the above statement(s) is/are correct?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "answer": 3,
+      "explanation": "For a positive real $m$, $m^2 + 1 > 1$ but $\\cos x \\leq 1$, so statement I is false. Statement II fails for $m = n = 1$, so it is also false. Hence neither statement is correct."
+    }
+  ]
+}

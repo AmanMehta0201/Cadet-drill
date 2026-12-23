@@ -1,0 +1,461 @@
+{
+  "chapter": "Time and Distance",
+  "slug": "time-and-distance",
+  "questions": [
+    {
+      "id": "td-001",
+      "question": "A car completes a journey in 6 h with a speed of 50 km/h. At what speed must it travel to complete the journey in 5 h?",
+      "options": ["60 km/h", "55 km/h", "45 km/h", "61 km/h"],
+      "answer": 0,
+      "explanation": "Distance $= 50 \\times 6 = 300$ km, so the required speed is $\\dfrac{300}{5} = 60$ km/h."
+    },
+    {
+      "id": "td-002",
+      "question": "Kiran covers a certain distance at 80 km/h and returns back to the same point at 20 km/h. Then, the average speed during the whole journey is",
+      "options": ["35 km/h", "32 km/h", "30 km/h", "28 km/h"],
+      "answer": 1,
+      "explanation": "For two equal distances at $x$ and $y$ km/h, average speed $= \\dfrac{2xy}{x+y} = \\dfrac{2 \\times 80 \\times 20}{80 + 20} = 32$ km/h."
+    },
+    {
+      "id": "td-003",
+      "question": "Normally Sarita takes 3 h to travel between two stations with a constant speed. One day her speed was reduced by 12 km/h and she took 45 min more to complete the journey. Then, the distance between the two stations is",
+      "options": ["60 km", "120 km", "180 km", "95 km"],
+      "answer": 2,
+      "explanation": "Let her usual speed be $u$ km/h. Then $3u = \\dfrac{15}{4}(u - 12)$, giving $u = 60$ km/h. Distance $= 60 \\times 3 = 180$ km."
+    },
+    {
+      "id": "td-004",
+      "question": "Rani goes to school at 10 km/h and reaches the school 6 min late. Next day, she covers this distance at 12 km/h and reaches the school 9 min earlier than the scheduled time. What is the distance of her school from her house?",
+      "options": ["16 km", "12 km", "10 km", "15 km"],
+      "answer": 3,
+      "explanation": "By the formula, distance $= \\dfrac{xy(t_1 + t_2)}{y - x} = \\dfrac{10 \\times 12 \\times (6 + 9)/60}{12 - 10} = 15$ km."
+    },
+    {
+      "id": "td-005",
+      "question": "A man travels first 50 km at 25 km/h, next 40 km at 20 km/h and then 90 km at 15 km/h. His average speed (in m/s) for the whole journey is",
+      "options": ["18", "5", "10", "36"],
+      "answer": 1,
+      "explanation": "Total distance $= 50 + 40 + 90 = 180$ km; total time $= \\dfrac{50}{25} + \\dfrac{40}{20} + \\dfrac{90}{15} = 10$ h. Average speed $= 18$ km/h $= 18 \\times \\dfrac{5}{18} = 5$ m/s."
+    },
+    {
+      "id": "td-006",
+      "question": "A boy is running at a speed of $p$ km/h to cover a distance of 1 km. But due to the slippery ground, his speed is reduced by $q$ km/h $\\left( p > q \\right)$. If he takes $r$ h to cover the distance, then",
+      "options": ["$\\dfrac{1}{pq} = r$", "$\\dfrac{1}{p+q} = r$", "$r = p - q$", "$\\dfrac{1}{p-q} = r$"],
+      "answer": 3,
+      "explanation": "Actual speed $= (p - q)$ km/h, so $1 = (p - q)r$, i.e. $\\dfrac{1}{p-q} = r$."
+    },
+    {
+      "id": "td-007",
+      "question": "A train passes a telegraph post in 40 s moving at a rate of 36 km/h. Then, the length of the train is",
+      "options": ["400 m", "500 m", "450 m", "395 m"],
+      "answer": 0,
+      "explanation": "Length of train $= 40 \\times 36 \\times \\dfrac{5}{18} = 400$ m."
+    },
+    {
+      "id": "td-008",
+      "question": "A person can run around a circular path of radius 21 m in 44 s. In what time will the same person run a distance of 3 km?",
+      "options": ["18 min 40 s", "16 min 30 s", "18 min 30 s", "16 min 40 s"],
+      "answer": 3,
+      "explanation": "Distance in 44 s $= 2\\pi r = 2 \\times \\dfrac{22}{7} \\times 21 = 132$ m, so speed $= 3$ m/s. Time for 3 km $= \\dfrac{3000}{3} = 1000$ s $= 16$ min 40 s."
+    },
+    {
+      "id": "td-009",
+      "question": "A car is ahead of a scooter by 30 km. Car goes at the rate of 50 km/h and the scooter goes at the rate of 60 km/h. The scooter overtakes the car after",
+      "options": ["3 h", "3.5 h", "4 h", "$3\\dfrac{1}{4}$ h"],
+      "answer": 0,
+      "explanation": "Relative speed $= 60 - 50 = 10$ km/h, so time $= \\dfrac{30}{10} = 3$ h."
+    },
+    {
+      "id": "td-010",
+      "question": "Two towns A and B are 250 km apart. A bus starts from A to B at 6:00 am at a speed of 40 km/h. At the same time another bus starts from B to A at a speed of 60 km/h. The time of their meeting is",
+      "options": ["8:30 am", "8:00 am", "9:00 am", "9:15 am"],
+      "answer": 0,
+      "explanation": "They meet after $\\dfrac{250}{40 + 60} = 2.5$ h, i.e. 2 h 30 min after 6:00 am, which is 8:30 am."
+    },
+    {
+      "id": "td-011",
+      "question": "A train T1 leaves a place P at 5:00 am and reaches another place Q at 9:00 am. Another train T2 leaves the place Q at 7:00 am and reaches the place P at 10:30 am. The time at which the two trains cross each other is",
+      "options": ["8:26 am", "7:56 am", "8:15 am", "8:00 am"],
+      "answer": 1,
+      "explanation": "Let the trains meet $y$ h after 7:00 am. Then $\\dfrac{y + 2}{4} + \\dfrac{2y}{7} = 1$, giving $y = \\dfrac{14}{15}$ h $= 56$ min. Hence they cross at 7:56 am."
+    },
+    {
+      "id": "td-012",
+      "question": "A certain distance is covered at a certain speed. If half of the distance is covered in double time, then the ratio of the two speeds is",
+      "options": ["4 : 1", "1 : 4", "2 : 1", "1 : 2"],
+      "answer": 0,
+      "explanation": "Let $x$ km be covered in $y$ h. First speed $= \\dfrac{x}{y}$; second speed $= \\dfrac{x/2}{2y} = \\dfrac{x}{4y}$. Ratio $= \\dfrac{x}{y} : \\dfrac{x}{4y} = 4 : 1$."
+    },
+    {
+      "id": "td-013",
+      "question": "Two trains start running at the same time from two stations which are 210 km apart and going in opposite directions cross each other at a distance of 100 km from one of the stations. The ratio of their speed is",
+      "options": ["11 : 9", "10 : 11", "11 : 10", "9 : 11"],
+      "answer": 2,
+      "explanation": "In the same time, the trains cover 110 km and 100 km, so the ratio of their speeds is $110 : 100 = 11 : 10$."
+    },
+    {
+      "id": "td-014",
+      "question": "A police car is ordered to chase a speeding car that is 5 km ahead. The thief car is travelling at an average speed of 80 km/h and the police car pursues it at an average speed of 100 km/h. How long does it take for the police car to overtake the other car?",
+      "options": ["17 min", "19 min", "13 min", "15 min"],
+      "answer": 3,
+      "explanation": "The police car gains 20 km per hour, so time $= \\dfrac{5}{20} = \\dfrac{1}{4}$ h $= 15$ min."
+    },
+    {
+      "id": "td-015",
+      "question": "Points A and B are 70 km apart on a highway. A car starts from A and another car starts from B at the same time. If they travel in the same direction they meet in 7 h, but if they travel towards each other they meet in 1 h. What are the speeds of the cars?",
+      "options": ["30 km/h, 40 km/h", "36 km/h, 40 km/h", "19 km/h, 20 km/h", "40 km/h, 50 km/h"],
+      "answer": 0,
+      "explanation": "$x + y = 70$ and $x - y = 10$; solving gives $x = 40$ km/h and $y = 30$ km/h."
+    },
+    {
+      "id": "td-016",
+      "question": "Assume that the distance that a car runs on 1 L of petrol varies inversely as the square of the speed at which it is driven. It gives a run of 25 km/L at a speed of 30 km/h. At what speed should it be driven to get a run of 36 km/L?",
+      "options": ["12.5 km/h", "25 km/h", "30 km/h", "40 km/h"],
+      "answer": 1,
+      "explanation": "$A = \\dfrac{K}{v^2}$; $25 = \\dfrac{K}{30^2}$, so $K = 22500$. Then $36 = \\dfrac{22500}{v^2}$ gives $v = 25$ km/h."
+    },
+    {
+      "id": "td-017",
+      "question": "A man standing on a railway platform observes that a train going in one direction takes 4 s to pass him. Another train of same length going in the opposite direction takes 5 s to pass him. The time taken (in seconds) by the two trains to cross each other will be",
+      "options": ["$\\dfrac{32}{9}$", "$\\dfrac{33}{7}$", "$\\dfrac{40}{9}$", "$\\dfrac{49}{9}$"],
+      "answer": 2,
+      "explanation": "Speeds are $\\dfrac{l}{4}$ and $\\dfrac{l}{5}$ m/s; relative speed while moving opposite is $\\dfrac{9l}{20}$. Time $= \\dfrac{2l}{9l/20} = \\dfrac{40}{9}$ s."
+    },
+    {
+      "id": "td-018",
+      "question": "A bullock cart has to cover a distance of 80 km in 10 h. If it covers half of the journey in 3/5th time, what should be its speed to cover the remaining distance in the time left?",
+      "options": ["5 km/h", "10 km/h", "15 km/h", "18 km/h"],
+      "answer": 1,
+      "explanation": "It covers 40 km in 6 h; remaining 40 km must be covered in 4 h, so speed $= \\dfrac{40}{4} = 10$ km/h."
+    },
+    {
+      "id": "td-019",
+      "question": "By walking at $\\dfrac{3}{4}$ of his usual speed, a man reaches his office 25 min later than usual. His usual time is",
+      "options": ["60 min", "70 min", "75 min", "80 min"],
+      "answer": 2,
+      "explanation": "Required time $= \\dfrac{xt}{y - x} = \\dfrac{3 \\times 25}{4 - 3} = 75$ min."
+    },
+    {
+      "id": "td-020",
+      "question": "A train covers a distance in 50 min, if it runs at a speed of 48 km/h on an average. The speed at which the train must run to reduce the time of journey to 40 min, will be",
+      "options": ["10 km/h", "20 km/h", "40 km/h", "60 km/h"],
+      "answer": 3,
+      "explanation": "Distance $= 48 \\times \\dfrac{50}{60} = 40$ km; required speed $= \\dfrac{40}{40/60} = 60$ km/h."
+    },
+    {
+      "id": "td-021",
+      "question": "Two trains travel in the same direction at 50 km/h and 32 km/h, respectively. A man in the slower train observes that 15 s elapse before the faster train completely passes him. What is the length of the faster train?",
+      "options": ["75 m", "125 m", "150 m", "$\\dfrac{625}{3}$ m"],
+      "answer": 0,
+      "explanation": "Relative speed $= 18$ km/h $= 5$ m/s. Length $= 5 \\times 15 = 75$ m."
+    },
+    {
+      "id": "td-022",
+      "question": "A father and his son start at a point A with speeds of 12 km/h and 18 km/h, respectively and reach another point B. If his son starts 60 min after his father at A and reaches B, 60 min before his father, what is the distance between A and B?",
+      "options": ["90 km", "72 km", "36 km", "None of these"],
+      "answer": 1,
+      "explanation": "$\\dfrac{x}{12} - \\dfrac{x}{18} = 2$, giving $x = 72$ km."
+    },
+    {
+      "id": "td-023",
+      "question": "Two trains of lengths 100 m and 150 m are travelling in opposite directions at speeds of 75 km/h and 50 km/h, respectively. What is the time taken by them to cross each other?",
+      "options": ["7.4 s", "7.2 s", "7 s", "6.8 s"],
+      "answer": 1,
+      "explanation": "Relative speed $= 125$ km/h $= 125 \\times \\dfrac{5}{18}$ m/s; time $= \\dfrac{250}{125 \\times 5/18} = 7.2$ s."
+    },
+    {
+      "id": "td-024",
+      "question": "A man can walk uphill at the rate of 2.5 km/h and downhill at the rate of 3.25 km/h. If the total time required to walk a certain distance up the hill and return to the starting position is 4 h 36 min, what is the distance he walked up the hill?",
+      "options": ["3.5 km", "4.5 km", "5.5 km", "6.5 km"],
+      "answer": 3,
+      "explanation": "$\\dfrac{x}{2.5} + \\dfrac{x}{3.25} = 4\\dfrac{36}{60}$ h, giving $x = 6.5$ km."
+    },
+    {
+      "id": "td-025",
+      "question": "A boat goes 30 km upstream and 44 km downstream in 10 h. In 13 h it can go 40 km upstream and 55 km downstream. The speed of the boat in still water is",
+      "options": ["9 km/h", "8 km/h", "4 km/h", "3 km/h"],
+      "answer": 1,
+      "explanation": "Let $u$ and $v$ be the downstream and upstream speeds. Then $\\dfrac{44}{u} + \\dfrac{30}{v} = 10$ and $\\dfrac{55}{u} + \\dfrac{40}{v} = 13$. Solving gives $u = 5$, $v = 11$, so the speed in still water is $\\dfrac{5 + 11}{2} = 8$ km/h."
+    },
+    {
+      "id": "td-026",
+      "question": "A motorboat takes 2 h to travel a distance of 9 km down the current and it takes 6 h to travel the same distance against the current. What is the speed of the boat in still water (in km/h)?",
+      "options": ["3", "2", "1.5", "10"],
+      "answer": 0,
+      "explanation": "Downstream speed $= \\dfrac{9}{2} = 4.5$ km/h and upstream speed $= \\dfrac{9}{6} = 1.5$ km/h; speed in still water $= \\dfrac{4.5 + 1.5}{2} = 3$ km/h."
+    },
+    {
+      "id": "td-027",
+      "question": "Ram travels from P to Q at 10 km/h and returns at 15 km/h. Shyam travels from P to Q and returns at 12.5 km/h. If he takes 12 min less than Ram, then what is the distance between P and Q?",
+      "options": ["60 km", "45 km", "36 km", "30 km"],
+      "answer": 3,
+      "explanation": "Ram's time $= \\dfrac{d}{10} + \\dfrac{d}{15} = \\dfrac{d}{6}$ h and Shyam's time $= \\dfrac{2d}{12.5} = \\dfrac{4d}{25}$ h. $\\dfrac{d}{6} - \\dfrac{4d}{25} = \\dfrac{1}{5}$, giving $d = 30$ km."
+    },
+    {
+      "id": "td-028",
+      "question": "A person x started 5 min earlier at 60 km/h from a place P, then another person y followed him at 48 km/h, started his journey at 3:05 pm. Which of the following is/are correct?\nI. At 3:15 pm, x and y are 7 km apart.\nII. At 3:25 pm, y will overtake x",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "Up to 3:15 pm, x travels $60 \\times \\dfrac{15}{60} = 15$ km and y travels $48 \\times \\dfrac{10}{60} = 8$ km, so they are 7 km apart. Since x is faster, y will never overtake x."
+    },
+    {
+      "id": "td-029",
+      "question": "A boy walking at a speed of 20 km/h reaches his school 30 min late. Next time he increases his speed by 4 km/h but still he is late by 10 min. Which of the following statements is/are correct?\nI. The distance of the school from his home is 50 km.\nII. If he increases his speed by 10 km/h but still late by 10 min, then distance of the school will be 20 km.",
+      "options": ["Both I and II are correct", "Only I is correct", "Only II is correct", "Neither I nor II are correct"],
+      "answer": 2,
+      "explanation": "I: distance $= \\dfrac{(30 - 10)}{60} \\times \\dfrac{20 \\times 24}{4} = 40$ km, not 50 km. II: distance $= \\dfrac{20}{60} \\times \\dfrac{20 \\times 30}{10} = 20$ km, so only II is correct."
+    },
+    {
+      "id": "td-030",
+      "question": "Directions (Q. Nos. 30-31): Ramesh and Prateek start running at the same time in opposite directions from two points and after passing each other they complete their journeys in $x$ and $y$ h, respectively. Then, Speed of Ramesh : Speed of Prateek $= y : x$.\nFind the ratio of the speeds of Ramesh and Prateek, if Ramesh and Prateek completed their journeys in 16 h and 25 h after passing each other.",
+      "options": ["5 : 4", "5 : 3", "4 : 5", "3 : 5"],
+      "answer": 0,
+      "explanation": "Here $x = 16$ and $y = 25$, so speed of Ramesh : speed of Prateek $= y : x = 25 : 16 = 5 : 4$."
+    },
+    {
+      "id": "td-031",
+      "question": "What if two persons completed their journey with speeds in the ratio 7 : 9, then how much time should they have taken to complete their journey after they meet each other?",
+      "options": ["81 : 49", "$7 : 9$", "49 : 81", "14 : 18"],
+      "answer": 0,
+      "explanation": "Speed of Ramesh : speed of Prateek $= y : x = 7 : 9$, so on squaring both sides, $y^2 : x^2 = 49 : 81$. Hence the ratio of the times taken after the meeting, $x^2 : y^2 = 81 : 49$."
+    },
+    {
+      "id": "td-032",
+      "question": "A train 280 m long is moving at a speed of 60 km/h. What is the time taken by the train to cross a platform 220 m long?",
+      "options": ["45 s", "40 s", "35 s", "30 s"],
+      "answer": 3,
+      "explanation": "Distance to cover $= 280 + 220 = 500$ m; speed $= 60 \\times \\dfrac{5}{18} = \\dfrac{50}{3}$ m/s. Time $= \\dfrac{500}{50/3} = 30$ s."
+    },
+    {
+      "id": "td-033",
+      "question": "A car travels along the four sides of a square at speeds $v$, $2v$, $3v$ and $4v$, respectively. If $u$ is the average speed of the car in its travel around the square, then which one of the following is correct?",
+      "options": ["$u = 2.25v$", "$u = 3v$", "$v < u < 2v$", "$\\dfrac{v}{4} < u < \\dfrac{v}{3}$"],
+      "answer": 2,
+      "explanation": "With side $x$, $u = \\dfrac{4x}{\\dfrac{x}{v} + \\dfrac{x}{2v} + \\dfrac{x}{3v} + \\dfrac{x}{4v}} = \\dfrac{48v}{25} = 1.92v$, which lies between $v$ and $2v$."
+    },
+    {
+      "id": "td-034",
+      "question": "A car is travelling at a constant rate of 45 km/h. The distance travelled by car from 10:40 am to 1:00 pm is",
+      "options": ["165 km", "150 km", "120 km", "105 km"],
+      "answer": 3,
+      "explanation": "Time $= 2$ h 20 min $= \\dfrac{140}{60}$ h; distance $= 45 \\times \\dfrac{140}{60} = 105$ km."
+    },
+    {
+      "id": "td-035",
+      "question": "A person travels a certain distance at 3 km/h and reaches 15 min late. If he travels at 4 km/h, he reaches 15 min earlier. The distance he has to travel is",
+      "options": ["4.5 km", "6 km", "7.2 km", "12 km"],
+      "answer": 1,
+      "explanation": "$x = 3$, $y = 4$, $t_1 = t_2 = \\dfrac{15}{60}$ h; distance $= \\dfrac{3 \\times 4 \\times (15 + 15)/60}{4 - 3} = 6$ km."
+    },
+    {
+      "id": "td-036",
+      "question": "If a body covers a distance at the rate of $x$ km/h and another equal distance at the rate of $y$ km/h, then the average speed (in km/h) is",
+      "options": ["$\\dfrac{x+y}{2}$", "$xy$", "$\\dfrac{2xy}{x+y}$", "$\\dfrac{x}{y} + \\dfrac{y}{x}$"],
+      "answer": 2,
+      "explanation": "For two equal distances covered at speeds $x$ and $y$, the average speed is the harmonic mean $\\dfrac{2xy}{x+y}$."
+    },
+    {
+      "id": "td-037",
+      "question": "A sailor sails a distance of 48 km along the flow of a river in 8 h. If it takes 12 h to return the same distance, then the speed of the flow of the river is",
+      "options": ["0.5 km/h", "1 km/h", "1.5 km/h", "2 km/h"],
+      "answer": 1,
+      "explanation": "$u + v = \\dfrac{48}{8} = 6$ and $u - v = \\dfrac{48}{12} = 4$; subtracting gives $2v = 2$, so $v = 1$ km/h."
+    },
+    {
+      "id": "td-038",
+      "question": "A train running at the speed of 72 km/h goes past a pole in 15 s. What is the length of the train?",
+      "options": ["150 m", "200 m", "300 m", "350 m"],
+      "answer": 2,
+      "explanation": "Speed $= 72 \\times \\dfrac{5}{18} = 20$ m/s; length $= 20 \\times 15 = 300$ m."
+    },
+    {
+      "id": "td-039",
+      "question": "Two cars A and B start simultaneously from a certain place at the speed of 30 km/h and 45 km/h, respectively. The car B reaches the destination 2 h earlier than A. What is the distance between the starting point and destination?",
+      "options": ["90 km", "180 km", "270 km", "360 km"],
+      "answer": 1,
+      "explanation": "$\\dfrac{x}{30} - \\dfrac{x}{45} = 2$, giving $x = 180$ km."
+    },
+    {
+      "id": "td-040",
+      "question": "A man cycles with a speed of 10 km/h and reaches his office at 1:00 pm. However, when he cycles with a speed of 15 km/h, he reaches his office at 11:00 am. At what speed should he cycle, so that he reaches his office at 12 noon?",
+      "options": ["12.5 km/h", "12 km/h", "13 km/h", "13.5 km/h"],
+      "answer": 1,
+      "explanation": "Let time at 15 km/h be $t$ h; then $10(t + 2) = 15t$, giving $t = 4$ h and distance $= 60$ km. To reach at 12 noon he must cover it in 5 h, so speed $= \\dfrac{60}{5} = 12$ km/h."
+    },
+    {
+      "id": "td-041",
+      "question": "A train takes 9 s to cross a pole. If the speed of the train is 48 km/h, the length of the train is",
+      "options": ["150 m", "120 m", "90 m", "80 m"],
+      "answer": 1,
+      "explanation": "Speed $= 48 \\times \\dfrac{5}{18} = \\dfrac{40}{3}$ m/s; length $= \\dfrac{40}{3} \\times 9 = 120$ m."
+    },
+    {
+      "id": "td-042",
+      "question": "A train takes 10 s to cross a pole and 20 s to cross a platform of length 200 m. What is the length of the train?",
+      "options": ["50 m", "100 m", "150 m", "200 m"],
+      "answer": 3,
+      "explanation": "Let speed be $x$ m/s and length $y$ m. Then $y = 10x$ and $\\dfrac{y + 200}{x} = 20$, so $y + 200 = 2y$, giving $y = 200$ m."
+    },
+    {
+      "id": "td-043",
+      "question": "A train travels at a speed of 40 km/h and another train at a speed of 20 m/s. What is the ratio of speed of the first train to that of the second train?",
+      "options": ["2 : 1", "5 : 9", "5 : 3", "9 : 5"],
+      "answer": 1,
+      "explanation": "$40$ km/h $= 40 \\times \\dfrac{5}{18} = \\dfrac{100}{9}$ m/s; ratio $= \\dfrac{100/9}{20} = \\dfrac{5}{9}$, i.e. $5 : 9$."
+    },
+    {
+      "id": "td-044",
+      "question": "The distance between two points (A and B) is 110 km. X starts running from point A at a speed of 60 km/h and Y starts running from point B at a speed of 40 km/h at the same time. They meet at a point C, somewhere on the line AB. What is the ratio of AC to BC?",
+      "options": ["3 : 2", "2 : 3", "3 : 4", "4 : 3"],
+      "answer": 0,
+      "explanation": "They meet after $\\dfrac{110}{100} = 1.1$ h; then $AC = 60 \\times 1.1 = 66$ km and $BC = 110 - 66 = 44$ km, giving $AC : BC = 66 : 44 = 3 : 2$."
+    },
+    {
+      "id": "td-045",
+      "question": "A man rides one-third of the distance from A to B at the rate of $x$ km/h and the remainder at the rate of $2y$ km/h. If he had travelled at a uniform rate of $6z$ km/h, then he could have ridden from A to B and back again in the same time. Which one of the following is correct?",
+      "options": ["$z = x + y$", "$3z = x + y$", "$\\dfrac{1}{z} = \\dfrac{1}{x} + \\dfrac{1}{y}$", "$\\dfrac{1}{2z} = \\dfrac{1}{x} + \\dfrac{1}{y}$"],
+      "answer": 2,
+      "explanation": "Given time $= \\dfrac{d}{3x} + \\dfrac{d}{3y}$ and the round trip at $6z$ takes $\\dfrac{2d}{6z} = \\dfrac{d}{3z}$. Equating gives $\\dfrac{1}{z} = \\dfrac{1}{x} + \\dfrac{1}{y}$."
+    },
+    {
+      "id": "td-046",
+      "question": "In a flight of 600 km, an aircraft was slowed down due to bad weather. Its average speed for the trip was reduced by 200 km/h and the time of flight increased by 30 min. The duration of the flight is",
+      "options": ["1 h", "2 h", "3 h", "4 h"],
+      "answer": 0,
+      "explanation": "$\\dfrac{600}{x - 200} - \\dfrac{600}{x} = \\dfrac{1}{2}$, giving $x = 600$ km/h, so the duration is $\\dfrac{600}{600} = 1$ h."
+    },
+    {
+      "id": "td-047",
+      "question": "With a uniform speed, a car covers a distance in 8 h. Had the speed been increased by 4 km/h, the same distance could have been covered in 7 h and 30 min. What is the distance covered?",
+      "options": ["420 km", "480 km", "520 km", "640 km"],
+      "answer": 1,
+      "explanation": "Let distance be $x$ km. Then $\\dfrac{x}{8} + 4 = \\dfrac{x}{15/2}$, giving $x = 480$ km."
+    },
+    {
+      "id": "td-048",
+      "question": "A car travels the first one-third of a certain distance with a speed of 10 km/h, the next one-third distance with a speed of 20 km/h and the last one-third distance with a speed of 60 km/h. The average speed of the car for the whole journey is",
+      "options": ["18 km/h", "24 km/h", "30 km/h", "36 km/h"],
+      "answer": 0,
+      "explanation": "Total time $= \\dfrac{x}{30} + \\dfrac{x}{60} + \\dfrac{x}{180} = \\dfrac{x}{18}$; average speed $= \\dfrac{x}{x/18} = 18$ km/h."
+    },
+    {
+      "id": "td-049",
+      "question": "A man rows 32 km downstream and 14 km upstream, and he takes 6 h to cover each distance. What is the speed of the current?",
+      "options": ["0.5 km/h", "1 km/h", "1.5 km/h", "2 km/h"],
+      "answer": 2,
+      "explanation": "Downstream speed $= \\dfrac{32}{6}$, upstream speed $= \\dfrac{14}{6}$; current $= \\dfrac{32/6 - 14/6}{2} = 1.5$ km/h."
+    },
+    {
+      "id": "td-050",
+      "question": "A runs $1\\dfrac{2}{3}$ times as fast as B. If A gives B a start of 80 m, how far must the winning post from the starting point be so that A and B might reach it at the same time?",
+      "options": ["200 m", "300 m", "270 m", "160 m"],
+      "answer": 0,
+      "explanation": "Ratio of speeds of A and B is $\\dfrac{5}{3} : 1 = 5 : 3$. A gains 2 m in every 5 m, so to gain 80 m the winning post must be $\\dfrac{5}{2} \\times 80 = 200$ m."
+    },
+    {
+      "id": "td-051",
+      "question": "A thief is noticed by a policeman from a distance of 200 m. The thief starts running and the policeman chases him. The thief and the policeman run at the speed of 10 km/h and 11 km/h, respectively. What is the distance between them after 6 min?",
+      "options": ["100 m", "120 m", "150 m", "160 m"],
+      "answer": 0,
+      "explanation": "The policeman gains $\\dfrac{50}{3}$ m per minute, so in 6 min he gains 100 m and the distance becomes $200 - 100 = 100$ m."
+    },
+    {
+      "id": "td-052",
+      "question": "Two persons A and B start simultaneously from two places $c$ km apart and walk in the same direction. If A travels at the rate of $p$ km/h and B travels at the rate of $q$ km/h, then A has travelled before he overtakes B a distance of",
+      "options": ["$\\dfrac{qc}{p+q}$ km", "$\\dfrac{pc}{p-q}$ km", "$\\dfrac{qc}{p-q}$ km", "$\\dfrac{pc}{p+q}$ km"],
+      "answer": 1,
+      "explanation": "Time to overtake $= \\dfrac{c}{p - q}$ h, so distance travelled by A is $p \\times \\dfrac{c}{p-q} = \\dfrac{pc}{p-q}$ km."
+    },
+    {
+      "id": "td-053",
+      "question": "By increasing the speed of his car by 15 km/h, a person covers 300 km distance by taking an hour less than before. The original speed of the car was",
+      "options": ["45 km/h", "50 km/h", "60 km/h", "75 km/h"],
+      "answer": 2,
+      "explanation": "$\\dfrac{300}{x} - \\dfrac{300}{x + 15} = 1$, giving $x^2 + 15x - 4500 = 0$, so $x = 60$ km/h."
+    },
+    {
+      "id": "td-054",
+      "question": "Two trains, one is of 121 m in length at the speed of 40 km/h and the other is of 99 m in length at the speed of 32 km/h are running in opposite directions. In how much time will they be completely clear from each other from the moment they meet?",
+      "options": ["10 s", "11 s", "16 s", "21 s"],
+      "answer": 1,
+      "explanation": "Total length $= 121 + 99 = 220$ m and relative speed $= 72$ km/h $= 20$ m/s, so time $= \\dfrac{220}{20} = 11$ s."
+    },
+    {
+      "id": "td-055",
+      "question": "The speeds of three buses are in the ratio 2 : 3 : 4. The time taken by these buses to travel the same distance will be in the ratio.",
+      "options": ["2 : 3 : 4", "4 : 3 : 2", "4 : 3 : 6", "6 : 4 : 3"],
+      "answer": 3,
+      "explanation": "Time is inversely proportional to speed, so the ratio is $\\dfrac{1}{2} : \\dfrac{1}{3} : \\dfrac{1}{4} = 6 : 4 : 3$."
+    },
+    {
+      "id": "td-056",
+      "question": "Two trains are moving in the same direction at 1.5 km/min and 60 km/h, respectively. A man in the faster train observes that it takes 27 s to cross the slower train. The length of the slower train is",
+      "options": ["225 m", "230 m", "240 m", "250 m"],
+      "answer": 0,
+      "explanation": "Relative speed $= 25 - \\dfrac{50}{3} = \\dfrac{25}{3}$ m/s; length $= \\dfrac{25}{3} \\times 27 = 225$ m."
+    },
+    {
+      "id": "td-057",
+      "question": "In a race of 100 m, A beats B by 4 m and A beats C by 2 m. By how many metres (approximately) would C beat B in another 100 m race assuming C and B run with their respective speeds as in the earlier race?",
+      "options": ["2", "2.04", "2.08", "3.2"],
+      "answer": 1,
+      "explanation": "When A covers 100 m, B covers 96 m and C covers 98 m. When C covers 100 m, B covers $100 \\times \\dfrac{96}{98} = 97.96$ m, so C beats B by about 2.04 m."
+    },
+    {
+      "id": "td-058",
+      "question": "Three athletes run a 4 km race. Their speeds are in the ratio 16 : 15 : 11. When the winner wins the race, then the distance between the athlete in the second position and the athlete in the third position is",
+      "options": ["1000 m", "800 m", "750 m", "600 m"],
+      "answer": 0,
+      "explanation": "Winner's time $= \\dfrac{4}{16}$ h. In that time the second athlete covers $\\dfrac{15}{4}$ km and the third covers $\\dfrac{11}{4}$ km, so the difference is $\\dfrac{15}{4} - \\dfrac{11}{4} = 1$ km $= 1000$ m."
+    },
+    {
+      "id": "td-059",
+      "question": "A motorboat, whose speed is 15 km/h in still water goes 30 km downstream and comes back in a total of 4 h and 30 min. The speed of the stream is",
+      "options": ["4 km/h", "5 km/h", "6 km/h", "10 km/h"],
+      "answer": 1,
+      "explanation": "Let the stream speed be $y$ km/h. $\\dfrac{30}{15 + y} + \\dfrac{30}{15 - y} = \\dfrac{9}{2}$, giving $y = 5$ km/h."
+    },
+    {
+      "id": "td-060",
+      "question": "A bike consumes 20 mL of petrol per kilometre, if it is driven at a speed in the range of 25-50 km/h and consumes 40 mL of petrol per kilometre at any other speed. How much petrol is consumed by the bike in travelling a distance of 50 km, if the bike is driven at a speed of 40 km/h for the first 10 km, at a speed of 60 km/h for the next 30 km and at a speed of 30 km/h for the last 10 km?",
+      "options": ["1 L", "1.2 L", "1.4 L", "1.6 L"],
+      "answer": 3,
+      "explanation": "Petrol $= 10 \\times 20 + 30 \\times 40 + 10 \\times 20 = 200 + 1200 + 200 = 1600$ mL $= 1.6$ L."
+    },
+    {
+      "id": "td-061",
+      "question": "A passenger train takes 1 h less for a journey of 120 km, if its speed is increased by 10 km/h from its usual speed. What is its usual speed?",
+      "options": ["50 km/h", "40 km/h", "35 km/h", "30 km/h"],
+      "answer": 3,
+      "explanation": "$\\dfrac{120}{x} - \\dfrac{120}{x + 10} = 1$, giving $x^2 + 10x - 1200 = 0$, so $x = 30$ km/h."
+    },
+    {
+      "id": "td-062",
+      "question": "A man walking at 5 km/h noticed that a 225 m long train coming in the opposite direction crossed him in 9 s. The speed of the train is",
+      "options": ["75 km/h", "80 km/h", "85 km/h", "90 km/h"],
+      "answer": 2,
+      "explanation": "Relative speed $= \\dfrac{0.225 \\times 3600}{9} = 90$ km/h, so the train's speed $= 90 - 5 = 85$ km/h."
+    },
+    {
+      "id": "td-063",
+      "question": "A cyclist moves non-stop from A to B, a distance of 14 km, at a certain average speed. If his average speed reduces by 1 km/h, then he takes 20 min more to cover the same distance. The original average speed of the cyclist is",
+      "options": ["5 km/h", "6 km/h", "7 km/h", "None of these"],
+      "answer": 2,
+      "explanation": "$\\dfrac{14}{x - 1} - \\dfrac{14}{x} = \\dfrac{1}{3}$, giving $x^2 - x - 42 = 0$, so $x = 7$ km/h."
+    },
+    {
+      "id": "td-064",
+      "question": "In a race of 1000 m, A beats B by 100 m or 10 s. If they start a race of 1000 m simultaneously from the same point and if B gets injured after running 50 m less than half the race length and due to which his speed gets halved, then by how much time will A beat B?",
+      "options": ["65 s", "60 s", "50 s", "45 s"],
+      "answer": 0,
+      "explanation": "B's speed is $\\dfrac{100}{10} = 10$ m/s. B is injured after 450 m, so B's time $= \\dfrac{450}{10} + \\dfrac{550}{5} = 155$ s. A's speed $= \\dfrac{1000}{900} \\times 10 = \\dfrac{100}{9}$ m/s, so A's time is 90 s. A beats B by $155 - 90 = 65$ s."
+    },
+    {
+      "id": "td-065",
+      "question": "In a race A, B and C take part. A beats B by 30 m, B beats C by 20 m and A beats C by 48 m. Which of the following is/are correct?\nI. The length of the race is 300 m.\nII. The speeds of A, B and C are in the ratio 50 : 45 : 42.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "If the race length is $x$ m, then $\\dfrac{x - 30}{x - 48} = \\dfrac{x}{x - 20}$, giving $x = 300$ m. The speeds are in the ratio $300 : 270 : 252 = 50 : 45 : 42$, so both statements are correct."
+    }
+  ]
+}

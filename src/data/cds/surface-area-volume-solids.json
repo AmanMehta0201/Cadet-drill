@@ -1,0 +1,1063 @@
+{
+  "chapter": "Surface Area and Volume of Solids",
+  "slug": "surface-area-volume-solids",
+  "questions": [
+    {
+      "id": "surface-area-volume-solids-001",
+      "question": "Three equal cubes are placed adjacently in a row. The ratio of total surface area of the new cuboid to that of the sum of the surface areas of the three cubes is",
+      "options": ["$3:1$", "$6:5$", "$7:9$", "$6:7$"],
+      "answer": 2,
+      "explanation": "Let $a$ be the edge of each cube. Sum of surface areas of the three cubes $= 3 \\times 6a^2 = 18a^2$. The resulting cuboid has $l = 3a$, $b = a$, $h = a$, so its total surface area is $2(3a^2 + a^2 + 3a^2) = 14a^2$. Required ratio $= 14a^2 : 18a^2 = 7 : 9$."
+    },
+    {
+      "id": "surface-area-volume-solids-002",
+      "question": "If the side of a cube is increased by $12\\%$, by how much per cent does its volume increase?",
+      "options": ["$35.2\\%$", "$40.5\\%$", "$45.0\\%$", "$42.4\\%$"],
+      "answer": 1,
+      "explanation": "On increasing the side by $12\\%$, the volume becomes $(1.12)^3 = 1.404928$ times the original, i.e. an increase of about $40.5\\%$."
+    },
+    {
+      "id": "surface-area-volume-solids-003",
+      "question": "The curved surface area of a cylinder is $1320\\text{ cm}^2$ and its base has diameter 21 cm, then the height of the cylinder is",
+      "options": ["$10$ cm", "$20$ cm", "$22$ cm", "$25$ cm"],
+      "answer": 1,
+      "explanation": "Here radius $r = \\dfrac{21}{2}$ cm. As $2\\pi rh = 1320$, we get $2 \\times \\dfrac{22}{7} \\times \\dfrac{21}{2} \\times h = 1320$, giving $h = 20$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-004",
+      "question": "A cylindrical vessel can hold 154 g of water. If the radius of its base is 3.5 cm and $1\\text{ cm}^3$ of water weighs 1 g, the depth of the water is",
+      "options": ["$2$ cm", "$3$ cm", "$4$ cm", "$5$ cm"],
+      "answer": 2,
+      "explanation": "Volume of water $= 154\\text{ cm}^3$. Then $\\dfrac{22}{7} \\times (3.5)^2 \\times h = 154$, which gives $h = 4$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-005",
+      "question": "The curved surface area of a cylindrical pillar is $264\\text{ m}^2$ and its volume is $924\\text{ m}^3$. The diameter of the pillar is",
+      "options": ["$3$ m", "$6$ m", "$7$ m", "$14$ m"],
+      "answer": 3,
+      "explanation": "Given $2\\pi rh = 264$ and $\\pi r^2 h = 924$. Dividing, $r = \\dfrac{2 \\times 924}{264} = 7$ m, so the diameter of the pillar is 14 m."
+    },
+    {
+      "id": "surface-area-volume-solids-006",
+      "question": "How many metres of cloth 50 m wide will be required to make a conical tent, the radius of whose base is 7 m and whose height is 24 m?",
+      "options": ["$9$ m", "$11$ m", "$12$ m", "$13$ m"],
+      "answer": 1,
+      "explanation": "Slant height $l = \\sqrt{7^2 + 24^2} = 25$ m. Curved surface area $= \\pi rl = \\dfrac{22}{7} \\times 7 \\times 25 = 550\\text{ m}^2$. Length of cloth $= \\dfrac{550}{50} = 11$ m."
+    },
+    {
+      "id": "surface-area-volume-solids-007",
+      "question": "The radius and height of a right circular cone are in the ratio of $5:12$ and its volume is $2512\\text{ cm}^3$. The slant height of the cone is",
+      "options": ["$24$ cm", "$25$ cm", "$26$ cm", "$27$ cm"],
+      "answer": 2,
+      "explanation": "Let $r = 5x$ and $h = 12x$. Then $\\dfrac{1}{3} \\times 3.14 \\times (5x)^2 \\times 12x = 2512$, so $x^3 = 8$ and $x = 2$. Hence $r = 10$ cm and $h = 24$ cm, giving $l = \\sqrt{10^2 + 24^2} = 26$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-008",
+      "question": "If the height of a cone is doubled, then its volume is increased by",
+      "options": ["$100\\%$", "$200\\%$", "$300\\%$", "$400\\%$"],
+      "answer": 0,
+      "explanation": "For a fixed radius, $V = \\dfrac{1}{3}\\pi r^2 h$ varies with height alone; doubling the height doubles the volume, an increase of $100\\%$."
+    },
+    {
+      "id": "surface-area-volume-solids-009",
+      "question": "If the surface areas of two spheres are in the ratio of $4:25$, then the ratio of their volumes is",
+      "options": ["$2:25$", "$4:75$", "$8:125$", "$16:125$"],
+      "answer": 2,
+      "explanation": "Surface areas are proportional to the square of the radius, so the radii are in the ratio $\\sqrt{4}:\\sqrt{25} = 2:5$, and hence the volumes are in the ratio $2^3:5^3 = 8:125$."
+    },
+    {
+      "id": "surface-area-volume-solids-010",
+      "question": "A cone and a cylinder are of the same height. Their radii of the bases are in the ratio of $2:1$. The ratio of their volumes is",
+      "options": ["$2:1$", "$3:2$", "$4:3$", "$1:3$"],
+      "answer": 2,
+      "explanation": "Let the cone radius be $2x$ and the cylinder radius $x$ with common height $h$. Then $\\dfrac{V_{\\text{cone}}}{V_{\\text{cylinder}}} = \\dfrac{\\frac{1}{3}\\pi(2x)^2 h}{\\pi x^2 h} = \\dfrac{4}{3}$, i.e. $4:3$."
+    },
+    {
+      "id": "surface-area-volume-solids-011",
+      "question": "If the height and diameter of a right circular cylinder are 32 cm and 6 cm respectively, then the radius of the sphere whose volume is equal to the volume of the cylinder is",
+      "options": ["$3$ cm", "$4$ cm", "$6$ cm", "$8$ cm"],
+      "answer": 2,
+      "explanation": "$\\dfrac{4}{3}\\pi R^3 = \\pi(3)^2(32) \\Rightarrow R^3 = 216 \\Rightarrow R = 6$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-012",
+      "question": "Two solid spheres of gold having diameters 3 cm and 4 cm are molten and then cast into one big sphere of gold. If the radius of this sphere is $x$, then what is the value of $x^3$?",
+      "options": ["$125\\text{ cm}^3$", "$15.625\\text{ cm}^3$", "$11.375\\text{ cm}^3$", "$9.875\\text{ cm}^3$"],
+      "answer": 2,
+      "explanation": "$x^3 = \\left(\\dfrac{3}{2}\\right)^3 + 2^3 = \\dfrac{27}{8} + 8 = \\dfrac{91}{8} = 11.375\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-013",
+      "question": "The total surface area of a cone, whose slant height is equal to the radius $R$ of its base, is $S$. If $A$ is the area of a circle of radius $2R$, then which one of the following is correct?",
+      "options": ["$A = S$", "$A = 2S$", "$A = S/2$", "$A = 4S$"],
+      "answer": 1,
+      "explanation": "As the slant height equals the base radius, $S = \\pi R(R + R) = 2\\pi R^2$. Also $A = \\pi(2R)^2 = 4\\pi R^2 = 2S$."
+    },
+    {
+      "id": "surface-area-volume-solids-014",
+      "question": "A cylinder having base of circumference 60 cm is rolling without sliding at a rate of 5 rounds per second. How much distance will the cylinder roll in 5 s?",
+      "options": ["$15$ m", "$1.5$ m", "$30$ m", "$3$ m"],
+      "answer": 0,
+      "explanation": "In one round the distance covered is 60 cm. In one second it covers $60 \\times 5 = 300$ cm, so in 5 s it covers $300 \\times 5 = 1500$ cm $= 15$ m."
+    },
+    {
+      "id": "surface-area-volume-solids-015",
+      "question": "27 drops of water form a big drop of water. If the radius of each smaller drop is 0.2 cm, then what is the radius of the bigger drop?",
+      "options": ["$0.4$ cm", "$0.6$ cm", "$0.8$ cm", "$1.0$ cm"],
+      "answer": 1,
+      "explanation": "By the given condition, $27 \\times \\dfrac{4}{3}\\pi(0.2)^3 = \\dfrac{4}{3}\\pi R^3$, so $R^3 = 27 \\times (0.2)^3$ and $R = 0.6$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-016",
+      "question": "A circus tent is made of canvas and is in the form of a right circular cylinder and a right circular cone above it, the diameter and height of the cylindrical part of the tent are 126 m and 5 m, respectively. The total height of the tent is 21 m. Then, the cost of the canvas used for the tent at the rate of ` 12 per $\\text{m}^2$ is",
+      "options": ["` 14850", "` 168200", "` 178200", "` 112000"],
+      "answer": 2,
+      "explanation": "Common radius $= 63$ m. Curved surface area of the cylindrical part $= 2 \\times \\dfrac{22}{7} \\times 63 \\times 5 = 1980\\text{ m}^2$; cone height $= 21 - 5 = 16$ m and slant height $= \\sqrt{63^2 + 16^2} = 65$ m, so the curved surface area of the conical part $= \\dfrac{22}{7} \\times 63 \\times 65 = 12870\\text{ m}^2$. Total canvas $= 14850\\text{ m}^2$ and cost $= 14850 \\times 12 = ` 178200$."
+    },
+    {
+      "id": "surface-area-volume-solids-017",
+      "question": "A solid sphere of radius 6 cm is melted into a hollow cylinder of uniform thickness. If the external radius of the base of the cylinder is 5 cm and its height is 32 cm, the uniform thickness of the cylinder is",
+      "options": ["$1.5$ cm", "$3$ cm", "$1.2$ cm", "$1$ cm"],
+      "answer": 3,
+      "explanation": "Volume of the sphere $= \\dfrac{4}{3}\\pi(6)^3 = 288\\pi$. This equals the volume of the hollow cylinder $\\pi \\times 32(25 - r^2)$, giving $r = 4$ cm. Hence thickness $= 5 - 4 = 1$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-019",
+      "question": "A tent is of the shape of a right circular cylinder up to a height of 3 m and then becomes a right circular cone with a maximum height of 13.5 m above the ground. The cost of painting the inner side of the tent at the rate of ` 2 per $\\text{m}^2$, if the radius of the base is 14 m, is",
+      "options": ["` 2048", "` 2068", "` 2008", "` 2088"],
+      "answer": 1,
+      "explanation": "Height of the cone $= 13.5 - 3 = 10.5$ m, so its slant height $= \\sqrt{10.5^2 + 14^2} = 17.5$ m. Curved surface areas: cylinder $2 \\times \\dfrac{22}{7} \\times 14 \\times 3 = 264\\text{ m}^2$ and cone $\\dfrac{22}{7} \\times 14 \\times 17.5 = 770\\text{ m}^2$; total $= 1034\\text{ m}^2$. Cost of painting $= 1034 \\times 2 = ` 2068$."
+    },
+    {
+      "id": "surface-area-volume-solids-020",
+      "question": "A container is in the form of a right circular cylinder surmounted by a hemisphere of the same radius 15 cm as the cylinder. If the volume of the container is $32400\\pi\\text{ cm}^3$, then the height $h$ of the container satisfies which one of the following?",
+      "options": ["$135\\text{ cm} < h < 150\\text{ cm}$", "$140\\text{ cm} < h < 147\\text{ cm}$", "$145\\text{ cm} < h < 148\\text{ cm}$", "$139\\text{ cm} < h < 145\\text{ cm}$"],
+      "answer": 0,
+      "explanation": "Let the height of the cylinder be $H$. Then $\\dfrac{2}{3}\\pi(15)^3 + \\pi(15)^2 H = 32400\\pi$, giving $H = 134$ cm. Hence the height of the container $= 15 + 134 = 149$ cm, which lies between 135 and 150 cm."
+    },
+    {
+      "id": "surface-area-volume-solids-021",
+      "question": "A conical flask of base radius $r$ and height $h$ is full of milk. The milk is now poured into a cylindrical flask of radius $2r$. What is the height to which the milk will rise in the flask?",
+      "options": ["$\\dfrac{h}{3}$", "$\\dfrac{h}{6}$", "$\\dfrac{h}{9}$", "$\\dfrac{h}{12}$"],
+      "answer": 3,
+      "explanation": "Volume of milk $= \\dfrac{1}{3}\\pi r^2 h$. If the rise in the cylindrical flask is $H$, then $\\dfrac{1}{3}\\pi r^2 h = \\pi(2r)^2 H$, so $H = \\dfrac{h}{12}$."
+    },
+    {
+      "id": "surface-area-volume-solids-022",
+      "question": "The radius and height of a right circular cone are in the ratio $3:4$ and its volume is $96\\pi\\text{ cm}^3$. What is the lateral surface area?",
+      "options": ["$24\\pi\\text{ cm}^2$", "$36\\pi\\text{ cm}^2$", "$48\\pi\\text{ cm}^2$", "$60\\pi\\text{ cm}^2$"],
+      "answer": 3,
+      "explanation": "Let radius be $3x$ and height $4x$. Then $\\dfrac{1}{3}\\pi(3x)^2(4x) = 96\\pi \\Rightarrow x^3 = 8 \\Rightarrow x = 2$. Thus $r = 6$ cm, $h = 8$ cm, $l = \\sqrt{36+64} = 10$ cm, and the lateral surface area $= \\pi rl = 60\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-023",
+      "question": "What is the number of wax balls, each of radius 1 cm, that can be moulded out of a sphere of radius 8 cm?",
+      "options": ["$256$", "$512$", "$768$", "$1024$"],
+      "answer": 1,
+      "explanation": "Number of balls $= \\dfrac{\\frac{4}{3}\\pi(8)^3}{\\frac{4}{3}\\pi(1)^3} = 8^3 = 512$."
+    },
+    {
+      "id": "surface-area-volume-solids-024",
+      "question": "10 cylindrical pillars of a building have to be painted. The diameter of each pillar is 70 cm and the height is 4 m. What is the cost of painting at the rate of ` 5 per $\\text{m}^2$?",
+      "options": ["` 400", "` 440", "` 480", "` 500"],
+      "answer": 1,
+      "explanation": "Radius $= 0.35$ m. Surface area of 10 pillars $= 10 \\times 2\\pi rh = 10 \\times 2 \\times \\dfrac{22}{7} \\times 0.35 \\times 4 = 88\\text{ m}^2$. Cost $= 88 \\times 5 = ` 440$."
+    },
+    {
+      "id": "surface-area-volume-solids-025",
+      "question": "The radii of the circular ends of a bucket of height 40 cm are of lengths 35 cm and 14 cm. What is the volume of the bucket?",
+      "options": ["$60060\\text{ cm}^3$", "$70040\\text{ cm}^3$", "$80080\\text{ cm}^3$", "$80160\\text{ cm}^3$"],
+      "answer": 2,
+      "explanation": "Volume of the frustum $= \\dfrac{22}{7} \\times \\dfrac{40}{3}(35^2 + 14^2 + 35 \\times 14) = \\dfrac{880}{21} \\times 1911 = 80080\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-026",
+      "question": "If $S$ is the total surface area of a cube and $V$ is its volume, then which one of the following is correct?",
+      "options": ["$V^3 = 216S^2$", "$S^3 = 216V^2$", "$S^3 = 6V^2$", "$S^2 = 36V^3$"],
+      "answer": 1,
+      "explanation": "For a cube of side $a$, $S = 6a^2$ and $V = a^3$, so $S^3 = 216a^6 = 216V^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-027",
+      "question": "A cylindrical tank 7 m in diameter contains water to a depth of 4 m. What is the total area of wetted surface?",
+      "options": ["$110.5\\text{ m}^2$", "$126.5\\text{ m}^2$", "$131.5\\text{ m}^2$", "$136.5\\text{ m}^2$"],
+      "answer": 1,
+      "explanation": "Wetted surface $= 2\\pi rh + \\pi r^2 = \\dfrac{22}{7}(28 + 12.25) = 126.5\\text{ m}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-028",
+      "question": "The radii of two cylinders are in the ratio $2:3$ and their curved surface areas are in the ratio $5:3$. What is the ratio of their volumes?",
+      "options": ["$20:27$", "$10:9$", "$9:10$", "$27:20$"],
+      "answer": 1,
+      "explanation": "$\\dfrac{2\\pi r_1 h_1}{2\\pi r_2 h_2} = \\dfrac{5}{3} \\Rightarrow \\dfrac{2}{3} \\times \\dfrac{h_1}{h_2} = \\dfrac{5}{3} \\Rightarrow \\dfrac{h_1}{h_2} = \\dfrac{5}{2}$. Volume ratio $= \\dfrac{r_1^2 h_1}{r_2^2 h_2} = \\dfrac{4}{9} \\times \\dfrac{5}{2} = \\dfrac{10}{9}$."
+    },
+    {
+      "id": "surface-area-volume-solids-029",
+      "question": "A cylindrical vessel of height 10 cm has base radius 60 cm. If $d$ is the diameter of a spherical vessel of equal volume, then what is the value of $d$?",
+      "options": ["$30$ cm", "$60$ cm", "$90$ cm", "$120$ cm"],
+      "answer": 1,
+      "explanation": "Equating volumes, $\\pi(60)^2(10) = \\dfrac{4}{3}\\pi\\left(\\dfrac{d}{2}\\right)^3 = \\dfrac{\\pi d^3}{6}$, giving $d^3 = 216000$ and $d = 60$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-030",
+      "question": "A hollow sphere of internal and external diameters 4 cm and 8 cm, respectively, is melted into a cone of base diameter 8 cm. The height of the cone is",
+      "options": ["$11$ cm", "$12$ cm", "$14$ cm", "$16$ cm"],
+      "answer": 2,
+      "explanation": "Metal volume $= \\dfrac{4}{3}\\pi(4^3 - 2^3) = \\dfrac{4}{3} \\times 56\\pi\\text{ cm}^3$. For the cone, $\\dfrac{1}{3}\\pi(4)^2 h = \\dfrac{4}{3} \\times 56\\pi$, giving $h = 14$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-031",
+      "question": "If the diameter of a sphere is doubled, how does its surface area change?",
+      "options": ["It increases two times", "It increases three times", "It increases four times", "It increases eight times"],
+      "answer": 2,
+      "explanation": "Surface area is proportional to the square of the radius; doubling the diameter doubles the radius, so the surface area increases four times."
+    },
+    {
+      "id": "surface-area-volume-solids-032",
+      "question": "A cistern 6 m long and 4 m wide contains water to a depth of 1.25 m. What is the area of wetted surface?",
+      "options": ["$40\\text{ m}^2$", "$45\\text{ m}^2$", "$49\\text{ m}^2$", "$73\\text{ m}^2$"],
+      "answer": 2,
+      "explanation": "Wetted surface $= 2h(l + b) + lb = 2 \\times 1.25 \\times 10 + 24 = 25 + 24 = 49\\text{ m}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-033",
+      "question": "The outer and inner diameters of a circular pipe are 6 cm and 4 cm, respectively. If its length is 10 cm, then what is the total surface area in $\\text{cm}^2$?",
+      "options": ["$35\\pi$", "$110\\pi$", "$150\\pi$", "None of these"],
+      "answer": 1,
+      "explanation": "With $R = 3$ cm, $r = 2$ cm and $h = 10$ cm, total surface area $= 2\\pi[(R+r)h + R^2 - r^2] = 2\\pi[50 + 5] = 110\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-034",
+      "question": "A toy is in the form of a cone mounted on a hemisphere such that the diameter of the base of the cone is equal to that of the hemisphere. If the diameter of the base of the cone is 6 cm and its height is 4 cm, what is the surface area in $\\text{cm}^2$ of the toy? (Take $\\pi = 3.14$)",
+      "options": ["93.62", "103.62", "113.62", "115.50"],
+      "answer": 1,
+      "explanation": "For the cone, $r = 3$ cm and $l = \\sqrt{3^2 + 4^2} = 5$ cm, so its curved surface area is $3.14 \\times 3 \\times 5 = 47.1\\text{ cm}^2$; the curved surface area of the hemisphere is $2 \\times 3.14 \\times 3^2 = 56.52\\text{ cm}^2$. Total $= 47.1 + 56.52 = 103.62\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-035",
+      "question": "A solid cylinder of height 9 m has its curved surface area equal to one-third of the total surface area. What is the radius of the base?",
+      "options": ["$9$ m", "$18$ m", "$27$ m", "$30$ m"],
+      "answer": 1,
+      "explanation": "$2\\pi rh = \\dfrac{1}{3} \\times 2\\pi r(r + h)$. With $h = 9$ m, $27 = r + 9$, giving $r = 18$ m."
+    },
+    {
+      "id": "surface-area-volume-solids-036",
+      "question": "The volume of a sphere is 8 times that of another sphere. What is the ratio of their surface areas?",
+      "options": ["$8:1$", "$4:1$", "$2:1$", "$4:3$"],
+      "answer": 1,
+      "explanation": "Volumes in the ratio $8:1$ give radii in the ratio $2:1$, and hence surface areas in the ratio $2^2:1^2 = 4:1$."
+    },
+    {
+      "id": "surface-area-volume-solids-037",
+      "question": "The dimensions of a field are $12\\text{ m} \\times 10\\text{ m}$. A pit 5 m long, 4 m wide and 2 m deep is dug in one corner of the field and the Earth removed has been evenly spread over the remaining area of the field. The level of the field is raised by",
+      "options": ["30 cm", "35 cm", "38 cm", "40 cm"],
+      "answer": 3,
+      "explanation": "Volume of Earth $= 5 \\times 4 \\times 2 = 40\\text{ m}^3$; area on which it is spread $= 120 - 20 = 100\\text{ m}^2$. Rise $= \\dfrac{40}{100} = 0.4$ m $= 40$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-038",
+      "question": "A cube of 9 cm edge is immersed completely in a rectangular vessel containing water. If the dimensions of the base are 15 cm and 12 cm, then the rise in water level in the vessel is",
+      "options": ["4.05 cm", "4 cm", "3.5 cm", "3 cm"],
+      "answer": 0,
+      "explanation": "$15 \\times 12 \\times x = 9^3 \\Rightarrow x = \\dfrac{729}{180} = 4.05$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-039",
+      "question": "From a solid cube of edge 3 m, a solid of largest sphere is curved out. What is the volume of solid left?",
+      "options": ["$(27 - 2.25\\pi)\\text{ m}^3$", "$(27 - 4.5\\pi)\\text{ m}^3$", "$2.25\\pi\\text{ m}^3$", "$4.5\\pi\\text{ m}^3$"],
+      "answer": 1,
+      "explanation": "The largest sphere has radius 1.5 m. Volume of the sphere $= \\dfrac{4}{3}\\pi(1.5)^3 = 4.5\\pi\\text{ m}^3$, so the volume left is $27 - 4.5\\pi\\text{ m}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-040",
+      "question": "A rectangular tank is $80\\text{ m} \\times 40\\text{ m}$. Water flows into it through a pipe of cross-section area $40\\text{ cm}^2$ at the speed of 10 km/h. The rise in the level of water in the tank in $\\dfrac{1}{2}$ h is",
+      "options": ["$\\dfrac{3}{2}$ cm", "$\\dfrac{4}{3}$ cm", "$\\dfrac{5}{8}$ cm", "$6$ cm"],
+      "answer": 2,
+      "explanation": "In $\\dfrac{1}{2}$ h the water travels 5 km $= 5000$ m; volume $= 5000 \\times \\dfrac{40}{10000} = 20\\text{ m}^3$. Rise $= \\dfrac{20}{3200} = \\dfrac{1}{160}$ m $= \\dfrac{5}{8}$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-041",
+      "question": "A measuring jar of internal diameter 10 cm is partially filled with water. Four equal spherical balls of diameter 2 cm each are dropped in it and they sink down in the water completely. The change in the level of water in the jar is",
+      "options": ["$\\dfrac{16}{65}$ cm", "$\\dfrac{15}{16}$ cm", "$\\dfrac{16}{75}$ cm", "None of these"],
+      "answer": 2,
+      "explanation": "Volume of the 4 balls $= 4 \\times \\dfrac{4}{3}\\pi(1)^3 = \\dfrac{16\\pi}{3}\\text{ cm}^3$. The jar has radius 5 cm, so $\\pi(5)^2 h = \\dfrac{16\\pi}{3}$, giving $h = \\dfrac{16}{75}$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-042",
+      "question": "The height of a cone is 30 cm. A small cone is cut off at the top by a plane parallel to the base. If its volume is $\\dfrac{1}{27}$ of the volume of the given cone, then the height above the base where the section is made is",
+      "options": ["12 cm", "15 cm", "20 cm", "22 cm"],
+      "answer": 2,
+      "explanation": "Volumes in the ratio $1:27$ imply linear dimensions in the ratio $1:3$, so the small top cone has height $\\dfrac{30}{3} = 10$ cm. Hence the section is at height $30 - 10 = 20$ cm above the base."
+    },
+    {
+      "id": "surface-area-volume-solids-043",
+      "question": "From a wooden cylindrical block, whose diameter is equal to its height, a sphere of maximum possible volume is carved out. What is the ratio of the volume of the utilised wood to that of the wasted wood?",
+      "options": ["$2:1$", "$1:2$", "$2:3$", "$3:2$"],
+      "answer": 0,
+      "explanation": "Let the block have radius $r$; then its height is $2r$. Volume of the block $= 2\\pi r^3$; the sphere carved out has volume $\\dfrac{4}{3}\\pi r^3$, so the wasted wood is $\\dfrac{2}{3}\\pi r^3$. Required ratio $= \\dfrac{4}{3} : \\dfrac{2}{3} = 2:1$."
+    },
+    {
+      "id": "surface-area-volume-solids-044",
+      "question": "The base diameter of a right circular cylinder is 3 cm. There is a section making an angle of $30^{\\circ}$ with the cross section. What is its area?",
+      "options": ["$\\dfrac{9\\pi}{2}\\text{ cm}^2$", "$\\dfrac{3\\sqrt{3}}{2}\\pi\\text{ cm}^2$", "$\\dfrac{9\\pi}{4}\\text{ cm}^2$", "$\\dfrac{9\\sqrt{3}}{2}\\pi\\text{ cm}^2$"],
+      "answer": 1,
+      "explanation": "Radius $r = \\dfrac{3}{2}$ cm. The area of the oblique section is $\\dfrac{\\pi r^2}{\\cos 30^{\\circ}} = \\dfrac{\\pi \\times \\frac{9}{4}}{\\frac{\\sqrt{3}}{2}} = \\dfrac{3\\sqrt{3}}{2}\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-045",
+      "question": "A cone is inscribed in a hemisphere such that their bases are common. If $C$ is the volume of the cone and $H$ that of the hemisphere, then what is the value of $C:H$?",
+      "options": ["$1:2$", "$2:3$", "$3:4$", "$4:5$"],
+      "answer": 0,
+      "explanation": "With common base radius $R$, the cone has height $R$: $C = \\dfrac{1}{3}\\pi R^3$ and $H = \\dfrac{2}{3}\\pi R^3$, so $C:H = 1:2$."
+    },
+    {
+      "id": "surface-area-volume-solids-046",
+      "question": "If the diameter of a wire is decreased by $10\\%$, by how much per cent (approximately) will the length be increased to keep the volume constant?",
+      "options": ["$5\\%$", "$17\\%$", "$20\\%$", "$23\\%$"],
+      "answer": 3,
+      "explanation": "The new radius is $r' = 0.9r$. Then $\\pi(0.9r)^2 L = \\pi r^2 h \\Rightarrow L = \\dfrac{h}{0.81}$, an increase of $\\dfrac{19}{81} \\times 100 \\approx 23\\%$."
+    },
+    {
+      "id": "surface-area-volume-solids-048",
+      "question": "A square has its side equal to the radius of a sphere. The square revolves round a side to generate a surface of total area $S$. If $A$ is the surface area of the sphere, then which one of the following is correct?",
+      "options": ["$A = 3S$", "$A = 2S$", "$A = S$", "$A < S$"],
+      "answer": 2,
+      "explanation": "Let the side of the square (and the sphere radius) be $x$. The revolution generates a cylinder of radius $x$ and height $x$ with $S = 2\\pi x^2 + 2\\pi x^2 = 4\\pi x^2 = A$, the surface area of the sphere."
+    },
+    {
+      "id": "surface-area-volume-solids-049",
+      "question": "A swimming pool is 24 m long and 15 m broad. When $x$ number of men dive into the pool, the height of the water rises by 1 cm. If the average amount of water displaced by one man is $0.1\\text{ m}^3$, then what is the value of $x$?",
+      "options": ["36", "72", "108", "360"],
+      "answer": 0,
+      "explanation": "Water displaced $= 24 \\times 15 \\times 0.01 = 3.6\\text{ m}^3 = 0.1x$, giving $x = 36$."
+    },
+    {
+      "id": "surface-area-volume-solids-050",
+      "question": "Water is distributed to a town of 50000 inhabitants from a rectangular reservoir consisting of 3 equal compartments. Each compartment has length and breadth 200 m and 100 m, respectively, and 12 m depth of water in the beginning. The allowance is 20 L per head per day. For how many days will the supply of water hold out?",
+      "options": ["240 days", "720 days", "800 days", "900 days"],
+      "answer": 1,
+      "explanation": "Total water $= 3 \\times 200 \\times 100 \\times 12 = 720000\\text{ m}^3 = 720000000$ L. Daily requirement $= 50000 \\times 20 = 1000000$ L. Hence supplies last $\\dfrac{720000000}{1000000} = 720$ days."
+    },
+    {
+      "id": "surface-area-volume-solids-051",
+      "question": "A right circular cylinder and a right circular cone have equal bases and equal volumes. But the lateral surface area of the right circular cone is $\\dfrac{15}{8}$ times the lateral surface area of the right circular cylinder. What is the ratio of radius to height of the cylinder?",
+      "options": ["$3:4$", "$9:4$", "$15:8$", "$8:15$"],
+      "answer": 1,
+      "explanation": "Equal volumes with equal bases give $3h = H$ (cone height $H$, cylinder height $h$). Also $\\pi rl = \\dfrac{15}{8} \\times 2\\pi rH \\Rightarrow l = \\dfrac{15}{4}H$. Then $r^2 = l^2 - h^2 = \\dfrac{225}{16}H^2 - 9H^2 = \\dfrac{81}{16}H^2$, so $r:H = 9:4$."
+    },
+    {
+      "id": "surface-area-volume-solids-052",
+      "question": "The volume of a cuboid whose sides are in the ratio of $1:2:4$ is same as that of a cube. What is the ratio of length of diagonal of cuboid to that of cube?",
+      "options": ["1.25", "1.75", "2", "3.5"],
+      "answer": 1,
+      "explanation": "Let the sides of the cuboid be $x, 2x, 4x$ and the side of the cube be $y$. Then $8x^3 = y^3$, so $y = 2x$. Diagonal of the cuboid $= \\sqrt{x^2 + 4x^2 + 16x^2} = \\sqrt{21}x$ and that of the cube $= 2\\sqrt{3}x$. Required ratio $= \\dfrac{\\sqrt{21}}{2\\sqrt{3}} = 1.75$."
+    },
+    {
+      "id": "surface-area-volume-solids-053",
+      "question": "A field is 125 m long and 15 m wide. A tank $10\\text{ m} \\times 6\\text{ m} \\times 7.5\\text{ m}$ was dug in it and the Earth thus dug out was spread equally on the remaining field. The level of the field thus raised is equal to which one of the following?",
+      "options": ["15 cm", "20 cm", "25 cm", "30 cm"],
+      "answer": 2,
+      "explanation": "Volume of Earth dug out $= 10 \\times 6 \\times 7.5 = 450\\text{ m}^3$; the remaining area is $125 \\times 15 - 10 \\times 7.5 = 1800\\text{ m}^2$. Rise $= \\dfrac{450}{1800} = \\dfrac{1}{4}$ m $= 25$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-054",
+      "question": "If $C_1$ is a right circular cone with base radius $r_1$ cm and height $h_1$ cm and $C_2$ is a right circular cylinder with base radius $r_2$ cm and height $h_2$ cm and if $r_1 : r_2 = 1 : n$ (where $n$ is a positive integer) and their volumes are equal, then which one of the following is correct?",
+      "options": ["$h_1 = 3nh_2$", "$h_1 = 3n^2 h_2$", "$h_1 = 3h_2$", "$h_1 = n^2 h_2$"],
+      "answer": 1,
+      "explanation": "Let $r_1 = k$ and $r_2 = nk$. Since the volumes are equal, $\\dfrac{1}{3}\\pi k^2 h_1 = \\pi (nk)^2 h_2$, giving $h_1 = 3n^2 h_2$."
+    },
+    {
+      "id": "surface-area-volume-solids-055",
+      "question": "A right circular cone is cut by a plane parallel to its base in such a way that the slant heights of the original and the smaller cone thus obtained are in the ratio $2:1$. If $V_1$ and $V_2$ are respectively the volumes of the original cone and of the new cone, then what is $V_1 : V_2$?",
+      "options": ["$2:1$", "$3:1$", "$4:1$", "$8:1$"],
+      "answer": 3,
+      "explanation": "By similarity, the radius and height of the original cone are twice those of the smaller cone, so its volume is $2^3 = 8$ times; hence $V_1 : V_2 = 8:1$."
+    },
+    {
+      "id": "surface-area-volume-solids-056",
+      "question": "The surface area of a sphere is $616\\text{ cm}^2$. If its radius is changed so that the area gets reduced by $75\\%$, then the radius becomes",
+      "options": ["1.6 cm", "2.3 cm", "2.5 cm", "3.5 cm"],
+      "answer": 3,
+      "explanation": "The new surface area is $25\\%$ of 616, i.e. $154\\text{ cm}^2$. Then $4\\pi r^2 = 154 \\Rightarrow r^2 = \\dfrac{154 \\times 7}{4 \\times 22} = 12.25$, so $r = 3.5$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-057",
+      "question": "A sphere is inscribed in a cubical box such that the sphere is tangent to all six faces of the box. What is the ratio of the volume of the cubical box to the volume of sphere?",
+      "options": ["$6\\pi$", "$36\\pi$", "$\\dfrac{4\\pi}{3}$", "$\\dfrac{6}{\\pi}$"],
+      "answer": 3,
+      "explanation": "For cube side $a$ the sphere radius is $\\dfrac{a}{2}$; ratio $= \\dfrac{a^3}{\\frac{4}{3}\\pi\\left(\\frac{a}{2}\\right)^3} = \\dfrac{6}{\\pi}$."
+    },
+    {
+      "id": "surface-area-volume-solids-058",
+      "question": "From a solid cylinder of height 4 cm and radius 3 cm, a conical cavity of height 4 cm and of base radius 3 cm is hollowed out. What is the total surface area of the remaining solid?",
+      "options": ["$15\\pi\\text{ cm}^2$", "$22\\pi\\text{ cm}^2$", "$33\\pi\\text{ cm}^2$", "$48\\pi\\text{ cm}^2$"],
+      "answer": 3,
+      "explanation": "$l = \\sqrt{3^2 + 4^2} = 5$ cm. Total surface area $= 2\\pi rh + \\pi r^2 + \\pi rl = \\pi(24 + 9 + 15) = 48\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-059",
+      "question": "The curved surface of a cylinder is $1000\\text{ cm}^2$. A wire of diameter 5 mm is wound around it, so as to cover it completely. What is the length of the wire used?",
+      "options": ["22 m", "20 m", "18 m", "None of these"],
+      "answer": 1,
+      "explanation": "Number of rounds $= \\dfrac{h}{0.5}$ and one round has length $2\\pi r$, so the required length is $\\dfrac{2\\pi rh}{0.5} = \\dfrac{1000}{0.5} = 2000$ cm $= 20$ m."
+    },
+    {
+      "id": "surface-area-volume-solids-060",
+      "question": "In order to fix an electric pole along a roadside, a pit with dimensions $50\\text{ cm} \\times 50\\text{ cm}$ is dug with the help of a spade. The pit is prepared by removing Earth by 250 strokes of spade. If one stroke of spade removes $500\\text{ cm}^3$ of Earth, then what is the depth of the pit?",
+      "options": ["2 m", "1 m", "0.75 m", "0.5 m"],
+      "answer": 3,
+      "explanation": "Volume of Earth dug $= 250 \\times 500 = 125000\\text{ cm}^3$; depth $= \\dfrac{125000}{50 \\times 50} = 50$ cm $= 0.5$ m."
+    },
+    {
+      "id": "surface-area-volume-solids-061",
+      "question": "A figure is formed by revolving a rectangular sheet of dimensions $7\\text{ cm} \\times 4\\text{ cm}$ about its length. What is the volume of the figure thus formed?",
+      "options": ["$352\\text{ cm}^3$", "$296\\text{ cm}^3$", "$176\\text{ cm}^3$", "$616\\text{ cm}^3$"],
+      "answer": 0,
+      "explanation": "A cylinder of radius 4 cm and height 7 cm is formed; volume $= \\dfrac{22}{7} \\times 4 \\times 4 \\times 7 = 352\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-062",
+      "question": "The diagonals of the three faces of a cuboid are $x$, $y$, $z$, respectively. What is the volume of the cuboid?",
+      "options": ["$\\dfrac{xyz}{2\\sqrt{2}}$", "$\\dfrac{1}{2\\sqrt{2}}\\sqrt{(x^2+y^2+z^2)(x^2+y^2+z^2)}$", "$\\dfrac{1}{2\\sqrt{2}}\\sqrt{(y^2+z^2-x^2)(z^2+x^2-y^2)(x^2+y^2-z^2)}$", "None of the above"],
+      "answer": 2,
+      "explanation": "If the edges are $l, b, h$, then $l^2+b^2=x^2$, $b^2+h^2=y^2$, $h^2+l^2=z^2$, so $h^2 = \\dfrac{y^2+z^2-x^2}{2}$, $l^2 = \\dfrac{x^2+z^2-y^2}{2}$, $b^2 = \\dfrac{x^2+y^2-z^2}{2}$. Hence $V = lbh = \\dfrac{1}{2\\sqrt{2}}\\sqrt{(y^2+z^2-x^2)(z^2+x^2-y^2)(x^2+y^2-z^2)}$."
+    },
+    {
+      "id": "surface-area-volume-solids-063",
+      "question": "The volume of a cone is equal to that of a sphere. If the diameter of base of cone is equal to the diameter of the sphere, what is the ratio of height of cone to the diameter of the sphere?",
+      "options": ["$2:1$", "$1:2$", "$3:1$", "$4:1$"],
+      "answer": 0,
+      "explanation": "Let the common radius be $r$ and the cone height $h_1$. Then $\\dfrac{1}{3}\\pi r^2 h_1 = \\dfrac{4}{3}\\pi r^3 \\Rightarrow h_1 = 4r$. Hence $h_1 : 2r = 4r : 2r = 2:1$."
+    },
+    {
+      "id": "surface-area-volume-solids-064",
+      "question": "The length, breadth and height of a rectangular parallelopiped are in ratio $6:3:1$. If the surface area of a cube is equal to the surface area of this parallelopiped, then what is the ratio of the volume of the cube to the volume of the parallelopiped?",
+      "options": ["$1:1$", "$5:4$", "$7:5$", "$3:2$"],
+      "answer": 3,
+      "explanation": "Let the edges be $6x, 3x, x$; its surface area is $2(18+3+6)x^2 = 54x^2$. For the cube, $6a^2 = 54x^2 \\Rightarrow a = 3x$. Required ratio $= \\dfrac{27x^3}{18x^3} = \\dfrac{3}{2}$."
+    },
+    {
+      "id": "surface-area-volume-solids-065",
+      "question": "A hollow hemisphere is made of a sheet of a metal 1 cm thick. If the outer radius is 5 cm, what is the weight of the hemisphere ($1\\text{ cm}^3$ of the metal weighs 9 g)?",
+      "options": ["$54\\pi$ g", "$366\\pi$ g", "$122\\pi$ g", "$108\\pi$ g"],
+      "answer": 1,
+      "explanation": "Volume of metal $= \\dfrac{2}{3}\\pi(5^3 - 4^3) = \\dfrac{2}{3} \\times 61\\pi\\text{ cm}^3$. Weight $= \\dfrac{122\\pi}{3} \\times 9 = 366\\pi$ g."
+    },
+    {
+      "id": "surface-area-volume-solids-066",
+      "question": "Half of a large cylindrical tank open at the top is filled with water and identical heavy spherical balls are to be dropped into the tank without spilling water out. If the radius and the height of the tank are equal and each is four times the radius of a ball, what is the maximum number of balls that can be dropped?",
+      "options": ["12", "24", "36", "48"],
+      "answer": 1,
+      "explanation": "Let the ball radius be $r$; the tank has radius and height $4r$. Space available above the water $= \\dfrac{1}{2}\\pi(4r)^2(4r) = 32\\pi r^3$. Each ball has volume $\\dfrac{4}{3}\\pi r^3$, so $n \\times \\dfrac{4}{3}\\pi r^3 = 32\\pi r^3$, giving $n = 24$."
+    },
+    {
+      "id": "surface-area-volume-solids-067",
+      "question": "A cylinder is circumscribed about a hemisphere and a cone is inscribed in the cylinder so as to have its vertex at the centre of one end, and the other end as its base. The volume of the cylinder, hemisphere and the cone are respectively in the ratio",
+      "options": ["$2:3:2$", "$3:2:1$", "$3:1:2$", "$1:2:3$"],
+      "answer": 1,
+      "explanation": "All three have the same radius $r$ and height $r$: cylinder : hemisphere : cone $= \\pi r^3 : \\dfrac{2}{3}\\pi r^3 : \\dfrac{1}{3}\\pi r^3 = 3:2:1$."
+    },
+    {
+      "id": "surface-area-volume-solids-068",
+      "question": "A conical cavity is drilled in a circular cylinder of height 15 cm and base radius 8 cm. The height and the base radius of the cone are also same. Then the whole surface area of the remaining solid is",
+      "options": ["$440\\pi\\text{ cm}^2$", "$240\\pi\\text{ cm}^2$", "$640\\pi\\text{ cm}^2$", "$960\\pi\\text{ cm}^2$"],
+      "answer": 0,
+      "explanation": "$l = \\sqrt{15^2 + 8^2} = 17$ cm. Surface area $= 2\\pi rh + \\pi r^2 + \\pi rl = 240\\pi + 64\\pi + 136\\pi = 440\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-069",
+      "question": "Smaller lead shots are to be prepared by using the material of a spherical lead shot of radius 1 cm. Same possibilities are listed in the statements given below\nI. The material is just sufficient to prepare 8 shots each of radius 0.5 cm.\nII. A shot of radius 0.75 cm and a second shot of radius 0.8 cm can be prepared from the available material.\nWhich of the above statement(s) is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "The available material has volume $\\dfrac{4}{3}\\pi(1)^3$. I: $8 \\times \\dfrac{4}{3}\\pi(0.5)^3 = \\dfrac{4}{3}\\pi$ — exactly sufficient. II: $(0.75)^3 + (0.8)^3 = 0.933875 < 1$, so both shots can also be prepared. Hence both statements are correct."
+    },
+    {
+      "id": "surface-area-volume-solids-070",
+      "question": "Consider the following statements:\nI. The volume of a cuboid is the product of the lengths of its coterminous edges.\nII. The surface area of a cuboid is twice the sum of the products of lengths of its coterminous edges taken two at a time.\nWhich of the above statement(s) is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements give the standard definitions of the volume and total surface area of a cuboid, so both are correct."
+    },
+    {
+      "id": "surface-area-volume-solids-071",
+      "question": "Consider the following statements:\nThe length of a side of a cube is 1 cm. Which of the following can be the distance between any two vertices?\nI. 1 cm\nII. $\\sqrt{2}$ cm\nIII. $\\sqrt{3}$ cm\nSelect the correct answer using the code given below.",
+      "options": ["Only I", "Only II", "Only III", "All of these"],
+      "answer": 3,
+      "explanation": "For a cube of side 1 cm the distances between vertices can be 1 cm (edge), $\\sqrt{2}$ cm (face diagonal) or $\\sqrt{3}$ cm (body diagonal); all three statements are correct."
+    },
+    {
+      "id": "surface-area-volume-solids-072",
+      "question": "Consider the following statements:\nI. When eight drops of water combine to form a single drop, the surface area of all the eight drops is greater than the surface area of the big drop.\nII. Square of volume of a spherical body is directly proportional to cube of its surface area.\nIII. A sphere occupies the biggest space but has the smallest surface area.\nWhich of the above statement(s) is/are correct?",
+      "options": ["I and II", "I and III", "II and III", "All of these"],
+      "answer": 3,
+      "explanation": "All three statements are true: combining drops reduces the total surface area, $V^2 \\propto S^3$ follows from $V \\propto r^3$ and $S \\propto r^2$, and among solids of equal material the sphere has the least surface area for a given volume."
+    },
+    {
+      "id": "surface-area-volume-solids-073",
+      "question": "Consider the following statements:\nI. The curved surface area of a right circular cone of base radius $r$ and height $h$ is given by $\\pi r \\sqrt{r^2 + h^2}$.\nII. The right circular cone of base radius $r$ and height $h$ when cut open along the slant height forms a rectangle of length $2\\pi r$ and breadth $\\sqrt{r^2 + h^2}$.\nIII. If a right circular cone is cut off by a plane parallel to the base of the cone, then its curved surface area is $\\dfrac{\\pi h}{3}[R^2 + r^2 + Rr]$.\nIV. If a right triangle is being revolved about one of its edges, the surface generated by the hypotenuse is the lateral surface of the right circular cone.\nWhich of the above statement(s) are correct?",
+      "options": ["I and II", "I, II and III", "I, III and IV", "All of these"],
+      "answer": 2,
+      "explanation": "I is the correct formula for the curved surface area of a cone. II is false, since cutting a cone along the slant height gives a sector and not a rectangle. III (as printed) and IV are treated as correct in the book. Hence I, III and IV are correct."
+    },
+    {
+      "id": "surface-area-volume-solids-074",
+      "question": "Read the following information carefully and answer the given questions that follow.\nA cone of height 10 cm and radius 5 cm is divided into two parts by drawing a plane through the mid-point of its axis, parallel to its base.\nWhat is the ratio of the volume of the original cone to the volume of the frustum left?",
+      "options": ["$\\dfrac{4}{3}$", "$\\dfrac{7}{8}$", "$\\dfrac{8}{7}$", "$\\dfrac{9}{8}$"],
+      "answer": 2,
+      "explanation": "Volume of the original cone $= \\dfrac{1}{3}\\pi(5)^2(10) = \\dfrac{250\\pi}{3}$; the small top cone has radius $\\dfrac{5}{2}$ cm and height 5 cm, so its volume is $\\dfrac{125\\pi}{12}$, and the frustum has volume $\\dfrac{875\\pi}{12}$. Ratio $= \\dfrac{250\\pi/3}{875\\pi/12} = \\dfrac{8}{7}$."
+    },
+    {
+      "id": "surface-area-volume-solids-075",
+      "question": "A cone of height 10 cm and radius 5 cm is divided into two parts by drawing a plane through the mid-point of its axis, parallel to its base. What is the area of the top circle of the frustum in square centimetre?",
+      "options": ["$25\\pi$", "$\\dfrac{5\\pi}{4}$", "$\\dfrac{25\\pi}{4}$", "None of these"],
+      "answer": 2,
+      "explanation": "The radius of the top circle of the frustum is half of 5 cm, i.e. $\\dfrac{5}{2}$ cm, so its area is $\\pi\\left(\\dfrac{5}{2}\\right)^2 = \\dfrac{25\\pi}{4}$."
+    },
+    {
+      "id": "surface-area-volume-solids-076",
+      "question": "A cone of height 10 cm and radius 5 cm is divided into two parts by drawing a plane through the mid-point of its axis, parallel to its base. What is the ratio of the curved surface area of the original cone and the curved surface area of the frustum?",
+      "options": ["$3:1$", "$3:2$", "$4:1$", "$4:3$"],
+      "answer": 3,
+      "explanation": "If $l$ is the slant height of the original cone, its curved surface area is $5\\pi l$, while that of the frustum is $\\dfrac{15\\pi l}{4}$. Required ratio $= 5\\pi l : \\dfrac{15\\pi l}{4} = 4:3$."
+    },
+    {
+      "id": "surface-area-volume-solids-077",
+      "question": "Let $C$ be a right circular cone. It is given that the two ends of a frustum of $C$ are of radii 3 cm and 6 cm and the height of the frustum is 9 cm. What is the slant height of the given frustum?",
+      "options": ["$3\\sqrt{10}$ cm", "$6\\sqrt{10}$ cm", "$12$ cm", "$15$ cm"],
+      "answer": 0,
+      "explanation": "Slant height $l = \\sqrt{h^2 + (R - r)^2} = \\sqrt{9^2 + (6-3)^2} = \\sqrt{81 + 9} = 3\\sqrt{10}$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-078",
+      "question": "Let $C$ be a right circular cone. It is given that the two ends of a frustum of $C$ are of radii 3 cm and 6 cm and the height of the frustum is 9 cm. What is the height of the cone?",
+      "options": ["9 cm", "12 cm", "13.5 cm", "18 cm"],
+      "answer": 3,
+      "explanation": "By similarity of similar triangles, if $x$ is the height of the cut-off top cone, then $\\dfrac{x}{3} = \\dfrac{x + 9}{6}$, giving $x = 9$ cm. Hence the height of the cone is $9 + 9 = 18$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-079",
+      "question": "Let $C$ be a right circular cone. It is given that the two ends of a frustum of $C$ are of radii 3 cm and 6 cm and the height of the frustum is 9 cm. What is the total surface area of the given frustum?",
+      "options": ["$9(2\\sqrt{10}+5)\\pi\\text{ cm}^2$", "$9(3\\sqrt{10}+5)\\pi\\text{ cm}^2$", "$9(3\\sqrt{10}+4)\\pi\\text{ cm}^2$", "$27(\\sqrt{10}+1)\\pi\\text{ cm}^2$"],
+      "answer": 1,
+      "explanation": "$l = 3\\sqrt{10}$ cm. Total surface area $= \\pi l(R+r) + \\pi R^2 + \\pi r^2 = \\pi\\left(3\\sqrt{10} \\times 9 + 36 + 9\\right) = 9(3\\sqrt{10} + 5)\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-080",
+      "question": "What will be the cost to plaster the inner surface of a well 14 m deep and 4 m in diameter at the rate of ` 25 per $\\text{m}^2$?",
+      "options": ["` 4000", "` 4200", "` 4400", "` 5400"],
+      "answer": 2,
+      "explanation": "Curved surface area of the well $= 2\\pi rh = 2 \\times \\dfrac{22}{7} \\times 2 \\times 14 = 176\\text{ m}^2$. Cost $= 176 \\times 25 = ` 4400$."
+    },
+    {
+      "id": "surface-area-volume-solids-081",
+      "question": "What is the length of the uniform wire of diameter 0.4 cm that can be drawn from a solid sphere of radius 9 cm?",
+      "options": ["243 m", "240 m", "60.75 m", "60 m"],
+      "answer": 0,
+      "explanation": "Radius of the wire $= 0.2$ cm $= 0.002$ m and sphere radius $= 0.09$ m. Equating volumes, $\\dfrac{4}{3}\\pi(0.09)^3 = \\pi(0.002)^2 L$, giving $L = 243$ m."
+    },
+    {
+      "id": "surface-area-volume-solids-082",
+      "question": "The total surface area of a cube is $150\\text{ cm}^2$. What is its volume?",
+      "options": ["$64\\text{ cm}^3$", "$81\\text{ cm}^3$", "$125\\text{ cm}^3$", "$160\\text{ cm}^3$"],
+      "answer": 2,
+      "explanation": "Side $= \\sqrt{\\dfrac{150}{6}} = 5$ cm; volume $= 5^3 = 125\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-083",
+      "question": "If the volume of a cube is $729\\text{ cm}^3$, then what is the length of its diagonal?",
+      "options": ["$9\\sqrt{2}$ cm", "$9\\sqrt{3}$ cm", "$18$ cm", "$18\\sqrt{3}$ cm"],
+      "answer": 1,
+      "explanation": "Side $a = \\sqrt[3]{729} = 9$ cm; diagonal $= a\\sqrt{3} = 9\\sqrt{3}$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-084",
+      "question": "The curved surface area of a right circular cone of radius 14 cm is $440\\text{ cm}^2$. What is the slant height of the cone?",
+      "options": ["10 cm", "11 cm", "12 cm", "13 cm"],
+      "answer": 0,
+      "explanation": "$\\pi rl = 440 \\Rightarrow \\dfrac{22}{7} \\times 14 \\times l = 440 \\Rightarrow l = 10$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-085",
+      "question": "A large solid metallic cylinder whose radius and height are equal to each other is to be melted and 48 identical solid balls are to be recast from the liquid metal so formed. What is the ratio of the radius of a ball to the radius of the cylinder?",
+      "options": ["$1:16$", "$1:12$", "$1:8$", "$1:4$"],
+      "answer": 3,
+      "explanation": "If the cylinder radius is $r$ and a ball radius is $b$, then $\\.48 \\times \\dfrac{4}{3}\\pi b^3 = \\pi r^3$ since the cylinder height equals its radius. Thus $64b^3 = r^3$, so $b = \\dfrac{r}{4}$, i.e. $1:4$."
+    },
+    {
+      "id": "surface-area-volume-solids-086",
+      "question": "What are the dimensions (length, breadth and height, respectively) of a cuboid with volume $720\\text{ cm}^3$, surface area $484\\text{ cm}^2$ and the area of the base $72\\text{ cm}^2$?",
+      "options": ["9, 8 and 10 cm", "12, 6 and 10 cm", "18, 4 and 10 cm", "30, 2 and 12 cm"],
+      "answer": 0,
+      "explanation": "Height $= \\dfrac{720}{72} = 10$ cm; $lb = 72$ and $2(72 + 10b + 10l) = 484$, so $l + b = 17$. Hence $l = 9$ cm and $b = 8$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-087",
+      "question": "If the surface area of a sphere is $616\\text{ cm}^2$, then what is its volume?",
+      "options": ["$\\dfrac{4312}{3}\\text{ cm}^3$", "$\\dfrac{4102}{3}\\text{ cm}^3$", "$1257\\text{ cm}^3$", "$1023\\text{ cm}^3$"],
+      "answer": 0,
+      "explanation": "$4\\pi r^2 = 616 \\Rightarrow r^2 = 49 \\Rightarrow r = 7$ cm. Volume $= \\dfrac{4}{3}\\pi r^3 = \\dfrac{4}{3} \\times \\dfrac{22}{7} \\times 7^3 = \\dfrac{4312}{3}\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-089",
+      "question": "The areas of the ends of a frustum of a cone are $P$ and $Q$, where $P < Q$ and $H$ is its thickness. What is the volume of the frustum?",
+      "options": ["$3H(P+Q+\\sqrt{PQ})$", "$H(P+Q+\\sqrt{PQ})$", "$\\dfrac{H}{3}(P+Q+\\sqrt{PQ})$", "$\\dfrac{H}{3}(P+Q-\\sqrt{PQ})$"],
+      "answer": 2,
+      "explanation": "With $P = \\pi r^2$ and $Q = \\pi R^2$, the volume of the frustum is $\\dfrac{\\pi H}{3}(R^2 + r^2 + Rr) = \\dfrac{H}{3}(P + Q + \\sqrt{PQ})$."
+    },
+    {
+      "id": "surface-area-volume-solids-090",
+      "question": "Let the largest possible right circular cone and largest possible sphere be fitted into two cubes of same length. If $C$ and $S$ denote the volume of cone and volume of sphere, respectively, then which one of the following is correct?",
+      "options": ["$C = 2S$", "$S = 2C$", "$C = S$", "$C = 3S$"],
+      "answer": 1,
+      "explanation": "For a cube of side $a$, the cone has radius $\\dfrac{a}{2}$ and height $a$, giving $C = \\dfrac{\\pi a^3}{12}$; the sphere has radius $\\dfrac{a}{2}$, giving $S = \\dfrac{\\pi a^3}{6}$. Hence $S = 2C$."
+    },
+    {
+      "id": "surface-area-volume-solids-091",
+      "question": "10 circular plates each of thickness 3 cm are placed one above the other and a hemisphere of radius 6 cm is placed on the top just to cover the cylindrical solid. What is the volume of the solid so formed?",
+      "options": ["$264\\pi\\text{ cm}^3$", "$252\\pi\\text{ cm}^3$", "$236\\pi\\text{ cm}^3$", "None of these"],
+      "answer": 3,
+      "explanation": "The cylinder has radius 6 cm and height $3 \\times 10 = 30$ cm. Volume $= \\pi(6)^2(30) + \\dfrac{2}{3}\\pi(6)^3 = 1080\\pi + 144\\pi = 1224\\pi\\text{ cm}^3$, which is not among the given options."
+    },
+    {
+      "id": "surface-area-volume-solids-092",
+      "question": "A right circular metal cone (solid) is 8 cm high and the radius is 2 cm. It is melted and recast into a sphere. What is the radius of the sphere?",
+      "options": ["2 cm", "3 cm", "4 cm", "5 cm"],
+      "answer": 0,
+      "explanation": "$\\dfrac{1}{3}\\pi(2)^2(8) = \\dfrac{4}{3}\\pi R^3 \\Rightarrow R^3 = 8 \\Rightarrow R = 2$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-093",
+      "question": "The volume of a cube is numerically equal to sum of its edges. What is the total surface area?",
+      "options": ["12 sq units", "36 sq units", "72 sq units", "144 sq units"],
+      "answer": 2,
+      "explanation": "For edge $x$, $x^3 = 12x \\Rightarrow x^2 = 12$; total surface area $= 6x^2 = 72$ sq units."
+    },
+    {
+      "id": "surface-area-volume-solids-094",
+      "question": "The diameter of base of a right circular cone is 7 cm and slant height is 10 cm, then what is its lateral surface area?",
+      "options": ["$110\\text{ cm}^2$", "$100\\text{ cm}^2$", "$70\\text{ cm}^2$", "$49\\text{ cm}^2$"],
+      "answer": 0,
+      "explanation": "Lateral surface area $= \\pi rl = \\dfrac{22}{7} \\times \\dfrac{7}{2} \\times 10 = 110\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-095",
+      "question": "What is the height of a solid cylinder of radius 5 cm and total surface area $660\\text{ cm}^2$?",
+      "options": ["10 cm", "12 cm", "15 cm", "16 cm"],
+      "answer": 3,
+      "explanation": "$2\\pi r(h + r) = 660 \\Rightarrow h + 5 = \\dfrac{330 \\times 7}{22 \\times 5} = 21 \\Rightarrow h = 16$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-096",
+      "question": "If the ratio of the diameters of two spheres is $3:5$, then what is the ratio of their surface areas?",
+      "options": ["$9:25$", "$9:10$", "$3:5$", "$27:125$"],
+      "answer": 0,
+      "explanation": "Surface areas are proportional to the square of the diameter, i.e. $3^2 : 5^2 = 9:25$."
+    },
+    {
+      "id": "surface-area-volume-solids-097",
+      "question": "What is the volume of the largest sphere that can be curved out of a cube of edge 3 cm?",
+      "options": ["$9\\pi\\text{ cm}^3$", "$6\\pi\\text{ cm}^3$", "$4.5\\pi\\text{ cm}^3$", "$3\\pi\\text{ cm}^3$"],
+      "answer": 2,
+      "explanation": "The sphere has radius $\\dfrac{3}{2}$ cm; volume $= \\dfrac{4}{3}\\pi\\left(\\dfrac{3}{2}\\right)^3 = \\dfrac{4}{3} \\times \\dfrac{27}{8}\\pi = 4.5\\pi\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-098",
+      "question": "What is the quantity of cloth required to roll up to form a right circular tent whose base is of radius 12 m and height 5 m?",
+      "options": ["$40\\pi\\text{ m}^2$", "$60\\pi\\text{ m}^2$", "$78\\pi\\text{ m}^2$", "$156\\pi\\text{ m}^2$"],
+      "answer": 3,
+      "explanation": "Slant height $= \\sqrt{12^2 + 5^2} = 13$ m; cloth required $= \\pi rl = \\pi \\times 12 \\times 13 = 156\\pi\\text{ m}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-099",
+      "question": "The volume of the material of a hemispherical shell with outer and inner radii 9 cm and 7 cm, respectively, is approximately",
+      "options": ["$808\\text{ cm}^3$", "$800\\text{ cm}^3$", "$816\\text{ cm}^3$", "$824\\text{ cm}^3$"],
+      "answer": 0,
+      "explanation": "Volume $= \\dfrac{2}{3}\\pi(9^3 - 7^3) = \\dfrac{2}{3} \\times \\dfrac{22}{7} \\times 386 \\approx 808\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-100",
+      "question": "The ratio of surface area to diameter of a sphere whose volume is $36\\pi\\text{ cm}^3$ is",
+      "options": ["$3\\pi$", "$6\\pi$", "$6$", "None of these"],
+      "answer": 1,
+      "explanation": "$\\dfrac{4}{3}\\pi r^3 = 36\\pi \\Rightarrow r = 3$ cm. Surface area $= 4\\pi(3)^2 = 36\\pi$ and diameter $= 6$ cm; ratio $= \\dfrac{36\\pi}{6} = 6\\pi$."
+    },
+    {
+      "id": "surface-area-volume-solids-101",
+      "question": "A cylindrical tube open at both ends is made of metal. The internal diameter of the tube is 6 cm and length of the tube is 10 cm. If the thickness of the metal used is 1 cm, then the outer curved surface area of the tube is",
+      "options": ["$140\\pi\\text{ cm}^2$", "$146.5\\pi\\text{ cm}^2$", "$70\\pi\\text{ cm}^2$", "None of these"],
+      "answer": 3,
+      "explanation": "Outer radius $= 3 + 1 = 4$ cm; outer curved surface area $= 2\\pi(4)(10) = 80\\pi\\text{ cm}^2$, which is not among the given options."
+    },
+    {
+      "id": "surface-area-volume-solids-102",
+      "question": "From a solid wooden right circular cylinder, a right circular cone whose radius and height are same as the radius and height of the cylinder, respectively, is carved out. What is the ratio of the volume of the utilised wood to that of the wasted wood?",
+      "options": ["$1:2$", "$2:1$", "$2:3$", "$1:3$"],
+      "answer": 0,
+      "explanation": "Utilised wood (the cone) $= \\dfrac{1}{3}\\pi r^2 h$; wasted wood $= \\pi r^2 h - \\dfrac{1}{3}\\pi r^2 h = \\dfrac{2}{3}\\pi r^2 h$. Ratio $= 1:2$."
+    },
+    {
+      "id": "surface-area-volume-solids-103",
+      "question": "If the heights and the areas of the base of a right circular cone and a pyramid with square base are the same, then they have",
+      "options": ["same volume and same surface area", "same surface area but different volumes", "same volume but different surface areas", "different volumes and different surface areas"],
+      "answer": 2,
+      "explanation": "Both volumes are $\\dfrac{1}{3}$ (base area) $\\times$ height, so the volumes are equal, but the surface areas may differ since nothing can be said about the slant heights."
+    },
+    {
+      "id": "surface-area-volume-solids-104",
+      "question": "The volume of a right circular cone of height 3 cm and slant height 5 cm is",
+      "options": ["$49.3\\text{ cm}^3$", "$50.3\\text{ cm}^3$", "$52\\text{ cm}^3$", "$53\\text{ cm}^3$"],
+      "answer": 1,
+      "explanation": "$r = \\sqrt{5^2 - 3^2} = 4$ cm; volume $= \\dfrac{1}{3}\\pi(16)(3) = 16\\pi \\approx 50.3\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-105",
+      "question": "A bucket is of a height 25 cm. Its top and bottom radii are 20 cm and 10 cm, respectively. Its capacity (in L) is",
+      "options": ["$\\dfrac{17.5\\pi}{3}$ L", "$17.5\\pi$ L", "$20\\pi$ L", "$25\\pi$ L"],
+      "answer": 0,
+      "explanation": "Capacity $= \\dfrac{\\pi h}{3}(R^2 + r^2 + Rr) = \\dfrac{22}{7} \\times \\dfrac{25}{3} \\times (400 + 100 + 200) = \\dfrac{17500\\pi}{3}\\text{ cm}^3 = \\dfrac{17.5\\pi}{3}$ L."
+    },
+    {
+      "id": "surface-area-volume-solids-106",
+      "question": "The height of a cylinder is 15 cm. The lateral surface area is $660\\text{ cm}^2$. Its volume is",
+      "options": ["$1155\\text{ cm}^3$", "$1215\\text{ cm}^3$", "$1230\\text{ cm}^3$", "$2310\\text{ cm}^3$"],
+      "answer": 3,
+      "explanation": "$2\\pi rh = 660 \\Rightarrow \\pi rh = 330 \\Rightarrow \\dfrac{22}{7} \\times 15 \\times r = 330 \\Rightarrow r = 7$ cm. Volume $= \\dfrac{22}{7} \\times 7^2 \\times 15 = 2310\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-107",
+      "question": "The diameter of the Moon is approximately one-fourth of the diameter of the Earth. What is the ratio (approximate) of their volumes?",
+      "options": ["$1:16$", "$1:64$", "$1:4$", "$1:128$"],
+      "answer": 1,
+      "explanation": "Volumes are proportional to the cube of the diameter; the ratio is $1^3 : 4^3 = 1:64$."
+    },
+    {
+      "id": "surface-area-volume-solids-108",
+      "question": "A conical cap has the base diameter 24 cm and height 16 cm. What is the cost of painting the surface of the cap at the rate of 70 paise per $\\text{cm}^2$?",
+      "options": ["` 520", "` 524", "` 528", "` 532"],
+      "answer": 2,
+      "explanation": "Slant height $= \\sqrt{16^2 + 12^2} = 20$ cm. Curved surface area $= \\dfrac{22}{7} \\times 12 \\times 20 = \\dfrac{5280}{7}\\text{ cm}^2$; cost $= \\dfrac{5280}{7} \\times 0.70 = ` 528$."
+    },
+    {
+      "id": "surface-area-volume-solids-109",
+      "question": "What is the whole surface area of a cone of base radius 7 cm and height 24 cm?",
+      "options": ["$654\\text{ cm}^2$", "$704\\text{ cm}^2$", "$724\\text{ cm}^2$", "$964\\text{ cm}^2$"],
+      "answer": 1,
+      "explanation": "Slant height $= \\sqrt{24^2 + 7^2} = 25$ cm. Total surface area $= \\dfrac{22}{7} \\times 7 \\times (25 + 7) = 704\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-110",
+      "question": "A tent is in the form of a right circular cylinder surmounted by a cone. The diameter of the cylinder is 24 m. The height of the cylindrical portion is 11 m, while the vertex of the cone is 16 m above the ground. What is the area of the curved surface for conical portion?",
+      "options": ["$\\dfrac{3434}{9}\\text{ m}^2$", "$\\dfrac{3431}{8}\\text{ m}^2$", "$\\dfrac{3432}{7}\\text{ m}^2$", "$\\dfrac{3234}{7}\\text{ m}^2$"],
+      "answer": 2,
+      "explanation": "Radius $= 12$ m, cone height $= 16 - 11 = 5$ m, slant height $= \\sqrt{5^2 + 12^2} = 13$ m. Curved surface area of the conical part $= \\dfrac{22}{7} \\times 12 \\times 13 = \\dfrac{3432}{7}\\text{ m}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-111",
+      "question": "If $x$ is the curved surface area and $y$ is the volume of a right circular cylinder, then which one of the following is correct?",
+      "options": ["Only the ratio of the height to radius of the cylinder is independent of $x$", "Only the ratio of height to radius of the cylinder is independent of $y$", "Either (a) or (b)", "Neither (a) nor (b)"],
+      "answer": 3,
+      "explanation": "From $x = 2\\pi rh$ and $y = \\pi r^2 h$, $\\dfrac{h}{r} = \\dfrac{x^3}{8\\pi y^2}$, which depends on both $x$ and $y$; hence neither statement holds."
+    },
+    {
+      "id": "surface-area-volume-solids-112",
+      "question": "A cylinder is surmounted by a cone at one end, a hemisphere at the other end. The common radius is 3.5 cm, the height of the cylinder is 6.5 cm and the total height of the structure is 12.8 cm. The volume $V$ of the structure lies between",
+      "options": ["$370\\text{ cm}^3$ and $380\\text{ cm}^3$", "$380\\text{ cm}^3$ and $390\\text{ cm}^3$", "$390\\text{ cm}^3$ and $400\\text{ cm}^3$", "None of these"],
+      "answer": 0,
+      "explanation": "Height of the cone $= 12.8 - 6.5 - 3.5 = 2.8$ cm. Volume $= \\pi(3.5)^2(6.5) + \\dfrac{1}{3}\\pi(3.5)^2(2.8) + \\dfrac{2}{3}\\pi(3.5)^3 \\approx 375.86\\text{ cm}^3$, which lies between 370 and 380."
+    },
+    {
+      "id": "surface-area-volume-solids-113",
+      "question": "The diameter of the base of a cone is 6 cm and its altitude is 4 cm. What is the approximate curved surface area of the cone?",
+      "options": ["$45\\text{ cm}^2$", "$47\\text{ cm}^2$", "$49\\text{ cm}^2$", "$51\\text{ cm}^2$"],
+      "answer": 1,
+      "explanation": "Radius $= 3$ cm and slant height $= \\sqrt{3^2 + 4^2} = 5$ cm. Curved surface area $= \\pi rl = 15 \\times \\dfrac{22}{7} \\approx 47\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-114",
+      "question": "A drainage tile is a cylindrical shell 21 cm long. The inside and outside diameters are 4.5 cm and 5.1 cm, respectively. What is the volume of the clay required for the tile?",
+      "options": ["$6.96\\pi\\text{ cm}^3$", "$6.76\\pi\\text{ cm}^3$", "$5.76\\pi\\text{ cm}^3$", "None of these"],
+      "answer": 3,
+      "explanation": "Volume $= \\pi\\left(\\dfrac{5.1}{2}\\right)^2 \\times 21 - \\pi\\left(\\dfrac{4.5}{2}\\right)^2 \\times 21 = 21\\pi(2.55^2 - 2.25^2) = 30.24\\pi\\text{ cm}^3$, which is not among the given options."
+    },
+    {
+      "id": "surface-area-volume-solids-115",
+      "question": "A cube has each edge 2 cm and a cuboid is 1 cm long, 2 cm wide and 3 cm high. The paint in a certain container is sufficient to paint an area equal to $54\\text{ cm}^2$. Which one of the following is correct?",
+      "options": ["Both cube and cuboid can be painted", "Only cube can be painted", "Only cuboid can be painted", "Neither cube nor cuboid can be painted"],
+      "answer": 0,
+      "explanation": "Surface area of the cube $= 6(2)^2 = 24\\text{ cm}^2$ and of the cuboid $= 2(2 + 6 + 3) = 22\\text{ cm}^2$; their sum is $46 < 54\\text{ cm}^2$, so both can be painted."
+    },
+    {
+      "id": "surface-area-volume-solids-116",
+      "question": "A cone of radius $r$ cm and height $h$ cm is divided into two parts by drawing a plane through the middle point of its height and parallel to the base. What is the ratio of the volume of the original cone to the volume of the smaller cone?",
+      "options": ["$4:1$", "$8:1$", "$2:1$", "$6:1$"],
+      "answer": 1,
+      "explanation": "The plane halves the height, so every linear dimension of the smaller cone is half; hence volumes are in the ratio $2^3:1 = 8:1$."
+    },
+    {
+      "id": "surface-area-volume-solids-117",
+      "question": "If 64 identical small spheres are made out of a big sphere of diameter 8 cm, then what is the surface area of each small sphere?",
+      "options": ["$\\pi\\text{ cm}^2$", "$2\\pi\\text{ cm}^2$", "$4\\pi\\text{ cm}^2$", "$8\\pi\\text{ cm}^2$"],
+      "answer": 2,
+      "explanation": "Each small sphere has volume $\\dfrac{\\frac{4}{3}\\pi(4)^3}{64} = \\dfrac{4\\pi}{3}$, so its radius is 1 cm and surface area is $4\\pi(1)^2 = 4\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-118",
+      "question": "The dimensions of a field are 15 m by 12 m. A pit 8 m long, 2.5 m wide and 2 m deep is dug in one corner of the field and the earth removed is evenly spread over the remaining area of the field. The level of the field is raised by",
+      "options": ["15 cm", "20 cm", "25 cm", "$\\dfrac{200}{9}$ cm"],
+      "answer": 2,
+      "explanation": "Volume of earth $= 8 \\times 2.5 \\times 2 = 40\\text{ m}^3$; remaining area $= 15 \\times 12 - 8 \\times 2.5 = 160\\text{ m}^2$. Rise $= \\dfrac{40}{160} = \\dfrac{1}{4}$ m $= 25$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-119",
+      "question": "What is the diameter of the largest circle lying on the surface of a sphere of surface area $616\\text{ cm}^2$?",
+      "options": ["14 cm", "10.5 cm", "7 cm", "3.5 cm"],
+      "answer": 0,
+      "explanation": "$4\\pi r^2 = 616 \\Rightarrow r = 7$ cm; the largest circle on the surface has diameter $2r = 14$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-120",
+      "question": "The volume of a hollow cube is $216x^3$. What is the surface area of the largest sphere which can be enclosed in it?",
+      "options": ["$18\\pi x^2$", "$27\\pi x^2$", "$36\\pi x^2$", "$72\\pi x^2$"],
+      "answer": 2,
+      "explanation": "Side of the cube $= 6x$, so the largest enclosed sphere has radius $3x$; surface area $= 4\\pi(3x)^2 = 36\\pi x^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-121",
+      "question": "A right angled triangle having hypotenuse 25 cm and legs in the ratio $3:4$ is made to revolve about its hypotenuse. ($\\pi = 3.14$) What is the volume of the double cone so formed?",
+      "options": ["$3124\\text{ cm}^3$", "$3424\\text{ cm}^3$", "$3768\\text{ cm}^3$", "$3924\\text{ cm}^3$"],
+      "answer": 2,
+      "explanation": "The legs are 15 cm and 20 cm. The common radius of the two cones is the altitude to the hypotenuse, $BE = \\dfrac{15 \\times 20}{25} = 12$ cm, with cone heights 9 cm and 16 cm. Volume $= \\dfrac{1}{3}\\pi(12)^2(9) + \\dfrac{1}{3}\\pi(12)^2(16) = 1200\\pi = 3768\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-122",
+      "question": "A right angled triangle having hypotenuse 25 cm and legs in the ratio $3:4$ is made to revolve about its hypotenuse. ($\\pi = 3.14$) What is the surface area of the double cone so formed?",
+      "options": ["$1101.2\\text{ cm}^2$", "$1114.2\\text{ cm}^2$", "$1310.4\\text{ cm}^2$", "$1318.8\\text{ cm}^2$"],
+      "answer": 3,
+      "explanation": "Surface area $= \\pi r l_1 + \\pi r l_2 = \\pi(12)(15) + \\pi(12)(20) = 420\\pi = 420 \\times 3.14 = 1318.8\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-123",
+      "question": "If the side of a cube is increased by $100\\%$, then by what percentage is the surface area of the cube increased?",
+      "options": ["$150\\%$", "$200\\%$", "$300\\%$", "$400\\%$"],
+      "answer": 2,
+      "explanation": "The new side is $2x$, so the surface area becomes $6(2x)^2 = 24x^2$, an increase of $\\dfrac{24x^2 - 6x^2}{6x^2} \\times 100 = 300\\%$."
+    },
+    {
+      "id": "surface-area-volume-solids-124",
+      "question": "A cylinder circumscribes a sphere. What is the ratio of volume of the sphere to that of the cylinder?",
+      "options": ["$2:3$", "$1:2$", "$3:4$", "$3:2$"],
+      "answer": 0,
+      "explanation": "The cylinder has radius $r$ and height $2r$: $\\dfrac{V_{\\text{sphere}}}{V_{\\text{cylinder}}} = \\dfrac{\\frac{4}{3}\\pi r^3}{\\pi r^2(2r)} = \\dfrac{2}{3}$."
+    },
+    {
+      "id": "surface-area-volume-solids-125",
+      "question": "A toy is in the form of a cone mounted on the hemisphere with the same radius. The diameter of the base of the conical portion is 12 cm and its height is 8 cm. What is the total surface area of the toy?",
+      "options": ["$132\\pi\\text{ cm}^2$", "$112\\pi\\text{ cm}^2$", "$96\\pi\\text{ cm}^2$", "$66\\pi\\text{ cm}^2$"],
+      "answer": 0,
+      "explanation": "Slant height $= \\sqrt{6^2 + 8^2} = 10$ cm. Total surface area $= \\pi rl + 2\\pi r^2 = \\pi(6)(10) + 2\\pi(6)^2 = 60\\pi + 72\\pi = 132\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-126",
+      "question": "A toy is in the form of a cone mounted on the hemisphere with the same radius. The diameter of the base of the conical portion is 12 cm and its height is 8 cm. What is the volume of the toy?",
+      "options": ["$180\\pi\\text{ cm}^3$", "$240\\pi\\text{ cm}^3$", "$300\\pi\\text{ cm}^3$", "$320\\pi\\text{ cm}^3$"],
+      "answer": 1,
+      "explanation": "Volume $= \\dfrac{1}{3}\\pi(6)^2(8) + \\dfrac{2}{3}\\pi(6)^3 = 96\\pi + 144\\pi = 240\\pi\\text{ cm}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-127",
+      "question": "The areas of the three adjacent faces of a cuboidal box are $x$, $4x$ and $9x$ sq unit. What is the volume of the box?",
+      "options": ["$6x^2$ cu units", "$6x^{3/2}$ cu units", "$3x^{3/2}$ cu units", "$2x^{3/2}$ cu units"],
+      "answer": 1,
+      "explanation": "$(lb)(bh)(lh) = x \\times 4x \\times 9x \\Rightarrow (lbh)^2 = 36x^3$, so $V = lbh = 6x^{3/2}$ cu units."
+    },
+    {
+      "id": "surface-area-volume-solids-128",
+      "question": "What is the number of pairs of perpendicular planes in a cuboid?",
+      "options": ["4", "8", "12", "None of these"],
+      "answer": 2,
+      "explanation": "There are 4 perpendicular pairs among the bottom faces, 4 among the top faces and 4 among the vertical faces, giving a total of 12."
+    },
+    {
+      "id": "surface-area-volume-solids-129",
+      "question": "Consider the following statements in respect of four spheres A, B, C and D having respective radii 6, 8, 10 and 12 cm.\nI. The surface area of sphere C is equal to the sum of surface areas of spheres A and B.\nII. The volume of sphere D is equal to the sum of volumes of spheres A, B and C.\nWhich of the above statement(s) is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "I: $4\\pi(6^2) + 4\\pi(8^2) = 144\\pi + 256\\pi = 400\\pi = 4\\pi(10^2)$. II: $(6^3 + 8^3 + 10^3) = 216 + 512 + 1000 = 1728 = 12^3$. Both statements are correct."
+    },
+    {
+      "id": "surface-area-volume-solids-130",
+      "question": "The diameter of a metallic sphere is 6 cm. The sphere is melted and drawn into a wire of uniform circular cross-section. If the length of the wire is 36 m, then what is its radius?",
+      "options": ["0.1 cm", "0.01 cm", "0.001 cm", "1.0 cm"],
+      "answer": 0,
+      "explanation": "Equating volumes, $\\dfrac{4}{3}\\pi(3)^3 = \\pi R^2 \\times 3600 \\Rightarrow R^2 = \\dfrac{36}{3600} = 0.01 \\Rightarrow R = 0.1$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-131",
+      "question": "What is the maximum distance between two points of a cube of side 2 cm?",
+      "options": ["$\\sqrt{3}$ cm", "$2\\sqrt{3}$ cm", "$4\\sqrt{3}$ cm", "$2\\sqrt{2}$ cm"],
+      "answer": 1,
+      "explanation": "The maximum distance is the body diagonal $= \\sqrt{3} \\times$ side $= 2\\sqrt{3}$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-132",
+      "question": "The total outer surface area of a right circular cone of height 24 cm with a hemisphere of radius 7 cm upon its base is",
+      "options": ["$327\\pi\\text{ cm}^2$", "$307\\pi\\text{ cm}^2$", "$293\\pi\\text{ cm}^2$", "$273\\pi\\text{ cm}^2$"],
+      "answer": 3,
+      "explanation": "Slant height $= \\sqrt{24^2 + 7^2} = 25$ cm. Outer surface area $= \\pi rl + 2\\pi r^2 = \\pi(7)(25) + 2\\pi(49) = 175\\pi + 98\\pi = 273\\pi\\text{ cm}^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-133",
+      "question": "A sphere and a cube have same surface area. The ratio of square of their volumes is",
+      "options": ["$6:\\pi$", "$5:\\pi$", "$3:5$", "$1:1$"],
+      "answer": 0,
+      "explanation": "Equal surface areas give $4\\pi r^2 = 6a^2$. Then $\\left(\\dfrac{V_{\\text{sphere}}}{V_{\\text{cube}}}\\right)^2 = \\dfrac{6}{\\pi}$."
+    },
+    {
+      "id": "surface-area-volume-solids-134",
+      "question": "The radius of a sphere is equal to the radius of the base of a right circular cone, and the volume of the sphere is double the volume of the cone. The ratio of the height of the cone to the radius of its base is",
+      "options": ["$2:1$", "$1:2$", "$2:3$", "$3:2$"],
+      "answer": 0,
+      "explanation": "$\\dfrac{4}{3}\\pi r^3 = 2 \\times \\dfrac{1}{3}\\pi r^2 h \\Rightarrow h = 2r$; hence $h : r = 2:1$."
+    },
+    {
+      "id": "surface-area-volume-solids-135",
+      "question": "If the radius of a sphere is increased by $10\\%$, then the volume will be increased by",
+      "options": ["$33.1\\%$", "$30\\%$", "$50\\%$", "$10\\%$"],
+      "answer": 0,
+      "explanation": "Volume is proportional to the cube of the radius: $(1.1)^3 - 1 = 0.331$, i.e. an increase of $33.1\\%$."
+    },
+    {
+      "id": "surface-area-volume-solids-136",
+      "question": "If three metallic spheres of radii 6 cm, 8 cm and 10 cm are melted to form a single sphere, then the diameter of the new sphere will be",
+      "options": ["12 cm", "24 cm", "30 cm", "36 cm"],
+      "answer": 1,
+      "explanation": "$r^3 = 6^3 + 8^3 + 10^3 = 216 + 512 + 1000 = 1728 \\Rightarrow r = 12$ cm; diameter $= 24$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-137",
+      "question": "If the height of a right circular cone is increased by $200\\%$ and the radius of the base is reduced by $50\\%$, then the volume of the cone",
+      "options": ["remains unaltered", "decreases by $25\\%$", "increases by $25\\%$", "increases by $50\\%$"],
+      "answer": 1,
+      "explanation": "New height $= 3h$ and new radius $= \\dfrac{r}{2}$, so the volume becomes $\\dfrac{1}{3}\\pi\\left(\\dfrac{r}{2}\\right)^2(3h) = \\dfrac{3}{4}$ of the original, a decrease of $25\\%$."
+    },
+    {
+      "id": "surface-area-volume-solids-138",
+      "question": "A rectangular paper of 44 cm long and 6 cm wide is rolled to form a cylinder of height equal to width of the paper. The radius of the base of the cylinder so rolled is",
+      "options": ["3.5 cm", "5 cm", "7 cm", "14 cm"],
+      "answer": 2,
+      "explanation": "The circumference of the base is 44 cm, so $2\\pi r = 44 \\Rightarrow r = \\dfrac{44 \\times 7}{2 \\times 22} = 7$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-139",
+      "question": "The diagonals of three faces of a cuboid are $13$, $\\sqrt{281}$ and 20 linear units. Then, the total surface area of the cuboid is",
+      "options": ["650 sq units", "658 sq units", "664 sq units", "672 sq units"],
+      "answer": 2,
+      "explanation": "From $l^2+b^2 = 169$, $b^2+h^2 = 281$ and $h^2+l^2 = 400$ we get $l = 12$, $b = 5$, $h = 16$. Total surface area $= 2(60 + 80 + 192) = 664$ sq units."
+    },
+    {
+      "id": "surface-area-volume-solids-140",
+      "question": "A cylindrical vessel of radius 4 cm contains water. A solid sphere of radius 3 cm is lowered into the water until it is completely immersed. The water level in the vessel will rise by",
+      "options": ["1.5 cm", "2 cm", "2.25 cm", "4.5 cm"],
+      "answer": 2,
+      "explanation": "$\\pi(4)^2 H = \\dfrac{4}{3}\\pi(3)^3 = 36\\pi \\Rightarrow H = \\dfrac{36}{16} = 2.25$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-141",
+      "question": "A rectangular block of wood having dimensions $3\\text{ m} \\times 2\\text{ m} \\times 1.75\\text{ m}$ has to be painted on all its faces. The layer of paint must be $0.1$ mm thick. Paint comes in cubical boxes having their edges equal to 10 cm. The minimum number of boxes of paint to be purchased is",
+      "options": ["5", "4", "3", "2"],
+      "answer": 2,
+      "explanation": "Paint volume $= 2(3 \\times 2 + 2 \\times 1.75 + 3 \\times 1.75)(0.0001) = 0.00295\\text{ m}^3$. Each box has volume $0.001\\text{ m}^3$, so $\\dfrac{0.00295}{0.001} \\approx 3$ boxes are needed."
+    },
+    {
+      "id": "surface-area-volume-solids-142",
+      "question": "If the surface area of a cube is $13254\\text{ cm}^2$, then the length of its diagonal is",
+      "options": ["$44\\sqrt{2}$ cm", "$44\\sqrt{3}$ cm", "$47\\sqrt{2}$ cm", "$47\\sqrt{3}$ cm"],
+      "answer": 3,
+      "explanation": "$6l^2 = 13254 \\Rightarrow l^2 = 2209 \\Rightarrow l = 47$ cm; diagonal $= l\\sqrt{3} = 47\\sqrt{3}$ cm."
+    },
+    {
+      "id": "surface-area-volume-solids-143",
+      "question": "A water tank, open at the top, is hemispherical at the bottom and cylindrical above it. The radius is 12 m and the capacity is $3312\\pi\\text{ m}^3$. The ratio of the surface areas of the spherical and cylindrical portions is",
+      "options": ["$3:5$", "$4:5$", "$1:1$", "$6:5$"],
+      "answer": 1,
+      "explanation": "$\\dfrac{2}{3}\\pi(12)^3 + \\pi(12)^2 h = 3312\\pi \\Rightarrow h = 15$ m. Surface areas: spherical part $2\\pi(12)^2 = 288\\pi$ and cylindrical part $2\\pi(12)(15) = 360\\pi$; ratio $= 288:360 = 4:5$."
+    },
+    {
+      "id": "surface-area-volume-solids-144",
+      "question": "A large water tank has the shape of a cube. If $128\\text{ m}^3$ of water is pumped out, the water level goes down by 2 m. Then, the maximum capacity of the tank is",
+      "options": ["$512\\text{ m}^3$", "$480\\text{ m}^3$", "$324\\text{ m}^3$", "$256\\text{ m}^3$"],
+      "answer": 0,
+      "explanation": "$l \\times l \\times 2 = 128 \\Rightarrow l^2 = 64 \\Rightarrow l = 8$ m; capacity $= 8^3 = 512\\text{ m}^3$."
+    },
+    {
+      "id": "surface-area-volume-solids-145",
+      "question": "The areas of three mutually perpendicular faces of a cuboid are $x$, $y$, $z$. If $V$ is the volume, then $xyz$ is equal to",
+      "options": ["$V$", "$V^2$", "$2V$", "$2V^2$"],
+      "answer": 1,
+      "explanation": "$xyz = (lb)(bh)(lh) = (lbh)^2 = V^2$."
+    },
+    {
+      "id": "surface-area-volume-solids-146",
+      "question": "How many right angled triangles can be formed by joining the vertices of a cuboid?",
+      "options": ["24", "28", "32", "None of these"],
+      "answer": 0,
+      "explanation": "On each of the 6 faces, 4 right-angled triangles can be drawn by choosing one vertex as the right angle and the two adjacent vertices; total $= 6 \\times 4 = 24$."
+    },
+    {
+      "id": "surface-area-volume-solids-147",
+      "question": "Three rectangles $R_1$, $R_2$ and $R_3$ have the same area. Their lengths $x_1$, $x_2$ and $x_3$ respectively are such that $x_1 < x_2 < x_3$. If $V_1$, $V_2$ and $V_3$ are the volumes of the cylinders formed from the rectangles $R_1$, $R_2$ and $R_3$ respectively by joining the parallel sides along the breadth, then which one of the following is correct?",
+      "options": ["$V_3 < V_2 < V_1$", "$V_1 < V_3 < V_2$", "$V_1 < V_2 < V_3$", "$V_3 < V_1 < V_2$"],
+      "answer": 0,
+      "explanation": "For a common area $A$, a rectangle of length $x$ gives a cylinder of radius $\\dfrac{A}{2\\pi x}$ and height $x$, so $V = \\dfrac{A^2}{4\\pi x}$, which decreases as $x$ increases. Hence $V_3 < V_2 < V_1$."
+    },
+    {
+      "id": "surface-area-volume-solids-148",
+      "question": "Let $V$ be the volume of an inverted cone with vertex at origin and the axis of the cone is along positive Y-axis. The cone is filled with water up to half of its height. The volume of water is",
+      "options": ["$\\dfrac{V}{8}$", "$\\dfrac{V}{6}$", "$\\dfrac{V}{3}$", "$\\dfrac{V}{2}$"],
+      "answer": 0,
+      "explanation": "By similarity, the water filling up to half the height has every linear dimension half of the cone, so its volume is $\\left(\\dfrac{1}{2}\\right)^3 = \\dfrac{1}{8}$ of $V$."
+    },
+    {
+      "id": "surface-area-volume-solids-149",
+      "question": "30 metallic cylinders of same size are melted and cast in the form of cones having the same radius and height as those of the cylinders.\nConsider the following statements\nI. A maximum of 90 cones will be obtained.\nII. The curved surface of the cylinder can be flattened in the shape of a rectangle but the curved surface of the cone when flattened has the shape of a triangle.\nWhich one of the following statement(s) is/are correct in respect of the above?",
+      "options": ["Both statement I and statement II are correct and statement II is the correct explanation of statement I", "Both statement I and statement II are correct and statement II is not the correct explanation of statement I", "Statement I is correct but statement II is not correct", "Statement I is not correct but statement II is correct"],
+      "answer": 1,
+      "explanation": "One cylinder yields 3 cones of the same radius and height, so 30 cylinders give 90 cones (statement I). Statement II is also correct, but it is not the explanation of statement I."
+    },
+    {
+      "id": "surface-area-volume-solids-150",
+      "question": "Water is filled in a container in such a manner that its volume doubles every 5 min. If it takes 30 min for the container to be full, in how much time will it be one-fourth full?",
+      "options": ["7.5 min", "15 min", "20 min", "17.5 min"],
+      "answer": 2,
+      "explanation": "Working backwards, the container was half full at 25 min and one-fourth full at 20 min."
+    },
+    {
+      "id": "surface-area-volume-solids-151",
+      "question": "Consider the following statements:\nI. If the height of a cylinder is doubled, the area of the curved surface is doubled.\nII. If the radius of a hemispherical solid is doubled, its total surface area becomes fourfold.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "I: $2\\pi r(2h) = 2(2\\pi rh)$, so the curved surface area is doubled. II: $3\\pi(2r)^2 = 4(3\\pi r^2)$, fourfold. Both statements are correct."
+    },
+    {
+      "id": "surface-area-volume-solids-152",
+      "question": "From the solid gold in the form of a cube of side length 1 cm, spherical solid balls each having the surface area $\\pi^{1/3}\\text{ cm}^2$ are to be made. Assuming that there is no loss of the material in the process of making the balls, the maximum number of balls made will be",
+      "options": ["3", "4", "6", "9"],
+      "answer": 2,
+      "explanation": "For each ball, $4\\pi r^2 = \\pi^{1/3}$, giving $r = \\dfrac{1}{2\\pi^{1/3}}$ and volume $\\dfrac{4}{3}\\pi r^3 = \\dfrac{1}{6}$. The cube provides 1 unit of material, so $n \\times \\dfrac{1}{6} = 1 \\Rightarrow n = 6$."
+    },
+    {
+      "id": "surface-area-volume-solids-153",
+      "question": "A hollow cylindrical drum has internal diameter of 30 cm and a height of 1 m. What is the maximum number of cylindrical boxes of diameter 10 cm and height 10 cm each that can be packed in the drum?",
+      "options": ["60", "70", "80", "90"],
+      "answer": 3,
+      "explanation": "$n \\times \\pi(5)^2(10) = \\pi(15)^2(100) \\Rightarrow n = \\dfrac{22500}{250} = 90$ boxes."
+    },
+    {
+      "id": "surface-area-volume-solids-154",
+      "question": "A pipe with square cross-section is supplying water to a cistern which was initially empty. The area of cross-section is $4\\text{ cm}^2$ and the nozzle velocity of water is 40 m/s. The dimensions of the cistern are $10\\text{ m} \\times 8\\text{ m} \\times 6\\text{ m}$. Then, the cistern will be full in",
+      "options": ["9.5 h", "9 h", "8 h and 20 min", "8 h"],
+      "answer": 2,
+      "explanation": "Rate of flow $= 4 \\times 10^{-4} \\times 40 = 0.016\\text{ m}^3$/s; volume of the cistern $= 10 \\times 8 \\times 6 = 480\\text{ m}^3$. Time $= \\dfrac{480}{0.016} = 30000$ s $= 8$ h 20 min."
+    }
+  ]
+}

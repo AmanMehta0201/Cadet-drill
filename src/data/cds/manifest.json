@@ -1,0 +1,144 @@
+{
+  "chapters": [
+    {
+      "slug": "algebraic-operations",
+      "chapter": "Algebraic Operations",
+      "count": 47
+    },
+    {
+      "slug": "angles-trigonometric-ratios",
+      "chapter": "Measurements of Angles and Trigonometric Ratios",
+      "count": 139
+    },
+    {
+      "slug": "area-perimeter-plane-figures",
+      "chapter": "Area and Perimeter of Plane Figures",
+      "count": 95
+    },
+    {
+      "slug": "circle",
+      "chapter": "Circle",
+      "count": 81
+    },
+    {
+      "slug": "compound-interest",
+      "chapter": "Compound Interest",
+      "count": 29
+    },
+    {
+      "slug": "decimal-fractions",
+      "chapter": "Decimal Fractions",
+      "count": 28
+    },
+    {
+      "slug": "hcf-lcm-of-numbers",
+      "chapter": "HCF and LCM of Numbers",
+      "count": 40
+    },
+    {
+      "slug": "hcf-lcm-of-polynomials",
+      "chapter": "HCF and LCM of Polynomials",
+      "count": 22
+    },
+    {
+      "slug": "height-and-distance",
+      "chapter": "Height and Distance",
+      "count": 35
+    },
+    {
+      "slug": "linear-equations",
+      "chapter": "Linear Equations",
+      "count": 68
+    },
+    {
+      "slug": "lines-and-angles",
+      "chapter": "Lines and Angles",
+      "count": 30
+    },
+    {
+      "slug": "logarithm",
+      "chapter": "Logarithm",
+      "count": 33
+    },
+    {
+      "slug": "number-system",
+      "chapter": "Number System",
+      "count": 108
+    },
+    {
+      "slug": "percentage",
+      "chapter": "Percentage",
+      "count": 49
+    },
+    {
+      "slug": "profit-and-loss",
+      "chapter": "Profit and Loss",
+      "count": 46
+    },
+    {
+      "slug": "quadratic-equations-inequalities",
+      "chapter": "Quadratic Equations and Inequalities",
+      "count": 108
+    },
+    {
+      "slug": "quadrilateral-polygon",
+      "chapter": "Quadrilateral and Polygon",
+      "count": 66
+    },
+    {
+      "slug": "ratio-and-proportion",
+      "chapter": "Ratio and Proportion",
+      "count": 62
+    },
+    {
+      "slug": "rational-expressions",
+      "chapter": "Rational Expressions",
+      "count": 6
+    },
+    {
+      "slug": "sequence-and-series",
+      "chapter": "Sequence and Series",
+      "count": 13
+    },
+    {
+      "slug": "set-theory",
+      "chapter": "Set Theory",
+      "count": 60
+    },
+    {
+      "slug": "simple-interest",
+      "chapter": "Simple Interest",
+      "count": 29
+    },
+    {
+      "slug": "square-roots-cube-roots",
+      "chapter": "Square Roots and Cube Roots",
+      "count": 35
+    },
+    {
+      "slug": "statistics",
+      "chapter": "Statistics",
+      "count": 101
+    },
+    {
+      "slug": "surface-area-volume-solids",
+      "chapter": "Surface Area and Volume of Solids",
+      "count": 151
+    },
+    {
+      "slug": "time-and-distance",
+      "chapter": "Time and Distance",
+      "count": 65
+    },
+    {
+      "slug": "time-and-work",
+      "chapter": "Time and Work",
+      "count": 43
+    },
+    {
+      "slug": "triangles",
+      "chapter": "Triangles",
+      "count": 78
+    }
+  ]
+}

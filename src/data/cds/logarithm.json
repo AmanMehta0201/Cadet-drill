@@ -1,0 +1,237 @@
+{
+  "chapter": "Logarithm",
+  "slug": "logarithm",
+  "questions": [
+    {
+      "id": "logarithm-001",
+      "question": "What is the value of $\\log_{100} 0.1$?",
+      "options": ["$\\dfrac{1}{2}$", "$-\\dfrac{1}{2}$", "$-2$", "$2$"],
+      "answer": 1,
+      "explanation": "$\\log_{100} 0.1 = \\log_{100} \\dfrac{1}{10} = \\log_{100} 100^{-1/2} = -\\dfrac{1}{2}$."
+    },
+    {
+      "id": "logarithm-002",
+      "question": "The value of $3\\log_{10}3 + 2\\log_{10}2$ is",
+      "options": ["$\\log_{10}108$", "$\\log_{10}106$", "$\\log_{10}109$", "None of these"],
+      "answer": 0,
+      "explanation": "$3\\log_{10}3 + 2\\log_{10}2 = \\log_{10}27 + \\log_{10}4 = \\log_{10}(27 \\times 4) = \\log_{10}108$."
+    },
+    {
+      "id": "logarithm-003",
+      "question": "If $\\log_a 2 = \\dfrac{1}{6}$, then the value of $a$ is",
+      "options": ["$(2)^6$", "$(6)^{1/2}$", "$3$", "$-6$"],
+      "answer": 0,
+      "explanation": "$\\log_a 2 = \\dfrac{1}{6} \\Rightarrow a^{1/6} = 2 \\Rightarrow a = 2^6$."
+    },
+    {
+      "id": "logarithm-004",
+      "question": "If $\\log_3 x = -2$, then the value of $x$ is",
+      "options": ["$\\dfrac{1}{9}$", "$-\\dfrac{1}{9}$", "$\\dfrac{1}{8}$", "$-\\dfrac{1}{8}$"],
+      "answer": 0,
+      "explanation": "$x = 3^{-2} = \\dfrac{1}{9}$."
+    },
+    {
+      "id": "logarithm-005",
+      "question": "Find the logarithm of 1728 to the base $2\\sqrt{3}$.",
+      "options": ["3.124", "3.1732", "6", "5"],
+      "answer": 2,
+      "explanation": "Let $\\log_{2\\sqrt{3}}1728 = x$. Then $(2\\sqrt{3})^x = 1728$. Since $1728 = 12^3 = (2\\sqrt{3})^6$, we get $x = 6$."
+    },
+    {
+      "id": "logarithm-006",
+      "question": "What is the value of $(\\log_{1/2}2)(\\log_{1/3}3)(\\log_{1/4}4) \\ldots (\\log_{1/1000}1000)$?",
+      "options": ["1", "$-1$", "1 or $-1$", "0"],
+      "answer": 1,
+      "explanation": "Each factor equals $-1$ (since $(1/n)^{-1} = n$), and the number of factors is odd, so the product is $-1$."
+    },
+    {
+      "id": "logarithm-007",
+      "question": "What is the value of $\\dfrac{1}{2}\\log_{10}25 - 2\\log_{10}3 + \\log_{10}18$?",
+      "options": ["2", "3", "1", "0"],
+      "answer": 2,
+      "explanation": "$\\dfrac{1}{2}\\log_{10}25 - 2\\log_{10}3 + \\log_{10}18 = \\log_{10}5 - \\log_{10}9 + \\log_{10}18 = \\log_{10}\\dfrac{5 \\times 18}{9} = \\log_{10}10 = 1$."
+    },
+    {
+      "id": "logarithm-008",
+      "question": "What is the value of $[\\log_{10}(5\\log_{10}100)]^2$?",
+      "options": ["4", "3", "2", "1"],
+      "answer": 3,
+      "explanation": "$\\log_{10}100 = 2$, so $5\\log_{10}100 = 10$ and $\\log_{10}10 = 1$; hence the value is $1^2 = 1$."
+    },
+    {
+      "id": "logarithm-009",
+      "question": "The value of $\\log_x y \\cdot \\log_y z \\cdot \\log_z x$ is",
+      "options": ["$\\log xyz$", "$xyz$", "$1$", "$0$"],
+      "answer": 2,
+      "explanation": "Using the change of base rule, $\\log_x y \\cdot \\log_y z \\cdot \\log_z x = \\dfrac{\\log y}{\\log x} \\times \\dfrac{\\log z}{\\log y} \\times \\dfrac{\\log x}{\\log z} = 1$."
+    },
+    {
+      "id": "logarithm-011",
+      "question": "The value of $\\log_2[\\log_2(\\log_2(\\log_2 65536))]$ is",
+      "options": ["8", "16", "4", "1"],
+      "answer": 3,
+      "explanation": "65536 = $2^{16}$, so $\\log_2 65536 = 16$, $\\log_2 16 = 4$, $\\log_2 4 = 2$ and $\\log_2 2 = 1$."
+    },
+    {
+      "id": "logarithm-012",
+      "question": "What is the value of $\\dfrac{\\log_{13}(10)}{\\log_{169}(10)}$?",
+      "options": ["$\\dfrac{1}{2}$", "$2$", "$1$", "$\\log_{10}13$"],
+      "answer": 1,
+      "explanation": "$\\log_{169}10 = \\log_{13^2}10 = \\dfrac{1}{2}\\log_{13}10$, so the given ratio equals 2."
+    },
+    {
+      "id": "logarithm-013",
+      "question": "What is the value of $\\dfrac{1}{3}\\log_{10}125 - 2\\log_{10}4 + \\log_{10}32 + \\log_{10}1$?",
+      "options": ["0", "$\\dfrac{1}{5}$", "1", "$\\dfrac{2}{5}$"],
+      "answer": 2,
+      "explanation": "$\\dfrac{1}{3}\\log_{10}125 = \\log_{10}5$, $2\\log_{10}4 = \\log_{10}16$ and $\\log_{10}1 = 0$. So the expression $= \\log_{10}5 - \\log_{10}16 + \\log_{10}32 = \\log_{10}\\dfrac{5 \\times 32}{16} = \\log_{10}10 = 1$."
+    },
+    {
+      "id": "logarithm-014",
+      "question": "If $\\log_r 6 = m$ and $\\log_r 3 = n$, then what is $\\log_r\\left(\\dfrac{r}{2}\\right)$ equal to?",
+      "options": ["$m - n + 1$", "$m + n - 1$", "$1 - m - n$", "$1 - m + n$"],
+      "answer": 3,
+      "explanation": "$\\log_r 2 = \\log_r 6 - \\log_r 3 = m - n$, so $\\log_r\\left(\\dfrac{r}{2}\\right) = \\log_r r - \\log_r 2 = 1 - (m - n) = 1 - m + n$."
+    },
+    {
+      "id": "logarithm-015",
+      "question": "What is $\\log_{10}\\left(\\dfrac{3}{2}\\right) + \\log_{10}\\left(\\dfrac{4}{3}\\right) + \\log_{10}\\left(\\dfrac{5}{4}\\right) + \\ldots$ upto 8 terms equal to?",
+      "options": ["0", "1", "$\\log_{10}5$", "None of these"],
+      "answer": 2,
+      "explanation": "The product of the first 8 arguments is $\\dfrac{3}{2} \\times \\dfrac{4}{3} \\times \\dfrac{5}{4} \\times \\ldots \\times \\dfrac{10}{9} = \\dfrac{10}{2} = 5$, so the value is $\\log_{10}5$."
+    },
+    {
+      "id": "logarithm-016",
+      "question": "The value of $\\dfrac{1}{\\log_{xy}(xyz)} + \\dfrac{1}{\\log_{yz}(xyz)} + \\dfrac{1}{\\log_{zx}(xyz)}$ is",
+      "options": ["$xyz$", "$2$", "$0$", "$1$"],
+      "answer": 1,
+      "explanation": "Each term equals $\\log_{xyz}(xy)$, $\\log_{xyz}(yz)$ and $\\log_{xyz}(zx)$ respectively. Their sum $= \\log_{xyz}[(xy)(yz)(zx)] = \\log_{xyz}(xyz)^2 = 2$."
+    },
+    {
+      "id": "logarithm-017",
+      "question": "The value of $\\dfrac{1}{1 + \\log_x yz} + \\dfrac{1}{1 + \\log_y xz} + \\dfrac{1}{1 + \\log_z xy}$ is",
+      "options": ["$1$", "$\\dfrac{1}{xy}$", "$x = yz$", "$0$"],
+      "answer": 0,
+      "explanation": "$1 + \\log_x yz = \\log_x xyz$, so each term becomes $\\log_{xyz}x$, $\\log_{xyz}y$, $\\log_{xyz}z$ and their sum $= \\log_{xyz}(xyz) = 1$."
+    },
+    {
+      "id": "logarithm-019",
+      "question": "If $\\log_4 x + \\log_2 x = 6$, then the value of $x$ is",
+      "options": ["16", "4", "2", "1"],
+      "answer": 0,
+      "explanation": "$\\log_4 x = \\dfrac{1}{2}\\log_2 x$, so $\\dfrac{3}{2}\\log_2 x = 6 \\Rightarrow \\log_2 x = 4 \\Rightarrow x = 16$."
+    },
+    {
+      "id": "logarithm-020",
+      "question": "Given $\\log_{10}2 = 0.3010$, the value of $\\log_{10}5$ is",
+      "options": ["0.6990", "0.6919", "0.6119", "0.7525"],
+      "answer": 0,
+      "explanation": "$\\log_{10}5 = \\log_{10}\\dfrac{10}{2} = 1 - 0.3010 = 0.6990$."
+    },
+    {
+      "id": "logarithm-022",
+      "question": "The characteristic in $\\log_{10}(6.7482 \\times 10^{-5})$ is",
+      "options": ["6", "$-4$", "5", "$-5$"],
+      "answer": 3,
+      "explanation": "Since the number lies between $10^{-5}$ and $10^{-4}$, the characteristic of its logarithm is $-5$."
+    },
+    {
+      "id": "logarithm-023",
+      "question": "If $10^x = 1.73$ and $\\log_{10}1730 = 3.2380$, then $x$ equals to",
+      "options": ["2.380", "0.2380", "2.2380", "1.380"],
+      "answer": 1,
+      "explanation": "$x = \\log_{10}1.73 = \\log_{10}\\dfrac{1730}{1000} = 3.2380 - 3 = 0.2380$."
+    },
+    {
+      "id": "logarithm-026",
+      "question": "Given that $\\log_{10}2 = 0.3010$, $\\log_{10}3 = 0.4771$ and $\\log_{10}7 = 0.8491$, then $\\log_{10}\\left(\\dfrac{108}{\\sqrt{7}}\\right)$ is equal to",
+      "options": ["2.6123", "1.6088", "1.6320", "2.4558"],
+      "answer": 1,
+      "explanation": "$\\log_{10}\\left(\\dfrac{108}{\\sqrt{7}}\\right) = \\log_{10}(2^2 \\times 3^3) - \\dfrac{1}{2}\\log_{10}7 = 2(0.3010) + 3(0.4771) - \\dfrac{1}{2}(0.8491) = 0.6020 + 1.4313 - 0.4245 = 1.6088$."
+    },
+    {
+      "id": "logarithm-027",
+      "question": "If $a$, $b$, $c$ are three consecutive integers, then $\\log(ac + 1)$ is equal to",
+      "options": ["$\\log(2b)$", "$(\\log b)^2$", "$2\\log b$", "None of these"],
+      "answer": 2,
+      "explanation": "Let the integers be $a$, $a + 1$, $a + 2$. Then $ac + 1 = a(a + 2) + 1 = (a + 1)^2 = b^2$, so $\\log(ac + 1) = \\log b^2 = 2\\log b$."
+    },
+    {
+      "id": "logarithm-028",
+      "question": "If $\\log_r p = 2$ and $\\log_r q = 3$, then the value of $\\log_p q$ is",
+      "options": ["$\\dfrac{1}{3}$", "$\\dfrac{2}{3}$", "$\\dfrac{3}{2}$", "$6$"],
+      "answer": 2,
+      "explanation": "$\\log_p q = \\dfrac{\\log_r q}{\\log_r p} = \\dfrac{3}{2}$."
+    },
+    {
+      "id": "logarithm-030",
+      "question": "If $\\log_{10}5 = 0.70$, then $\\log_5 10$ is equal to",
+      "options": ["1.35", "1.40", "1.43143", "1.56"],
+      "answer": 2,
+      "explanation": "$\\log_5 10 = \\dfrac{\\log_{10}10}{\\log_{10}5} = \\dfrac{1}{0.70} = 1.43143$."
+    },
+    {
+      "id": "logarithm-031",
+      "question": "The value of $\\log_3\\left(1 + \\dfrac{1}{3}\\right) + \\log_3\\left(1 + \\dfrac{1}{4}\\right) + \\log_3\\left(1 + \\dfrac{1}{5}\\right) + \\ldots + \\log_3\\left(1 + \\dfrac{1}{24}\\right)$ is",
+      "options": ["$-1 + 2\\log_3 5$", "$2$", "$3$", "$4$"],
+      "answer": 0,
+      "explanation": "The product of all the arguments is $\\dfrac{4}{3} \\times \\dfrac{5}{4} \\times \\dfrac{6}{5} \\times \\ldots \\times \\dfrac{25}{24} = \\dfrac{25}{3}$. Hence the value $= \\log_3\\dfrac{25}{3} = \\log_3 25 - 1 = 2\\log_3 5 - 1 = -1 + 2\\log_3 5$."
+    },
+    {
+      "id": "logarithm-032",
+      "question": "If $\\log(x + y) = \\log x + \\log y$ and $x = 1.1568$, then $y$ is equal to",
+      "options": ["7.3776", "7.3775", "5.3776", "5.3116"],
+      "answer": 0,
+      "explanation": "$\\log(x + y) = \\log x + \\log y \\Rightarrow x + y = xy \\Rightarrow y = \\dfrac{x}{x - 1} = \\dfrac{1.1568}{0.1568} = 7.3776$."
+    },
+    {
+      "id": "logarithm-033",
+      "question": "If $\\log_8 x + \\log_4 x + \\log_2 x = 11$, then the value of $x$ is",
+      "options": ["128", "16", "32", "64"],
+      "answer": 3,
+      "explanation": "$\\log_8 x + \\log_4 x + \\log_2 x = \\left(\\dfrac{1}{3} + \\dfrac{1}{2} + 1\\right)\\log_2 x = \\dfrac{11}{6}\\log_2 x = 11 \\Rightarrow \\log_2 x = 6 \\Rightarrow x = 64$."
+    },
+    {
+      "id": "logarithm-034",
+      "question": "What is the value of $5\\log_x y \\cdot 2\\log_y z \\cdot 3\\log_z x$?",
+      "options": ["10", "30", "20", "60"],
+      "answer": 1,
+      "explanation": "$\\log_x y \\cdot \\log_y z \\cdot \\log_z x = 1$, so the value is $5 \\times 2 \\times 3 = 30$."
+    },
+    {
+      "id": "logarithm-036",
+      "question": "If $\\log_{10}2$, $\\log_{10}(2^x - 1)$ and $\\log_{10}(2^x + 3)$ are three consecutive terms of an AP, then which one of the following is correct?\nI. $x = 1$\nII. $x = \\log_2 5$",
+      "options": ["Both I and II", "Only II", "Only I", "None of these"],
+      "answer": 1,
+      "explanation": "For an AP, $2\\log_{10}(2^x - 1) = \\log_{10}2 + \\log_{10}(2^x + 3)$, so $(2^x - 1)^2 = 2(2^x + 3)$. Putting $y = 2^x$ gives $y^2 - 4y - 5 = 0 \\Rightarrow y = 5 \\Rightarrow x = \\log_2 5$. Hence only II is correct."
+    },
+    {
+      "id": "logarithm-039",
+      "question": "What is the logarithm of 0.0001 with respect to base 10?",
+      "options": ["4", "3", "$-4$", "$-3$"],
+      "answer": 2,
+      "explanation": "$\\log_{10}0.0001 = \\log_{10}10^{-4} = -4$."
+    },
+    {
+      "id": "logarithm-040",
+      "question": "If $\\log_{10}a = p$ and $\\log_{10}b = q$, then what is the value of $\\log_{10}(a^p b^q)$?",
+      "options": ["$p^2 + q^2$", "$p^2 - q^2$", "$p^2q^2$", "$\\dfrac{p^2}{q^2}$"],
+      "answer": 0,
+      "explanation": "$\\log_{10}(a^p b^q) = p\\log_{10}a + q\\log_{10}b = p \\times p + q \\times q = p^2 + q^2$."
+    },
+    {
+      "id": "logarithm-041",
+      "question": "What are the possible solutions for $x$ of the equation $x^x = n^x$, where $x$ and $n$ are positive integers?",
+      "options": ["$0, n$", "$1, n$", "$n, n^2$", "$\\dfrac{1}{2}, n$"],
+      "answer": 0,
+      "explanation": "Taking log on both sides, $x\\log x = x\\log n \\Rightarrow x(\\log x - \\log n) = 0$. Since $\\log x \\neq 0$, we get $x = 0$ or $x = n$. Hence the possible solutions are $0, n$."
+    },
+    {
+      "id": "logarithm-042",
+      "question": "The value of $\\dfrac{1}{5}\\log_{10}3125 - 4\\log_{10}2 + \\log_{10}32$ is",
+      "options": ["0", "1", "2", "3"],
+      "answer": 1,
+      "explanation": "$\\dfrac{1}{5}\\log_{10}3125 = \\log_{10}5$ and $4\\log_{10}2 = \\log_{10}16$, so the expression $= \\log_{10}5 - \\log_{10}16 + \\log_{10}32 = \\log_{10}\\dfrac{5 \\times 32}{16} = \\log_{10}10 = 1$."
+    }
+  ]
+}

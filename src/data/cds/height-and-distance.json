@@ -1,0 +1,426 @@
+{
+  "chapter": "Height and Distance",
+  "slug": "height-and-distance",
+  "questions": [
+    {
+      "id": "had-001",
+      "question": "The length of shadow of a tree is $16$ m when the angle of elevation of the Sun is $60^{\\circ}$. What is the height of the tree?",
+      "options": [
+        "$8$ m",
+        "$16$ m",
+        "$16\\sqrt{3}$ m",
+        "$\\sqrt{3}$ m"
+      ],
+      "answer": 2,
+      "explanation": "If the height of the tree is $h$, then $\\tan 60^{\\circ} = \\dfrac{h}{16} \\Rightarrow h = 16\\sqrt{3}$ m."
+    },
+    {
+      "id": "had-002",
+      "question": "From a lighthouse the angles of depression of two ships on opposite sides of the lighthouse are observed to $30^{\\circ}$ and $45^{\\circ}$. If the height of the lighthouse is $h$, then what is the distance between the ships?",
+      "options": [
+        "$(\\sqrt{3} + 1)h$",
+        "$(\\sqrt{3} - 1)h$",
+        "$\\sqrt{3}h$",
+        "$\\left(1 + \\dfrac{1}{\\sqrt{3}}\\right)h$"
+      ],
+      "answer": 0,
+      "explanation": "The horizontal distances of the two ships from the lighthouse are $h\\cot 30^{\\circ} = \\sqrt{3}h$ and $h\\cot 45^{\\circ} = h$. Being on opposite sides, the distance between them is $\\sqrt{3}h + h = (\\sqrt{3} + 1)h$."
+    },
+    {
+      "id": "had-003",
+      "question": "The angle of elevation of the top of a tower from the bottom of a building is twice that from its top. What is the height of the building, if the height of the tower is $75$ m and the angle of elevation of the top of the tower from the bottom of the building is $60^{\\circ}$?",
+      "options": [
+        "$25$ m",
+        "$37.5$ m",
+        "$50$ m",
+        "$60$ m"
+      ],
+      "answer": 2,
+      "explanation": "Let the building height be $h$ and the horizontal distance be $d$. From the bottom, $\\tan 60^{\\circ} = \\dfrac{75}{d} \\Rightarrow d = 25\\sqrt{3}$. From the top the angle is $30^{\\circ}$, so $\\tan 30^{\\circ} = \\dfrac{75 - h}{d} \\Rightarrow 75 - h = 25 \\Rightarrow h = 50$ m."
+    },
+    {
+      "id": "had-004",
+      "question": "A radio transmitter antenna of height $100$ m stands at the top of a tall building. At a point on the ground, the angle of elevation of bottom of the antenna is $45^{\\circ}$ and that of top of antenna is $60^{\\circ}$. What is the height of the building?",
+      "options": [
+        "$100$ m",
+        "$50$ m",
+        "$50(\\sqrt{3} + 1)$ m",
+        "$25\\sqrt{3}$ m"
+      ],
+      "answer": 2,
+      "explanation": "Let the building height be $h$ and the distance of the point from the building be $d$. Since the angle to the bottom of the antenna is $45^{\\circ}$, $d = h$. Then $\\tan 60^{\\circ} = \\dfrac{100 + h}{d} = \\dfrac{100 + h}{h} \\Rightarrow \\sqrt{3}h = 100 + h \\Rightarrow h = \\dfrac{100}{\\sqrt{3} - 1} = 50(\\sqrt{3} + 1)$ m."
+    },
+    {
+      "id": "had-005",
+      "question": "The shadow of a tower is $15$ m when the Sun's altitude is $30^{\\circ}$. What is the length of the shadow when the Sun's altitude is $60^{\\circ}$?",
+      "options": [
+        "$3$ m",
+        "$4$ m",
+        "$5$ m",
+        "$6$ m"
+      ],
+      "answer": 2,
+      "explanation": "The tower height is $15\\tan 30^{\\circ} = 5\\sqrt{3}$ m. When the Sun's altitude is $60^{\\circ}$, the shadow length is $\\dfrac{5\\sqrt{3}}{\\tan 60^{\\circ}} = 5$ m."
+    },
+    {
+      "id": "had-006",
+      "question": "The angle of elevation of the Sun when the length of the shadow of a pole is equal to its height, is",
+      "options": [
+        "$60^{\\circ}$",
+        "$45^{\\circ}$",
+        "$90^{\\circ}$",
+        "$30^{\\circ}$"
+      ],
+      "answer": 1,
+      "explanation": "If the height of the pole is $h$ and the shadow is also $h$, then $\\tan\\theta = \\dfrac{h}{h} = 1$, so $\\theta = 45^{\\circ}$."
+    },
+    {
+      "id": "had-007",
+      "question": "An aeroplane flying horizontally $1$ km above the ground is observed at an elevation of $60^{\\circ}$. After $10$ s, its elevation is observed to be $30^{\\circ}$, the uniform speed of the aeroplane in km/h is",
+      "options": [
+        "$240\\sqrt{2}$",
+        "$240\\sqrt{3}$",
+        "$240$",
+        "$260\\sqrt{3}$"
+      ],
+      "answer": 1,
+      "explanation": "In $10$ s the aeroplane covers $1(\\cot 30^{\\circ} - \\cot 60^{\\circ}) = \\sqrt{3} - \\dfrac{1}{\\sqrt{3}} = \\dfrac{2}{\\sqrt{3}}$ km. Hence the speed is $\\dfrac{2}{\\sqrt{3}} \\times \\dfrac{3600}{10} = 240\\sqrt{3}$ km/h."
+    },
+    {
+      "id": "had-008",
+      "question": "A person of height $2$ m wants to get a fruit which is on a pole of height $\\dfrac{10}{3}$ m. If he stands at a distance of $\\dfrac{4}{\\sqrt{3}}$ m from the foot of the pole, then the angle at which he should throw the stone, so that it hits the fruit is",
+      "options": [
+        "$60^{\\circ}$",
+        "$45^{\\circ}$",
+        "$90^{\\circ}$",
+        "$30^{\\circ}$"
+      ],
+      "answer": 3,
+      "explanation": "The fruit is $\\dfrac{10}{3} - 2 = \\dfrac{4}{3}$ m above eye level, so $\\tan\\theta = \\dfrac{4/3}{4/\\sqrt{3}} = \\dfrac{1}{\\sqrt{3}}$, giving $\\theta = 30^{\\circ}$."
+    },
+    {
+      "id": "had-009",
+      "question": "A vertical tower stands on a horizontal plane and is surmounted by a vertical flagstaff of height $h$. At a point on the plane, the angle of elevation of the bottom of the flagstaff is $\\alpha$ and that of the top of the flagstaff is $\\beta$. Then, the height of the tower is",
+      "options": [
+        "$\\dfrac{h\\tan\\beta}{\\tan\\alpha - \\tan\\beta}$",
+        "$\\dfrac{h\\tan\\alpha}{\\tan\\alpha + \\tan\\beta}$",
+        "$\\dfrac{h\\tan\\beta}{\\tan\\alpha + \\tan\\beta}$",
+        "$\\dfrac{h\\tan\\alpha}{\\tan\\beta - \\tan\\alpha}$"
+      ],
+      "answer": 3,
+      "explanation": "Let the tower height be $T$ and the distance of the point be $d$. Then $\\tan\\alpha = \\dfrac{T}{d}$ and $\\tan\\beta = \\dfrac{T + h}{d}$, so $d = \\dfrac{T}{\\tan\\alpha} = \\dfrac{T + h}{\\tan\\beta}$, giving $T(\\tan\\beta - \\tan\\alpha) = h\\tan\\alpha$, i.e. $T = \\dfrac{h\\tan\\alpha}{\\tan\\beta - \\tan\\alpha}$."
+    },
+    {
+      "id": "had-010",
+      "question": "From a window ($h$ m high above the ground) of a house in a street, the angle of elevation and depression of the top and the foot of another house on the opposite side of the street are $\\theta$ and $\\phi$, respectively. Then, the height of the opposite house is",
+      "options": [
+        "$h\\tan\\theta\\cot\\phi$",
+        "$h[\\tan\\theta\\cot\\phi + 1]$",
+        "$h[\\cot\\theta\\tan\\phi + 1]$",
+        "$h\\cot\\theta\\tan\\phi$"
+      ],
+      "answer": 1,
+      "explanation": "The street width is $h\\cot\\phi$. The part of the opposite house above the window is $h\\cot\\phi \\cdot \\tan\\theta = h\\tan\\theta\\cot\\phi$, so the height of the house is $h\\tan\\theta\\cot\\phi + h = h[\\tan\\theta\\cot\\phi + 1]$."
+    },
+    {
+      "id": "had-014",
+      "question": "A man is watching from the top of a tower a boat speeding away from the tower. The boat makes an angle of depression of $45^{\\circ}$ with the man's eye when at a distance of $60$ m from the bottom of the tower. After $5$ s, the angle of depression becomes $30^{\\circ}$. What is the approximate speed of the boat assuming that it is running in still water?",
+      "options": [
+        "$31.5$ km/h",
+        "$36.5$ km/h",
+        "$38.5$ km/h",
+        "$40.5$ km/h"
+      ],
+      "answer": 0,
+      "explanation": "The tower height is $60$ m. If the boat moves a distance $x$, then $\\tan 30^{\\circ} = \\dfrac{60}{60 + x} \\Rightarrow x = 60(\\sqrt{3} - 1) \\approx 43.9$ m in $5$ s, which is about $31.6$ km/h."
+    },
+    {
+      "id": "had-015",
+      "question": "Suppose the angle of elevation of the top of a tree at a point $E$ due East of the tree is $60^{\\circ}$ and that at a point $F$ due West of the tree is $30^{\\circ}$. If the distance between the points $E$ and $F$ is $160$ ft, then what is the height of the tree?",
+      "options": [
+        "$40\\sqrt{3}$ ft",
+        "$60$ ft",
+        "$\\dfrac{40}{\\sqrt{3}}$ ft",
+        "$23$ ft"
+      ],
+      "answer": 0,
+      "explanation": "If the height is $h$, then $\\dfrac{h}{\\sqrt{3}} + h\\sqrt{3} = 160 \\Rightarrow h\\left(\\dfrac{1}{\\sqrt{3}} + \\sqrt{3}\\right) = 160 \\Rightarrow h = 40\\sqrt{3}$ ft."
+    },
+    {
+      "id": "had-016",
+      "question": "A telegraph post gets broken at a point against a storm and its top touches the ground at a distance $20$ m from the base of the post making an angle $30^{\\circ}$ with the ground. What is the height of the post?",
+      "options": [
+        "$\\dfrac{40}{\\sqrt{3}}$ m",
+        "$20\\sqrt{3}$ m",
+        "$40\\sqrt{3}$ m",
+        "$30$ m"
+      ],
+      "answer": 1,
+      "explanation": "If the vertical part left standing is $x$ and the broken part is $l$, then $\\tan 30^{\\circ} = \\dfrac{x}{20}$ and $\\cos 30^{\\circ} = \\dfrac{20}{l}$, giving $x = \\dfrac{20}{\\sqrt{3}}$ and $l = \\dfrac{40}{\\sqrt{3}}$. Hence the height of the post is $\\dfrac{20}{\\sqrt{3}} + \\dfrac{40}{\\sqrt{3}} = \\dfrac{60}{\\sqrt{3}} = 20\\sqrt{3}$ m."
+    },
+    {
+      "id": "had-018",
+      "question": "The angle of elevation of the top of an incomplete vertical pillar at a horizontal distance of $100$ m from its base is $45^{\\circ}$. If the angle of elevation of the top of the complete pillar at the same point is to be $60^{\\circ}$, then the height of the incomplete pillar is to be increased by",
+      "options": [
+        "$50\\sqrt{2}$ m",
+        "$100$ m",
+        "$100(\\sqrt{3} - 1)$ m",
+        "$100(\\sqrt{3} + 1)$ m"
+      ],
+      "answer": 2,
+      "explanation": "The present height is $100\\tan 45^{\\circ} = 100$ m and the complete height would be $100\\tan 60^{\\circ} = 100\\sqrt{3}$ m, so the increase required is $100\\sqrt{3} - 100 = 100(\\sqrt{3} - 1)$ m."
+    },
+    {
+      "id": "had-019",
+      "question": "A man on the top of a vertical observation tower observes a car moving at a uniform speed coming directly towards it. If it takes $12$ min for the angle of depression to change from $30^{\\circ}$ to $45^{\\circ}$, how soon after this will the car reach the observation tower?",
+      "options": [
+        "$14$ min $35$ s",
+        "$15$ min $49$ s",
+        "$16$ min $23$ s",
+        "$18$ min $5$ s"
+      ],
+      "answer": 2,
+      "explanation": "If the tower height is $h$, the distances of the car are $\\sqrt{3}h$ and $h$, so the car covers $(\\sqrt{3} - 1)h$ in $12$ min. The remaining distance $h$ is covered in $\\dfrac{12}{\\sqrt{3} - 1} = 6(\\sqrt{3} + 1) \\approx 16.39$ min, i.e. about $16$ min $23$ s."
+    },
+    {
+      "id": "had-020",
+      "question": "You are stationed at a radar base and you observe an unidentified plane at an altitude $h = 1000$ m flying towards your radar base at an angle of elevation of $30^{\\circ}$. After exactly one minute, your radar sweep reveals that the plane is now at an angle of elevation of $60^{\\circ}$ maintaining the same altitude. What is the speed (in m/s) of the plane?",
+      "options": [
+        "$15.58$ m/s",
+        "$19.25$ m/s",
+        "$18$ m/s",
+        "$11.25$ m/s"
+      ],
+      "answer": 1,
+      "explanation": "In one minute the plane covers $1000(\\cot 30^{\\circ} - \\cot 60^{\\circ}) = 1000\\left(\\sqrt{3} - \\dfrac{1}{\\sqrt{3}}\\right) = \\dfrac{2000}{\\sqrt{3}} \\approx 1154.7$ m, so the speed is $\\dfrac{1154.7}{60} \\approx 19.25$ m/s."
+    },
+    {
+      "id": "had-021",
+      "question": "The angle of elevation of the top of the tower from a point on the ground is $\\sin^{-1}(3/5)$. If the point of observation is $20$ m away from the foot of the tower, what is the height of the tower?",
+      "options": [
+        "$9$ m",
+        "$18$ m",
+        "$15$ m",
+        "$12$ m"
+      ],
+      "answer": 2,
+      "explanation": "If $\\theta = \\sin^{-1}\\left(\\dfrac{3}{5}\\right)$, then $\\tan\\theta = \\dfrac{3}{4}$, so the height of the tower is $20 \\times \\dfrac{3}{4} = 15$ m."
+    },
+    {
+      "id": "had-023",
+      "question": "The height of a tower is $h$ and the angle of elevation of the top of the tower is $\\alpha$. When the observer moves a distance $h/2$ towards the tower, the angle of elevation becomes $\\beta$. What is the value of $\\cot\\alpha - \\cot\\beta$?",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{2}{3}$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 0,
+      "explanation": "If the initial horizontal distance is $d$, then $\\cot\\alpha = \\dfrac{d}{h}$ and $\\cot\\beta = \\dfrac{d - h/2}{h}$, so $\\cot\\alpha - \\cot\\beta = \\dfrac{h/2}{h} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "had-025",
+      "question": "The height of a tower is $h$ and the angle of elevation of the top of the tower is $\\alpha$. When the observer moves a distance $h/2$ towards the tower, the angle of elevation becomes $\\beta$. If $\\tan\\beta = 4$, then the distance between the observer and the tower when the angle of elevation is $\\beta$, is",
+      "options": [
+        "$h$",
+        "$\\dfrac{h}{4}$",
+        "$\\dfrac{3h}{4}$",
+        "$\\dfrac{h}{3}$"
+      ],
+      "answer": 1,
+      "explanation": "At that position the horizontal distance is $\\dfrac{h}{\\tan\\beta} = \\dfrac{h}{4}$."
+    },
+    {
+      "id": "had-026",
+      "question": "What is the angle of elevation of the Sun when the shadow of a pole is $\\sqrt{3}$ times the length of the pole?",
+      "options": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "If the pole height is $h$, then $\\tan\\theta = \\dfrac{h}{\\sqrt{3}h} = \\dfrac{1}{\\sqrt{3}}$, so $\\theta = 30^{\\circ}$."
+    },
+    {
+      "id": "had-027",
+      "question": "From the top of a cliff $200$ m high, the angles of depression of the top and bottom of a tower are observed to be $30^{\\circ}$ and $45^{\\circ}$, respectively. What is the height of the tower?",
+      "options": [
+        "$400$ m",
+        "$400\\sqrt{3}$ m",
+        "$\\dfrac{400}{\\sqrt{3}}$ m",
+        "None of these"
+      ],
+      "answer": 3,
+      "explanation": "The horizontal distance of the tower from the cliff is $200\\cot 45^{\\circ} = 200$ m. The part of the cliff above the tower is $200\\tan 30^{\\circ} = \\dfrac{200}{\\sqrt{3}}$ m, so the tower height is $200 - \\dfrac{200}{\\sqrt{3}} \\approx 84.5$ m, which is none of the given options."
+    },
+    {
+      "id": "had-028",
+      "question": "The angles of elevation of the top of a tower from two points which are at distances of $10$ m and $5$ m from the base of the tower and in the same straight line with it, are complementary. The height of the tower is",
+      "options": [
+        "$5$ m",
+        "$15$ m",
+        "$\\sqrt{50}$ m",
+        "$\\sqrt{75}$ m"
+      ],
+      "answer": 2,
+      "explanation": "If $\\theta$ is the elevation from the farther point, then $\\tan\\theta = \\dfrac{h}{10}$ and $\\tan(90^{\\circ} - \\theta) = \\cot\\theta = \\dfrac{h}{5}$, so $h^2 = 50$ and $h = \\sqrt{50}$ m."
+    },
+    {
+      "id": "had-029",
+      "question": "A ladder $20$ m long is placed against a wall, so that the foot of the ladder is $10$ m from the wall. The angle of inclination of the ladder to the horizontal will be",
+      "options": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$75^{\\circ}$"
+      ],
+      "answer": 2,
+      "explanation": "If the angle of inclination is $\\theta$, then $\\cos\\theta = \\dfrac{10}{20} = \\dfrac{1}{2}$, so $\\theta = 60^{\\circ}$."
+    },
+    {
+      "id": "had-030",
+      "question": "As seen from the top and bottom of a building of height $h$ m, the angles of elevation of the top of a tower of height $\\dfrac{(\\sqrt{3} + 3)h}{2}$ m are $\\alpha$ and $\\beta$, respectively. If $\\beta = 30^{\\circ}$, then what is the value of $\\tan\\alpha$?",
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{4}$",
+        "None of these"
+      ],
+      "answer": 1,
+      "explanation": "If $d$ is the horizontal distance between the building and the tower, then $\\tan\\beta = \\dfrac{H}{d}$ and $\\tan\\alpha = \\dfrac{H - h}{d}$, where $H = \\dfrac{(\\sqrt{3} + 3)h}{2}$. For $\\beta = 30^{\\circ}$, $d = H\\sqrt{3}$, so $\\tan\\alpha = \\dfrac{H - h}{H\\sqrt{3}} = \\dfrac{(\\sqrt{3} + 1)h/2}{(\\sqrt{3} + 3)h\\sqrt{3}/2} = \\dfrac{1}{3}$."
+    },
+    {
+      "id": "had-031",
+      "question": "As seen from the top and bottom of a building of height $h$ m, the angles of elevation of the top of a tower of height $\\dfrac{(\\sqrt{3} + 3)h}{2}$ m are $\\alpha$ and $\\beta$, respectively. If $\\alpha = 30^{\\circ}$, then what is the value of $\\tan\\beta$?",
+      "options": [
+        "$1$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{3}$",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "For $\\alpha = 30^{\\circ}$, $\\dfrac{H - h}{d} = \\dfrac{1}{\\sqrt{3}}$ and $\\tan\\beta = \\dfrac{H}{d} = \\dfrac{H}{H - h} \\cdot \\dfrac{1}{\\sqrt{3}} = \\dfrac{(\\sqrt{3} + 3)h}{2} \\cdot \\dfrac{2}{(\\sqrt{3} + 1)h} \\cdot \\dfrac{1}{\\sqrt{3}} = \\dfrac{\\sqrt{3} + 3}{3 + \\sqrt{3}} = 1$."
+    },
+    {
+      "id": "had-032",
+      "question": "As seen from the top and bottom of a building of height $h$ m, the angles of elevation of the top of a tower of height $\\dfrac{(\\sqrt{3} + 3)h}{2}$ m are $\\alpha$ and $\\beta$, respectively. If $\\alpha = 30^{\\circ}$ and $h = 30$ m, then what is the distance between the base of the building and the base of the tower?",
+      "options": [
+        "$(15 + 15\\sqrt{3})$ m",
+        "$(30 + 15\\sqrt{3})$ m",
+        "$(45 + 15\\sqrt{3})$ m",
+        "None of these"
+      ],
+      "answer": 2,
+      "explanation": "For $\\alpha = 30^{\\circ}$, $\\tan\\beta = 1$, so the horizontal distance is $d = \\dfrac{H}{\\tan\\beta} = H = \\dfrac{(\\sqrt{3} + 3) \\times 30}{2} = 45 + 15\\sqrt{3}$ m."
+    },
+    {
+      "id": "had-034",
+      "question": "What is the angle of elevation of the Sun, when the shadow of a pole of height $x$ m is $\\dfrac{x}{\\sqrt{3}}$ m?",
+      "options": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$75^{\\circ}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\tan\\theta = \\dfrac{x}{x/\\sqrt{3}} = \\sqrt{3}$, so $\\theta = 60^{\\circ}$."
+    },
+    {
+      "id": "had-036",
+      "question": "The angle of elevation of the top of a tower $30$ m high from the foot of another tower in the same plane is $60^{\\circ}$ and the angle of elevation of the top of the second tower from the foot of the first tower is $30^{\\circ}$. The distance between the two towers is $m$ times the height of the shorter tower. What is $m$ equal to?",
+      "options": [
+        "$\\sqrt{2}$",
+        "$\\sqrt{3}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{\\sqrt{3}}$"
+      ],
+      "answer": 1,
+      "explanation": "The distance between the towers is $d = \\dfrac{30}{\\tan 60^{\\circ}} = 10\\sqrt{3}$ m. The shorter tower is $h = d\\tan 30^{\\circ} = 10$ m, so $m = \\dfrac{d}{h} = \\sqrt{3}$."
+    },
+    {
+      "id": "had-037",
+      "question": "The shadow of a tower standing on a level plane is found to be $50$ m longer when the Sun's elevation is $30^{\\circ}$, than when it is $60^{\\circ}$. What is the height of the tower?",
+      "options": [
+        "$25$ m",
+        "$25\\sqrt{3}$ m",
+        "$\\dfrac{25}{\\sqrt{3}}$ m",
+        "$30$ m"
+      ],
+      "answer": 1,
+      "explanation": "If the height is $h$, then $h\\cot 30^{\\circ} - h\\cot 60^{\\circ} = 50$, i.e. $h\\left(\\sqrt{3} - \\dfrac{1}{\\sqrt{3}}\\right) = 50$, giving $h = 25\\sqrt{3}$ m."
+    },
+    {
+      "id": "had-038",
+      "question": "From a certain point on a straight road, a person observes a tower in the West direction at a distance of $200$ m. He walks some distance along the road and finds that the same tower is $300$ m South of him. What is the shortest distance of the tower from the road?",
+      "options": [
+        "$\\dfrac{300}{\\sqrt{13}}$ m",
+        "$\\dfrac{500}{\\sqrt{13}}$ m",
+        "$\\dfrac{600}{\\sqrt{13}}$ m",
+        "$\\dfrac{900}{\\sqrt{13}}$ m"
+      ],
+      "answer": 2,
+      "explanation": "The two positions are $200$ m to the east and $300$ m to the north of the tower, and the road joins them. The required distance is the perpendicular distance from the tower to this line, which is $\\dfrac{200 \\times 300}{\\sqrt{200^2 + 300^2}} = \\dfrac{60000}{100\\sqrt{13}} = \\dfrac{600}{\\sqrt{13}}$ m."
+    },
+    {
+      "id": "had-039",
+      "question": "If from the top of a post a string twice the length of the post is stretched tight to a point on the ground, then what angle will the string make with the post?",
+      "options": [
+        "$\\dfrac{\\pi}{6}$",
+        "$\\dfrac{\\pi}{12}$",
+        "$\\dfrac{5\\pi}{4}$",
+        "$\\dfrac{\\pi}{3}$"
+      ],
+      "answer": 3,
+      "explanation": "If the post has length $L$, the string has length $2L$, and the angle $\\theta$ of the string with the post satisfies $\\cos\\theta = \\dfrac{L}{2L} = \\dfrac{1}{2}$, so $\\theta = \\dfrac{\\pi}{3}$."
+    },
+    {
+      "id": "had-040",
+      "question": "The angle of elevation of a cloud from a point $200$ m above a lake is $30^{\\circ}$ and the angle of depression of its reflection in the lake is $60^{\\circ}$. The height of the cloud is",
+      "options": [
+        "$200$ m",
+        "$300$ m",
+        "$400$ m",
+        "$600$ m"
+      ],
+      "answer": 2,
+      "explanation": "If the height of the cloud is $x$ and the horizontal distance is $d$, then $\\tan 30^{\\circ} = \\dfrac{x - 200}{d}$ and $\\tan 60^{\\circ} = \\dfrac{x + 200}{d}$, so $\\dfrac{x - 200}{x + 200} = \\dfrac{1}{3}$, giving $x = 400$ m."
+    },
+    {
+      "id": "had-041",
+      "question": "From the top of a tower, the angles of depression of two objects $P$ and $Q$ (situated on the ground on the same side of the tower) separated at a distance of $100\\sqrt{3}(\\sqrt{3} - 1)$ m are $45^{\\circ}$ and $60^{\\circ}$, respectively. The height of the tower is",
+      "options": [
+        "$200$ m",
+        "$250$ m",
+        "$300$ m",
+        "None of these"
+      ],
+      "answer": 2,
+      "explanation": "The horizontal distances of the nearer and farther objects are $h\\cot 60^{\\circ}$ and $h\\cot 45^{\\circ}$, so $h - \\dfrac{h}{\\sqrt{3}} = \\dfrac{h(\\sqrt{3} - 1)}{\\sqrt{3}} = 100\\sqrt{3}(\\sqrt{3} - 1)$, which gives $h = 300$ m."
+    },
+    {
+      "id": "had-044",
+      "question": "An aeroplane flying at a height of $3000$ m passes vertically above another aeroplane at an instant, when the angles of elevation of the two planes from some point on the ground are $60^{\\circ}$ and $45^{\\circ}$, respectively. Then, the vertical distance between the two planes is",
+      "options": [
+        "$1000(\\sqrt{3} - 1)$ m",
+        "$1000\\sqrt{3}$ m",
+        "$1000(3 - \\sqrt{3})$ m",
+        "$3000\\sqrt{3}$ m"
+      ],
+      "answer": 2,
+      "explanation": "The horizontal distance of the point from the vertical line is $d = \\dfrac{3000}{\\tan 60^{\\circ}} = 1000\\sqrt{3}$ m. The lower plane is at height $d\\tan 45^{\\circ} = 1000\\sqrt{3}$ m, so the vertical distance between the planes is $3000 - 1000\\sqrt{3} = 1000(3 - \\sqrt{3})$ m."
+    },
+    {
+      "id": "had-045",
+      "question": "Two observers are stationed due North of a tower (of height $x$ m) at a distance $y$ m from each other. The angles of elevation of the tower observed by them are $30^{\\circ}$ and $45^{\\circ}$, respectively. Then, $x/y$ is equal to",
+      "options": [
+        "$\\dfrac{\\sqrt{2} - 1}{2}$",
+        "$\\dfrac{\\sqrt{3} - 1}{2}$",
+        "$\\dfrac{\\sqrt{3} + 1}{2}$",
+        "$1$"
+      ],
+      "answer": 2,
+      "explanation": "The nearer observer is at distance $d_1 = x\\cot 45^{\\circ} = x$ and the farther one at $d_2 = x\\cot 30^{\\circ} = \\sqrt{3}x$. Since $y = d_2 - d_1 = (\\sqrt{3} - 1)x$, we get $\\dfrac{x}{y} = \\dfrac{1}{\\sqrt{3} - 1} = \\dfrac{\\sqrt{3} + 1}{2}$."
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "chapter": "Quadrilateral and Polygon",
+  "slug": "quadrilateral-polygon",
+  "questions": [
+    {
+      "id": "quadrilateral-polygon-002",
+      "question": "In the quadrilateral $ABCD$, the line segments bisecting $\\angle C$ and $\\angle D$ meet at $E$. Then, the correct statement is",
+      "options": ["$\\angle A + \\angle B = \\angle CED$", "$\\angle A + \\angle B = 2\\angle CED$", "$\\angle A + \\angle B = 3\\angle CED$", "None of these"],
+      "answer": 1,
+      "explanation": "Let $\\angle 1 = \\dfrac{1}{2}\\angle C$ and $\\angle 2 = \\dfrac{1}{2}\\angle D$. In $\\triangle DEC$, $\\angle 1 + \\angle 2 + \\angle CED = 180\\circ$, and by the angle sum property of a quadrilateral, $\\angle A + \\angle B + \\angle C + \\angle D = 360\\circ$. Hence $\\angle A + \\angle B = 2(180\\circ - \\angle 1 - \\angle 2) = 2\\angle CED$."
+    },
+    {
+      "id": "quadrilateral-polygon-003",
+      "question": "If $ABCD$ is a quadrilateral whose diagonals $AC$ and $BD$ intersect at $O$, then",
+      "options": ["$AB + BC + CD + DA < AC + BD$", "$AB + BC + CD + DA > 2(AC + BD)$", "$AB + BC + CD + DA > AC + BD$", "$2(AB + BC + CD + DA) = AC + BD$"],
+      "answer": 2,
+      "explanation": "In $\\triangle ABC$, $AB + BC > AC$; in $\\triangle ACD$, $CD + DA > AC$; in $\\triangle BCD$, $BC + CD > BD$; in $\\triangle ABD$, $DA + AB > BD$. Adding these gives $2(AB + BC + CD + DA) > 2(AC + BD)$, i.e. $AB + BC + CD + DA > AC + BD$."
+    },
+    {
+      "id": "quadrilateral-polygon-004",
+      "question": "If area of a parallelogram with sides $p$ and $q$ is $R$ and that of a rectangle with sides $p$ and $q$ is $S$, then",
+      "options": ["$R > S$", "$R < S$", "$R = S$", "None of these"],
+      "answer": 1,
+      "explanation": "Let $h$ be the height of the parallelogram; then $h < q$. So $R = p \\times h < p \\times q = S$, giving $R < S$."
+    },
+    {
+      "id": "quadrilateral-polygon-005",
+      "question": "Two parallelograms stand on equal bases and between the same parallels. The ratio of their areas is",
+      "options": ["$1 : 2$", "$2 : 1$", "$1 : 3$", "$1 : 1$"],
+      "answer": 3,
+      "explanation": "Two parallelograms on the same base and between the same parallels have equal areas, so the ratio of their areas is $1 : 1$."
+    },
+    {
+      "id": "quadrilateral-polygon-006",
+      "question": "If $ABCD$ is a rhombus, then",
+      "options": ["$AC^2 + BD^2 = 4AB^2$", "$AC^2 + BD^2 = AB^2$", "$AC^2 + BD^2 = 2AB^2$", "$2(AC^2 + BD^2) = 3AB^2$"],
+      "answer": 0,
+      "explanation": "The diagonals of a rhombus bisect each other at right angles, so $AO = \\dfrac{AC}{2}$ and $BO = \\dfrac{BD}{2}$. In $\\triangle AOB$, $AB^2 = AO^2 + BO^2 = \\dfrac{AC^2 + BD^2}{4}$, giving $AC^2 + BD^2 = 4AB^2$."
+    },
+    {
+      "id": "quadrilateral-polygon-007",
+      "question": "A point $O$ in the interior of a rectangle $ABCD$ is joined with each of the vertices $A$, $B$, $C$ and $D$. Then,",
+      "options": ["$OB + OD = OC + OA$", "$OA^2 + OB^2 = OC^2 + OD^2$", "$OB \\cdot OD = OC \\cdot OA$", "$OB^2 + OD^2 = OC^2 + OA^2$"],
+      "answer": 3,
+      "explanation": "Draw $EF \\parallel AB$. Then $OA^2 = OE^2 + AE^2$ and $OC^2 = OF^2 + CF^2$; also $OD^2 = OE^2 + DE^2$ and $OB^2 = OF^2 + BF^2$. Since $FB = EA$ and $DE = CF$, adding the equations gives $OB^2 + OD^2 = OC^2 + OA^2$."
+    },
+    {
+      "id": "quadrilateral-polygon-008",
+      "question": "In a trapezium $ABCD$, if $AB \\parallel CD$, then $AC^2 + BD^2$ is equal to",
+      "options": ["$BC^2 + AD^2 + 2AB \\cdot CD$", "$AB^2 + CD^2 + 2AD \\cdot BC$", "$AB^2 + CD^2 + 2AB \\cdot CD$", "$BC^2 + AD^2 + 2BC \\cdot AD$"],
+      "answer": 0,
+      "explanation": "Drawing $DQ \\perp AB$ and $CP \\perp AB$, we get $BD^2 = AD^2 + AB^2 - 2AB \\cdot AQ$ and $AC^2 = BC^2 + AB^2 - 2AB \\cdot BP$. Adding and using $PQ = DC$ gives $AC^2 + BD^2 = BC^2 + AD^2 + 2AB \\cdot CD$."
+    },
+    {
+      "id": "quadrilateral-polygon-009",
+      "question": "$ABCD$ is a trapezium in which $AB \\parallel CD$ and $AB = 2CD$. Its diagonals intersect each other at $O$, then the ratio of the areas of $\\triangle AOB$ and $\\triangle COD$ is",
+      "options": ["$1 : 2$", "$2 : 1$", "$4 : 1$", "$1 : 4$"],
+      "answer": 2,
+      "explanation": "Since $AB \\parallel CD$, $\\triangle AOB \\sim \\triangle COD$. The ratio of the areas of similar triangles equals the square of the ratio of the corresponding sides, i.e. $\\left(\\dfrac{AB}{CD}\\right)^2 = 4$, so the required ratio is $4 : 1$."
+    },
+    {
+      "id": "quadrilateral-polygon-010",
+      "question": "In the figure, $ABCD$ is a parallelogram with $AD = a$ units, $DC = 2a$ units and $DE : EC = 1 : 2$. $CEFG$ is a rectangle with $FE = 3AE$. What is the ratio of the area of the parallelogram and the rectangle?",
+      "options": ["$1 : 1$", "$1 : 2$", "$a^2 : 1$", "$2 : 1$"],
+      "answer": 1,
+      "explanation": "Area of parallelogram $ABCD = 2\\,(\\text{area of }\\triangle ADE) + \\text{area of rectangle }AECH = DE \\times AE + AE \\times EC = AE(DC)$. Since $DE : EC = 1 : 2$, we have $EC = \\dfrac{2}{3}DC$, so area of rectangle $CEFG = FE \\times EC = 3AE \\times \\dfrac{2}{3}DC = 2AE(DC)$. Hence the required ratio is $1 : 2$."
+    },
+    {
+      "id": "quadrilateral-polygon-011",
+      "question": "In the adjoining figure, $ABCD$ is a quadrilateral in which $AB$ is the longest side and $CD$ is the shortest side, then",
+      "options": ["$\\angle C > \\angle A$ and $\\angle D > \\angle B$", "$\\angle C > \\angle A$ and $\\angle B > \\angle D$", "$\\angle C < \\angle A$ and $\\angle D < \\angle B$", "$\\angle C < \\angle A$ and $\\angle D = \\angle B$"],
+      "answer": 0,
+      "explanation": "Join $AC$ and $BD$. As $AB > BC$, $\\angle ACB > \\angle BAC$, and as $AD > DC$, $\\angle ACD > \\angle CAD$. Adding gives $\\angle C > \\angle A$. Similarly, from $\\triangle ABD$ and $\\triangle BDC$, we get $\\angle D > \\angle B$."
+    },
+    {
+      "id": "quadrilateral-polygon-012",
+      "question": "In the given figure, $ABCD$ is a square. A line segment $DX$ cuts the side $BC$ at $X$ and the diagonal $AC$ at $O$ such that $\\angle COD = 105\\circ$ and $\\angle OXC = x$. The value of $x$ is",
+      "options": ["$40\\circ$", "$60\\circ$", "$80\\circ$", "$85\\circ$"],
+      "answer": 1,
+      "explanation": "$\\angle COD = 105\\circ = \\angle BOA$ (vertically opposite angles) and $\\angle AOD = \\angle COX = x$. Hence $105\\circ + 105\\circ + x + x = 360\\circ$, giving $x = 75\\circ$. Also $\\angle OCX = \\dfrac{1}{2}\\angle C = 45\\circ$. In $\\triangle OCX$, $45\\circ + 75\\circ + \\angle OXC = 180\\circ$, so $\\angle OXC = 60\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-013",
+      "question": "In the given figure, $ABCD$ is a parallelogram and $E$ is the mid-point of $AD$. A line through $D$, drawn parallel to $EB$, meets $AB$ produced at $F$ and $BC$ at $L$. Then,",
+      "options": ["$AF = 2DC$", "$2AF = 3DC$", "$2DF = 3DL$", "$AF + DF = DC + 3DL$"],
+      "answer": 0,
+      "explanation": "As $EB \\parallel DL$ and $ED \\parallel BL$, $EBLD$ is a parallelogram, so $BL = ED = \\dfrac{1}{2}AD = \\dfrac{1}{2}BC$, giving $LC = \\dfrac{1}{2}BC$. In $\\triangle DCL$ and $\\triangle FBL$, $LC = BL$, $\\angle DLC = \\angle FLB$ (vertically opposite) and $\\angle CDL = \\angle BFL$ (alternate angles), so $\\triangle DCL \\cong \\triangle FBL$ (AAS). Hence $DC = BF$ and $DL = FL$. Since $BF = AB = DC$, $AF = AB + BF = 2DC$."
+    },
+    {
+      "id": "quadrilateral-polygon-015",
+      "question": "In the figure given below, $ABCD$ and $PQRC$ are rectangles, where $Q$ is the mid-point of $AC$, then",
+      "options": ["$DP = PC$", "$PR = \\dfrac{3}{2}DB$", "$DP = PQ$", "$DP = \\dfrac{1}{2}AC$"],
+      "answer": 0,
+      "explanation": "As $\\angle CRQ = \\angle CBA = 90\\circ$, $QR \\parallel AB$. In $\\triangle ABC$, $Q$ is the mid-point of $AC$ and $QR \\parallel AB$, so $R$ is the mid-point of $BC$. Similarly, $P$ is the mid-point of $DC$. Hence $DP = PC$."
+    },
+    {
+      "id": "quadrilateral-polygon-016",
+      "question": "How many diagonals are there in an octagon?",
+      "options": ["8", "16", "18", "20"],
+      "answer": 3,
+      "explanation": "The number of diagonals of a polygon of $n$ sides is $\\dfrac{n(n-3)}{2} = \\dfrac{8 \\times 5}{2} = 20$."
+    },
+    {
+      "id": "quadrilateral-polygon-017",
+      "question": "The angles of a pentagon are in the ratio $1 : 2 : 3 : 5 : 9$, the largest angle is",
+      "options": ["$81\\circ$", "$135\\circ$", "$243\\circ$", "$249\\circ$"],
+      "answer": 2,
+      "explanation": "The sum of the interior angles of a pentagon is $(5-2) \\times 180\\circ = 540\\circ$. Letting common factor be $x$, $x + 2x + 3x + 5x + 9x = 540\\circ$ gives $x = 27\\circ$. Hence the largest angle is $9 \\times 27\\circ = 243\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-018",
+      "question": "The ratio of an interior angle to the exterior angle of a regular polygon is $5 : 1$. The number of sides of the polygon is",
+      "options": ["10", "11", "12", "14"],
+      "answer": 2,
+      "explanation": "Let the exterior angle be $x$, then the interior angle is $5x$ and $5x + x = 180\\circ$, giving $x = 30\\circ$. Hence the number of sides is $\\dfrac{360\\circ}{30\\circ} = 12$."
+    },
+    {
+      "id": "quadrilateral-polygon-019",
+      "question": "The measure of each angle of a regular hexagon is",
+      "options": ["$90\\circ$", "$120\\circ$", "$105\\circ$", "$135\\circ$"],
+      "answer": 1,
+      "explanation": "The sum of the interior angles of a hexagon is $(6-2) \\times 180\\circ = 720\\circ$. Since a regular hexagon has 6 equal angles, each angle measures $720\\circ/6 = 120\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-020",
+      "question": "Each interior angle of a regular polygon is $150\\circ$. The number of sides of the polygon is",
+      "options": ["4", "8", "12", "16"],
+      "answer": 2,
+      "explanation": "Each exterior angle is $180\\circ - 150\\circ = 30\\circ$, and $\\dfrac{(n-2) \\times 180\\circ}{n} = 150\\circ$ gives $30n = 360$, so the number of sides is 12."
+    },
+    {
+      "id": "quadrilateral-polygon-021",
+      "question": "Let $LMNP$ be a parallelogram and $NR$ be perpendicular to $LP$. If the area of the parallelogram is six times the area of $\\triangle RNP$ and $RP = 6$ cm, what is $LR$ equal to?",
+      "options": ["15 cm", "12 cm", "9 cm", "8 cm"],
+      "answer": 1,
+      "explanation": "Area of parallelogram $= NR \\times PL$ and area of $\\triangle RNP = \\dfrac{1}{2} \\times NR \\times PR$. Given $NR \\times PL = 6 \\times \\dfrac{1}{2} NR \\times PR$, we get $PL = 3 \\times 6 = 18$ cm. Since $PL = PR + RL$, $RL = 18 - 6 = 12$ cm."
+    },
+    {
+      "id": "quadrilateral-polygon-022",
+      "question": "$ABCD$ is a trapezium in which $AB \\parallel CD$. $M$ and $N$ are the mid-points of $AD$ and $BC$, respectively. If $AB = 12$ cm and $MN = 14$ cm find $CD$.",
+      "options": ["2 cm", "5 cm", "12 cm", "16 cm"],
+      "answer": 3,
+      "explanation": "$MN$ is the median of the trapezium, so $MN = \\dfrac{1}{2}(AB + CD)$. Hence $14 = \\dfrac{1}{2}(12 + CD)$, giving $CD = 16$ cm."
+    },
+    {
+      "id": "quadrilateral-polygon-023",
+      "question": "$ABCD$ is a parallelogram. $CL$ is perpendicular to $AD$ and $DM$ is perpendicular to $BA$ produced. If $CD = 16$ units, $DM = 12$ units and $CL = 15$ units then $AD = ?$",
+      "options": ["12.8 units", "13.6 units", "11.1 units", "12.4 units"],
+      "answer": 0,
+      "explanation": "In $\\triangle ADM$ and $\\triangle DCL$, $\\angle DMA = \\angle CLD = 90\\circ$ and $\\angle CDL = \\angle DAM$ (alternate angles), so $\\triangle ADM \\sim \\triangle DCL$. Hence $\\dfrac{AD}{CD} = \\dfrac{DM}{CL} = \\dfrac{12}{15}$, so $AD = \\dfrac{12}{15} \\times 16 = 12.8$ units."
+    },
+    {
+      "id": "quadrilateral-polygon-024",
+      "question": "$ABCD$ is a rectangle. $PC = 9$ cm, $BP = 15$ cm, $AB = 14$ cm. Then, the angles of $\\triangle APB$ are such that",
+      "options": ["$\\alpha > \\beta > \\gamma$", "$\\alpha > \\gamma > \\beta$", "$\\beta > \\gamma > \\alpha$", "$\\alpha < \\beta < \\gamma$"],
+      "answer": 0,
+      "explanation": "Here $DP = 14 - 9 = 5$ cm. From $\\triangle BPC$, $BC^2 = 15^2 - 9^2 = 144$, so $BC = 12$ cm. From $\\triangle APD$, $AP^2 = AD^2 + DP^2 = 12^2 + 5^2 = 169$, so $AP = 13$ cm. In $\\triangle ABP$, $AP < AB < BP$, hence $\\gamma < \\beta < \\alpha$, i.e. $\\alpha > \\beta > \\gamma$."
+    },
+    {
+      "id": "quadrilateral-polygon-025",
+      "question": "$ABCD$ is a rhombus with $\\angle ABC = 56\\circ$ and $\\angle BAC = 62\\circ$, then $\\angle ACD$ is equal to",
+      "options": ["$90\\circ$", "$60\\circ$", "$56\\circ$", "$62\\circ$"],
+      "answer": 3,
+      "explanation": "As $AB = BC$, $\\angle BAC = \\angle BCA = 62\\circ$. Also $AB \\parallel CD$ and $AC$ is a transversal, so $\\angle ACD = \\angle BAC = 62\\circ$ (alternate interior angles)."
+    },
+    {
+      "id": "quadrilateral-polygon-026",
+      "question": "One angle of a pentagon is $140\\circ$. If the remaining angles are in the ratio $1 : 2 : 3 : 4$, then the size of the greatest angle is",
+      "options": ["$150\\circ$", "$180\\circ$", "$160\\circ$", "$170\\circ$"],
+      "answer": 2,
+      "explanation": "The sum of the interior angles of a pentagon is $540\\circ$. Hence $140\\circ + x + 2x + 3x + 4x = 540\\circ$, giving $x = 40\\circ$. The greatest angle is $4x = 160\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-027",
+      "question": "In the given figure, $ABCD$ is a quadrilateral with $AB$ parallel to $DC$ and $AD$ parallel to $BC$, $\\angle ADC$ is a right angle. If the perimeter of the $\\triangle ABE$ is 6 units, what is the area of the quadrilateral?",
+      "options": ["$2\\sqrt{3}$ sq units", "4 sq units", "3 sq units", "$4\\sqrt{3}$ sq units"],
+      "answer": 0,
+      "explanation": "As $\\angle EAB = \\angle ABE = 60\\circ$, $\\triangle ABE$ is equilateral; its perimeter is 6, so $AB = 2$ units. In $\\triangle ADE$ and $\\triangle BCE$, $\\angle ADE = \\angle BCE = 90\\circ$, $\\angle DAC = \\angle CBE = 30\\circ$ and $AE = BE$, so $\\triangle ADE \\cong \\triangle BCE$ (AAS) and $DE = CE$, i.e. $E$ is the mid-point of $CD$. By Pythagoras in $\\triangle ADE$, $AD^2 = AE^2 - DE^2 = 4 - 1 = 3$, so $AD = \\sqrt{3}$. Hence area of the quadrilateral $= AB \\times AD = 2\\sqrt{3}$ sq units."
+    },
+    {
+      "id": "quadrilateral-polygon-028",
+      "question": "A square and a rhombus have the same base and the rhombus is inclined at $30\\circ$. What is the ratio of area of the square to the area of the rhombus?",
+      "options": ["$\\sqrt{2} : 1$", "$2 : 1$", "$1 : 1$", "$2 : \\sqrt{3}$"],
+      "answer": 1,
+      "explanation": "Let the common base be $a$. Area of the square is $a^2$. The height of the rhombus is $a\\sin 30\\circ = \\dfrac{a}{2}$, so the area of the rhombus is $a \\times \\dfrac{a}{2} = \\dfrac{a^2}{2}$. Hence the ratio is $a^2 : \\dfrac{a^2}{2} = 2 : 1$."
+    },
+    {
+      "id": "quadrilateral-polygon-029",
+      "question": "$P$ is the mid-point of side $AB$ of parallelogram $ABCD$. A line through $B$ parallel to $PD$ meets $DC$ at $Q$ and $AD$ produced at $R$. Then $BR$ is equal to",
+      "options": ["$BQ$", "$\\dfrac{1}{2}BQ$", "$2BQ$", "None of these"],
+      "answer": 2,
+      "explanation": "In $\\triangle ARB$, $P$ is the mid-point of $AB$ and $PD \\parallel BR$, so $D$ is the mid-point of $AR$. Since $DC \\parallel AB$, in $\\triangle RAB$, $DQ \\parallel AB$ and $D$ is the mid-point of $AR$; therefore $Q$ is the mid-point of $RB$. Hence $BR = 2BQ$."
+    },
+    {
+      "id": "quadrilateral-polygon-030",
+      "question": "$ABCD$ is a trapezium in which $AB \\parallel DC$ and $AD = BC$. If $P$, $Q$, $R$, $S$ be respectively the mid-point of $BA$, $BD$, $CD$ and $CA$, then $PQRS$ is a",
+      "options": ["rhombus", "rectangle", "parallelogram", "square"],
+      "answer": 0,
+      "explanation": "In $\\triangle BDC$, $Q$ and $R$ are the mid-points of $BD$ and $CD$, so $QR \\parallel BC$ and $QR = \\dfrac{1}{2}BC$. Similarly, $PS \\parallel BC$ and $PS = \\dfrac{1}{2}BC$. Also $PQ = SR = \\dfrac{1}{2}AD$. Since $AD = BC$, we get $PS = QR = SR = PQ$, so $PQRS$ is a rhombus."
+    },
+    {
+      "id": "quadrilateral-polygon-031",
+      "question": "$ABCD$ is a parallelogram, $E$ is the mid-point of $AB$ and $CE$ bisects $\\angle BCD$. Then $\\angle DEC$ is",
+      "options": ["$60\\circ$", "$90\\circ$", "$100\\circ$", "$120\\circ$"],
+      "answer": 1,
+      "explanation": "As $AB \\parallel DC$, $\\angle BEC = \\angle ECD$ (alternate interior angles) and, since $CE$ bisects $\\angle BCD$, $\\angle ECD = \\angle ECB$, so $\\angle BEC = \\angle ECB$ and $EB = BC$. Hence $AE = AD$, so $\\angle ADE = \\angle AED = \\angle EDC$; therefore $DE$ bisects $\\angle ADC$. As $\\angle ADC + \\angle BCD = 180\\circ$, we get $\\angle EDC + \\angle DCE = 90\\circ$, and in $\\triangle DEC$, $\\angle DEC = 180\\circ - 90\\circ = 90\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-032",
+      "question": "$ABCD$ is a square, $P$, $Q$, $R$ and $S$ are points on the sides $AB$, $BC$, $CD$ and $DA$, respectively such that $AP = BQ = CR = DS$. What is the value of $\\angle SPQ$?",
+      "options": ["$30\\circ$", "$45\\circ$", "$60\\circ$", "$90\\circ$"],
+      "answer": 3,
+      "explanation": "Since $PB = AS$, $BQ = AP$ and $\\angle A = \\angle B = 90\\circ$, $\\triangle APS \\cong \\triangle BQP$ (SAS), so $SP = PQ$, $\\angle ASP = \\angle BPQ$ and $\\angle APS = \\angle BQP$. Hence $\\angle SPQ = 180\\circ - (\\angle APS + \\angle BPQ) = 180\\circ - (\\angle APS + \\angle ASP) = 180\\circ - 90\\circ = 90\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-033",
+      "question": "The middle points of the parallel sides $AB$ and $CD$ of a parallelogram $ABCD$ are $P$ and $Q$, respectively. If $AQ$ and $CP$ divide the diagonal $BD$ into three parts $BX$, $XY$ and $YD$, then which one of the following is correct?",
+      "options": ["$BX \\neq XY \\neq YD$", "$BX = YD \\neq XY$", "$BX = XY = YD$", "$XY = 2BX$"],
+      "answer": 2,
+      "explanation": "Since $AP = QC$ and $AP \\parallel QC$, $APCQ$ is a parallelogram, so $AQ \\parallel PC$. In $\\triangle BAY$, $XP \\parallel AY$ and $P$ is the mid-point of $AB$, so $BX = XY$. Similarly, in $\\triangle DXC$, $DY = YX$. Hence $BX = XY = YD$."
+    },
+    {
+      "id": "quadrilateral-polygon-034",
+      "question": "A parallelogram and a rectangle stand on the same base and on the same side of the base with the same height. If $l_1$, $l_2$ be the perimeters of the parallelogram and the rectangle respectively, then which one of the following is correct?",
+      "options": ["$l_1 < l_2$", "$l_1 = l_2$", "$l_1 > l_2$ but $l_1 \\neq 2l_2$", "$l_1 = 2l_2$"],
+      "answer": 2,
+      "explanation": "With the same base and the same height, the perimeter of the parallelogram is greater than that of the rectangle, since its two oblique sides are each longer than the corresponding sides of the rectangle; however it is not double the perimeter of the rectangle. Hence $l_1 > l_2$ but $l_1 \\neq 2l_2$."
+    },
+    {
+      "id": "quadrilateral-polygon-035",
+      "question": "Two similar parallelograms have corresponding sides in the ratio $1 : k$. What is the ratio of their areas?",
+      "options": ["$1 : k^3$", "$1 : k^4$", "$1 : k^2$", "$1 : 2k^2$"],
+      "answer": 2,
+      "explanation": "The areas of two similar figures are in the ratio of the squares of their corresponding sides, so the ratio of the areas is $1^2 : k^2$."
+    },
+    {
+      "id": "quadrilateral-polygon-036",
+      "question": "Let $WXYZ$ be a square. Let $P$, $Q$ and $R$ be the mid-points of $WX$, $XY$ and $ZW$, respectively and $K$, $L$ be the mid-points of $PQ$ and $PR$, respectively. What is the value of $\\dfrac{\\text{area of }\\triangle PKL}{\\text{area of square }WXYZ}$?",
+      "options": ["$\\dfrac{1}{32}$", "$\\dfrac{1}{16}$", "$\\dfrac{1}{8}$", "$\\dfrac{1}{64}$"],
+      "answer": 1,
+      "explanation": "Area of $\\triangle PRQ = \\dfrac{1}{4}$ (area of square $WXYZ$). Since $K$ and $L$ are the mid-points of $PQ$ and $PR$, $\\triangle PKL \\sim \\triangle PRQ$ with ratio $\\dfrac{1}{2}$, so area of $\\triangle PKL = \\dfrac{1}{4}$ (area of $\\triangle PRQ$) $= \\dfrac{1}{16}$ (area of square $WXYZ$)."
+    },
+    {
+      "id": "quadrilateral-polygon-037",
+      "question": "$ABC$ is a triangle in which $AB = AC$. Let $BC$ be produced to $D$. From a point $E$ on the line $AC$ let $EF$ be a straight line such that $EF$ is parallel to $AB$. Consider the quadrilateral $ECDF$ thus formed. If $\\angle ABC = 65\\circ$ and $\\angle EFD = 80\\circ$, then what is the value of $\\angle FDC$?",
+      "options": ["$43\\circ$", "$41\\circ$", "$37\\circ$", "$35\\circ$"],
+      "answer": 3,
+      "explanation": "As $AB = AC$, $\\angle C = \\angle B = 65\\circ$. Since $EF \\parallel AB$, $\\angle 1 = \\angle B = 65\\circ$ (corresponding angles). In $\\triangle FGD$, $\\angle 1 + \\angle EFD + \\angle FDC = 180\\circ$, so $65\\circ + 80\\circ + \\angle FDC = 180\\circ$, giving $\\angle FDC = 35\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-038",
+      "question": "In the given figure, $ABCD$ is a square in which $AO = AX$. What is $\\angle XOB$?",
+      "options": ["$22.5\\circ$", "$25\\circ$", "$30\\circ$", "$45\\circ$"],
+      "answer": 0,
+      "explanation": "Let $\\angle XOB = \\theta$. In $\\triangle OXB$, $\\angle OBX = 45\\circ$, so $\\angle OXB = 135\\circ - \\theta$ and $\\angle OXA = 45\\circ + \\theta$ (linear pair). As $AO = AX$, $\\angle AOX = \\angle OXA = 45\\circ + \\theta$. Since $\\angle AOX + \\angle XOB = 90\\circ$, we get $2\\theta = 45\\circ$, so $\\theta = 22.5\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-039",
+      "question": "Two sides of a parallelogram are 10 cm and 15 cm. If the altitude corresponding to the side of length 15 cm is 5 cm, then what is the altitude to the side of length 10 cm?",
+      "options": ["5 cm", "7.5 cm", "10 cm", "15 cm"],
+      "answer": 1,
+      "explanation": "Area of the parallelogram $= 15 \\times 5 = 75$ cm$^2$. If $h$ is the altitude to the side of length 10 cm, then $10 \\times h = 75$, giving $h = 7.5$ cm."
+    },
+    {
+      "id": "quadrilateral-polygon-040",
+      "question": "In the given figure, $M$ is the mid-point of the side $CD$ of the parallelogram $ABCD$. What is $ON : OB$?",
+      "options": ["$3 : 2$", "$2 : 1$", "$3 : 1$", "$5 : 2$"],
+      "answer": 1,
+      "explanation": "In $\\triangle DMN$ and $\\triangle BMC$, $DM = MC$ (given), $\\angle DMN = \\angle BMC$ (vertically opposite) and $\\angle D = \\angle B$ (alternate interior angles), so $\\triangle DMN \\cong \\triangle BMC$ (ASA). Hence $DN = BC = AD$, so $AN = 2BC$. In $\\triangle OAN$ and $\\triangle OBC$, the triangles are similar, giving $\\dfrac{ON}{OB} = \\dfrac{AN}{BC} = 2$, i.e. $ON : OB = 2 : 1$."
+    },
+    {
+      "id": "quadrilateral-polygon-041",
+      "question": "$ABCD$ is a parallelogram whose diagonals $AC$ and $BD$ intersect at $O$. A line segment $PQ$ through $O$ meets $AB$ at $P$ and $DC$ at $Q$.",
+      "options": ["ar (quadrilateral $APQD$) = $\\dfrac{1}{2}$ ar (parallelogram $ABCD$)", "ar (quadrilateral $APQD$) = $\\dfrac{1}{4}$ ar (parallelogram $ABCD$)", "ar (quadrilateral $APQD$) = $\\dfrac{1}{3}$ ar (parallelogram $ABCD$)", "None of the above"],
+      "answer": 0,
+      "explanation": "In $\\triangle ODQ$ and $\\triangle OPB$, $\\angle ODQ = \\angle OPB$, $\\angle OQD = \\angle OBP$ (alternate interior angles) and $OD = OB$, so $\\triangle ODQ \\cong \\triangle OPB$ (AAS) and $DQ = PB$. Hence ar (parallelogram $ABCD$) $= QR \\times AB = QR \\times (AP + PB) = QR \\times (AP + DQ) = 2\\,\\text{ar}(APQD)$. Thus ar$(APQD) = \\dfrac{1}{2}$ ar$(ABCD)$."
+    },
+    {
+      "id": "quadrilateral-polygon-042",
+      "question": "In the figure, $ABCD$ is a parallelogram, $L$ is the mid-point of $DC$ and $M$ is the mid-point of $LC$. If ar ($\\triangle AMC$) = 4 cm$^2$, then ar (parallelogram $ABCD$) is",
+      "options": ["32 cm$^2$", "16 cm$^2$", "64 cm$^2$", "Data insufficient"],
+      "answer": 0,
+      "explanation": "Here $MC = \\dfrac{1}{4}AB$. Then ar($\\triangle AMC$) $= \\dfrac{1}{2} \\times MC \\times h = \\dfrac{AB \\cdot h}{8} = 4$, so $AB \\cdot h = 32$ cm$^2$, which is the area of the parallelogram."
+    },
+    {
+      "id": "quadrilateral-polygon-043",
+      "question": "Consider the following statements.\nI. All squares are not parallelograms.\nII. All parallelograms are trapezium.\nIII. All squares are rhombuses and also rectangles.\nIV. All rhombuses are parallelograms.\nWhich of the above statements are correct?",
+      "options": ["I and II", "III and IV", "I and III", "II and IV"],
+      "answer": 1,
+      "explanation": "Statement I is false, since all squares are parallelograms. Statement II is false, as by definition a parallelogram is not a trapezium. Statement III is true (a square has all sides equal and all angles right). Statement IV is true. Hence statements III and IV are correct."
+    },
+    {
+      "id": "quadrilateral-polygon-044",
+      "question": "Consider the following statements.\nI. If the side of a rhombus is 10 cm, its diagonals should have values 16 cm and 12 cm.\nII. The diagonals of a rhombus cut at right angles.\nIII. The diagonals do not bisect each other.\nWhich of the above statements are true?",
+      "options": ["I and II", "II and III", "I and III", "I, II and III"],
+      "answer": 0,
+      "explanation": "Statement I: the half-diagonals are 8 cm and 6 cm, and $8^2 + 6^2 = 100 = 10^2$ (the square of the side), so the statement is true. Statement II is a fundamental property of a rhombus. Statement III is false, since the diagonals of a rhombus bisect each other. Hence statements I and II are true."
+    },
+    {
+      "id": "quadrilateral-polygon-045",
+      "question": "Consider the following statements in respect of a quadrilateral.\nI. The line segments joining the mid-points of the two pairs of opposite sides bisect each other at the point of intersection.\nII. The area of the quadrilateral formed by joining the mid-points of the four adjacent sides is half of the total area of the quadrilateral.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Let $P$, $Q$, $R$, $S$ be the mid-points of the consecutive sides. Then $PQRS$ is a parallelogram, so its diagonals $PR$ and $SQ$ bisect each other; statement I is correct. Also ar($\\triangle RSQ$) $= \\dfrac{1}{2}$ ar($SQCD$) and ar($\\triangle PSQ$) $= \\dfrac{1}{2}$ ar($ABQS$). Adding gives area($PQRS$) $= \\dfrac{1}{2}$ area($ABCD$), so statement II is also correct."
+    },
+    {
+      "id": "quadrilateral-polygon-046",
+      "question": "Let $ABCD$ be a quadrilateral, the diagonals $AC$ and $BD$ meet at $O$ and the perpendicular drawn from $A$ to $CD$, meets $CD$ at $E$. Further, $AO : OC = BO : OD$, $AB = 30$ cm, $CD = 40$ cm and the area of the quadrilateral $ABCD$ is 1050 cm$^2$. What is the value of $BE$?",
+      "options": ["30 cm", "$30\\sqrt{2}$ cm", "$30\\sqrt{3}$ cm", "None of these"],
+      "answer": 1,
+      "explanation": "As $AO : OC = BO : OD$, $\\triangle AOB \\sim \\triangle COD$, so $AB \\parallel CD$ and $ABCD$ is a trapezium. Its area is $\\dfrac{1}{2}(AB + CD) \\times AE = \\dfrac{1}{2} \\times 70 \\times AE = 1050$, giving $AE = 30$ cm. In right $\\triangle EAB$, $BE^2 = AE^2 + AB^2 = 30^2 + 30^2 = 1800$, so $BE = 30\\sqrt{2}$ cm."
+    },
+    {
+      "id": "quadrilateral-polygon-047",
+      "question": "Let $ABCD$ be a quadrilateral, the diagonals $AC$ and $BD$ meet at $O$ and the perpendicular drawn from $A$ to $CD$, meets $CD$ at $E$. Further, $AO : OC = BO : OD$, $AB = 30$ cm, $CD = 40$ cm and the area of the quadrilateral $ABCD$ is 1050 cm$^2$. What is the area of the $\\triangle ADC$?",
+      "options": ["300 cm$^2$", "450 cm$^2$", "600 cm$^2$", "None of these"],
+      "answer": 2,
+      "explanation": "As $AO : OC = BO : OD$, $\\triangle AOB \\sim \\triangle COD$, so $AB \\parallel CD$ and $ABCD$ is a trapezium. Its area is $\\dfrac{1}{2}(AB + CD) \\times AE = \\dfrac{1}{2} \\times 70 \\times AE = 1050$, giving $AE = 30$ cm. Hence area of $\\triangle ADC = \\dfrac{1}{2} \\times CD \\times AE = \\dfrac{1}{2} \\times 40 \\times 30 = 600$ cm$^2$."
+    },
+    {
+      "id": "quadrilateral-polygon-048",
+      "question": "$ABCD$ is a rhombus with diagonals $AC$ and $BD$. Then, which one among the following is correct?",
+      "options": ["$AC$ and $BD$ bisect each other but not necessarily perpendicular to each other", "$AC$ and $BD$ are perpendicular to each other but not necessarily bisect each other", "$AC$ and $BD$ bisect each other and are perpendicular to each other", "$AC$ and $BD$ neither bisect each other nor are perpendicular to each other"],
+      "answer": 2,
+      "explanation": "In a rhombus all sides are equal and the diagonals bisect each other at right angles."
+    },
+    {
+      "id": "quadrilateral-polygon-049",
+      "question": "The sides of a parallelogram are 12 cm and 8 cm long and one of the diagonals is 10 cm long. If $d$ is the length of the other diagonal, then which one of the following is correct?",
+      "options": ["$d < 8$ cm", "8 cm $< d < 10$ cm", "10 cm $< d < 12$ cm", "$d > 12$ cm"],
+      "answer": 3,
+      "explanation": "In a parallelogram, the sum of the squares of the diagonals equals the sum of the squares of the four sides, so $d^2 + 10^2 = 2(8^2 + 12^2) = 416$. Hence $d^2 = 316$ and $d \\approx 17.76$ cm, i.e. $d > 12$ cm."
+    },
+    {
+      "id": "quadrilateral-polygon-050",
+      "question": "Let $X$ be any point within a square $ABCD$. On $AX$ a square $AXYZ$ is described such that $D$ is within it. Which one of the following is correct?",
+      "options": ["$AX = DZ$", "$\\angle ADZ = \\angle BAX$", "$AD = DZ$", "$BX = DZ$"],
+      "answer": 3,
+      "explanation": "$AB = AD$ (sides of square $ABCD$) and $AX = AZ$ (sides of square $AXYZ$). Let $\\angle BAX = \\theta$; then $\\angle XAD = 90\\circ - \\theta$ and, as $\\angle ZAX = 90\\circ$, $\\angle ZAD = 90\\circ - \\angle XAD = \\theta = \\angle BAX$. Hence $\\triangle ABX \\cong \\triangle ADZ$ (SAS) and $BX = DZ$."
+    },
+    {
+      "id": "quadrilateral-polygon-051",
+      "question": "$ABCD$ is a parallelogram. If the bisectors of the $\\angle A$ and $\\angle C$ meet the diagonal $BD$ at points $P$ and $Q$ respectively, then which one of the following is correct?",
+      "options": ["$PCQA$ is a straight line", "$\\triangle APQ$ is similar to $\\triangle PCQ$", "$AP = CP$", "$AP = AQ$"],
+      "answer": 1,
+      "explanation": "The bisector $AP$ of $\\angle A$ is parallel to the bisector $CQ$ of $\\angle C$, since the opposite angles of a parallelogram are equal. Then in $\\triangle APQ$ and $\\triangle CQP$, $\\angle APQ = \\angle PQC$ and $\\angle CPQ = \\angle PQA$ (alternate interior angles, as $AP \\parallel QC$ and $PC \\parallel AQ$), with $PQ$ common. Hence $\\triangle APQ \\sim \\triangle PCQ$ (ASA)."
+    },
+    {
+      "id": "quadrilateral-polygon-052",
+      "question": "The locus of a point in rhombus $ABCD$ which is equidistant from $A$ and $C$ is",
+      "options": ["a fixed point on diagonal $BD$", "diagonal $BD$", "diagonal $AC$", "None of the above"],
+      "answer": 0,
+      "explanation": "The diagonals of a rhombus bisect each other at $O$, so $O$ is equidistant from $A$, $B$, $C$ and $D$. Also, joining any fixed point on the diagonal $BD$ to the vertices $A$ and $C$ gives equal distances by the congruence of the triangles so formed. Hence the locus of a point equidistant from $A$ and $C$ is a fixed point on the diagonal $BD$."
+    },
+    {
+      "id": "quadrilateral-polygon-053",
+      "question": "In the figure given below, $PQRS$ is a parallelogram. If $AP$, $AQ$, $CR$ and $CS$ are bisectors of $\\angle P$, $\\angle Q$, $\\angle R$ and $\\angle S$ respectively, then $ABCD$ is a",
+      "options": ["square", "rhombus", "rectangle", "None of these"],
+      "answer": 2,
+      "explanation": "In the parallelogram $PQRS$, $\\angle P + \\angle S = 180\\circ$, so $\\dfrac{1}{2}\\angle P + \\dfrac{1}{2}\\angle S = 90\\circ$, i.e. $\\angle DPS + \\angle DSP = 90\\circ$. Hence in $\\triangle DPS$, $\\angle SDP = 90\\circ$, giving $\\angle ADC = 90\\circ$ (vertically opposite). Similarly, $\\angle DAB = \\angle ABC = \\angle BCD = 90\\circ$, so $ABCD$ is a rectangle."
+    },
+    {
+      "id": "quadrilateral-polygon-054",
+      "question": "$ABCD$ is a trapezium with parallel sides $AB = 2$ cm and $DC = 3$ cm. $E$ and $F$ are the mid-points of the non-parallel sides. The ratio of area of $ABFE$ to area of $EFCD$ is",
+      "options": ["$9 : 10$", "$8 : 9$", "$9 : 11$", "$11 : 9$"],
+      "answer": 2,
+      "explanation": "$EF$ is the median of the trapezium, so $EF = \\dfrac{1}{2}(AB + DC) = \\dfrac{5}{2}$ cm. Both $ABFE$ and $EFCD$ have height $\\dfrac{h}{2}$, where $h$ is the height of the trapezium. Area of $ABFE = \\dfrac{1}{2}\\left(2 + \\dfrac{5}{2}\\right) \\times \\dfrac{h}{2} = \\dfrac{9h}{8}$, and area of $EFCD = \\dfrac{1}{2}\\left(\\dfrac{5}{2} + 3\\right) \\times \\dfrac{h}{2} = \\dfrac{11h}{8}$. Hence the ratio is $9 : 11$."
+    },
+    {
+      "id": "quadrilateral-polygon-055",
+      "question": "If the diagonals of a rhombus are 4.8 cm and 1.4 cm, then what is the perimeter of the rhombus?",
+      "options": ["5 cm", "10 cm", "12 cm", "20 cm"],
+      "answer": 1,
+      "explanation": "The half-diagonals are 2.4 cm and 0.7 cm. By Pythagoras theorem, the side is $\\sqrt{2.4^2 + 0.7^2} = \\sqrt{5.76 + 0.49} = \\sqrt{6.25} = 2.5$ cm. Hence the perimeter is $4 \\times 2.5 = 10$ cm."
+    },
+    {
+      "id": "quadrilateral-polygon-056",
+      "question": "$ABCD$ is a quadrilateral such that $BC = BA$ and $CD > AD$. Which one of the following is correct?",
+      "options": ["$\\angle BAD = \\angle BCD$", "$\\angle BAD < \\angle BCD$", "$\\angle BAD > \\angle BCD$", "$2\\angle BAD = \\angle BCD$"],
+      "answer": 2,
+      "explanation": "In $\\triangle ABC$, $AB = BC$, so $\\angle BAC = \\angle BCA$. In $\\triangle ADC$, $CD > AD$, so the angle opposite the greater side $CD$, i.e. $\\angle DAC$, is greater than $\\angle DCA$. Adding gives $\\angle BAC + \\angle DAC > \\angle BCA + \\angle DCA$, i.e. $\\angle BAD > \\angle BCD$."
+    },
+    {
+      "id": "quadrilateral-polygon-057",
+      "question": "Let $ABCD$ be a parallelogram. Let $P$, $Q$, $R$ and $S$ be the mid-points of sides $AB$, $BC$, $CD$ and $DA$, respectively. Consider the following statements.\nI. Area of triangle $APS$ $<$ Area of triangle $DSR$, if $BD < AC$.\nII. Area of triangle $ABC = 4$ (Area of triangle $BPQ$).\nSelect the correct answer using the codes given below.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "As $AP = DR$, $AS = DS$ and $SP = SR$, $\\triangle APS \\cong \\triangle DSR$ (SSS), so their areas are equal irrespective of the diagonals; statement I is false. Also $\\triangle ABC \\sim \\triangle PBQ$ with corresponding sides in the ratio $2 : 1$, so ar($\\triangle ABC$) $= 4\\,$ar($\\triangle PBQ$); statement II is true."
+    },
+    {
+      "id": "quadrilateral-polygon-058",
+      "question": "In a trapezium, the two non-parallel sides are equal in length, each being of 5 cm. The parallel sides are at a distance of 3 cm apart. If the smaller side of the parallel sides is of length 2 cm, then the sum of the diagonals of the trapezium is",
+      "options": ["$10\\sqrt{5}$ cm", "$6\\sqrt{5}$ cm", "$5\\sqrt{5}$ cm", "$3\\sqrt{5}$ cm"],
+      "answer": 1,
+      "explanation": "The trapezium is isosceles. In the right triangle at the end, by Pythagoras theorem $BF^2 = 5^2 - 3^2 = 16$, so $BF = 4$ cm and $AB = 2 + 4 + 4 = 10$ cm. Then $AC^2 = 3^2 + 6^2 = 45$, so $AC = BD = 3\\sqrt{5}$ cm and their sum is $6\\sqrt{5}$ cm."
+    },
+    {
+      "id": "quadrilateral-polygon-059",
+      "question": "Two light rods $AB = a + b$, $CD = a - b$ symmetrically lying on a horizontal plane. They are kept intact by two strings $AC$ and $BD$. The perpendicular distance between rods is $a$. The length of $AC$ is given by",
+      "options": ["$a$", "$b$", "$\\sqrt{a^2 - b^2}$", "$\\sqrt{a^2 + b^2}$"],
+      "answer": 3,
+      "explanation": "By symmetry $AC = BD$ and $AE = BF = x$. Since $AB = a + b = a - b + 2x$, we get $x = b$. In $\\triangle ACE$, $AC^2 = AE^2 + CE^2 = b^2 + a^2$, so $AC = \\sqrt{a^2 + b^2}$."
+    },
+    {
+      "id": "quadrilateral-polygon-060",
+      "question": "Let $ABCD$ be a parallelogram. Let $X$ and $Y$ be the mid-points of the sides $BC$ and $AD$, respectively. Let $M$ and $N$ be the mid-points of the sides $AB$ and $CD$, respectively. Consider the following statements.\nI. The straight line $MX$ cannot be parallel to $YN$.\nII. The straight lines $AC$, $BD$, $XY$ and $MN$ meet at a point.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "By the mid-point theorem, $MX \\parallel AC$ and $YN \\parallel AC$, so $MX \\parallel YN$; statement I is false. The straight lines $AC$, $BD$, $XY$ and $MN$ all pass through the point of intersection of the diagonals, so statement II is true."
+    },
+    {
+      "id": "quadrilateral-polygon-061",
+      "question": "If each interior angle of a regular polygon is $135\\circ$, then the number of diagonals of the polygon is equal to",
+      "options": ["54", "48", "20", "18"],
+      "answer": 2,
+      "explanation": "Each exterior angle is $180\\circ - 135\\circ = 45\\circ$, so the number of sides $n = \\dfrac{360\\circ}{45\\circ} = 8$. Hence the number of diagonals is $\\dfrac{n(n-3)}{2} = \\dfrac{8 \\times 5}{2} = 20$."
+    },
+    {
+      "id": "quadrilateral-polygon-062",
+      "question": "If a star figure is formed by elongating the sides of a regular pentagon, then the measure of each angle at the angular points of the star figure is",
+      "options": ["$36\\circ$", "$35\\circ$", "$32\\circ$", "$30\\circ$"],
+      "answer": 0,
+      "explanation": "Each interior angle of a regular pentagon is $\\dfrac{(5-2) \\times 180\\circ}{5} = 108\\circ$. As $GAF$ is a straight line, $\\angle GAB = 180\\circ - 108\\circ = 72\\circ$ and similarly $\\angle GBA = 72\\circ$. In $\\triangle ABG$, $\\angle BGA = 180\\circ - 72\\circ - 72\\circ = 36\\circ$."
+    },
+    {
+      "id": "quadrilateral-polygon-063",
+      "question": "If $X$ is any point within a square $ABCD$ and on $AX$ a square $AXYZ$ is described, which of the following is/are correct?\nI. $BX = DZ$ or $BZ = DX$\nII. $\\angle ABX = \\angle ADZ$ or $\\angle ADX = \\angle ABZ$\nSelect the correct answer using the code given below.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "As $\\angle DAB = \\angle XAZ = 90\\circ$, subtracting $\\angle XAB$ from both gives $\\angle DAX = \\angle BAZ$. Also $AD = AB$ and $AX = AZ$ (sides of the squares), so $\\triangle DAX \\cong \\triangle BAZ$ (SAS). Hence $DX = BZ$ and $\\angle ADX = \\angle ABZ$; the remaining pairings on the left side in I and II follow from the congruent triangles, so both statements are correct."
+    },
+    {
+      "id": "quadrilateral-polygon-064",
+      "question": "In the adjoining figure, $ABCD$ is a parallelogram. $P$ is a point on $BC$ such that $PB : PC = 1 : 2$. $DP$ and $AB$ when both produced meet at $Q$. If area of $\\triangle BPQ$ is 20 sq units, the area of $\\triangle DCP$ is",
+      "options": ["20 sq units", "30 sq units", "40 sq units", "None of these"],
+      "answer": 3,
+      "explanation": "In $\\triangle BPQ$ and $\\triangle DPC$, $\\angle BPQ = \\angle DPC$ (vertically opposite angles) and $\\angle QBP = \\angle PCD$ (alternate interior angles, as $AB \\parallel DC$), so $\\triangle BPQ \\sim \\triangle DPC$ (AA). Areas of similar triangles are in the ratio of the squares of the corresponding sides, so $\\dfrac{\\text{ar}(\\triangle BPQ)}{\\text{ar}(\\triangle DPC)} = \\dfrac{PB^2}{PC^2} = \\dfrac{1}{4}$. Hence ar($\\triangle DPC$) $= 4 \\times 20 = 80$ sq units, which is not among the given options."
+    },
+    {
+      "id": "quadrilateral-polygon-065",
+      "question": "$ABCD$ is a parallelogram with $AB$ and $AD$ as adjacent sides. If $\\angle A = 60\\circ$ and $AB = 2AD$, then the diagonal $BD$ will be equal to",
+      "options": ["$2AD$", "$\\sqrt{3}AD$", "$\\sqrt{2}AD$", "$3AD$"],
+      "answer": 1,
+      "explanation": "Let $AD = x$, so $AB = 2x$. By the cosine rule in $\\triangle ABD$, $BD^2 = AD^2 + AB^2 - 2 \\times AD \\times AB \\times \\cos 60\\circ = x^2 + 4x^2 - 2x^2 = 3x^2$. Hence $BD = \\sqrt{3}x = \\sqrt{3}\\,AD$."
+    },
+    {
+      "id": "quadrilateral-polygon-066",
+      "question": "If each interior angle of a regular polygon is $140\\circ$, then the number of vertices of the polygon is equal to",
+      "options": ["10", "9", "8", "7"],
+      "answer": 1,
+      "explanation": "Each exterior angle is $180\\circ - 140\\circ = 40\\circ$, so the number of sides (and hence vertices) is $\\dfrac{360\\circ}{40\\circ} = 9$."
+    },
+    {
+      "id": "quadrilateral-polygon-067",
+      "question": "Consider the following statements.\nI. There exists a regular polygon whose exterior angle is $70\\circ$.\nII. Let $n \\geq 5$, then the exterior angle of any regular polygon of $n$ sides is acute.\nWhich of the above statements is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 1,
+      "explanation": "Statement I: if the exterior angle were $70\\circ$, the number of sides would be $\\dfrac{360}{70} = \\dfrac{36}{7}$, which is not an integer, so no such polygon exists. Statement II: for $n \\geq 5$ the exterior angle is $\\dfrac{360\\circ}{n} \\leq 72\\circ < 90\\circ$, which is acute. Hence only statement II is correct."
+    },
+    {
+      "id": "quadrilateral-polygon-068",
+      "question": "Consider the following statements.\nI. If $n \\geq 3$ and $m \\geq 3$ are distinct positive integers, then the sum of the exterior angles of a regular polygon of $m$ sides is different from the sum of the exterior angles of a regular polygon of $n$ sides.\nII. Let $m$, $n$ be integers such that $m > n \\geq 3$. Then, the sum of the interior angles of a regular polygon of $m$ sides is greater than the sum of the interior angles of a regular polygon of $n$ sides and their sum is $(m + n) \\pi / 2$.\nWhich of the above statements is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 3,
+      "explanation": "Statement I is false, since the sum of the exterior angles of any regular polygon is always $360\\circ$. Statement II is false, because although the sum of the interior angles increases with the number of sides, the total of the two sums is $(m + n - 4) \\times 180\\circ$, not $(m + n) \\pi / 2$. Hence neither statement is correct."
+    }
+  ]
+}

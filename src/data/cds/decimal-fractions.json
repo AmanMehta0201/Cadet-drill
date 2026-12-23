@@ -1,0 +1,202 @@
+{
+  "chapter": "Decimal Fractions",
+  "slug": "decimal-fractions",
+  "questions": [
+    {
+      "id": "df-001",
+      "question": "If $15.9273 - 11.0049 = x$, then the value of x is",
+      "options": ["4.9224", "0.4922", "0.4294", "6.932"],
+      "answer": 0,
+      "explanation": "$x = 15.9273 - 11.0049 = 4.9224$."
+    },
+    {
+      "id": "df-002",
+      "question": "If $15.39 + 0.236 + 5.29 + 0.0002 = x$, then the value of x is",
+      "options": ["0.20916", "2.0916", "209.16", "20.9162"],
+      "answer": 3,
+      "explanation": "$x = 15.3900 + 0.2360 + 5.2900 + 0.0002 = 20.9162$."
+    },
+    {
+      "id": "df-003",
+      "question": "If $175 \\times 1.24 = 217$, then the value of $1.75 \\times 1.24$ is",
+      "options": ["217", "0.0217", "2.17", "None of these"],
+      "answer": 2,
+      "explanation": "Dividing 175 by 100 gives 1.75, so $1.75 \\times 1.24 = \\dfrac{217}{100} = 2.17$."
+    },
+    {
+      "id": "df-004",
+      "question": "If $111.744 \\div 28.8 = 3.88$, then the value of $1117.44 \\div 288$ is",
+      "options": ["3.88", "0.388", "388.0", "38.8"],
+      "answer": 0,
+      "explanation": "Both the dividend and the divisor are scaled by 10, so the quotient remains 3.88."
+    },
+    {
+      "id": "df-005",
+      "question": "The value of $(0.5)^2 - (0.4)^2$ is equal to",
+      "options": ["0.9", "0.09", "9", "0.009"],
+      "answer": 1,
+      "explanation": "$(0.5)^2 - (0.4)^2 = 0.25 - 0.16 = 0.09$."
+    },
+    {
+      "id": "df-006",
+      "question": "The value of $0.004 \\times \\dfrac{0.0008}{0.02}$ equals to",
+      "options": ["0.000016", "0.00016", "0.0016", "None of these"],
+      "answer": 1,
+      "explanation": "$0.004 \\times \\dfrac{0.0008}{0.02} = 0.004 \\times 0.04 = 0.00016$."
+    },
+    {
+      "id": "df-007",
+      "question": "Which of the following sets of the fractions is in ascending order?",
+      "options": ["$\\dfrac{6}{8}, \\dfrac{7}{9}, \\dfrac{5}{6}, \\dfrac{11}{13}$", "$\\dfrac{5}{6}, \\dfrac{6}{8}, \\dfrac{7}{9}, \\dfrac{11}{13}$", "$\\dfrac{11}{13}, \\dfrac{5}{6}, \\dfrac{7}{9}, \\dfrac{6}{8}$", "$\\dfrac{11}{13}, \\dfrac{7}{9}, \\dfrac{6}{8}, \\dfrac{5}{6}$"],
+      "answer": 0,
+      "explanation": "$\\dfrac{6}{8} = 0.75$, $\\dfrac{7}{9} \\approx 0.78$, $\\dfrac{5}{6} \\approx 0.83$ and $\\dfrac{11}{13} \\approx 0.85$, so option (a) is in ascending order."
+    },
+    {
+      "id": "df-008",
+      "question": "When 0.232323… is converted into a fraction, then the result is",
+      "options": ["$\\dfrac{1}{5}$", "$\\dfrac{2}{9}$", "$\\dfrac{23}{99}$", "$\\dfrac{23}{100}$"],
+      "answer": 2,
+      "explanation": "Let x = 0.$\\overline{23}$. Then 100x = 23.$\\overline{23}$, so 99x = 23 and x = $\\dfrac{23}{99}$."
+    },
+    {
+      "id": "df-009",
+      "question": "If $3.245 \\times 10^k = 0.0003245$, then the value of k is",
+      "options": ["4", "-4", "3", "5"],
+      "answer": 1,
+      "explanation": "$0.0003245 = 3.245 \\times 10^{-4}$, so k = −4."
+    },
+    {
+      "id": "df-010",
+      "question": "The value of $(0.\\overline{6}) + (0.\\overline{8}) + (0.\\overline{7})$ is",
+      "options": ["$2\\dfrac{1}{8}$", "$2\\dfrac{1}{9}$", "$2\\dfrac{1}{3}$", "$1\\dfrac{1}{9}$"],
+      "answer": 2,
+      "explanation": "$\\dfrac{6}{9} + \\dfrac{8}{9} + \\dfrac{7}{9} = \\dfrac{21}{9} = 2\\dfrac{1}{3}$."
+    },
+    {
+      "id": "df-011",
+      "question": "The value of $(6.\\overline{88} - 2.\\overline{58})$ is",
+      "options": ["4.30", "4.29", "3.22", "4.38"],
+      "answer": 0,
+      "explanation": "$6.\\overline{88} - 2.\\overline{58} = \\dfrac{88}{99} - \\dfrac{58}{99} + 4 = 4 + \\dfrac{30}{99} = 4.\\overline{30}$."
+    },
+    {
+      "id": "df-013",
+      "question": "If $2.5x = 0.5y$, then the value of $\\dfrac{x + y}{x - y}$ is",
+      "options": ["-1.3", "-1.5", "1.5", "1.3"],
+      "answer": 1,
+      "explanation": "$\\dfrac{x}{y} = \\dfrac{0.5}{2.5} = 0.2$. Then $\\dfrac{x + y}{x - y} = \\dfrac{1.2}{-0.8} = -1.5$."
+    },
+    {
+      "id": "df-014",
+      "question": "7.2 exceeds its one-tenth by",
+      "options": ["8.48", "5.48", "6.48", "5.28"],
+      "answer": 2,
+      "explanation": "$7.2 - \\dfrac{7.2}{10} = 7.2 - 0.72 = 6.48$."
+    },
+    {
+      "id": "df-015",
+      "question": "If $\\dfrac{p}{q} = 2.5252525\\ldots$ (in the lowest form), then what is the value of $\\dfrac{q}{p}$?",
+      "options": ["0.4", "0.42525", "0.0396", "0.396"],
+      "answer": 3,
+      "explanation": "$\\dfrac{p}{q} = 2.\\overline{52}$. Then 99p = 250q, so $\\dfrac{p}{q} = \\dfrac{250}{99}$ and $\\dfrac{q}{p} = \\dfrac{99}{250} = 0.396$."
+    },
+    {
+      "id": "df-016",
+      "question": "What decimal of an hour is a second?",
+      "options": ["0.25", "0.0256", "0.00027", "0.0125"],
+      "answer": 2,
+      "explanation": "A second is $\\dfrac{1}{3600}$ of an hour, i.e. $0.0002\\overline{7}$."
+    },
+    {
+      "id": "df-017",
+      "question": "If $\\sqrt{5} = 2.24$, then the value of $\\dfrac{3\\sqrt{5}}{2\\sqrt{5} - 0.48}$ is",
+      "options": ["1.68", "16.8", "168", "0.168"],
+      "answer": 0,
+      "explanation": "$\\dfrac{3 \\times 2.24}{2 \\times 2.24 - 0.48} = \\dfrac{6.72}{4} = 1.68$."
+    },
+    {
+      "id": "df-018",
+      "question": "The value of $\\dfrac{(0.1)^2 - (0.01)^2}{0.0001} + 1$ is equal to",
+      "options": ["1001", "11", "101", "100"],
+      "answer": 3,
+      "explanation": "$\\dfrac{0.01 - 0.0001}{0.0001} + 1 = \\dfrac{0.0099}{0.0001} + 1 = 99 + 1 = 100$."
+    },
+    {
+      "id": "df-020",
+      "question": "What should be subtracted from the multiplication of 0.527 and 2.013 to get 1?",
+      "options": ["0.939085", "0.060851", "1.91984", "2.16085"],
+      "answer": 1,
+      "explanation": "$0.527 \\times 2.013 = 1.060851$, and $1.060851 - x = 1$, so x = 0.060851."
+    },
+    {
+      "id": "df-021",
+      "question": "The value of $0.34\\overline{67} + 0.13\\overline{33}$ is equal to",
+      "options": ["0.48", "$0.48\\overline{01}$", "0.48", "0.48"],
+      "answer": 1,
+      "explanation": "$0.34\\overline{67} = \\dfrac{3433}{9900}$ and $0.13\\overline{33} = \\dfrac{1320}{9900}$, so their sum is $\\dfrac{4753}{9900} = 0.48\\overline{01}$."
+    },
+    {
+      "id": "df-022",
+      "question": "The greatest fraction out of $\\dfrac{2}{5}$, $\\dfrac{5}{6}$, $\\dfrac{11}{12}$ and $\\dfrac{7}{8}$ is",
+      "options": ["$\\dfrac{7}{8}$", "$\\dfrac{5}{6}$", "$\\dfrac{11}{12}$", "$\\dfrac{2}{5}$"],
+      "answer": 2,
+      "explanation": "Converting to decimals, $\\dfrac{7}{8} = 0.875$, $\\dfrac{5}{6} \\approx 0.83$, $\\dfrac{11}{12} \\approx 0.92$ and $\\dfrac{2}{5} = 0.4$, so $\\dfrac{11}{12}$ is the greatest."
+    },
+    {
+      "id": "df-023",
+      "question": "Which of the following fractions is greater than $\\dfrac{3}{4}$ and less than $\\dfrac{5}{6}$?",
+      "options": ["$\\dfrac{1}{2}$", "$\\dfrac{2}{3}$", "$\\dfrac{4}{5}$", "$\\dfrac{9}{10}$"],
+      "answer": 2,
+      "explanation": "$\\dfrac{4}{5} = 0.8$ lies between $\\dfrac{3}{4} = 0.75$ and $\\dfrac{5}{6} \\approx 0.83$."
+    },
+    {
+      "id": "df-024",
+      "question": "Consider the following statements:\nI. $\\dfrac{1}{22}$ cannot be written as a terminating decimal.\nII. $\\dfrac{2}{15}$ can be written as a terminating decimal.\nIII. $\\dfrac{1}{16}$ can be written as a terminating decimal.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "I and III", "II and III"],
+      "answer": 2,
+      "explanation": "A fraction in lowest terms is terminating only if its denominator is of the form $2^m \\times 5^n$. This holds for $\\dfrac{1}{16}$ but not for $\\dfrac{1}{22}$ and $\\dfrac{2}{15}$, so statements I and III are correct."
+    },
+    {
+      "id": "df-025",
+      "question": "Consider the following decimal numbers:\nI. 1.16666666…\nII. 1.181181118…\nIII. 2.010010001…\nIV. 1.454545…\nWhich of the above numbers represent(s) rational number(s)?",
+      "options": ["Only IV", "II and III", "I and IV", "None of these"],
+      "answer": 2,
+      "explanation": "Recurring decimals represent rational numbers. I (1.16̄) and IV (1.45̄) are recurring, so they are rational."
+    },
+    {
+      "id": "df-026",
+      "question": "What is the value of $0.0\\overline{07} + 17.8\\overline{3} + 310.020\\overline{2}$?",
+      "options": ["327.86638", "327.86638", "327.86683", "327.8668"],
+      "answer": 1,
+      "explanation": "$0.0\\overline{07} = 0.00777\\ldots$, $17.8\\overline{3} = 17.83838\\ldots$ and $310.020\\overline{2} = 310.02022\\ldots$, whose sum is 327.86638."
+    },
+    {
+      "id": "df-027",
+      "question": "What is the value of 0.242424…?",
+      "options": ["$\\dfrac{23}{99}$", "$\\dfrac{8}{33}$", "$\\dfrac{7}{33}$", "$\\dfrac{47}{198}$"],
+      "answer": 1,
+      "explanation": "$0.\\overline{24} = \\dfrac{24}{99} = \\dfrac{8}{33}$."
+    },
+    {
+      "id": "df-028",
+      "question": "Representation of $0.2\\overline{341}$ in the form $\\dfrac{p}{q}$, where p and q are integers, $q \\neq 0$, is",
+      "options": ["$\\dfrac{781}{3330}$", "$\\dfrac{1171}{4995}$", "$\\dfrac{2341}{9990}$", "$\\dfrac{2339}{9990}$"],
+      "answer": 3,
+      "explanation": "$0.2\\overline{341} = \\dfrac{2341 - 2}{9990} = \\dfrac{2339}{9990}$."
+    },
+    {
+      "id": "df-029",
+      "question": "Let p be a prime number other than 2 or 5. One would like to express the vulgar fraction $\\dfrac{1}{p}$ in the form of a recurring decimal. Then, the decimal will be",
+      "options": ["a pure recurring decimal and its period will be necessarily (p − 1)", "a mixed recurring decimal and its period will be necessarily (p − 1)", "a pure recurring decimal and its period will be some factor of (p − 1)", "a mixed recurring decimal and its period will be some factor of (p − 1)"],
+      "answer": 2,
+      "explanation": "For a prime p other than 2 or 5, $\\dfrac{1}{p}$ is a pure recurring decimal and its period divides (p − 1)."
+    },
+    {
+      "id": "df-030",
+      "question": "The value of $(0.\\overline{63} + 0.\\overline{37})$ is",
+      "options": ["1", "$\\dfrac{100}{91}$", "$\\dfrac{100}{99}$", "$\\dfrac{1000}{999}$"],
+      "answer": 2,
+      "explanation": "$0.\\overline{63} = \\dfrac{63}{99}$ and $0.\\overline{37} = \\dfrac{37}{99}$, so their sum is $\\dfrac{100}{99}$."
+    }
+  ]
+}

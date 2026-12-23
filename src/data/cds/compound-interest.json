@@ -1,0 +1,209 @@
+{
+  "chapter": "Compound Interest",
+  "slug": "compound-interest",
+  "questions": [
+    {
+      "id": "compound-interest-001",
+      "question": "Kiran purchased a scooter for `24000. The value of scooter is depreciating at the rate of 5% per annum. Then, its value after 3 yr is",
+      "options": ["`20577", "`20977", "`20677", "`20877"],
+      "answer": 0,
+      "explanation": "Value $= 24000\\left(1 - \\dfrac{5}{100}\\right)^3 = 24000 \\times \\left(\\dfrac{95}{100}\\right)^3 = 20577$."
+    },
+    {
+      "id": "compound-interest-003",
+      "question": "The amount of a certain sum at compound interest for 2 yr at 5% is `4410. The sum is",
+      "options": ["`4000", "`4200", "`3900", "`3800"],
+      "answer": 0,
+      "explanation": "$x\\left(1 + \\dfrac{5}{100}\\right)^2 = 4410 \\Rightarrow x \\times \\dfrac{441}{400} = 4410 \\Rightarrow x = 4000$."
+    },
+    {
+      "id": "compound-interest-004",
+      "question": "A person borrowed `7500 at 16% compound interest. How much does he have to pay at the end of 2 yr to clear the loan?",
+      "options": ["`9900", "`10092", "`11000", "`11052"],
+      "answer": 1,
+      "explanation": "Amount $= 7500\\left(1 + \\dfrac{16}{100}\\right)^2 = 7500 \\times \\dfrac{841}{625} = 10092$."
+    },
+    {
+      "id": "compound-interest-005",
+      "question": "If the rate of interest is 10% per annum and is compounded half-yearly, then the principal of `400 in $\\dfrac{3}{2}$ yr will amount to",
+      "options": ["`463.00", "`463.05", "`463.15", "`463.20"],
+      "answer": 1,
+      "explanation": "Half-yearly rate $= 5\\%$ and $\\dfrac{3}{2}$ yr $= 3$ half-years. Amount $= 400\\left(1 + \\dfrac{5}{100}\\right)^3 = 463.05$."
+    },
+    {
+      "id": "compound-interest-007",
+      "question": "The simple interest on a certain sum of money for 3 yr at 8% per annum is half the compound interest on `4000 for 2 yr at 10% per annum. What is the sum placed on simple interest?",
+      "options": ["`1550", "`1650", "`1750", "`2000"],
+      "answer": 2,
+      "explanation": "CI on 4000 $= 4000\\left(1 + \\dfrac{10}{100}\\right)^2 - 4000 = 840$. So SI $= \\dfrac{840}{2} = 420 = \\dfrac{P \\times 8 \\times 3}{100} \\Rightarrow P = 1750$."
+    },
+    {
+      "id": "compound-interest-008",
+      "question": "What is the least number of complete years in which a sum of money at 20% compound interest will be more than doubled?",
+      "options": ["7", "6", "5", "4"],
+      "answer": 3,
+      "explanation": "We need $\\left(\\dfrac{6}{5}\\right)^n > 2$. Since $\\left(\\dfrac{6}{5}\\right)^4 = \\dfrac{1296}{625} \\approx 2.07 > 2$, the least number of years is 4."
+    },
+    {
+      "id": "compound-interest-009",
+      "question": "The difference between the simple interest and the compound interest (compounded annually) on `1250 for 2 yr at 8% per annum will be",
+      "options": ["`18", "`2", "`8", "`4"],
+      "answer": 2,
+      "explanation": "SI $= \\dfrac{1250 \\times 8 \\times 2}{100} = 200$; CI $= 1250\\left(1 + \\dfrac{8}{100}\\right)^2 - 1250 = 1458 - 1250 = 208$. Difference $= 208 - 200 = 8$."
+    },
+    {
+      "id": "compound-interest-010",
+      "question": "The compound interest on a sum for 2 yr is `832 and the simple interest on the same sum at the same rate for the same period is `800. What is the rate of interest?",
+      "options": ["6%", "8%", "10%", "12%"],
+      "answer": 1,
+      "explanation": "SI $= \\dfrac{P R \\times 2}{100} = 800 \\Rightarrow PR = 40000$. CI $= \\dfrac{PR(200 + R)}{10000} = \\dfrac{40000(200 + R)}{10000} = 832 \\Rightarrow R = 8\\%$."
+    },
+    {
+      "id": "compound-interest-011",
+      "question": "A saving bank gives interest which compounds annually. Raju deposited `100 and received `121 at the end of second year. Rate of compound interest per annum is",
+      "options": ["10%", "15%", "11.5%", "20.5%"],
+      "answer": 0,
+      "explanation": "$100\\left(1 + \\dfrac{R}{100}\\right)^2 = 121 \\Rightarrow \\left(1 + \\dfrac{R}{100}\\right)^2 = \\dfrac{121}{100} \\Rightarrow 1 + \\dfrac{R}{100} = \\dfrac{11}{10} \\Rightarrow R = 10\\%$."
+    },
+    {
+      "id": "compound-interest-012",
+      "question": "The amount of a certain sum at compound interest for 4 yr at 10% per annum is `4410. The sum is",
+      "options": ["3012.08", "3015", "3020.16", "3016.9"],
+      "answer": 0,
+      "explanation": "$x\\left(1 + \\dfrac{10}{100}\\right)^4 = 4410 \\Rightarrow x = \\dfrac{4410}{(1.1)^4} = \\dfrac{4410}{1.4641} = 3012.08$."
+    },
+    {
+      "id": "compound-interest-013",
+      "question": "The compound interest on `5000 for 3 yr at 8% for first year, 10% for second year and 12% for third year will be",
+      "options": ["`1560.40", "`1500", "`1565.60", "`1652.80"],
+      "answer": 3,
+      "explanation": "Amount $= 5000\\left(1 + \\dfrac{8}{100}\\right)\\left(1 + \\dfrac{10}{100}\\right)\\left(1 + \\dfrac{12}{100}\\right) = 5000 \\times \\dfrac{27}{25} \\times \\dfrac{11}{10} \\times \\dfrac{28}{25} = 6652.80$. CI $= 6652.80 - 5000 = 1652.80$."
+    },
+    {
+      "id": "compound-interest-014",
+      "question": "An amount of `x at compound interest at 20% per annum for 3 yr becomes y. What is y : x?",
+      "options": ["3 : 1", "36 : 25", "216 : 125", "125 : 216"],
+      "answer": 2,
+      "explanation": "$y = x\\left(1 + \\dfrac{20}{100}\\right)^3 = x \\times \\left(\\dfrac{6}{5}\\right)^3 = x \\times \\dfrac{216}{125}$, so $y : x = 216 : 125$."
+    },
+    {
+      "id": "compound-interest-015",
+      "question": "The compound interest on `2000 for 1 yr at the rate of 8% per annum, when the interest is compounded semi-annually is",
+      "options": ["`163.20", "`2163.20", "`3153.20", "`1163"],
+      "answer": 0,
+      "explanation": "Amount $= 2000\\left(1 + \\dfrac{4}{100}\\right)^2 = 2163.20$. CI $= 2163.20 - 2000 = 163.20$."
+    },
+    {
+      "id": "compound-interest-016",
+      "question": "`16000 invested at 10% per annum compounded semi-annually amounts to `18522. Then, the period of investment is",
+      "options": ["$1\\dfrac{1}{2}$ yr", "3 yr", "2 yr", "$\\dfrac{5}{2}$ yr"],
+      "answer": 0,
+      "explanation": "$16000\\left(1 + \\dfrac{5}{100}\\right)^n = 18522 \\Rightarrow \\left(\\dfrac{21}{20}\\right)^n = \\dfrac{18522}{16000} \\Rightarrow n = 3$ half-years $= 1\\dfrac{1}{2}$ yr."
+    },
+    {
+      "id": "compound-interest-017",
+      "question": "A sum compounded annually becomes $\\dfrac{25}{16}$ times of itself in 2 yr. Then, the rate of interest per annum is",
+      "options": ["25%", "20%", "15%", "$7\\dfrac{1}{2}\\%$"],
+      "answer": 0,
+      "explanation": "$\\left(1 + \\dfrac{R}{100}\\right)^2 = \\dfrac{25}{16} \\Rightarrow 1 + \\dfrac{R}{100} = \\dfrac{5}{4} \\Rightarrow R = 25\\%$."
+    },
+    {
+      "id": "compound-interest-018",
+      "question": "A sum of `3200 invested at 10% per annum compounded quarterly amounts to `3362, then the time period is",
+      "options": ["$1\\dfrac{1}{2}$ yr", "$\\dfrac{1}{2}$ yr", "2 yr", "1 yr"],
+      "answer": 1,
+      "explanation": "Quarterly rate $= 2.5\\%$. $3200\\left(1 + \\dfrac{2.5}{100}\\right)^n = 3362 \\Rightarrow \\left(\\dfrac{41}{40}\\right)^n = \\dfrac{3362}{3200} = \\left(\\dfrac{41}{40}\\right)^2 \\Rightarrow n = 2$ quarters $= \\dfrac{1}{2}$ yr."
+    },
+    {
+      "id": "compound-interest-019",
+      "question": "A sum amounts to `9680 in 2 yr and to `10648 in 3 yr compounded annually. Then, the sum and rate of interest, respectively are",
+      "options": ["`8000, 10%", "`8500, 10%", "`8500, 9%", "`8000, 9%"],
+      "answer": 0,
+      "explanation": "Rate $= \\dfrac{10648 - 9680}{9680} \\times 100 = 10\\%$. Sum $= \\dfrac{9680}{(1.1)^2} = 8000$."
+    },
+    {
+      "id": "compound-interest-020",
+      "question": "If the value of a machine depreciates by 10% of its value at the beginning of the year and its present value is estimated as `10935, then what was its value three years back?",
+      "options": ["`15000", "`7000", "`8050", "None of these"],
+      "answer": 0,
+      "explanation": "$x\\left(1 - \\dfrac{10}{100}\\right)^3 = 10935 \\Rightarrow x \\times \\left(\\dfrac{9}{10}\\right)^3 = 10935 \\Rightarrow x = 15000$."
+    },
+    {
+      "id": "compound-interest-021",
+      "question": "A sum of money doubles itself at compound interest in 15 yr. It will becomes 8 times in",
+      "options": ["30 yr", "40 yr", "60 yr", "45 yr"],
+      "answer": 3,
+      "explanation": "The sum becomes $2^1$ times in 15 yr, so it becomes $2^3 = 8$ times in $3 \\times 15 = 45$ yr."
+    },
+    {
+      "id": "compound-interest-022",
+      "question": "A man borrows `4000 at 8% per annum on compound interest. At the end of every year he pays `1500 as part payment of loan and interest. How much does he still owe to the bank after three such annual payments?",
+      "options": ["`1799", "`2000", "`169.25", "None of these"],
+      "answer": 2,
+      "explanation": "After 1st year: $4000 \\times 1.08 - 1500 = 2820$. After 2nd year: $2820 \\times 1.08 - 1500 = 1545.60$. After 3rd year: $1545.60 \\times 1.08 - 1500 = 169.25$."
+    },
+    {
+      "id": "compound-interest-023",
+      "question": "A sum of `10000 deposited at compound interest becomes double after 5 yr. After 20 yr, the amount will be",
+      "options": ["`160000", "`40000", "`50000", "`60000"],
+      "answer": 0,
+      "explanation": "20 yr is 4 periods of 5 yr, so the sum doubles four times: $10000 \\times 2^4 = 160000$."
+    },
+    {
+      "id": "compound-interest-024",
+      "question": "Vinod and Karan each invested `15000 for 3 yr at the same rate of interest but Vinod's investment is compounded annually while Karan's investment is charged on simple interest.\nI. Vinod receives more interest than Karan.\nII. Data is insufficient to calculate the interest.\nWhich one is correct?",
+      "options": ["Only I", "Only II", "Neither I nor II", "Both I and II"],
+      "answer": 1,
+      "explanation": "The rate of interest is not given, hence the data is insufficient to calculate the interest."
+    },
+    {
+      "id": "compound-interest-025",
+      "question": "An amount is invested in a bank at compound rate of interest. The total amount, including interest, after first and third year is `1200 and `1587, respectively.\nI. The principal amount will be `1403.\nII. The rate of interest is 16%.\nWhich statement(s) is/are correct?",
+      "options": ["Both I and II", "Only I", "Only II", "Neither I nor II"],
+      "answer": 3,
+      "explanation": "For amount $x$ and rate $R\\%$: $x\\left(1 + \\dfrac{R}{100}\\right) = 1200$ and $x\\left(1 + \\dfrac{R}{100}\\right)^3 = 1587$. Dividing gives $\\left(1 + \\dfrac{R}{100}\\right)^2 = \\dfrac{1587}{1200} = \\dfrac{529}{400}$, so $R = 15\\%$ and $x = \\dfrac{1200}{1.15} \\approx 1043.48$. Hence neither statement is correct."
+    },
+    {
+      "id": "compound-interest-026",
+      "question": "From the given statements, identify which of the following or both are correct and then select the appropriate option.\nI. The present worth of `169 due in 2 yr at 4% p.a. compound interest is 156.25.\nII. If the simple interest on a certain sum for 2 yr is `120 and compound interest is `129, then the rate of interest must be 15%.",
+      "options": ["Only II", "Only I", "Neither I nor II", "Both I and II"],
+      "answer": 3,
+      "explanation": "I. $P = \\dfrac{169}{(1.04)^2} = \\dfrac{169}{(26/25)^2} = 156.25$, true. II. SI $= \\dfrac{PR \\times 2}{100} = 120 \\Rightarrow PR = 6000$; CI $= \\dfrac{PR(200 + R)}{10000} = \\dfrac{6000(200 + R)}{10000} = 129 \\Rightarrow R = 15\\%$, true. Hence both statements are correct."
+    },
+    {
+      "id": "compound-interest-027",
+      "question": "What is the compound interest on `1600 at 25% per annum for 2 yr compounded annually?",
+      "options": ["`700", "`750", "`800", "`900"],
+      "answer": 3,
+      "explanation": "Amount $= 1600\\left(1 + \\dfrac{25}{100}\\right)^2 = 1600 \\times \\left(\\dfrac{5}{4}\\right)^2 = 2500$. CI $= 2500 - 1600 = 900$."
+    },
+    {
+      "id": "compound-interest-028",
+      "question": "The difference between compound interest and simple interest for 2 yr at the rate of 10% over principal amount of `X is `10. What is the value of X?",
+      "options": ["`100", "`1000", "`500", "`5000"],
+      "answer": 1,
+      "explanation": "Difference for 2 yr $= \\dfrac{PR^2}{100^2} = \\dfrac{X \\times 10^2}{100^2} = 10 \\Rightarrow X = 1000$."
+    },
+    {
+      "id": "compound-interest-029",
+      "question": "The difference between compound interest and simple interest at the same rate of interest R per cent per annum on an amount of `15000 for 2 yr is `96. What is the value of R?",
+      "options": ["8%", "10%", "12%", "Cannot be determined"],
+      "answer": 0,
+      "explanation": "$\\dfrac{15000 \\times R^2}{100^2} = 96 \\Rightarrow 1.5 R^2 = 96 \\Rightarrow R^2 = 64 \\Rightarrow R = 8\\%$."
+    },
+    {
+      "id": "compound-interest-030",
+      "question": "There is 60% increase in an amount in 6 yr at simple interest. What will be the compound interest on `12000 after 3 yr at the same rate of interest?",
+      "options": ["`2160", "`3120", "`3972", "`6240"],
+      "answer": 2,
+      "explanation": "SI $= 60\\%$ of the amount in 6 yr, so the rate $= \\dfrac{60}{6} = 10\\%$. Amount $= 12000\\left(1 + \\dfrac{10}{100}\\right)^3 = 15972$. CI $= 15972 - 12000 = 3972$."
+    },
+    {
+      "id": "compound-interest-031",
+      "question": "A sum of `10000 is deposited for 1 yr at the rate of interest 10% compounded half yearly. What will be the interest at the end of one year?",
+      "options": ["`1000", "`1025", "`1050", "`1100"],
+      "answer": 1,
+      "explanation": "Amount $= 10000\\left(1 + \\dfrac{5}{100}\\right)^2 = 11025$. Interest $= 11025 - 10000 = 1025$."
+    }
+  ]
+}

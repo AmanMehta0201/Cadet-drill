@@ -38,7 +38,12 @@ export async function saveAfcatAttempt(attempt: AfcatAttempt): Promise<void> {
   }
   if (attempt.markedIds.some((id) => !included.has(id))) throw new Error("Invalid review state");
   if (attempt.mode === "topic" && (!attempt.topic || ids.some((id) => byId.get(id)?.topic !== attempt.topic))) throw new Error("Topic mismatch");
-  if (attempt.mode === "full" && attempt.questionIds.length !== Math.min(50, AFCAT_QUESTIONS.length)) throw new Error("Invalid mock length");
+  if (attempt.mode === "full") {
+    const sourceQuestions = AFCAT_QUESTIONS.filter((question) => question.source === attempt.topic);
+    if (!attempt.topic || sourceQuestions.length === 0 || sourceQuestions.length !== attempt.questionIds.length || sourceQuestions.some((question, index) => question.id !== attempt.questionIds[index])) {
+      throw new Error("Invalid source test");
+    }
+  }
 
   const old = await prisma.afcatAttempt.findUnique({ where: { id: attempt.id }, select: { userId: true } });
   if (old && old.userId !== user.id) throw new Error("Attempt not found");

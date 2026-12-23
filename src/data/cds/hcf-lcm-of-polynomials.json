@@ -1,0 +1,160 @@
+{
+  "chapter": "HCF and LCM of Polynomials",
+  "slug": "hcf-lcm-of-polynomials",
+  "questions": [
+    {
+      "id": "hlp-001",
+      "question": "The LCM of $(x - 1)(x - 2)$ and $x^2(x - 2)(x + 3)$ is",
+      "options": ["$(x - 1)$", "$(x - 1)(x - 2)(x + 3)$", "$x^2(x - 1)(x - 2)(x + 3)$", "None of these"],
+      "answer": 2,
+      "explanation": "LCM is the product of the highest power of each factor, i.e. $x^2(x - 1)(x - 2)(x + 3)$."
+    },
+    {
+      "id": "hlp-002",
+      "question": "The LCM of $a^2 - b^2$, $a^3 - b^3$ and $a^4 - b^4$ is",
+      "options": ["$6(a^2 - b^2)(a + b)$", "$12(a^4 - b^4)(a^2 + ab + b^2)$", "$a^3 - b^3$", "$12(a^4 - b^4)$"],
+      "answer": 1,
+      "explanation": "$a^2 - b^2 = (a - b)(a + b)$, $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ and $a^4 - b^4 = (a - b)(a + b)(a^2 + b^2)$, so LCM $= 12(a^4 - b^4)(a^2 + ab + b^2)$."
+    },
+    {
+      "id": "hlp-003",
+      "question": "The HCF of two expressions $a$ and $b$ is $1$. Their LCM is",
+      "options": ["$a + b$", "$a - b$", "$ab$", "$\\dfrac{1}{ab}$"],
+      "answer": 2,
+      "explanation": "For two expressions, product $=$ HCF $\\times$ LCM, so LCM $= \\dfrac{a \\times b}{1} = ab$."
+    },
+    {
+      "id": "hlp-006",
+      "question": "The HCF of $x^4 - x^2 - 6$ and $x^4 - 4x^2 + 3$ is",
+      "options": ["$x^2 - 3$", "$x + 2$", "$x + 3$", "$x^2 + 3$"],
+      "answer": 0,
+      "explanation": "$x^4 - x^2 - 6 = (x^2 + 2)(x^2 - 3)$ and $x^4 - 4x^2 + 3 = (x^2 - 1)(x^2 - 3)$, so HCF is $x^2 - 3$."
+    },
+    {
+      "id": "hlp-010",
+      "question": "LCM of $[(x + 3)(x - 2)^2]$ and $[(x - 2)(x - 6)]$ is",
+      "options": ["$(x + 3)(x - 2)^3(x - 6)$", "$(x + 3)(x - 2)^2(x - 6)$", "$(x + 3)(x - 2)(x - 6)$", "$(x + 3)(x - 6)$"],
+      "answer": 1,
+      "explanation": "LCM is the product of the highest power of each factor, i.e. $(x + 3)(x - 2)^2(x - 6)$."
+    },
+    {
+      "id": "hlp-013",
+      "question": "The LCM and HCF of two polynomials $p(x)$ and $q(x)$ are $36x^3(x + a)(x^3 - a^3)$ and $x^2(x - a)$, respectively. If $p(x) = 4x^2(x^2 - a^2)$, then $q(x)$ is equal to",
+      "options": ["$4x^3(x^3 - a^3)$", "$12x^3(x^2 - a^2)$", "$9x^3(x^3 - a^3)$", "$36x^3(x^3 - a^3)$"],
+      "answer": 2,
+      "explanation": "Since $p(x) \\times q(x) = \\text{HCF} \\times \\text{LCM}$, $q(x) = \\dfrac{x^2(x - a) \\times 36x^3(x + a)(x^3 - a^3)}{4x^2(x^2 - a^2)} = 9x^3(x^3 - a^3)$."
+    },
+    {
+      "id": "hlp-014",
+      "question": "The LCM of two polynomials $p(x)$ and $q(x)$ is $x^3 - 7x + 6$. If $p(x) = x^2 + 2x - 3$ and $q(x) = x^2 + x - 6$, then the HCF is",
+      "options": ["$(x + 3)$", "$(x - 3)$", "$(x + 3)(x - 2)$", "$(x - 1)$"],
+      "answer": 0,
+      "explanation": "$p(x) = (x + 3)(x - 1)$ and $q(x) = (x + 3)(x - 2)$, hence the HCF is $x + 3$, which also divides $x^3 - 7x + 6$."
+    },
+    {
+      "id": "hlp-015",
+      "question": "If $(x + k)$ is the HCF of $x^2 + ax + b$ and $x^2 + px + q$, then the value of $k$ is",
+      "options": ["$\\dfrac{a + p}{b + q}$", "$\\dfrac{b - q}{a - p}$", "$\\dfrac{a + b}{p + q}$", "$\\dfrac{a - b}{p - q}$"],
+      "answer": 1,
+      "explanation": "Since $(x + k)$ is the HCF, $x = -k$ makes both polynomials zero. So $k^2 - ak + b = k^2 - pk + q$, giving $k(a - p) = b - q$, hence $k = \\dfrac{b - q}{a - p}$."
+    },
+    {
+      "id": "hlp-017",
+      "question": "If the HCF of $x^2 + x - 12$ and $2x^2 - kx - 9$ is $(x - k)$, then what is the value of $k$?",
+      "options": ["$-3$", "$3$", "$-4$", "$4$"],
+      "answer": 1,
+      "explanation": "Putting $x = k$ in $2x^2 - kx - 9$ gives $2k^2 - k^2 - 9 = 0$, so $k = \\pm 3$. Since $x^2 + x - 12 = (x - 3)(x + 4)$, we have $k = 3$."
+    },
+    {
+      "id": "hlp-018",
+      "question": "If GCD of the polynomials $x^3 - 2x^2 + px + 6$ and $x^2 - 5x + q$ is $(x - 3)$, then the value of $5q + 6p$ is",
+      "options": ["$-1$", "$1$", "$0$", "None of these"],
+      "answer": 2,
+      "explanation": "Putting $x = 3$: $27 - 18 + 3p + 6 = 0$, so $p = -5$, and $9 - 15 + q = 0$, so $q = 6$. Hence $5q + 6p = 30 - 30 = 0$."
+    },
+    {
+      "id": "hlp-020",
+      "question": "Find the values of $a$ and $b$ so that the polynomials $p(x)$ and $q(x)$ have $(x + 1)(x + 3)$ as their HCF.\n$p(x) = (x + 1)(x + 2)(x^2 + 2x + a)$ and $q(x) = (x + 3)(x + 4)(x^2 + 7x + b)$",
+      "options": ["$-3, 6$", "$3, -6$", "$6, -3$", "None of these"],
+      "answer": 0,
+      "explanation": "For $p(x)$, $(x + 3)$ must divide $x^2 + 2x + a$, so $9 - 6 + a = 0$, giving $a = -3$. For $q(x)$, $(x + 1)$ must divide $x^2 + 7x + b$, so $1 - 7 + b = 0$, giving $b = 6$."
+    },
+    {
+      "id": "hlp-021",
+      "question": "If $f(x)$ and $g(x)$ are two polynomials with integral coefficients which vanish at $x = \\dfrac{1}{2}$, then what is the factor of HCF of $f(x)$ and $g(x)$?",
+      "options": ["$x - 1$", "$x - 2$", "$2x - 1$", "$2x + 1$"],
+      "answer": 2,
+      "explanation": "Both $f(x)$ and $g(x)$ vanish at $x = \\dfrac{1}{2}$, so $(2x - 1)$ is a factor of both and hence of their HCF."
+    },
+    {
+      "id": "hlp-023",
+      "question": "If $(x - 2)$ is the HCF of $ax^2 + bx + c$ and $bx^2 + ax + c$, then the value of $c$ is",
+      "options": ["$2(a + b)$", "$(a + b)$", "$-3(a + b)$", "$-(a + b)$"],
+      "answer": 2,
+      "explanation": "Putting $x = 2$ in both gives $4a + 2b + c = 0$ and $4b + 2a + c = 0$. Adding, $6(a + b) + 2c = 0$, hence $c = -3(a + b)$."
+    },
+    {
+      "id": "hlp-024",
+      "question": "We have three polynomials $A = p^2 + 8p + 12$, $B = p^2 + 2p - 24$ and $C = p^2 + 15p + 54$.\nI. Their LCM is $(p + 6)(p - 4)(p + 2)(p + 9)$.\nII. Their HCF is $(p + 6)(p - 2)$.\nThen, which of the following codes is/are correct?",
+      "options": ["Only I", "Only II", "Neither I nor II", "Both I and II"],
+      "answer": 0,
+      "explanation": "$A = (p + 6)(p + 2)$, $B = (p + 6)(p - 4)$, $C = (p + 6)(p + 9)$. LCM $= (p + 6)(p + 2)(p - 4)(p + 9)$, so I is correct; HCF $= (p + 6)$, so II is incorrect."
+    },
+    {
+      "id": "hlp-025",
+      "question": "Which of the following statements are true?\nI. HCF of $x^2 - 6x + 9$ and $x^3 - 27$ is $(x - 3)$.\nII. LCM of $10x^2yz$, $15xyz$ and $20xy^2z$ is $120x^2y^2z^2$.\nIII. HCF of $6x^2 - 7x - 3$ and $2x^2 + 11x - 21$ is $(2x - 3)$.",
+      "options": ["I and III", "I, II and III", "II and III", "None of these"],
+      "answer": 0,
+      "explanation": "I is true since $x^2 - 6x + 9 = (x - 3)^2$ and $x^3 - 27 = (x - 3)(x^2 + 3x + 9)$. II is false as the LCM is $60x^2y^2z^2$. III is true as $6x^2 - 7x - 3 = (2x - 3)(3x + 1)$ and $2x^2 + 11x - 21 = (2x - 3)(x + 7)$."
+    },
+    {
+      "id": "hlp-026",
+      "question": "Consider the following statements:\nI. The HCF of $x + y$ and $x^{10} - y^{10}$ is $x + y$.\nII. The HCF of $x + y$ and $x^{10} + y^{10}$ is $x + y$.\nIII. The HCF of $x - y$ and $x^{10} + y^{10}$ is $x - y$.\nIV. The HCF of $x - y$ and $x^{10} - y^{10}$ is $x - y$.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["I and II", "II and III", "I and IV", "II and IV"],
+      "answer": 2,
+      "explanation": "$x^{10} - y^{10}$ is divisible by both $x + y$ and $x - y$, whereas $x^{10} + y^{10}$ is divisible by neither. Hence statements I and IV are correct."
+    },
+    {
+      "id": "hlp-030",
+      "question": "What is the LCM of $a^3b - ab^3$, $a^3b^2 + a^2b^3$ and $ab(a + b)$?",
+      "options": ["$a^2b^2(a^2 - b^2)$", "$ab(a^2 - b^2)$", "$a^2b^2 + ab^3$", "$a^3b^3(a^2 - b^2)$"],
+      "answer": 0,
+      "explanation": "$a^3b - ab^3 = ab(a - b)(a + b)$, $a^3b^2 + a^2b^3 = a^2b^2(a + b)$ and $ab(a + b)$, so LCM $= a^2b^2(a - b)(a + b) = a^2b^2(a^2 - b^2)$."
+    },
+    {
+      "id": "hlp-033",
+      "question": "The LCM of $(x^3 - x^2 - 2x)$ and $(x^3 + x^2)$ is",
+      "options": ["$x^3 - x^2 - 2x$", "$x^2 + x$", "$x^4 - x^3 - 2x^2$", "$x - 2$"],
+      "answer": 2,
+      "explanation": "$x^3 - x^2 - 2x = x(x + 1)(x - 2)$ and $x^3 + x^2 = x^2(x + 1)$, so LCM $= x^2(x + 1)(x - 2) = x^4 - x^3 - 2x^2$."
+    },
+    {
+      "id": "hlp-034",
+      "question": "The HCF of $(x^4 - y^4)$ and $(x^6 - y^6)$ is",
+      "options": ["$x^2 - y^2$", "$x - y$", "$x^3 - y^3$", "$x^4 - y^4$"],
+      "answer": 0,
+      "explanation": "$x^4 - y^4 = (x - y)(x + y)(x^2 + y^2)$ and $x^6 - y^6 = (x - y)(x + y)(x^2 + xy + y^2)(x^2 - xy + y^2)$, so HCF $= x^2 - y^2$."
+    },
+    {
+      "id": "hlp-038",
+      "question": "What is the highest common factor of $2x^3 + x^2 - x - 2$ and $3x^3 - 2x^2 + 2x - 3$?",
+      "options": ["$x - 1$", "$x + 1$", "$2x + 1$", "$2x - 1$"],
+      "answer": 0,
+      "explanation": "$2x^3 + x^2 - x - 2 = (x - 1)(2x^2 + 3x + 2)$ and $3x^3 - 2x^2 + 2x - 3 = (x - 1)(3x^2 + x + 3)$, so the HCF is $x - 1$."
+    },
+    {
+      "id": "hlp-040",
+      "question": "If $(x + 1)$ is the HCF of $Ax^2 + Bx + C$ and $Bx^2 + Ax + C$, where $A \\neq B$, then the value of $C$ is",
+      "options": ["$A$", "$B$", "$A - B$", "$0$"],
+      "answer": 3,
+      "explanation": "Putting $x = -1$ in both gives $A - B + C = 0$ and $B - A + C = 0$. Adding, $2C = 0$, hence $C = 0$."
+    },
+    {
+      "id": "hlp-041",
+      "question": "The sum and difference of two expressions are $5x^2 - x - 4$ and $x^2 + 9x - 10$ respectively. The HCF of the two expressions will be",
+      "options": ["$x + 1$", "$x - 1$", "$3x + 7$", "$2x - 3$"],
+      "answer": 1,
+      "explanation": "Solving, the expressions are $3x^2 + 4x - 7 = (x - 1)(3x + 7)$ and $2x^2 - 5x + 3 = (x - 1)(2x - 3)$, so the HCF is $x - 1$."
+    }
+  ]
+}

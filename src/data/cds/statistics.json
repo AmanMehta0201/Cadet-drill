@@ -1,0 +1,713 @@
+{
+  "chapter": "Statistics",
+  "slug": "statistics",
+  "questions": [
+    {
+      "id": "statistics-001",
+      "question": "Frequency polygon can be drawn after drawing",
+      "options": ["ogive", "bar chart", "histogram", "None of these"],
+      "answer": 2,
+      "explanation": "Frequency polygon can be drawn by joining the mid-points of the respective tops in a histogram."
+    },
+    {
+      "id": "statistics-002",
+      "question": "An ogive is used to determine",
+      "options": ["mean", "median", "GM", "HM"],
+      "answer": 1,
+      "explanation": "An ogive is used to determine the median."
+    },
+    {
+      "id": "statistics-003",
+      "question": "The mid-value of a class interval is 42. If the class size is 10, then the upper and lower limits of the class are",
+      "options": ["37.5 and 47.5", "47 and 37", "37 and 47", "47.5 and 37.5"],
+      "answer": 1,
+      "explanation": "Let the lower limit be $x$; then the upper limit is $x + 10$. Mid-value $= \\dfrac{x + x + 10}{2} = 42 \\Rightarrow x = 37$. Hence lower limit $= 37$ and upper limit $= 47$."
+    },
+    {
+      "id": "statistics-004",
+      "question": "The actual lower class limits of the following classes 10-19, 20-29, 30-39 and 40-49 are",
+      "options": ["9.5, 19, 29 and 39.5", "10, 20, 30 and 40", "9.5, 19.5, 29.5 and 39.5", "18.5, 28.5, 38.5 and 48.5"],
+      "answer": 2,
+      "explanation": "Lower class limits are obtained by subtracting 0.5 from each lower limit, so the actual lower class limits are 9.5, 19.5, 29.5 and 39.5."
+    },
+    {
+      "id": "statistics-005",
+      "question": "If the mean of five observations $x$, $x + 2$, $x + 4$, $x + 6$ and $x + 8$ is 11, then the mean of first three observations is",
+      "options": ["9", "11", "13", "None of these"],
+      "answer": 0,
+      "explanation": "Sum of five observations $= 5x + 20$, so mean $= \\dfrac{5x + 20}{5} = 11 \\Rightarrow x = 7$. Mean of the first three $= \\dfrac{x + (x+2) + (x+4)}{3} = x + 2 = 9$."
+    },
+    {
+      "id": "statistics-006",
+      "question": "The combined mean of three groups is 12 and the combined mean of first two groups is 3. If the first, second and third groups have 2, 3 and 5 items respectively, then mean of third group is",
+      "options": ["10", "21", "12", "18"],
+      "answer": 1,
+      "explanation": "Total sum of items $= (2+3+5) \\times 12 = 120$. Sum of items of first two groups $= (2+3) \\times 3 = 15$. Sum of items of third group $= 120 - 15 = 105$, so its mean $= \\dfrac{105}{5} = 21$."
+    },
+    {
+      "id": "statistics-007",
+      "question": "10 is the mean of a set of 7 observations and 5 is the mean of a set of 3 observations. The mean of the combined set is given by",
+      "options": ["15", "10", "8.5", "7.5"],
+      "answer": 2,
+      "explanation": "Combined mean $= \\dfrac{7 \\times 10 + 3 \\times 5}{7 + 3} = \\dfrac{85}{10} = 8.5$."
+    },
+    {
+      "id": "statistics-008",
+      "question": "In a class of 50 students, 10 have failed and their average marks are 28. The total marks obtained by the entire class are 2800. The average marks of those who have passed are",
+      "options": ["43", "53", "63", "70"],
+      "answer": 2,
+      "explanation": "Students passed $= 50 - 10 = 40$. Marks of failed students $= 28 \\times 10 = 280$. Marks of passed students $= 2800 - 280 = 2520$, so their average $= \\dfrac{2520}{40} = 63$."
+    },
+    {
+      "id": "statistics-009",
+      "question": "Which of the following statements about the median is true?",
+      "options": ["It is not affected by extreme values", "It can be found even, if some items are not known", "It is useful when the data cannot be measured quantitatively", "All of the above"],
+      "answer": 3,
+      "explanation": "All the given statements are true about the median."
+    },
+    {
+      "id": "statistics-010",
+      "question": "The middle item of the series arranged in ascending or descending order is called",
+      "options": ["mean", "median", "mode", "standard deviation"],
+      "answer": 1,
+      "explanation": "Median is the middle item of the series arranged in ascending or descending order."
+    },
+    {
+      "id": "statistics-011",
+      "question": "The following pie chart shows the marks obtained by a student in an examination who scored 540 marks in all.\nCentral angles of the subjects are: Mathematics 90°, Science 75°, Hindi 60°, Social Science 72° and English 63°.\nThe subject in which the student scored 108 marks is",
+      "options": ["Science", "Hindi", "English", "Social Science"],
+      "answer": 3,
+      "explanation": "Central angle for 540 marks $= 360°$. Central angle for 108 marks $= \\dfrac{108}{540} \\times 360° = 72°$, which corresponds to Social Science."
+    },
+    {
+      "id": "statistics-012",
+      "question": "A distribution consists of three components with frequencies 45, 40 and 15 having their means 2, 2.5 and 2 respectively. The mean of the combined distribution is",
+      "options": ["2.1", "2.2", "2.3", "2.4"],
+      "answer": 1,
+      "explanation": "Required mean $= \\dfrac{45 \\times 2 + 40 \\times 2.5 + 15 \\times 2}{45 + 40 + 15} = \\dfrac{220}{100} = 2.2$."
+    },
+    {
+      "id": "statistics-013",
+      "question": "If the values $1, \\dfrac{1}{2}, \\dfrac{1}{3}, \\dfrac{1}{4}, \\dfrac{1}{5}, \\ldots, \\dfrac{1}{n}$ occur at frequencies 1, 2, 3, 4, 5, 6, ..., n respectively, in a frequency distribution, then the mean is",
+      "options": ["1", "n", "$\\dfrac{n}{2}$", "$\\dfrac{2}{n+1}$"],
+      "answer": 3,
+      "explanation": "$\\sum f = 1 + 2 + \\cdots + n = \\dfrac{n(n+1)}{2}$. Since each term contributes 1, $\\sum fx = n$. Mean $= \\dfrac{n}{n(n+1)/2} = \\dfrac{2}{n+1}$."
+    },
+    {
+      "id": "statistics-014",
+      "question": "If the geometric mean of three observations 40, 50 and $x$ is 10, then the value of $x$ is",
+      "options": ["$\\dfrac{1}{2}$", "4", "6", "2"],
+      "answer": 0,
+      "explanation": "$(40 \\times 50 \\times x)^{1/3} = 10 \\Rightarrow 40 \\times 50 \\times x = 1000 \\Rightarrow x = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "statistics-015",
+      "question": "Suppose, $X$ is some statistical variable with mean $\\mu$. Let $x_1, x_2, \\ldots, x_n$ be its deviations from mean with the respective frequencies $f_1, f_2, \\ldots, f_n$. What is the value of the sum $x_1 f_1 + x_2 f_2 + \\cdots + x_n f_n$?",
+      "options": ["0", "1", "$\\mu$", "$\\mu + 1$"],
+      "answer": 0,
+      "explanation": "The sum of the deviations from their mean is always zero."
+    },
+    {
+      "id": "statistics-016",
+      "question": "Which one of the following statements is not correct with reference to a histogram?",
+      "options": ["Frequency curve is obtained by joining the mid-points of the top of the adjacent rectangles with smooth curves", "Histogram is drawn for continuous data", "The height of the bar is proportional to the frequency of that class", "Mode of the distribution can be obtained from the histogram"],
+      "answer": 2,
+      "explanation": "The height of the bar is not proportional to the frequency of the class; the area of the bar is."
+    },
+    {
+      "id": "statistics-017",
+      "question": "The table above gives the frequency distribution of a discrete variable $X$ with two missing frequencies.\n$X$: 0, 1, 2, 3, 4\nFrequency: 4, f, 9, g, 4\nIf the total frequency is 25 and the arithmetic mean of $X$ is 2, then what is the value of the missing frequency $f$?",
+      "options": ["4", "5", "6", "7"],
+      "answer": 0,
+      "explanation": "$\\sum f = 17 + f + g = 25 \\Rightarrow f + g = 8$. Also $\\sum fx = 34 + f + 3g$, so mean $= \\dfrac{34 + f + 3g}{25} = 2 \\Rightarrow f + 3g = 16$. Solving gives $f = 4$ and $g = 4$."
+    },
+    {
+      "id": "statistics-018",
+      "question": "The yield of paddy per plot of one acre were obtained from a number of plots from two different districts in a state and are summarized in the following table.\nYield of paddy per plot (in quintals): 38.0-41.0, 41.0-44.0, 44.0-47.0, 47.0-50.0, 50.0-53.0\nNumber of plots in district A: 25, 36, 59, 30, 25\nNumber of plots in district B: 14, 29, 35, 54, 41\nWhich one of the following statements is correct?",
+      "options": ["The mode for district A is higher than the mode for district B", "The mode for district B is higher than the mode for district A", "Both the distributions are symmetric", "Both the distributions have the same mean"],
+      "answer": 1,
+      "explanation": "Modal class of A is 44.0-47.0 ($f_1 = 59$): mode $= 44 + \\dfrac{59 - 36}{2 \\times 59 - 36 - 30} \\times 3 \\approx 45.33$. Modal class of B is 47.0-50.0 ($f_1 = 54$): mode $= 47 + \\dfrac{54 - 35}{2 \\times 54 - 35 - 41} \\times 3 \\approx 48.78$. Hence the mode for district B is higher."
+    },
+    {
+      "id": "statistics-019",
+      "question": "Average score of 50 students in a class is 44. Later on it was found that the score 23 was incorrectly recorded as 73. The correct average score is",
+      "options": ["42", "43", "45", "46"],
+      "answer": 1,
+      "explanation": "Total score $= 44 \\times 50 = 2200$. Correct total $= 2200 - 73 + 23 = 2150$, so the correct average $= \\dfrac{2150}{50} = 43$."
+    },
+    {
+      "id": "statistics-020",
+      "question": "In the \"less than\" type of ogive the cumulative frequency is plotted against",
+      "options": ["the lower limit of the concerned class interval", "the upper limit of the concerned class interval", "the mid value of the concerned class interval", "any value of the concerned class interval"],
+      "answer": 1,
+      "explanation": "In the \"less than\" type of ogive, the cumulative frequency is plotted against the upper limit of the concerned class interval."
+    },
+    {
+      "id": "statistics-021",
+      "question": "A, B and C are three sets of values of $x$\nA : 2, 3, 7, 1, 3, 2, 3\nB : 7, 5, 9, 12, 5, 3, 8\nC : 4, 4, 11, 7, 2, 3, 4\nSelect the correct statement from among the following",
+      "options": ["Mean of A is equal to mode of C", "Mean of C is equal to median of B", "Median of B is equal to mode of A", "Median, mean and mode of A are same"],
+      "answer": 3,
+      "explanation": "Mean of A $= \\dfrac{21}{7} = 3$. Arranging A in ascending order: 1, 2, 2, 3, 3, 3, 7, so the median is the 4th value 3 and the mode is 3. Hence median, mean and mode of A are the same."
+    },
+    {
+      "id": "statistics-022",
+      "question": "A student obtains 75%, 80% and 85% marks in three subjects. If the marks of any other subject are added, then their average cannot be less than",
+      "options": ["60%", "65%", "70%", "80%"],
+      "answer": 0,
+      "explanation": "Total marks in three subjects $= 75 + 80 + 85 = 240$ out of 300. In any other subject the marks are at least 0, so the average of four subjects $= \\dfrac{240}{4} = 60%$. Hence the average cannot be less than 60%."
+    },
+    {
+      "id": "statistics-023",
+      "question": "If the mean and median of a set of numbers are 8.9 and 9 respectively, then the mode will be",
+      "options": ["7.2", "8.2", "9.2", "10.2"],
+      "answer": 2,
+      "explanation": "Mode $= 3 \\times$ Median $-\\ 2 \\times$ Mean $= 3 \\times 9 - 2 \\times 8.9 = 27 - 17.8 = 9.2$."
+    },
+    {
+      "id": "statistics-024",
+      "question": "If every number of a finite set is increased by any number $k$, then the measure of central tendency should also increase by $k$. Which one of the following measures of central tendency does not have this property?",
+      "options": ["Arithmetic mean", "Median", "Mid-range i.e. the arithmetic mean of the largest and the smallest numbers", "Geometric mean"],
+      "answer": 3,
+      "explanation": "The geometric mean does not increase by $k$ when every number of the set is increased by $k$."
+    },
+    {
+      "id": "statistics-025",
+      "question": "If the median of the distribution (arranged in ascending order) 1, 3, 5, 7, 9, $x$, 15, 17, 19, 21 is 10, what is the value of $x$?",
+      "options": ["11", "13", "$9 < x < 15$", "$9 \\leq x \\leq 15$"],
+      "answer": 0,
+      "explanation": "For 10 terms, median $= \\dfrac{5\\text{th} + 6\\text{th}}{2} = \\dfrac{9 + x}{2} = 10 \\Rightarrow x = 11$."
+    },
+    {
+      "id": "statistics-026",
+      "question": "If the width of each of the ten classes in a frequency distribution is 2.5 and the lower class boundary of the lowest class is 5.1, then the upper class boundary of the highest class is",
+      "options": ["30.1", "30", "31.1", "27.56"],
+      "answer": 0,
+      "explanation": "Upper class boundary of the highest class $= 5.1 + 10 \\times 2.5 = 30.1$."
+    },
+    {
+      "id": "statistics-027",
+      "question": "The average value of the median of 2, 8, 3, 7, 4, 6, 7 and the mode of 2, 9, 3, 4, 9, 6, 9 is",
+      "options": ["9", "8", "7.5", "6"],
+      "answer": 2,
+      "explanation": "Arranged in ascending order: 2, 3, 4, 6, 7, 7, 8, so the median is the 4th value, i.e. 6. The mode of 2, 9, 3, 4, 9, 6, 9 is 9. Average $= \\dfrac{6 + 9}{2} = 7.5$."
+    },
+    {
+      "id": "statistics-028",
+      "question": "When 10 is subtracted from each of the given observations, the mean is reduced to 60%. If 5 is added to all the given observations, the mean will be",
+      "options": ["25", "30", "60", "65"],
+      "answer": 1,
+      "explanation": "Let the mean be $x$. Then $x - 10 = 60\\%$ of $x = \\dfrac{3x}{5} \\Rightarrow x = 25$. If 5 is added to all observations, the new mean $= 25 + 5 = 30$."
+    },
+    {
+      "id": "statistics-029",
+      "question": "A data has highest value 120 and the lowest value 71. A frequency distribution in descending order with seven classes is to be constructed. The limits of the second class interval shall be",
+      "options": ["77 and 78", "78 and 85", "85 and 113", "113 and 120"],
+      "answer": 1,
+      "explanation": "Range $= 120 - 71 = 49$, class size $= \\dfrac{49}{7} = 7$. The classes are 71-78, 78-85, etc., so the limits of the second class interval are 78 and 85."
+    },
+    {
+      "id": "statistics-030",
+      "question": "If mean of $y$ and $\\dfrac{1}{y}$ is $M$, then what is the mean of $y^3$ and $\\dfrac{1}{y^3}$?",
+      "options": ["$M(2M^2 - 3)$", "$M^3$", "$M^3 - 3$", "$M(4M^2 - 3)$"],
+      "answer": 3,
+      "explanation": "$y + \\dfrac{1}{y} = 2M$. Then $y^3 + \\dfrac{1}{y^3} = \\left(y + \\dfrac{1}{y}\\right)^3 - 3\\left(y + \\dfrac{1}{y}\\right) = 8M^3 - 6M$. Mean $= \\dfrac{y^3 + 1/y^3}{2} = 4M^3 - 3M = M(4M^2 - 3)$."
+    },
+    {
+      "id": "statistics-031",
+      "question": "For the following frequency distribution\nClass interval: 0-5, 5-10, 10-15, 15-20, 20-25, 25-30\nFrequency: 10, 15, 30, 80, 40, 20\nIf $m$ is the value of mode, then which one of the following is correct?",
+      "options": ["$5 < m < 10$", "$10 < m < 15$", "$15 < m < 20$", "$20 < m < 25$"],
+      "answer": 2,
+      "explanation": "The maximum frequency is 80, so the modal class is 15-20; hence $15 < m < 20$."
+    },
+    {
+      "id": "statistics-032",
+      "question": "Square diagrams are drawn to represent the following data\nCountry: Pakistan, India, Myanmar, China\nLabour Production (in Rs): 36, 81, 25, 100\nUsing the scale 1 cm² = Rs 25 what is the length of the representative square for India?",
+      "options": ["1.8 cm", "1.2 cm", "1 cm", "2 cm"],
+      "answer": 0,
+      "explanation": "Rs 25 is represented by 1 cm², so Rs 81 corresponds to $\\dfrac{81}{25}$ cm². Side of the square $= \\sqrt{81/25} = \\dfrac{9}{5} = 1.8$ cm."
+    },
+    {
+      "id": "statistics-033",
+      "question": "The standard deviation of 7, 9, 11, 13, 15 is",
+      "options": ["2.4", "2.5", "2.7", "2.82"],
+      "answer": 3,
+      "explanation": "Mean $= 11$. $\\sum d^2 = 16 + 4 + 0 + 4 + 16 = 40$, so $\\sigma = \\sqrt{\\dfrac{40}{5}} = \\sqrt{8} = 2.82$."
+    },
+    {
+      "id": "statistics-034",
+      "question": "The total number of cellphones sold for Motorola, Samsung and Sony was 45664. The number of cellphones sold for these companies were in the ratio 3:5:8 respectively. If these data were shown on a pie chart, calculate the angle represented by the number of cellphones sold by Motorola.",
+      "options": ["75°", "67.5°", "70°", "74.5°"],
+      "answer": 1,
+      "explanation": "Motorola's share is $\\dfrac{3}{16}$ of the total. Required angle $= \\dfrac{3}{16} \\times 360° = 67.5°$."
+    },
+    {
+      "id": "statistics-035",
+      "question": "If the population figures are given for each State of India, then the data can be classified as",
+      "options": ["qualitative", "quantitative", "chronological", "geographical"],
+      "answer": 1,
+      "explanation": "Population figures are numerical measurements, so the data can be classified as quantitative."
+    },
+    {
+      "id": "statistics-036",
+      "question": "Which one of the following represents statistical data?",
+      "options": ["The names of all owners of shops located in a shopping complex", "A list giving the names of all States of India", "A list of all European countries and their respective capital cities", "The volume of a rainfall in certain geographical area, recorded every month for 24 consecutive months"],
+      "answer": 3,
+      "explanation": "The volume of rainfall in a geographical area recorded every month for 24 consecutive months represents statistical data."
+    },
+    {
+      "id": "statistics-037",
+      "question": "Prime numbers are the numbers which come in the table of 1 and itself only.\nI. The mean of first seven prime numbers is greater than their median.\nII. Mean is always greater than median.\nSelect the correct option from the options given below",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "First seven prime numbers are 2, 3, 5, 7, 11, 13, 17; mean $= \\dfrac{58}{7} = 8.28$, which is greater than the median 7, so I is correct. Since the prime numbers are always increasing, the mean is always greater than the median, so II is also correct."
+    },
+    {
+      "id": "statistics-038",
+      "question": "Consider the following statements in respect of a histogram\nI. The histogram consists of vertical rectangular bars with a common base such that there is no gap between consecutive bars.\nII. The height of the rectangle is determined by the frequency of the class it represents.\nWhich of the statements given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements are correct: the bars of a histogram have no gap between them and the height of each rectangle is determined by the frequency of the class it represents."
+    },
+    {
+      "id": "statistics-039",
+      "question": "Consider the following statements in respect of histogram\nI. Histogram is an equivalent graphical representation of the frequency distribution.\nII. Histogram is suitable for continuous random variables, where the total frequency of an interval is evenly distributed over the interval.\nWhich of the statements given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements are correct."
+    },
+    {
+      "id": "statistics-040",
+      "question": "Examples of data are given below\nI. Information on households collected by an investigator by door-to-door visits.\nII. Data on the percentage of literates, sex-wise, for the different districts of a state collected from records of the census of India.\nIII. General information about families, collected by telephonic interviews.\nWhich one of the following in respect of the above is correct?",
+      "options": ["I and II are primary data", "I and III are primary data", "II and III are primary data", "I, II and III are primary data"],
+      "answer": 1,
+      "explanation": "Primary data is original and obtained through first hand investigation. Statements I and III describe primary data; the census records in II are secondary data."
+    },
+    {
+      "id": "statistics-041",
+      "question": "Consider the following types of data\nI. Marks of students who appeared for a test of 100 marks.\nII. Collar sizes of 200 shirts sold in a week.\nIII. Monthly incomes of 250 employees of a factory.\nFor which of the above data, mode is a suitable measure of central tendency?",
+      "options": ["I and II", "Only II", "I and III", "All of these"],
+      "answer": 1,
+      "explanation": "Collar sizes of 200 shirts sold in a week is the only case where the mode is a suitable measure of central tendency."
+    },
+    {
+      "id": "statistics-042",
+      "question": "The cumulative frequency curve of a frequency distribution with 6 classes and total frequency 60 is a straight line. Consider the following statements\nI. The first and the last classes have a frequency of 10 each.\nII. Both the middle classes have a total frequency of 30.\nIII. The frequency distribution does not have a mode.\nWhich of the statements given above are correct?",
+      "options": ["I and II", "I and III", "II and III", "All of these"],
+      "answer": 1,
+      "explanation": "Since the cumulative frequency curve is a straight line, all the classes have equal frequency, i.e. 10 each. Hence I is correct, but the two middle classes together have frequency $10 + 10 = 20$, not 30, so II is incorrect. As all frequencies are equal, no mode can be determined, so III is correct."
+    },
+    {
+      "id": "statistics-043",
+      "question": "State which of the following variables are discrete?\nI. Number of children in a family.\nII. Wages of workers.\nIII. The ages of students.\nIV. Weights of a set of a students.\nSelect the correct answer using the codes given below",
+      "options": ["I and II", "I, II and III", "All of these", "None of these"],
+      "answer": 1,
+      "explanation": "Weights of a set of students is a continuous variable, while the other three are discrete."
+    },
+    {
+      "id": "statistics-044",
+      "question": "The number of goals scored by a soccer team in a season were as follows:\nNumber of goals: 0, 1, 2, 3, 4\nNumber of matches: 3, 6, 2, x, 5\nIf the mode is 1, the largest possible value of $x$ is",
+      "options": ["2", "5", "3", "6"],
+      "answer": 1,
+      "explanation": "The modal size is 1 with frequency 6. For 1 to remain the mode, $x$ cannot be equal to 6 or more, so the largest possible value of $x$ is 5."
+    },
+    {
+      "id": "statistics-045",
+      "question": "The number of goals scored by a soccer team in a season were as follows:\nNumber of goals: 0, 1, 2, 3, 4\nNumber of matches: 3, 6, 2, x, 5\nIf the median is 2, the smallest possible value of $x$ is",
+      "options": ["2", "5", "3", "6"],
+      "answer": 2,
+      "explanation": "Cumulative frequencies of goals 0, 1, 2, 3, 4 are 3, 9, 11, $11 + x$, $16 + x$. Since the median is 2, the median position $\\dfrac{N}{2} = \\dfrac{16 + x}{2}$ must exceed 9, giving $x > 2$. Hence the smallest possible value of $x$ is 3."
+    },
+    {
+      "id": "statistics-046",
+      "question": "The itemwise expenditure of a non-government organisation for the year 2008-2009 is given below.\nItem: Salary of employees 6, Social welfare activities 7, Office contingency 3, Vehicle maintenance 4, Rent and hire charges 2.5, Miscellaneous expenses 1.5 (all in Rs lakh)\nThe above data are represented by a pie diagram.\nWhat is the sectorial angle of the largest sector?",
+      "options": ["120°", "105°", "90°", "85°"],
+      "answer": 1,
+      "explanation": "Total expenditure $= 6 + 7 + 3 + 4 + 2.5 + 1.5 = 24$ lakh. The largest sector corresponds to an expenditure of 7 lakh, so the sectorial angle $= \\dfrac{7}{24} \\times 360° = 105°$."
+    },
+    {
+      "id": "statistics-047",
+      "question": "The itemwise expenditure of a non-government organisation for the year 2008-2009 is given below.\nItem: Salary of employees 6, Social welfare activities 7, Office contingency 3, Vehicle maintenance 4, Rent and hire charges 2.5, Miscellaneous expenses 1.5 (all in Rs lakh)\nThe above data are represented by a pie diagram.\nWhat is the difference in the sectorial angles of the largest and the smallest sectors?",
+      "options": ["90°", "85°", "82.5°", "77.5°"],
+      "answer": 2,
+      "explanation": "Largest sector angle $= 105°$; smallest sector (expenditure 1.5) angle $= \\dfrac{1.5}{24} \\times 360° = 22.5°$. Difference $= 105° - 22.5° = 82.5°$."
+    },
+    {
+      "id": "statistics-048",
+      "question": "The following table gives the frequency distribution of life length in hours of 100 electric bulbs having median life 20 h.\nLife of bulbs (in h): 8-13, 13-18, 18-23, 23-28, 28-33, 33-38\nNumber of bulbs: 7, x, 40, y, 10, 2\nWhat is the missing frequency of $x$?",
+      "options": ["31", "27", "24", "14"],
+      "answer": 1,
+      "explanation": "Since the median is 20, the median class is 18-23. Here $l = 18$, $N/2 = 50$, $c = 7 + x$, $f = 40$ and $h = 5$. Median $= 18 + \\dfrac{50 - (7 + x)}{40} \\times 5 = 20 \\Rightarrow 2 = \\dfrac{43 - x}{8} \\Rightarrow x = 27$."
+    },
+    {
+      "id": "statistics-049",
+      "question": "The following table gives the frequency distribution of life length in hours of 100 electric bulbs having median life 20 h.\nLife of bulbs (in h): 8-13, 13-18, 18-23, 23-28, 28-33, 33-38\nNumber of bulbs: 7, x, 40, y, 10, 2\nWhat is the missing frequency of $y$?",
+      "options": ["27", "24", "14", "11"],
+      "answer": 2,
+      "explanation": "Total frequency is 100: $7 + 27 + 40 + y + 10 + 2 = 100 \\Rightarrow 86 + y = 100 \\Rightarrow y = 14$."
+    },
+    {
+      "id": "statistics-050",
+      "question": "The arithmetic mean, geometric mean and median of 6 positive numbers $a$, $a$, $b$, $b$, $c$, $c$, where $a < b < c$, are $\\dfrac{7}{3}$, 2, 2, respectively.\nWhat is the sum of the squares of all the six numbers?",
+      "options": ["40", "42", "45", "48"],
+      "answer": 1,
+      "explanation": "Median $= \\dfrac{b + b}{2} = b = 2$. Mean $= \\dfrac{2a + 2b + 2c}{6} = \\dfrac{7}{3} \\Rightarrow a + b + c = 7 \\Rightarrow a + c = 5$. Geometric mean $= (abc)^{1/3} = 2 \\Rightarrow ac = 4$. Solving gives $a = 1$ and $c = 4$. Sum of squares $= 2a^2 + 2b^2 + 2c^2 = 2(1 + 4 + 16) = 42$."
+    },
+    {
+      "id": "statistics-051",
+      "question": "The arithmetic mean, geometric mean and median of 6 positive numbers $a$, $a$, $b$, $b$, $c$, $c$, where $a < b < c$, are $\\dfrac{7}{3}$, 2, 2, respectively.\nWhat is the value of $c$?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 3,
+      "explanation": "With $b = 2$, and $a + c = 5$ and $ac = 4$, solving with $a < c$ gives $a = 1$ and $c = 4$."
+    },
+    {
+      "id": "statistics-052",
+      "question": "The arithmetic mean, geometric mean and median of 6 positive numbers $a$, $a$, $b$, $b$, $c$, $c$, where $a < b < c$, are $\\dfrac{7}{3}$, 2, 2, respectively.\nWhat is the mode?",
+      "options": ["1", "2", "1, 2 and 4", "None of these"],
+      "answer": 3,
+      "explanation": "Each value appears twice, so there is no single value with the maximum frequency. Also, Mode $= 3 \\times$ Median $-\\ 2 \\times$ Mean $= 6 - \\dfrac{14}{3} = \\dfrac{4}{3}$, which is not among the data values. Hence the answer is None of these."
+    },
+    {
+      "id": "statistics-053",
+      "question": "Study the following pie diagram and answer the question.\nCentral angles: Wheat 70°, Sugar 40°, Rice 110°, Others 140°.\nThe percentage of wheat production is",
+      "options": ["35%", "70%", "19.44%", "20%"],
+      "answer": 2,
+      "explanation": "Percentage of wheat production $= \\dfrac{70°}{360°} \\times 100\\% = 19.44\\%$."
+    },
+    {
+      "id": "statistics-054",
+      "question": "Study the following pie diagram and answer the question.\nCentral angles: Wheat 70°, Sugar 40°, Rice 110°, Others 140°.\nIf the sugar production is 9000 kg, then the wheat production is",
+      "options": ["20000 kg", "24000 kg", "15750 kg", "None of these"],
+      "answer": 2,
+      "explanation": "Sugar subtends 40° and corresponds to 9000 kg. Hence wheat production $= \\dfrac{70°}{40°} \\times 9000 = 15750$ kg."
+    },
+    {
+      "id": "statistics-055",
+      "question": "Study the following pie diagram and answer the question.\nCentral angles: Wheat 70°, Sugar 40°, Rice 110°, Others 140°.\nIf the total production is 180000 kg, the difference in sugar and wheat production is",
+      "options": ["10000", "15000", "20000", "None of these"],
+      "answer": 1,
+      "explanation": "Difference in the central angles of sugar and wheat $= 70° - 40° = 30°$. Required production $= \\dfrac{30°}{360°} \\times 180000 = 15000$ kg."
+    },
+    {
+      "id": "statistics-056",
+      "question": "Consider the following frequency distribution\nClass interval: 1-4, 4-7, 7-10, 10-13, 13-16, 16-19\nFrequency: 6, 30, 40, 16, 4, 4\nWhat is the median of the data?",
+      "options": ["9.4", "7.68", "8.05", "8.32"],
+      "answer": 2,
+      "explanation": "$N/2 = 50$; the cumulative frequency just greater than 50 is 76, lying in the class 7-10. Median $= 7 + \\dfrac{50 - 36}{40} \\times 3 = 7 + 1.05 = 8.05$."
+    },
+    {
+      "id": "statistics-057",
+      "question": "Consider the following frequency distribution\nClass interval: 1-4, 4-7, 7-10, 10-13, 13-16, 16-19\nFrequency: 6, 30, 40, 16, 4, 4\nWhat is modal size of the given data?",
+      "options": ["8.14", "7.88", "7.62", "8.48"],
+      "answer": 1,
+      "explanation": "The maximum frequency is 40 in the class 7-10. Mode $= 7 + \\dfrac{40 - 30}{2 \\times 40 - 30 - 16} \\times 3 = 7 + \\dfrac{30}{34} = 7.88$."
+    },
+    {
+      "id": "statistics-058",
+      "question": "Consider the following frequency distribution\nClass interval: 1-4, 4-7, 7-10, 10-13, 13-16, 16-19\nFrequency: 6, 30, 40, 16, 4, 4\nThe value of (Mean + Mode $- 2$ Median) is equal to",
+      "options": ["0", "0.2", "0.4", "0.1"],
+      "answer": 3,
+      "explanation": "Mean $= \\dfrac{832}{100} = 8.32$. Hence Mean + Mode $- 2 \\times$ Median $= 8.32 + 7.88 - 2 \\times 8.05 = 16.2 - 16.1 = 0.1$."
+    },
+    {
+      "id": "statistics-059",
+      "question": "Let the observations at hand be arranged in increasing order. Which one of the following measures will not be affected when the smallest and the largest observations are removed?",
+      "options": ["Mean", "Median", "Mode", "Standard deviation"],
+      "answer": 1,
+      "explanation": "The median is the middle value and will not be affected when the smallest and the largest observations are removed."
+    },
+    {
+      "id": "statistics-060",
+      "question": "Consider the following statements :\nI. The data collected by the investigator to be used by himself are called primary data.\nII. The data obtained from government agencies are called secondary data.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Primary data are collected by the investigator himself, while secondary data are those collected by other persons. Hence both statements are correct."
+    },
+    {
+      "id": "statistics-061",
+      "question": "Which one among the following statements is correct?",
+      "options": ["Simple bar diagrams are those diagrams which show two characteristics of the data", "In pie diagrams, all the items are converted into angles", "A bar diagram is one in which data are shown in terms of bars", "Bar diagrams present data through length and breadth"],
+      "answer": 1,
+      "explanation": "In pie diagrams, all the items are converted into angles."
+    },
+    {
+      "id": "statistics-062",
+      "question": "Consider the following distribution :\nValue of the variable: 1, 2, 3, 4, 5\nFrequency: 3, f, 6, 5, 3\nFor what value of $f$, is the arithmetic mean of the above distribution 3.1?",
+      "options": ["2", "3", "4", "5"],
+      "answer": 1,
+      "explanation": "$\\sum f = 17 + f$ and $\\sum fx = 3 + 2f + 18 + 20 + 15 = 56 + 2f$. Mean $= \\dfrac{56 + 2f}{17 + f} = 3.1 \\Rightarrow 56 + 2f = 52.7 + 3.1f \\Rightarrow f = 3$."
+    },
+    {
+      "id": "statistics-063",
+      "question": "Which of the following pair(s) is/are correctly matched?\nI. Weight of a person : Continuous variable\nII. Educational qualification of the person : Attribute",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "Weight of a person is a continuous variable, whereas the educational qualification does not show the attribute. Hence only statement I is correct."
+    },
+    {
+      "id": "statistics-064",
+      "question": "The mean of 100 values is 45. If 15 is added to each of the first forty values and 5 is subtracted from each of the remaining sixty values, then the new mean becomes",
+      "options": ["45", "48", "51", "55"],
+      "answer": 1,
+      "explanation": "Sum of the 100 values $= 45 \\times 100 = 4500$. New sum $= 4500 + 40 \\times 15 - 60 \\times 5 = 4800$. New mean $= \\dfrac{4800}{100} = 48$."
+    },
+    {
+      "id": "statistics-065",
+      "question": "Which one of the following relations for the numbers 10, 7, 8, 5, 6, 8, 5, 8 and 6 is correct?",
+      "options": ["Mean = Median", "Mean = Mode", "Mean > Median", "Mean > Mode"],
+      "answer": 0,
+      "explanation": "Arranged in ascending order: 5, 5, 6, 6, 7, 8, 8, 8, 10. Mean $= \\dfrac{63}{9} = 7$; median (5th term) $= 7$; mode $= 8$. Hence Mean $=$ Median."
+    },
+    {
+      "id": "statistics-066",
+      "question": "In histogram the width of the bars is proportional to",
+      "options": ["Frequency", "Number of classes", "Class interval", "None of these"],
+      "answer": 2,
+      "explanation": "In a histogram the width of the bars is proportional to the class interval."
+    },
+    {
+      "id": "statistics-067",
+      "question": "Which one of the following statements is correct?",
+      "options": ["A frequency polygon is obtained by connecting the corner points of the rectangles in a histogram", "A frequency polygon is obtained by connecting the mid-points of the tops of the rectangles in a histogram", "A frequency polygon is obtained by connecting the corner points of the class intervals in a histogram", "None of the above"],
+      "answer": 1,
+      "explanation": "A frequency polygon is obtained by connecting the mid-points of the tops of the rectangles in a histogram."
+    },
+    {
+      "id": "statistics-068",
+      "question": "Consider the following statements :\nI. A frequency distribution condenses the data and reveals its important features.\nII. A frequency distribution is an equivalent representation of original data.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "A frequency distribution condenses the data, reveals its important features and is an equivalent representation of the original data. Hence both statements are correct."
+    },
+    {
+      "id": "statistics-069",
+      "question": "In a frequency distribution having class intervals 0-10, 10-20, 20-30 and 30-40 the respective frequencies are $x$, $x + 8$, $x - 2$ and $x - 4$ and the arithmetic mean of the distribution is 17.8.\nThe value of $x$ is",
+      "options": ["3", "6", "8", "12"],
+      "answer": 3,
+      "explanation": "Class marks are 5, 15, 25, 35. Then $\\sum f = 4x + 2$ and $\\sum fx = 80x - 70$. Mean $= \\dfrac{80x - 70}{4x + 2} = 17.8 \\Rightarrow 80x - 70 = 71.2x + 35.6 \\Rightarrow x = 12$."
+    },
+    {
+      "id": "statistics-070",
+      "question": "In a frequency distribution having class intervals 0-10, 10-20, 20-30 and 30-40 the respective frequencies are $x$, $x + 8$, $x - 2$ and $x - 4$ and the arithmetic mean of the distribution is 17.8.\nThe median lies in which one of the following class intervals?",
+      "options": ["0-10", "10-20", "20-30", "30-40"],
+      "answer": 1,
+      "explanation": "Frequencies are 12, 20, 10, 8 and cumulative frequencies are 12, 32, 42, 50. Here $N/2 = 25$, and the cumulative frequency just greater than 25 is 32, so the median class is 10-20."
+    },
+    {
+      "id": "statistics-071",
+      "question": "In a frequency distribution having class intervals 0-10, 10-20, 20-30 and 30-40 the respective frequencies are $x$, $x + 8$, $x - 2$ and $x - 4$ and the arithmetic mean of the distribution is 17.8.\nThe modal class is",
+      "options": ["0-10", "10-20", "20-30", "30-40"],
+      "answer": 1,
+      "explanation": "The modal class is 10-20 because it has the maximum frequency, i.e. 20."
+    },
+    {
+      "id": "statistics-072",
+      "question": "The mean of 7 observations is 7. If each observation is increased by 2, then the new mean is",
+      "options": ["12", "10", "9", "8"],
+      "answer": 2,
+      "explanation": "New mean $=$ previous mean $+$ number added to each term $= 7 + 2 = 9$."
+    },
+    {
+      "id": "statistics-073",
+      "question": "There are 45 male and 15 female employees in an office. If the mean salary of the 60 employees is Rs 4800 and the mean salary of the male employees is Rs 5000, then the mean salary of the female employees is",
+      "options": ["Rs 4200", "Rs 4500", "Rs 5600", "Rs 6000"],
+      "answer": 0,
+      "explanation": "Let the mean salary of female employees be $X_F$. Then $60 \\times 4800 = 45 \\times 5000 + 15 \\times X_F \\Rightarrow X_F = \\dfrac{288000 - 225000}{15} = 4200$. Hence the mean salary of female employees is Rs 4200."
+    },
+    {
+      "id": "statistics-074",
+      "question": "The median of the following distribution is 14.4 and the total frequency is 20.\nClass interval: 0-6, 6-12, 12-18, 18-24, 24-30\nFrequency: 4, x, 5, y, 1\nWhat is $x$ equal to?",
+      "options": ["4", "5", "6", "7"],
+      "answer": 0,
+      "explanation": "Median class is 12-18. Here $l = 12$, $N/2 = 10$, $c = 4 + x$, $f = 5$ and $h = 6$. Median $= 12 + \\dfrac{10 - (4 + x)}{5} \\times 6 = 14.4 \\Rightarrow \\dfrac{(6 - x) \\times 6}{5} = 2.4 \\Rightarrow x = 4$."
+    },
+    {
+      "id": "statistics-075",
+      "question": "The median of the following distribution is 14.4 and the total frequency is 20.\nClass interval: 0-6, 6-12, 12-18, 18-24, 24-30\nFrequency: 4, x, 5, y, 1\nWhat is the relation between $x$ and $y$?",
+      "options": ["$2x = 3y$", "$3x = 2y$", "$x = y$", "$2x = y$"],
+      "answer": 1,
+      "explanation": "Total frequency $= 4 + x + 5 + y + 1 = 20 \\Rightarrow x + y = 10$. With $x = 4$, we get $y = 6$; hence $3x = 2y$."
+    },
+    {
+      "id": "statistics-076",
+      "question": "If $m$ is the mean of $p$, $q$, $r$, $s$, $t$, $u$ and $v$, then what is $(p - m) + (q - m) + (r - m) + (s - m) + (t - m) + (u - m) + (v - m)$ equal to?",
+      "options": ["0", "$s$", "$\\dfrac{p + v}{2}$", "None of these"],
+      "answer": 0,
+      "explanation": "The sum of the observations is $7m$, so the sum of the deviations from the mean is $7m - 7m = 0$."
+    },
+    {
+      "id": "statistics-077",
+      "question": "The average of $u$, $v$, $w$, $x$, $y$ and $z$ is 10. What is the average of $u + 10$, $v + 20$, $w + 30$, $x + 40$, $y + 50$ and $z + 60$?",
+      "options": ["30", "35", "40", "45"],
+      "answer": 3,
+      "explanation": "Sum of the observations $= 10 \\times 6 = 60$. New sum $= 60 + (10 + 20 + 30 + 40 + 50 + 60) = 270$. New average $= \\dfrac{270}{6} = 45$."
+    },
+    {
+      "id": "statistics-078",
+      "question": "The mean of the following distribution is 18.\nClass interval: 11-13, 13-15, 15-17, 17-19, 19-21, 21-23, 23-25\nFrequency: 3, 6, 9, 13, f, 5, 4\nWhat is the value of $f$?",
+      "options": ["8", "9", "10", "11"],
+      "answer": 0,
+      "explanation": "$\\sum f = 40 + f$ and $\\sum fx = 704 + 20f$. Mean $= \\dfrac{704 + 20f}{40 + f} = 18 \\Rightarrow 704 + 20f = 720 + 18f \\Rightarrow f = 8$."
+    },
+    {
+      "id": "statistics-079",
+      "question": "Consider the following statements pertaining to a frequency polygon of a frequency distribution of a continuous variable having seven class intervals of equal width.\nI. The original frequency distribution can be reconstructed from the frequency polygon.\nII. The frequency polygon touches the X-axis in its extreme right and extreme left.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "The original frequency distribution can be reconstructed from the frequency polygon, but the frequency polygon does not touch the X-axis at its extreme right and extreme left. Hence only statement I is correct."
+    },
+    {
+      "id": "statistics-080",
+      "question": "Consider the following in respect of variate which takes values 2, 2, 2, 2, 7, 7, 7 and 7.\nI. The median is equal to mean.\nII. The mode is both 2 and 7.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Mean $= \\dfrac{2 \\times 4 + 7 \\times 4}{8} = 4.5$. Median $= \\dfrac{4th + 5th}{2} = \\dfrac{2 + 7}{2} = 4.5$. The mode is both 2 and 7 as both occur with the maximum equal frequency. Hence both statements are correct."
+    },
+    {
+      "id": "statistics-081",
+      "question": "Which of the following items of information is a good example of statistical data?",
+      "options": ["A table of logarithms of numbers", "A list of names of 120 students of a class", "A list of annual incomes of the members of a club", "Holiday list of the offices of Government of India in the year 2013"],
+      "answer": 2,
+      "explanation": "A list of annual incomes of the members of a club is a good example of statistical data."
+    },
+    {
+      "id": "statistics-082",
+      "question": "The following table gives \"less than\" type frequency distribution of income per day.\nIncome (in Rs) less than: 1500, 1250, 1000, 750, 500, 250\nNumber of persons: 100, 80, 70, 55, 32, 12\nWhat is the modal class?",
+      "options": ["250-500", "500-750", "750-1000", "None of these"],
+      "answer": 1,
+      "explanation": "Converting to class intervals, the frequencies are: 0-250: 12, 250-500: 20, 500-750: 23, 750-1000: 15, 1000-1250: 10, 1250-1500: 20. The maximum frequency is 23, so the modal class is 500-750."
+    },
+    {
+      "id": "statistics-083",
+      "question": "The geometric mean of $(x_1, x_2, x_3, \\ldots, x_n)$ is $X$ and the geometric mean of $(y_1, y_2, y_3, \\ldots, y_n)$ is $Y$. Which of the following statement is/are correct?\nI. The geometric mean of $(x_1 y_1, x_2 y_2, x_3 y_3, \\ldots, x_n y_n)$ is $XY$.\nII. The geometric mean of $(x_1/y_1, x_2/y_2, \\ldots, x_n/y_n)$ is $X/Y$.\nSelect the correct answer using the codes given below",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Geometric mean of the products $= (\\prod x_i y_i)^{1/n} = (\\prod x_i)^{1/n}(\\prod y_i)^{1/n} = XY$, and similarly the geometric mean of the ratios is $X/Y$. Hence both statements are correct."
+    },
+    {
+      "id": "statistics-084",
+      "question": "Consider the following statements in respect of a discrete set of numbers.\nI. The arithmetic mean uses all the data and is always uniquely defined.\nII. The median uses only one or two numbers from the data and may not be unique.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements are correct: the arithmetic mean uses all the data and is always uniquely defined, while the median uses only one or two numbers and may not be unique."
+    },
+    {
+      "id": "statistics-085",
+      "question": "If $x_i$'s are the mid-points of the class intervals of grouped data, $f_i$'s are the corresponding frequencies and $\\bar{x}$ is the mean, then what is $\\sum f_i(x_i - \\bar{x})$ equal to?",
+      "options": ["0", "-1", "1", "2"],
+      "answer": 0,
+      "explanation": "The sum of the deviations of the observations from their mean is zero."
+    },
+    {
+      "id": "statistics-086",
+      "question": "When we take class intervals on the X-axis and corresponding frequencies on the Y-axis and draw rectangles with the areas proportional to the frequencies of the respective class intervals, the graph so obtained is called",
+      "options": ["bar diagram", "frequency curve", "ogive", "None of these"],
+      "answer": 3,
+      "explanation": "This graph is a histogram, which is not listed among the options; hence the answer is None of these."
+    },
+    {
+      "id": "statistics-087",
+      "question": "Consider the following data:\nI. Number of complaints lodged due to road accidents in a state within a year for 5 consecutive years.\nII. Budgetary allocation of the total available funds to the various items of expenditure.\nWhich of the above data is/are suitable for representation of a pie diagram?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both data sets are suitable for representation of a pie diagram."
+    },
+    {
+      "id": "statistics-088",
+      "question": "Consider the following statements related to cumulative frequency polygon of a frequency distribution, the frequencies being cumulated from the lower end of the range\nI. The cumulative frequency polygon gives an equivalent representation of frequency distribution table.\nII. The cumulative frequency polygon is a closed polygon with one horizontal and one vertical side. The other sides have non-negative slope.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "Statement I is correct, but statement II is not correct."
+    },
+    {
+      "id": "statistics-089",
+      "question": "The class which has maximum frequency is known as",
+      "options": ["median class", "mean class", "modal class", "None of these"],
+      "answer": 2,
+      "explanation": "The class which has the maximum frequency is known as the modal class."
+    },
+    {
+      "id": "statistics-090",
+      "question": "Ten observations 6, 14, 15, 17, $x + 1$, $2x - 13$, 30, 32, 34 and 43 are written in ascending order. The median of the data is 24. What is the value of $x$?",
+      "options": ["15", "18", "20", "24"],
+      "answer": 2,
+      "explanation": "For 10 observations, median $= \\dfrac{5\\text{th} + 6\\text{th}}{2} = \\dfrac{(x + 1) + (2x - 13)}{2} = \\dfrac{3x - 12}{2} = 24 \\Rightarrow x = 20$."
+    },
+    {
+      "id": "statistics-091",
+      "question": "Consider the following frequency distribution.\nClass: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70\nFrequency: 4, 5, 7, 10, 12, 8, 4\nWhat is the mean of the distribution?",
+      "options": ["37.2", "38.1", "39.2", "40.1"],
+      "answer": 0,
+      "explanation": "$\\sum fx = 20 + 75 + 175 + 350 + 540 + 440 + 260 = 1860$ and $\\sum f = 50$. Mean $= \\dfrac{1860}{50} = 37.2$."
+    },
+    {
+      "id": "statistics-092",
+      "question": "Consider the following frequency distribution.\nClass: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70\nFrequency: 4, 5, 7, 10, 12, 8, 4\nWhat is the median class?",
+      "options": ["20-30", "30-40", "40-50", "50-60"],
+      "answer": 1,
+      "explanation": "Here $N = 50$, so $N/2 = 25$, which lies in the class having cumulative frequency 26, i.e. the median class is 30-40."
+    },
+    {
+      "id": "statistics-093",
+      "question": "Consider the following frequency distribution.\nClass: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70\nFrequency: 4, 5, 7, 10, 12, 8, 4\nWhat is the median of the distribution?",
+      "options": ["37", "38", "39", "40"],
+      "answer": 2,
+      "explanation": "For the median class 30-40, $l = 30$, $f = 10$, $c = 16$ and $h = 10$. Median $= 30 + \\dfrac{25 - 16}{10} \\times 10 = 39$."
+    },
+    {
+      "id": "statistics-094",
+      "question": "Consider the following frequency distribution.\nClass: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70\nFrequency: 4, 5, 7, 10, 12, 8, 4\nWhat is the mode of the distribution?",
+      "options": ["38.33", "40.66", "42.66", "43.33"],
+      "answer": 3,
+      "explanation": "The modal class is 40-50 ($f_1 = 12$), with $f_0 = 10$, $f_2 = 8$ and $h = 10$. Mode $= 40 + \\dfrac{12 - 10}{2 \\times 12 - 10 - 8} \\times 10 = 40 + \\dfrac{20}{6} = 43.33$."
+    },
+    {
+      "id": "statistics-095",
+      "question": "There are five parties A, B, C, D and E in an election. Out of total 100000 votes cast, 36000 were cast to party A, 24000 to party B, 18000 to party C, 7000 to party D and rest to party E. What angle will be allocated for party E in the pie chart?",
+      "options": ["15°", "54°", "60°", "72°"],
+      "answer": 1,
+      "explanation": "Votes for party E $= 100000 - (36000 + 24000 + 18000 + 7000) = 15000$. Angle $= \\dfrac{15000}{100000} \\times 360° = 54°$."
+    },
+    {
+      "id": "statistics-096",
+      "question": "If a variable takes discrete values $a + 4$, $a - 3.5$, $a - 2.5$, $a - 3$, $a - 2$, $a + 0.5$, $a + 5$ and $a - 0.5$, where $a > 0$, then the median of the data set is",
+      "options": ["$a - 2.5$", "$a - 1.25$", "$a - 1.5$", "$a - 0.75$"],
+      "answer": 1,
+      "explanation": "In ascending order the values are $a - 3.5$, $a - 3$, $a - 2.5$, $a - 2$, $a - 0.5$, $a + 0.5$, $a + 4$, $a + 5$. Median $= \\dfrac{(a - 2) + (a - 0.5)}{2} = a - 1.25$."
+    },
+    {
+      "id": "statistics-098",
+      "question": "The weighted arithmetic mean of first 10 natural numbers whose weights are equal to the corresponding numbers is equal to",
+      "options": ["7", "14", "35", "38.5"],
+      "answer": 3,
+      "explanation": "Weighted arithmetic mean $= \\dfrac{1 \\times 1 + 2 \\times 2 + 3 \\times 3 + \\cdots + 10 \\times 10}{10} = \\dfrac{385}{10} = 38.5$."
+    },
+    {
+      "id": "statistics-099",
+      "question": "The election result in which six parties contested was depicted by a pie chart. Party A had an angle 135° on this pie chart. If it secured 21960 votes, then how many valid votes in total were cast?",
+      "options": ["51240", "58560", "78320", "87840"],
+      "answer": 1,
+      "explanation": "Let the total votes be $x$. Then $\\dfrac{135°}{360°} \\times x = 21960 \\Rightarrow x = \\dfrac{360}{135} \\times 21960 = 58560$."
+    },
+    {
+      "id": "statistics-100",
+      "question": "The mean and median of 5 observations are 9 and 8, respectively. If 1 is subtracted from each observation, then the new mean and the new median will respectively be",
+      "options": ["8 and 7", "9 and 7", "8 and 9", "Cannot be determined due to insufficient data"],
+      "answer": 0,
+      "explanation": "Sum of observations $= 9 \\times 5 = 45$; new sum $= 45 - 5 = 40$, so the new mean $= 8$. The median is the 3rd term of 5 observations, which reduces by 1 to 7."
+    },
+    {
+      "id": "statistics-101",
+      "question": "The age distribution of 40 children are as follows\nAge (in years): 5-6, 6-7, 7-8, 8-9, 9-10, 10-11\nNumber of children: 4, 7, 9, 12, 6, 2\nConsider the following statements in respect of the above frequency distribution\nI. The median of the age distribution is 7 yr.\nII. 70% of the children are in the age group 6-9 yr.\nIII. The modal age of the children is 8 yr.\nWhich of the above statements are correct?",
+      "options": ["I and II", "II and III", "I and III", "I, II and III"],
+      "answer": 1,
+      "explanation": "Cumulative frequencies are 4, 11, 20, 32, 38, 40; median class is 7-8. Median $= 7 + \\dfrac{20 - 11}{9} \\times 1 = 8$ yr, so statement I is incorrect. Children in age group 6-9 $= 7 + 9 + 12 = 28 = 70\\%$ of 40, so II is correct. The modal group is 8-9, giving the modal age as 8 yr, so III is also correct."
+    },
+    {
+      "id": "statistics-102",
+      "question": "Suppose $x_i = \\lambda^i$ for $0 \\leq i \\leq 10$, where $\\lambda > 1$. Which one of the following is correct?",
+      "options": ["$\\text{AM} < \\text{Median}$", "$\\text{GM} < \\text{Median}$", "$\\text{GM} = \\text{Median}$", "$\\text{AM} = \\text{Median}$"],
+      "answer": 2,
+      "explanation": "The 11 observations are $1, \\lambda, \\lambda^2, \\ldots, \\lambda^{10}$. Median $= 6$th term $= \\lambda^5$. Geometric mean $= (\\lambda^{1+2+\\cdots+10})^{1/11} = (\\lambda^{55})^{1/11} = \\lambda^5$. Hence GM $=$ Median."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": "Rational Expressions",
+  "slug": "rational-expressions",
+  "questions": [
+    {
+      "id": "re-007",
+      "question": "The value of $\\dfrac{a}{(a - b)(a - c)} + \\dfrac{b}{(b - c)(b - a)} + \\dfrac{c}{(c - a)(c - b)}$ is",
+      "options": ["$2a$", "$0$", "$2b$", "$b - c$"],
+      "answer": 1,
+      "explanation": "Taking the least common denominator $(a - b)(b - c)(c - a)$, the numerator simplifies to $a(b - c) - b(a - c) + c(a - b) = 0$."
+    },
+    {
+      "id": "re-008",
+      "question": "If $A = \\dfrac{x + 1}{x - 1}$ and $B = \\dfrac{x - 1}{x + 1}$, then the value of $(A + B)^2$ is",
+      "options": [
+        "$\\dfrac{4x^4 - 8x^2 + 4}{x^4 - 2x^2 + 1}$",
+        "$\\dfrac{4x^4 + 8x^2 + 4}{x^4 - 2x^2 + 1}$",
+        "$\\dfrac{4x^4 + 8x^2 + 4}{x^4 + 2x^2 + 1}$",
+        "None of these"
+      ],
+      "answer": 1,
+      "explanation": "$A + B = \\dfrac{(x + 1)^2 + (x - 1)^2}{x^2 - 1} = \\dfrac{2(x^2 + 1)}{x^2 - 1}$, so $(A + B)^2 = \\dfrac{4(x^4 + 2x^2 + 1)}{x^4 - 2x^2 + 1} = \\dfrac{4x^4 + 8x^2 + 4}{x^4 - 2x^2 + 1}$."
+    },
+    {
+      "id": "re-013",
+      "question": "If $x + y + z = 0$, then the value of $\\dfrac{1}{x^2 + y^2 - z^2} + \\dfrac{1}{y^2 + z^2 - x^2} + \\dfrac{1}{z^2 + x^2 - y^2}$ is",
+      "options": ["$\\dfrac{1}{x^2 + y^2 + z^2}$", "$1$", "$-1$", "$0$"],
+      "answer": 3,
+      "explanation": "Since $x + y + z = 0$, $x^2 + y^2 - z^2 = -2xy$, $y^2 + z^2 - x^2 = -2yz$ and $z^2 + x^2 - y^2 = -2zx$, so the sum $= -\\dfrac{1}{2}\\left(\\dfrac{1}{xy} + \\dfrac{1}{yz} + \\dfrac{1}{zx}\\right) = -\\dfrac{x + y + z}{2xyz} = 0$."
+    },
+    {
+      "id": "re-015",
+      "question": "If $\\dfrac{1}{x + 1} + \\dfrac{2}{y + 2} + \\dfrac{1009}{z + 1009} = 1$, then what is the value of $\\dfrac{x}{x + 1} + \\dfrac{y}{y + 2} + \\dfrac{z}{z + 1009}$?",
+      "options": ["$0$", "$2$", "$3$", "$4$"],
+      "answer": 1,
+      "explanation": "$\\dfrac{x}{x + 1} = 1 - \\dfrac{1}{x + 1}$, $\\dfrac{y}{y + 2} = 1 - \\dfrac{2}{y + 2}$ and $\\dfrac{z}{z + 1009} = 1 - \\dfrac{1009}{z + 1009}$, so the required sum $= 3 - \\left(\\dfrac{1}{x + 1} + \\dfrac{2}{y + 2} + \\dfrac{1009}{z + 1009}\\right) = 3 - 1 = 2$."
+    },
+    {
+      "id": "re-016",
+      "question": "What is $\\dfrac{x^2 - 3x + 2}{x^2 - 5x + 6} \\div \\dfrac{x^2 - 5x + 4}{x^2 - 7x + 12}$ equal to?",
+      "options": ["$x - 3$", "$1$", "$\\dfrac{x + 1}{x + 3}$", "$2$"],
+      "answer": 1,
+      "explanation": "$\\dfrac{(x - 1)(x - 2)}{(x - 2)(x - 3)} \\times \\dfrac{(x - 3)(x - 4)}{(x - 1)(x - 4)} = 1$."
+    },
+    {
+      "id": "re-017",
+      "question": "If $x + y + z = 0$, then the value of $\\dfrac{xyz}{(x + y)(y + z)(z + x)}$ is",
+      "options": ["$-1$", "$1$", "$x + y + z$", "None of these"],
+      "answer": 0,
+      "explanation": "Since $x + y = -z$, $y + z = -x$ and $z + x = -y$, denominator $= (-z)(-x)(-y) = -xyz$, hence the value is $-1$."
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "chapter": "Lines and Angles",
+  "slug": "lines-and-angles",
+  "questions": [
+    {
+      "id": "lines-and-angles-001",
+      "question": "Three lines intersect each other in pairs. What is the total number of angles so formed?",
+      "options": ["3", "6", "9", "12"],
+      "answer": 3,
+      "explanation": "When two lines intersect, they form 4 angles; with 3 such pairs of lines, the total number of angles is $3 \\times 4 = 12$."
+    },
+    {
+      "id": "lines-and-angles-002",
+      "question": "An angle is $14^{\\circ}$ more than its complement. Then, its measure is",
+      "options": ["$166^{\\circ}$", "$86^{\\circ}$", "$76^{\\circ}$", "$52^{\\circ}$"],
+      "answer": 3,
+      "explanation": "Let the angle be $x$. Then $x = (90^{\\circ} - x) + 14^{\\circ} \\Rightarrow 2x = 104^{\\circ} \\Rightarrow x = 52^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-003",
+      "question": "The measure of an angle is twice the measure of its supplementary angle. So, its measure is",
+      "options": ["$120^{\\circ}$", "$60^{\\circ}$", "$100^{\\circ}$", "$90^{\\circ}$"],
+      "answer": 0,
+      "explanation": "Let the angle be $x$ and its supplement be $180^{\\circ} - x$. Then $x = 2(180^{\\circ} - x) \\Rightarrow 3x = 360^{\\circ} \\Rightarrow x = 120^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-004",
+      "question": "What is the least number of straight lines for a bounded plane figure?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 2,
+      "explanation": "The least number of straight lines required to make a bounded plane figure is 3, forming a triangle."
+    },
+    {
+      "id": "lines-and-angles-005",
+      "question": "The supplement of $\\dfrac{3}{5}$ of a right angle is",
+      "options": ["$122^{\\circ}$", "$126^{\\circ}$", "$130^{\\circ}$", "$132^{\\circ}$"],
+      "answer": 1,
+      "explanation": "The given angle is $\\dfrac{3}{5} \\times 90^{\\circ} = 54^{\\circ}$, so its supplement is $180^{\\circ} - 54^{\\circ} = 126^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-006",
+      "question": "In the given figure, if $PQ \\parallel SR$, then the relation between $\\angle a$ and $\\angle b$ is",
+      "options": ["$\\angle a \\neq \\angle b$", "$\\angle a < \\angle b$", "$\\angle a = \\angle b$", "$\\angle a > \\angle b$"],
+      "answer": 2,
+      "explanation": "$\\angle QAB = \\angle a$ (vertically opposite angles) and $\\angle QAB = \\angle b$ (corresponding angles, $PQ \\parallel SR$). Hence $\\angle a = \\angle b$."
+    },
+    {
+      "id": "lines-and-angles-007",
+      "question": "If $\\angle 1 = (5x - 20)^{\\circ}$ and $\\angle 7 = (2x + 10)^{\\circ}$, then $\\angle 7$ is",
+      "options": ["$38^{\\circ}$", "$10^{\\circ}$", "$30^{\\circ}$", "$70^{\\circ}$"],
+      "answer": 2,
+      "explanation": "$\\angle 1 = \\angle 5$ (corresponding angles) and $\\angle 7 = \\angle 5$ (vertically opposite angles), so $\\angle 1 = \\angle 7$. Thus $5x - 20 = 2x + 10 \\Rightarrow x = 10$, and $\\angle 7 = (2 \\times 10 + 10)^{\\circ} = 30^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-008",
+      "question": "The measure of complementary angle of $12^{\\circ} 25' 40''$ is",
+      "options": ["$77^{\\circ} 34' 20''$", "$77^{\\circ} 36' 20''$", "$77^{\\circ} 24' 20''$", "$77^{\\circ} 34'$"],
+      "answer": 0,
+      "explanation": "$90^{\\circ} - 12^{\\circ} 25' 40'' = 89^{\\circ} 59' 60'' - 12^{\\circ} 25' 40'' = 77^{\\circ} 34' 20''$."
+    },
+    {
+      "id": "lines-and-angles-009",
+      "question": "If $\\angle POR$ and $\\angle QOR$ form a linear pair and $a - b = 80^{\\circ}$, then the values of $a$ and $b$ are, respectively",
+      "options": ["$95^{\\circ}, 85^{\\circ}$", "$108^{\\circ}, 72^{\\circ}$", "$130^{\\circ}, 50^{\\circ}$", "$105^{\\circ}, 75^{\\circ}$"],
+      "answer": 2,
+      "explanation": "Since $\\angle POR$ and $\\angle QOR$ form a linear pair, $a + b = 180^{\\circ}$. With $a - b = 80^{\\circ}$, solving gives $a = 130^{\\circ}$ and $b = 50^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-011",
+      "question": "$AB$ and $CD$ are two parallel lines. $PQ$ cuts $AB$ and $CD$ at $E$ and $F$, respectively. $EL$ is the bisector of $\\angle FEB$. If $\\angle LEB = 35^{\\circ}$, then $\\angle CFQ$ will be",
+      "options": ["$110^{\\circ}$", "$85^{\\circ}$", "$70^{\\circ}$", "$95^{\\circ}$"],
+      "answer": 0,
+      "explanation": "$\\angle FEB = 2 \\times 35^{\\circ} = 70^{\\circ}$ (EL is the bisector) and $\\angle AEF = 180^{\\circ} - 70^{\\circ} = 110^{\\circ}$ (linear pair on the straight line). As $AB \\parallel CD$, $\\angle CFQ = \\angle AEF = 110^{\\circ}$ (corresponding angles)."
+    },
+    {
+      "id": "lines-and-angles-012",
+      "question": "$AB$ and $CD$ are two parallel lines. The points $B$ and $C$ are joined such that $\\angle ABC = 65^{\\circ}$. A line $CE$ is drawn making an angle of $35^{\\circ}$ with the line $CB$, and $EF$ is drawn parallel to $AB$, as shown in figure, then $\\angle CEF$ is equal to",
+      "options": ["$160^{\\circ}$", "$155^{\\circ}$", "$150^{\\circ}$", "$145^{\\circ}$"],
+      "answer": 2,
+      "explanation": "$\\angle BCD = \\angle ABC = 65^{\\circ}$ (alternate angles, $AB \\parallel CD$). Hence $\\angle ECD = 65^{\\circ} - 35^{\\circ} = 30^{\\circ}$. Since $EF \\parallel CD$, $\\angle CEF + \\angle ECD = 180^{\\circ}$, giving $\\angle CEF = 150^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-013",
+      "question": "In the given figure, if $EC \\parallel AB$, $\\angle ECD = 70^{\\circ}$, $\\angle BDO = 20^{\\circ}$, then $\\angle OBD$ is equal to",
+      "options": ["$70^{\\circ}$", "$60^{\\circ}$", "$50^{\\circ}$", "$20^{\\circ}$"],
+      "answer": 2,
+      "explanation": "$\\angle AOD = \\angle ECO = 70^{\\circ}$ (corresponding angles, $EC \\parallel AB$), so $\\angle BOD = 180^{\\circ} - 70^{\\circ} = 110^{\\circ}$ (linear pair). In $\\triangle BOD$, $\\angle OBD = 180^{\\circ} - (110^{\\circ} + 20^{\\circ}) = 50^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-014",
+      "question": "Two parallel lines $AB$ and $CD$ are intersected by a transversal line $EF$ at $M$ and $N$, respectively. The lines $MP$ and $NP$ are the bisectors of the interior angles $BMN$ and $DNM$ on the same side of the transversal. Then, $\\angle MPN$ is equal to",
+      "options": ["$90^{\\circ}$", "$45^{\\circ}$", "$135^{\\circ}$", "$60^{\\circ}$"],
+      "answer": 0,
+      "explanation": "$\\angle PMN = \\dfrac{1}{2}\\angle BMN$ and $\\angle PNM = \\dfrac{1}{2}\\angle DNM$. Since $\\angle BMN + \\angle DNM = 180^{\\circ}$ (same side of the transversal), $\\angle PMN + \\angle PNM = 90^{\\circ}$. Hence $\\angle MPN = 180^{\\circ} - 90^{\\circ} = 90^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-020",
+      "question": "Two parallel lines are cut by a transversal, then which of the following are true?\nI. Pair of alternate interior angles are congruent.\nII. Pair of corresponding angles are congruent.\nIII. Pair of interior angles on the same side of the transversal are supplementary.",
+      "options": ["I, II and III are true", "I and III are true", "I and II are true", "II and III are true"],
+      "answer": 0,
+      "explanation": "All three statements are the standard properties of parallel lines cut by a transversal."
+    },
+    {
+      "id": "lines-and-angles-021",
+      "question": "Consider the following statements related to three lines $L_{1}$, $L_{2}$ and $L_{3}$ in the same plane:\nI. If $L_2$ and $L_3$ are both parallel to $L_1$, then they are parallel to each other.\nII. If $L_2$ and $L_3$ are both perpendicular to $L_1$, then they are parallel to each other.\nIII. If there is an acute angle between $L_1$ and $L_3$, then $L_2$ is parallel to $L_3$.",
+      "options": ["I and II", "II and III", "All of these", "None of these"],
+      "answer": 0,
+      "explanation": "Statements I and II are correct; statement III does not necessarily follow."
+    },
+    {
+      "id": "lines-and-angles-022",
+      "question": "In the given figure, $AB \\parallel CD$, then which one of the following is true?",
+      "options": ["$p+q-r=180^{\\circ}$", "$p+q+r=180^{\\circ}$", "$p-q+r=180^{\\circ}$", "$p+q-r=2\\times 180^{\\circ}$"],
+      "answer": 0,
+      "explanation": "Drawing a line through the middle point parallel to $AB$ and $CD$ and adding the two straight-angle relations gives $p + q - r = 180^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-023",
+      "question": "$LM$ is a straight line and $O$ is a point on $LM$. Line $ON$ is drawn not coinciding with $OL$ or $OM$. If $\\angle MON$ is one-third of $\\angle LON$, then what is $\\angle MON$ equal to?",
+      "options": ["$45^{\\circ}$", "$60^{\\circ}$", "$75^{\\circ}$", "$80^{\\circ}$"],
+      "answer": 0,
+      "explanation": "Let $\\angle LON = x$; then $\\angle MON = \\dfrac{x}{3}$. As $\\angle LON + \\angle MON = 180^{\\circ}$ (linear pair), $x + \\dfrac{x}{3} = 180^{\\circ} \\Rightarrow x = 135^{\\circ}$, and $\\angle MON = 45^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-024",
+      "question": "Consider the following statements:\nTwo lines intersected by a transversal are parallel, if\nI. The pairs of corresponding angles are equal.\nII. The interior angles on the same side of the transversal are supplementary.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Both statements together give the criterion for the two lines to be parallel."
+    },
+    {
+      "id": "lines-and-angles-026",
+      "question": "The necessary conditions for the line $l$ and $m$ to be parallel when these lines are intersected by a transversal line $n$ is that\nI. Interior angles on the same side are equal.\nII. Corresponding angles are equal.\nIII. Vertically opposite angles are equal.\nIV. Alternate interior angles are equal.",
+      "options": ["II and III", "I, II and III", "II and IV", "I, II and IV"],
+      "answer": 2,
+      "explanation": "For parallel lines cut by a transversal, the corresponding angles and the alternate interior angles must be equal; vertically opposite angles are equal for any two intersecting lines. Hence II and IV are the necessary conditions."
+    },
+    {
+      "id": "lines-and-angles-027",
+      "question": "In the given figure, which of the following statements must be true?\nI. $a+b=d+c$\nII. $a+c+e=180^{\\circ}$\nIII. $b+f=c+e$\nIV. $a+b+c=d+e+f$",
+      "options": ["Only I", "I, II and III", "II, III and IV", "All of these"],
+      "answer": 2,
+      "explanation": "Vertically opposite angles give $a=d$, $b=e$ and $c=f$, and the sum of the six angles around the point is $360^{\\circ}$. Hence statements II, III and IV are true."
+    },
+    {
+      "id": "lines-and-angles-028",
+      "question": "In the given figure, $AB$ is parallel to $CD$. If $\\angle BAF = 98^{\\circ}$ and $\\angle AFC = 144^{\\circ}$, then $\\angle ECD$ is equal to?",
+      "options": ["$62^{\\circ}$", "$64^{\\circ}$", "$82^{\\circ}$", "$84^{\\circ}$"],
+      "answer": 0,
+      "explanation": "Draw $MN \\parallel AB \\parallel CD$ through $F$. Then $\\angle AFN = 180^{\\circ} - 98^{\\circ} = 82^{\\circ}$ and $\\angle CFN = 144^{\\circ} - 82^{\\circ} = 62^{\\circ}$; also $\\angle ECD = \\angle CFN = 62^{\\circ}$ (corresponding angles)."
+    },
+    {
+      "id": "lines-and-angles-029",
+      "question": "Consider the following statements:\nIf two parallel lines are intersected by a transversal, then\nI. each pair of corresponding angles are equal.\nII. each pair of alternate angles are unequal.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 0,
+      "explanation": "Statement I is correct, but statement II is false because alternate angles are equal for parallel lines."
+    },
+    {
+      "id": "lines-and-angles-031",
+      "question": "The line segments $AB$ and $CD$ intersect at $O$. $OF$ is the internal bisector of obtuse $\\angle BOC$ and $OE$ is the internal bisector of acute $\\angle AOC$. If $\\angle BOC = 130^{\\circ}$, then what is the measure of $\\angle FOE$?",
+      "options": ["$90^{\\circ}$", "$110^{\\circ}$", "$115^{\\circ}$", "$120^{\\circ}$"],
+      "answer": 0,
+      "explanation": "$AOB$ is a straight line, so $\\angle AOC = 180^{\\circ} - 130^{\\circ} = 50^{\\circ}$. Then $\\angle FOC = \\dfrac{130^{\\circ}}{2} = 65^{\\circ}$ and $\\angle EOC = \\dfrac{50^{\\circ}}{2} = 25^{\\circ}$, so $\\angle FOE = 65^{\\circ} + 25^{\\circ} = 90^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-032",
+      "question": "In the given figure below, $AB$ is parallel to $LM$. What is the angle $a$ equal to?",
+      "options": ["$\\pi + b + c$", "$2\\pi - b + c$", "$2\\pi - b - c$", "$2\\pi + b - c$"],
+      "answer": 2,
+      "explanation": "Draw $EF \\parallel AB$. Then $\\angle PON = b + c$ (sum of the alternate angles). Since the angles around $O$ sum to $2\\pi$, $a = 2\\pi - (b + c)$."
+    },
+    {
+      "id": "lines-and-angles-034",
+      "question": "The length of a line segment $AB$ is 2 units. It is divided into two parts at the point $C$ such that $AC^2 = AB \\times CB$. What is the length of $CB$?",
+      "options": ["$(3+\\sqrt{5})$ units", "$(3-\\sqrt{5})$ unit", "$(2-\\sqrt{5})$ unit", "3 units"],
+      "answer": 1,
+      "explanation": "Let $AC = x$, so $CB = 2 - x$. Then $x^2 = 2(2 - x) \\Rightarrow x^2 + 2x - 4 = 0 \\Rightarrow x = -1 + \\sqrt{5}$. Hence $CB = 2 - (\\sqrt{5} - 1) = 3 - \\sqrt{5}$."
+    },
+    {
+      "id": "lines-and-angles-037",
+      "question": "$AB$ is a straight line. $C$ is a point whose distance from $AB$ is 3 cm. What is the number of points which are at a distance of 1 cm from $AB$ and 5 cm from $C$?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 3,
+      "explanation": "The required points lie on the two lines parallel to $AB$ at a distance of 1 cm. The circle of radius 5 cm centred at $C$ cuts each of these lines in two points, giving $2 + 2 = 4$ points."
+    },
+    {
+      "id": "lines-and-angles-038",
+      "question": "The ratio of two complementary angles is $1 : 5$. What is the difference between the two angles?",
+      "options": ["$60^{\\circ}$", "$90^{\\circ}$", "$120^{\\circ}$", "Cannot be determined"],
+      "answer": 0,
+      "explanation": "Let the angles be $k$ and $5k$. Since they are complementary, $k + 5k = 90^{\\circ} \\Rightarrow k = 15^{\\circ}$, so the angles are $15^{\\circ}$ and $75^{\\circ}$; their difference is $60^{\\circ}$."
+    },
+    {
+      "id": "lines-and-angles-039",
+      "question": "Consider the following statements:\nIf two straight lines intersect, then\nI. vertically opposite angles are equal.\nII. vertically opposite angles are supplementary.\nIII. adjacent angles are complementary.",
+      "options": ["Only III", "Only I", "I and III", "II and III"],
+      "answer": 1,
+      "explanation": "When two straight lines intersect, only the vertically opposite angles are equal, so statement I alone is correct."
+    },
+    {
+      "id": "lines-and-angles-043",
+      "question": "Let $OA$, $OB$, $OC$ and $OD$ be rays in the anti-clockwise direction such that $\\angle AOB = \\angle COD = 100^{\\circ}$, $\\angle BOC = 82^{\\circ}$ and $\\angle AOD = 78^{\\circ}$. Consider the following statements:\nI. $AOC$ and $BOD$ are lines.\nII. $\\angle BOC$ and $\\angle AOD$ are supplementary.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 3,
+      "explanation": "For $AOC$ to be a line, $100^{\\circ} + 82^{\\circ} = 182^{\\circ} \\neq 180^{\\circ}$; for $BOD$ to be a line, $100^{\\circ} + 78^{\\circ} = 178^{\\circ} \\neq 180^{\\circ}$; and $82^{\\circ} + 78^{\\circ} = 160^{\\circ} \\neq 180^{\\circ}$. Hence neither statement is correct."
+    },
+    {
+      "id": "lines-and-angles-044",
+      "question": "If a transversal intersects four parallel straight lines, then the number of distinct values of the angles formed will be",
+      "options": ["2", "4", "8", "16"],
+      "answer": 0,
+      "explanation": "The transversal with four parallel lines forms angles which take only two distinct values, namely an angle and its supplement."
+    }
+  ]
+}

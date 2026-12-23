@@ -1,0 +1,552 @@
+{
+  "chapter": "Triangles",
+  "slug": "triangles",
+  "questions": [
+    {
+      "id": "triangles-001",
+      "question": "If the bisector of an angle of a triangle bisects the opposite side, then the triangle is",
+      "options": ["equilateral", "isosceles", "scalene", "right angled triangle"],
+      "answer": 1,
+      "explanation": "If the bisector of an angle also bisects the opposite side, the two triangles thus formed are congruent (SAS), so the sides adjacent to the angle are equal and the triangle is isosceles."
+    },
+    {
+      "id": "triangles-002",
+      "question": "The line segments joining the mid-points of the sides of a triangle form four triangles each of which is",
+      "options": ["similar to the original triangle", "congruent to the original triangle", "an equilateral triangle", "an isosceles triangle"],
+      "answer": 0,
+      "explanation": "The four triangles formed by joining the mid-points of the sides are each similar to the original triangle."
+    },
+    {
+      "id": "triangles-003",
+      "question": "In a $\\triangle ABC$, $BD$ and $CE$ are perpendiculars on $AC$ and $AB$, respectively. If $BD = CE$, then the $\\triangle ABC$ is",
+      "options": ["equilateral", "isosceles", "right angled", "scalene"],
+      "answer": 1,
+      "explanation": "In right triangles $BEC$ and $BDC$, $BC$ is common and $BD = CE$, so the triangles are congruent by RHS. Hence $\\angle B = \\angle C$ and $AB = AC$; the triangle is isosceles."
+    },
+    {
+      "id": "triangles-004",
+      "question": "If the length of hypotenuse of a right angled triangle is 5 cm and its area is 6 cm$^{2}$, then the lengths of the remaining sides are",
+      "options": ["1 cm and 3 cm", "3 cm and 2 cm", "3 cm and 4 cm", "4 cm and 2 cm"],
+      "answer": 2,
+      "explanation": "Let the other sides be $b$ and $p$. Then $\\dfrac{1}{2}bp = 6$, so $bp = 12$, and $b^2 + p^2 = 25$. Hence $b = 3$ cm and $p = 4$ cm."
+    },
+    {
+      "id": "triangles-005",
+      "question": "$\\triangle ABC$ is such that $AB = 3$ cm, $BC = 2$ cm and $AC = 2.5$ cm. $\\triangle DEF$ is similar to $\\triangle ABC$. If $EF = 4$ cm, then the perimeter of $\\triangle DEF$ is",
+      "options": ["5 cm", "7.5 cm", "15 cm", "18 cm"],
+      "answer": 2,
+      "explanation": "Since $EF = 2 \\times BC = 4$ cm, the scale factor is 2. Then $DE = 2 \\times 3 = 6$ cm and $DF = 2 \\times 2.5 = 5$ cm. Perimeter $= 6 + 5 + 4 = 15$ cm."
+    },
+    {
+      "id": "triangles-006",
+      "question": "A soldier goes to a warfield and runs in the following manner. From the starting point, he goes West 25 m, then due North 60 m, then due East 80 m, and finally due South 12 m. The distance between the starting point and the finishing point is",
+      "options": ["177 m", "103 m", "83 m", "73 m"],
+      "answer": 3,
+      "explanation": "Net displacement northward $= 60 - 12 = 48$ m and eastward $= 80 - 25 = 55$ m. Hence the required distance is $\\sqrt{48^2 + 55^2} = \\sqrt{2304 + 3025} = \\sqrt{5329} = 73$ m."
+    },
+    {
+      "id": "triangles-007",
+      "question": "Let ABC be an isosceles triangle in which $AB = AC$ and $BD \\perp AC$. Then, $BD^2 - CD^2$ is equal to",
+      "options": ["$2DC \\cdot AD$", "$2AD \\cdot BC$", "$3DC \\cdot AD$", "$\\dfrac{1}{2}AD \\cdot DC$"],
+      "answer": 0,
+      "explanation": "In right $\\triangle ABD$, $AB^2 = AD^2 + BD^2$. Since $AB = AC = AD + DC$, we get $(AD + DC)^2 = AD^2 + BD^2$, which gives $BD^2 - CD^2 = 2AD \\cdot DC$."
+    },
+    {
+      "id": "triangles-008",
+      "question": "D and E are the points on the sides AB and AC respectively of a $\\triangle ABC$ and $AD = 8$ cm, $DB = 12$ cm, $AE = 6$ cm and $EC = 9$ cm, then BC is equal to",
+      "options": ["$\\dfrac{2}{5}DE$", "$\\dfrac{5}{2}DE$", "$\\dfrac{3}{2}DE$", "$\\dfrac{2}{3}DE$"],
+      "answer": 1,
+      "explanation": "$\\dfrac{AD}{AB} = \\dfrac{8}{20} = \\dfrac{2}{5}$ and $\\dfrac{AE}{AC} = \\dfrac{6}{15} = \\dfrac{2}{5}$, so $\\triangle ADE \\sim \\triangle ABC$ (SAS). Hence $\\dfrac{DE}{BC} = \\dfrac{2}{5}$, i.e. $BC = \\dfrac{5}{2}DE$."
+    },
+    {
+      "id": "triangles-009",
+      "question": "A vertical stick 15 m long casts a shadow 12 m long on the ground. At the same time, a tower casts a shadow 50 m long on the ground. The height of the tower is",
+      "options": ["60 m", "62 m", "62.5 m", "63 m"],
+      "answer": 2,
+      "explanation": "By similarity of the triangles formed by the sun's rays, $\\dfrac{15}{12} = \\dfrac{x}{50}$, so $x = \\dfrac{15 \\times 50}{12} = 62.5$ m."
+    },
+    {
+      "id": "triangles-010",
+      "question": "The areas of two similar triangles are 81 cm$^{2}$ and 49 cm$^{2}$, respectively. The ratio of their corresponding heights is",
+      "options": ["9 : 7", "7 : 9", "6 : 5", "81 : 49"],
+      "answer": 0,
+      "explanation": "The ratio of areas equals the square of the ratio of the corresponding heights, so the heights are in the ratio $\\sqrt{81} : \\sqrt{49} = 9 : 7$."
+    },
+    {
+      "id": "triangles-011",
+      "question": "If D and E are points on the sides AB and AC, respectively of a $\\triangle ABC$ such that $DE \\parallel BC$. If $AD = x$, $DB = x - 2$, $AE = x + 2$ and $EC = x - 1$, then the value of x is",
+      "options": ["2.5", "2", "3", "4"],
+      "answer": 3,
+      "explanation": "By the basic proportionality theorem, $\\dfrac{x}{x - 2} = \\dfrac{x + 2}{x - 1} \\Rightarrow x(x - 1) = (x - 2)(x + 2) \\Rightarrow x^2 - x = x^2 - 4 \\Rightarrow x = 4$."
+    },
+    {
+      "id": "triangles-012",
+      "question": "In the adjoining figure, ABCD is a trapezium in which $AB \\parallel CD$ and its diagonals intersect at O. If $AO = 3x - 1$, $OC = 5x - 3$, $BO = 2x + 1$ and $OD = 6x - 5$, then x is equal to",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "explanation": "The diagonals of a trapezium divide each other proportionally, so $\\dfrac{AO}{OC} = \\dfrac{BO}{OD}$. Thus $(3x - 1)(6x - 5) = (5x - 3)(2x + 1) \\Rightarrow 2x^2 - 5x + 2 = 0 \\Rightarrow x = 2$ (since $x = \\dfrac{1}{2}$ makes OC negative)."
+    },
+    {
+      "id": "triangles-013",
+      "question": "In the adjoining figure, AE is the bisector of exterior $\\angle CAD$ meeting BC produced in E. If $AB = 10$ cm, $AC = 6$ cm and $BC = 12$ cm, then CE is equal to",
+      "options": ["6 cm", "12 cm", "18 cm", "20 cm"],
+      "answer": 2,
+      "explanation": "By the exterior angle bisector theorem, $\\dfrac{BE}{CE} = \\dfrac{AB}{AC} = \\dfrac{10}{6} = \\dfrac{5}{3}$. Since $BE = BC + CE = 12 + CE$, we get $\\dfrac{12 + CE}{CE} = \\dfrac{5}{3} \\Rightarrow CE = 18$ cm."
+    },
+    {
+      "id": "triangles-014",
+      "question": "If D, E and F are respectively the mid-points of sides BC, AC and AB of a $\\triangle ABC$. If $EF = 3$ cm, $FD = 4$ cm and $AB = 10$ cm, then DE, BC and CA, respectively will be equal to",
+      "options": ["6, 8 and 20 cm", "$\\dfrac{10}{3}$, 9 and 12 cm", "4, 6 and 8 cm", "5, 6 and 8 cm"],
+      "answer": 3,
+      "explanation": "By the mid-point theorem, $DE = \\dfrac{1}{2}AB = 5$ cm, $EF = \\dfrac{1}{2}BC \\Rightarrow BC = 6$ cm, and $FD = \\dfrac{1}{2}CA \\Rightarrow CA = 8$ cm."
+    },
+    {
+      "id": "triangles-015",
+      "question": "In $\\triangle PQR$, $\\angle P = a$, $\\angle Q = 3a$, $\\angle R = b$ and $3b - 5a = 30$, then the triangle is",
+      "options": ["scalene", "isosceles", "equilateral", "right angled"],
+      "answer": 3,
+      "explanation": "The angle sum gives $a + 3a + b = 180^{\\circ}$, and $3b - 5a = 30^{\\circ}$. Solving gives $a = 30^{\\circ}$ and $b = 60^{\\circ}$. Hence $\\angle P = 30^{\\circ}$, $\\angle Q = 90^{\\circ}$, $\\angle R = 60^{\\circ}$, so the triangle is right angled."
+    },
+    {
+      "id": "triangles-016",
+      "question": "In $\\triangle ABC$ shown in the figure, $\\angle A = 90^{\\circ}$. Let D be a point on BC such that $BD : DC = 1 : 3$. If DM and DL, respectively, are perpendiculars on AB and AC, then DM and LC are in the ratio of",
+      "options": ["1 : 3", "1 : 2", "1 : 1", "4 : 1"],
+      "answer": 0,
+      "explanation": "$\\triangle BMD \\sim \\triangle DLC$ (AA similarity, as $\\angle BDM = \\angle DCL$). Hence $\\dfrac{DM}{LC} = \\dfrac{BD}{DC} = \\dfrac{1}{3}$, so DM : LC = 1 : 3."
+    },
+    {
+      "id": "triangles-017",
+      "question": "In a right angled $\\triangle ABC$, right angled at B, if P and Q are points on the sides AB and AC respectively, then",
+      "options": ["$AQ^2 + CP^2 = (AC + PQ)^2$", "$(AQ + CP)^2 = AC^2 + PQ^2$", "$AQ^2 + CP^2 = AC^2 + PQ^2$", "$AQ + CP = \\dfrac{AC + PQ}{2}$"],
+      "answer": 2,
+      "explanation": "By Pythagoras, $AC^2 = AB^2 + BC^2$ and $PQ^2 = PB^2 + BQ^2$. Adding them, $AC^2 + PQ^2 = (AB^2 + BQ^2) + (PB^2 + BC^2) = AQ^2 + CP^2$."
+    },
+    {
+      "id": "triangles-018",
+      "question": "In $\\triangle ABC$, $\\angle C = 90^{\\circ}$ and $CD \\perp AB$, also $\\angle A = 65^{\\circ}$, then $\\angle CBA$ is equal to",
+      "options": ["$25^{\\circ}$", "$35^{\\circ}$", "$65^{\\circ}$", "$40^{\\circ}$"],
+      "answer": 0,
+      "explanation": "In $\\triangle ABC$, $\\angle CBA = 180^{\\circ} - (\\angle C + \\angle A) = 180^{\\circ} - (90^{\\circ} + 65^{\\circ}) = 25^{\\circ}$."
+    },
+    {
+      "id": "triangles-019",
+      "question": "The angles of a triangle are in the ratio 2 : 3 : 4. The angles of the triangle are, respectively",
+      "options": ["$30^{\\circ}, 60^{\\circ}, 90^{\\circ}$", "$40^{\\circ}, 60^{\\circ}, 80^{\\circ}$", "$60^{\\circ}, 40^{\\circ}, 80^{\\circ}$", "$20^{\\circ}, 60^{\\circ}, 80^{\\circ}$"],
+      "answer": 1,
+      "explanation": "Let the angles be $2x, 3x, 4x$. Then $9x = 180^{\\circ}$, so $x = 20^{\\circ}$ and the angles are $40^{\\circ}, 60^{\\circ}, 80^{\\circ}$."
+    },
+    {
+      "id": "triangles-020",
+      "question": "In the given figure, D and E are points on the sides AB, AC of $\\triangle ABC$ such that $DE \\parallel BC$. If $\\angle B = 30^{\\circ}$ and $\\angle A = 40^{\\circ}$, then x, y and z are, respectively",
+      "options": ["$30^{\\circ}, 110^{\\circ}, 110^{\\circ}$", "$30^{\\circ}, 105^{\\circ}, 105^{\\circ}$", "$30^{\\circ}, 85^{\\circ}, 85^{\\circ}$", "$30^{\\circ}, 95^{\\circ}, 95^{\\circ}$"],
+      "answer": 0,
+      "explanation": "In $\\triangle ABC$, $y = 180^{\\circ} - 40^{\\circ} - 30^{\\circ} = 110^{\\circ}$. As $DE \\parallel BC$, $x = \\angle B = 30^{\\circ}$ (corresponding angles) and $z = y = 110^{\\circ}$ (corresponding angles)."
+    },
+    {
+      "id": "triangles-021",
+      "question": "In the given figure, AB, EF and CD are parallel lines. Given that $GE = 5$ cm, $GC = 10$ cm and $DC = 18$ cm, then EF is equal to",
+      "options": ["11 cm", "5 cm", "6 cm", "9 cm"],
+      "answer": 3,
+      "explanation": "$\\triangle GEF \\sim \\triangle GCD$ (AA similarity), so $\\dfrac{GE}{GC} = \\dfrac{EF}{DC}$. Thus $\\dfrac{5}{10} = \\dfrac{EF}{18}$, giving $EF = 9$ cm."
+    },
+    {
+      "id": "triangles-022",
+      "question": "In the given figure, $PQ > PR$. QS and RS are the bisectors of $\\angle Q$ and $\\angle R$ respectively, then which of the following is correct?",
+      "options": ["$SQ < SR$", "$SQ = SR$", "$SQ > SR$", "None of these"],
+      "answer": 2,
+      "explanation": "Since $PQ > PR$, the angle opposite PQ is greater: $\\angle PRQ > \\angle PQR$. Halving gives $\\angle SRQ > \\angle SQR$, so the side opposite the greater angle satisfies $SQ > SR$."
+    },
+    {
+      "id": "triangles-023",
+      "question": "In a $\\triangle ABC$, $AB = AC$ and $60^{\\circ} < \\angle A < 90^{\\circ}$. If $AB = c$, $AC = b$ and $BC = a$, then which of the following is correct?",
+      "options": ["$b < a < 2b$", "$\\dfrac{c}{\\sqrt{3}} < a < \\sqrt{3}c$", "$b < a < \\sqrt{3}b$", "$c < a < 2c$"],
+      "answer": 3,
+      "explanation": "As $AB = AC$, we have $b = c$. For $\\angle A = 60^{\\circ}$ the triangle is equilateral and $a = c$; for $\\angle A = 90^{\\circ}$, $a = \\sqrt{2}c$. Hence for $60^{\\circ} < \\angle A < 90^{\\circ}$, $c < a < \\sqrt{2}c$, so option $c < a < 2c$ is correct."
+    },
+    {
+      "id": "triangles-024",
+      "question": "In $\\triangle ABC$, $AD \\perp BC$, then",
+      "options": ["$AB^2 - BD^2 = AC^2 - CD^2$", "$AB^2 + BD^2 = AC^2 - CD^2$", "$AB^2 + BD^2 = AC^2 + CD^2$", "$AB^2 + AC^2 = BD^2 + DC^2$"],
+      "answer": 0,
+      "explanation": "In right $\\triangle ABD$, $AB^2 - BD^2 = AD^2$, and in right $\\triangle ACD$, $AC^2 - CD^2 = AD^2$. Hence $AB^2 - BD^2 = AC^2 - CD^2$."
+    },
+    {
+      "id": "triangles-025",
+      "question": "$\\triangle ABC$ is right angled at C and P is the length of the perpendicular from C to AB. If $BC = a$, $AC = b$, $AB = c$, then",
+      "options": ["$\\dfrac{a}{p} = c$", "$pc = ab$", "$\\dfrac{1}{a} + \\dfrac{1}{b} = \\dfrac{1}{ab}$", "None of these"],
+      "answer": 1,
+      "explanation": "Area of $\\triangle ABC = \\dfrac{1}{2}ab = \\dfrac{1}{2}pc$, hence $pc = ab$."
+    },
+    {
+      "id": "triangles-026",
+      "question": "ABC is a triangle and the perpendicular drawn from A meets BC in D. If $AD^2 = BD \\cdot DC$, then which one of the following is correct?",
+      "options": ["ABC must be an obtuse angled triangle", "ABC must be an acute angled triangle", "Either $\\angle B \\geq 45^{\\circ}$ or $\\angle C \\geq 45^{\\circ}$", "$BC^2 = AB^2 + AC^2$"],
+      "answer": 3,
+      "explanation": "$AD^2 = BD \\cdot DC$ and $\\angle ADB = \\angle CDA = 90^{\\circ}$ give $\\triangle ADB \\sim \\triangle CDA$. Hence $\\angle BAD = \\angle ACD$ and $\\angle CAD = \\angle ABD$, so $\\angle BAC = \\angle BAD + \\angle CAD = 90^{\\circ}$. Therefore $BC^2 = AB^2 + AC^2$."
+    },
+    {
+      "id": "triangles-028",
+      "question": "In the given figure, $AB \\parallel CD$. If $x = \\dfrac{4}{3}y$ and $\\dfrac{y}{z} = \\dfrac{3}{8}$, then the value of x is",
+      "options": ["$48^{\\circ}$", "$96^{\\circ}$", "$36^{\\circ}$", "None of these"],
+      "answer": 0,
+      "explanation": "The alternate interior angles give $x + y + z = 180^{\\circ}$. With $x = \\dfrac{4}{3}y$ and $z = \\dfrac{8}{3}y$, we get $\\dfrac{4}{3}y + y + \\dfrac{8}{3}y = 180^{\\circ} \\Rightarrow 5y = 180^{\\circ}$, so $y = 36^{\\circ}$ and $x = 48^{\\circ}$."
+    },
+    {
+      "id": "triangles-031",
+      "question": "In the given figure, $AB \\parallel CD$, $\\angle PTB = 55^{\\circ}$ and $\\angle DVS = 45^{\\circ}$, then what is the sum of the measures of $\\angle CUQ$ and $\\angle RTP$?",
+      "options": ["$180^{\\circ}$", "$135^{\\circ}$", "$110^{\\circ}$", "$100^{\\circ}$"],
+      "answer": 1,
+      "explanation": "Corresponding and vertically opposite angles give $\\angle CUQ = \\angle TUV = \\angle PTB = 55^{\\circ}$ and $\\angle UVT = \\angle DVS = 45^{\\circ}$. In $\\triangle UTV$, $\\angle T = 180^{\\circ} - 55^{\\circ} - 45^{\\circ} = 80^{\\circ}$, and $\\angle RTP = \\angle T = 80^{\\circ}$. The required sum is $55^{\\circ} + 80^{\\circ} = 135^{\\circ}$."
+    },
+    {
+      "id": "triangles-032",
+      "question": "What is the value of x in the figure given below?",
+      "options": ["$b - a - c$", "$b - a + c$", "$b + c - a$", "$\\pi - (a + b + c)$"],
+      "answer": 0,
+      "explanation": "Using the exterior angle property, the larger interior angle with measure $b$ equals $c + a + x$, so $x = b - a - c$."
+    },
+    {
+      "id": "triangles-034",
+      "question": "PQR is a triangle right angled at Q. If X and Y are the mid-points of the sides PQ and QR respectively, then which one of the following is not correct?",
+      "options": ["$RX^2 + PY^2 = 5XY^2$", "$RX^2 + PY^2 = XY^2 + PR^2$", "$4(RX^2 + PY^2) = 5PR^2$", "$RX^2 + PY^2 = 3(PQ^2 + QR^2)$"],
+      "answer": 3,
+      "explanation": "Let $PQ = 2x$ and $QR = 2y$. Then $PY^2 = (2x)^2 + y^2$ and $RX^2 = x^2 + (2y)^2$, so $RX^2 + PY^2 = 5(x^2 + y^2) = \\dfrac{5}{4}(PQ^2 + QR^2) = \\dfrac{5}{4}PR^2$. Hence options (a), (b) and (c) hold, whereas (d) $RX^2 + PY^2 = 3(PQ^2 + QR^2)$ is not correct."
+    },
+    {
+      "id": "triangles-035",
+      "question": "In the given figure, AB is parallel to CD. If $\\angle DCE = x$ and $\\angle ABE = y$, then what is $\\angle CEB$ equal to?",
+      "options": ["$y - x$", "$\\dfrac{x + y}{2}$", "$x + y - \\dfrac{\\pi}{2}$", "$x + y - \\pi$"],
+      "answer": 3,
+      "explanation": "Produce AB to meet CE at M. Then $\\angle EBM = \\pi - y$ and $\\angle BME = \\pi - x$ (alternate angles). In $\\triangle BEM$, $\\angle CEB = \\pi - (\\pi - y) - (\\pi - x) = x + y - \\pi$."
+    },
+    {
+      "id": "triangles-036",
+      "question": "In the figure given below, what is the sum of the angles formed around A, B, C, except the angles of the $\\triangle ABC$?",
+      "options": ["$360^{\\circ}$", "$720^{\\circ}$", "$900^{\\circ}$", "$1000^{\\circ}$"],
+      "answer": 2,
+      "explanation": "Around each vertex the sum of all angles is $360^{\\circ}$, so for the three vertices the total is $3 \\times 360^{\\circ} = 1080^{\\circ}$. Subtracting the three angles of the triangle ($180^{\\circ}$) gives $1080^{\\circ} - 180^{\\circ} = 900^{\\circ}$."
+    },
+    {
+      "id": "triangles-037",
+      "question": "In the given figure, ABC is an equilateral triangle of side length 30 cm. XY is parallel to BC, XP is parallel to AC and YQ is parallel to AB. If $(XY + XP + YQ)$ is 40 cm, then what is PQ equal to?",
+      "options": ["5 cm", "12 cm", "15 cm", "None of these"],
+      "answer": 3,
+      "explanation": "$XY + XP + YQ = 40$ gives $AX + XB + YQ = 40$, i.e. $AB + YQ = 40$, so $YQ = 10$ cm. Hence $XP = YQ = 10$ cm and $BP = CQ = 10$ cm, giving $PQ = 30 - 10 - 10 = 10$ cm. Since 10 cm is not among the options, the answer is None of these."
+    },
+    {
+      "id": "triangles-038",
+      "question": "O is any point on the bisector of the acute angle $\\angle XYZ$. The line OP is parallel to ZY. Then, $\\triangle YPO$ is",
+      "options": ["scalene", "isosceles but not right angled", "equilateral", "right angled and isosceles"],
+      "answer": 1,
+      "explanation": "OP is parallel to ZY, so $\\angle POY = \\angle ZYO = \\angle PYO$ (alternate angle and angle bisector), giving $PY = PO$. As $\\angle XYZ$ is acute, $\\angle YPO > 90^{\\circ}$, so $\\triangle YPO$ is isosceles but not right angled."
+    },
+    {
+      "id": "triangles-039",
+      "question": "The median BD of the $\\triangle ABC$ meets AC at D. If $BD = \\dfrac{1}{2}AC$, then which one of the following is correct?",
+      "options": ["$\\angle ACB$ is 1 right angle", "$\\angle BAC$ is 1 right angle", "$\\angle ABC$ is 1 right angle", "None of these"],
+      "answer": 2,
+      "explanation": "Since BD is the median, $AD = DC$. Given $BD = \\dfrac{1}{2}AC$, we get $AD = DC = BD$, so $\\angle ABC$ is a right angle."
+    },
+    {
+      "id": "triangles-040",
+      "question": "ABC is a triangle, X is a point outside the $\\triangle ABC$ such that $CD = CX$, where D is the point of intersection of BC and AX and $\\angle BAX = \\angle XAC$. Which one of the following is correct?",
+      "options": ["$\\triangle ABD$ and $\\triangle ACX$ are similar", "$\\angle ABD < \\angle ACD$", "$AC = CX$", "$\\angle ADB > \\angle DXC$"],
+      "answer": 0,
+      "explanation": "In $\\triangle DCX$, $CD = CX$ gives $\\angle CXD = \\angle CDX$. Also $\\angle BAX = \\angle XAC$, so $\\triangle ABD \\sim \\triangle ACX$ by AA similarity."
+    },
+    {
+      "id": "triangles-041",
+      "question": "In the figure given, $\\angle ABD = \\angle PQD = \\angle CDQ = \\dfrac{\\pi}{2}$. If $AB = x$, $PQ = z$ and $CD = y$, then which one of the following is correct?",
+      "options": ["$\\dfrac{1}{x} + \\dfrac{1}{y} = \\dfrac{1}{z}$", "$\\dfrac{1}{x} + \\dfrac{1}{z} = \\dfrac{1}{y}$", "$\\dfrac{1}{z} + \\dfrac{1}{y} = \\dfrac{1}{x}$", "$\\dfrac{1}{x} + \\dfrac{1}{y} = \\dfrac{2}{z}$"],
+      "answer": 0,
+      "explanation": "From $\\triangle ABD \\sim \\triangle PQD$, $\\dfrac{QD}{BD} = \\dfrac{z}{x}$. From $\\triangle BCD \\sim \\triangle BPQ$, $\\dfrac{BQ}{BD} = \\dfrac{z}{y}$, so $\\dfrac{QD}{BD} = 1 - \\dfrac{z}{y}$. Equating with $\\dfrac{QD}{BD} = \\dfrac{z}{x}$ gives $\\dfrac{z}{x} = 1 - \\dfrac{z}{y}$, i.e. $\\dfrac{1}{x} + \\dfrac{1}{y} = \\dfrac{1}{z}$."
+    },
+    {
+      "id": "triangles-042",
+      "question": "$\\triangle PQR$ is right angled at Q, $PR = 5$ cm and $QR = 4$ cm. If the lengths of sides of another $\\triangle ABC$ are 3 cm, 4 cm and 5 cm, then which one of the following is correct?",
+      "options": ["Area of $\\triangle PQR$ is double that of $\\triangle ABC$", "Area of $\\triangle ABC$ is double that of $\\triangle PQR$", "$\\angle B = 2\\angle Q$", "Both triangles are congruent"],
+      "answer": 3,
+      "explanation": "By Pythagoras, $QP = \\sqrt{5^2 - 4^2} = 3$ cm, so the sides of $\\triangle PQR$ are 3 cm, 4 cm and 5 cm, exactly matching $\\triangle ABC$. Hence both triangles are congruent."
+    },
+    {
+      "id": "triangles-043",
+      "question": "In the given figure, $\\angle B = 38^{\\circ}$, $AC = BC$ and $AD = CD$. What is the value of $\\angle D$?",
+      "options": ["$26^{\\circ}$", "$28^{\\circ}$", "$38^{\\circ}$", "$52^{\\circ}$"],
+      "answer": 1,
+      "explanation": "In $\\triangle ABC$, $\\angle BAC = \\angle ABC = 38^{\\circ}$, so $\\angle ACB = 104^{\\circ}$ and hence $\\angle ACD = 76^{\\circ}$. As $AD = CD$, $\\angle CAD = \\angle ACD = 76^{\\circ}$, giving $\\angle D = 180^{\\circ} - 152^{\\circ} = 28^{\\circ}$."
+    },
+    {
+      "id": "triangles-044",
+      "question": "Consider the following statements in respect of any triangle.\nI. The three medians of a triangle divide it into six triangles of equal area.\nII. The perimeter of a triangle is greater than the sum of the lengths of its three medians.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Statement I is true, as the three medians divide a triangle into six triangles of equal area. Statement II is also true. Hence both are correct."
+    },
+    {
+      "id": "triangles-045",
+      "question": "Consider the following in respect of the given figure.\nI. $\\triangle DAC \\sim \\triangle EBC$\nII. $\\dfrac{CA}{CB} = \\dfrac{CD}{CE}$\nIII. $\\dfrac{AD}{BE} = \\dfrac{CD}{CE}$\nWhich of the statement(s) given above is/are correct?",
+      "options": ["II and III", "I and II", "I and III", "All of these"],
+      "answer": 3,
+      "explanation": "$\\angle C$ is common and $\\angle ADC = \\angle BEC = 90^{\\circ}$, so $\\triangle CAD \\sim \\triangle CBE$. Hence $\\dfrac{CA}{CB} = \\dfrac{CD}{CE} = \\dfrac{AD}{BE}$, and all three statements are correct."
+    },
+    {
+      "id": "triangles-046",
+      "question": "Consider the following statements.\nI. Let PQR be a triangle in which PQ = 3 cm, QR = 4 cm and RP = 5 cm. If D is a point in the plane of the $\\triangle PQR$ such that D is either outside it or inside it, then $DP + DQ + DR > 6$ cm.\nII. PQR is a right angled triangle.\nWhich one of the following is correct in respect of the above two statements?",
+      "options": ["Both statements I and II are individually true and statement II is the correct explanation of statement I", "Both statements I and II are individually true but statement II is not the correct explanation of statement I", "Statement I is true and statement II is false", "Statement I is false and statement II is true"],
+      "answer": 1,
+      "explanation": "Since $5^2 = 3^2 + 4^2$, $\\triangle PQR$ is right angled (statement II is true). Using the triangle inequality on the three smaller triangles, $DP + DQ > 3$, $DQ + DR > 4$ and $DP + DR > 5$; adding gives $DP + DQ + DR > 6$ cm (statement I is true), but statement II does not explain statement I."
+    },
+    {
+      "id": "triangles-047",
+      "question": "Consider the following statements.\nI. Let LMN be a triangle. Let P, Q be the mid-points of the sides LM, LN, respectively. If $PQ^2 = MP^2 + NQ^2$, then LMN is a right angled triangle at L.\nII. If in a $\\triangle ABC$, $AB^2 > BC^2 + CA^2$, then $\\angle ACB$ is obtuse.\nWhich of the following is correct in the light of the above statements?",
+      "options": ["Both statements I and II are individually true and statement II is the correct explanation of statement I", "Both statements I and II are individually true but statement II is not the correct explanation of statement I", "Statement I is true and statement II is false", "Statement I is false and statement II is true"],
+      "answer": 1,
+      "explanation": "Since $MP = LP$ and $NQ = LQ$, $PQ^2 = MP^2 + NQ^2$ gives $PQ^2 = LP^2 + LQ^2$, so $\\angle QLP = 90^{\\circ}$; statement I is true. Statement II is also true (converse of Pythagoras). Both are individually true but II does not explain I."
+    },
+    {
+      "id": "triangles-048",
+      "question": "In a $\\triangle ABC$, $\\dfrac{1}{2}\\angle A + \\dfrac{1}{3}\\angle C + \\dfrac{1}{2}\\angle B = 80^{\\circ}$, then what is the value of $\\angle C$?",
+      "options": ["$35^{\\circ}$", "$40^{\\circ}$", "$60^{\\circ}$", "$70^{\\circ}$"],
+      "answer": 2,
+      "explanation": "Multiplying by 6 gives $3\\angle A + 2\\angle C + 3\\angle B = 480^{\\circ}$. With $\\angle A + \\angle B = 180^{\\circ} - \\angle C$, we get $3(180^{\\circ} - \\angle C) + 2\\angle C = 480^{\\circ} \\Rightarrow \\angle C = 60^{\\circ}$."
+    },
+    {
+      "id": "triangles-049",
+      "question": "In a $\\triangle ABC$, side AB is extended beyond B, side BC beyond C and side CA beyond A. What is the sum of the three exterior angles?",
+      "options": ["$270^{\\circ}$", "$305^{\\circ}$", "$360^{\\circ}$", "$540^{\\circ}$"],
+      "answer": 2,
+      "explanation": "When the three sides of a triangle are produced in order, the sum of the three exterior angles so formed is $360^{\\circ}$."
+    },
+    {
+      "id": "triangles-051",
+      "question": "In the given figure, AB is parallel to CD. $\\angle ABC = 65^{\\circ}$, $\\angle CDE = 15^{\\circ}$, and $AB = AE$. What is the value of $\\angle AEF$?",
+      "options": ["$30^{\\circ}$", "$35^{\\circ}$", "$40^{\\circ}$", "$45^{\\circ}$"],
+      "answer": 1,
+      "explanation": "$\\angle DCB = \\angle ABC = 65^{\\circ}$ (alternate angles), so $\\angle FEC = \\angle CDE + \\angle DCE = 15^{\\circ} + 65^{\\circ} = 80^{\\circ}$ (exterior angle). As $AB = AE$, $\\angle AEB = \\angle ABE = 65^{\\circ}$. Along the straight line AEC, $\\angle AEF = 180^{\\circ} - 65^{\\circ} - 80^{\\circ} = 35^{\\circ}$."
+    },
+    {
+      "id": "triangles-052",
+      "question": "The angles $x^{\\circ}$, $a^{\\circ}$, $c^{\\circ}$ and $(\\pi - b)^{\\circ}$ are indicated in the figure given below.\nWhich one of the following is correct?",
+      "options": ["$x^{\\circ} = a^{\\circ} + c^{\\circ} - b^{\\circ}$", "$x^{\\circ} = b^{\\circ} - a^{\\circ} - c^{\\circ}$", "$x^{\\circ} = a^{\\circ} + b^{\\circ} + c^{\\circ}$", "$x^{\\circ} = a^{\\circ} + b^{\\circ} - c^{\\circ}$"],
+      "answer": 2,
+      "explanation": "In $\\triangle BPC$, $\\angle PBC = \\pi - (\\pi - b) - a = b + a$. Then using the exterior angle property in $\\triangle ABE$, the exterior angle $x^{\\circ} = \\angle EAB + \\angle ABE = c^{\\circ} + a^{\\circ} + b^{\\circ}$. Hence $x = a + b + c$."
+    },
+    {
+      "id": "triangles-053",
+      "question": "Consider the following statements.\nI. If G is the centroid of $\\triangle ABC$, then $GA = GB = GC$.\nII. If H is the orthocentre of $\\triangle ABC$, then $HA = HB = HC$.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 3,
+      "explanation": "The relations $GA = GB = GC$ and $HA = HB = HC$ hold only for an equilateral triangle, which is not given. Hence neither statement is correct."
+    },
+    {
+      "id": "triangles-054",
+      "question": "Consider the following statements.\nI. Let the side DE of a $\\triangle DEF$ be divided at S, so that $\\dfrac{DS}{DE} = \\dfrac{1}{2}$. If a line through S parallel to EF meets DF at T, then the area of $\\triangle DEF$ is twice the area of the $\\triangle DST$.\nII. The areas of the similar triangles are proportional to the squares of the corresponding sides.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both statements I and II are true and statement II is the correct explanation of statement I", "Both statements I and II are true but statement II is not the correct explanation of statement I", "Statement I is true but statement II is false", "Statement II is true but statement I is false"],
+      "answer": 0,
+      "explanation": "Given $\\dfrac{DS}{DE} = \\dfrac{1}{2}$. Since $ST \\parallel EF$, $\\angle S = \\angle E$ and $\\angle T = \\angle F$, so $\\triangle DST \\sim \\triangle DEF$. For similar triangles, the ratio of the areas is equal to the ratio of the squares of the corresponding sides, which is statement II; applying this property to the similar triangles $DST$ and $DEF$ yields the relation stated in statement I. Hence both statements are true and statement II is the correct explanation of statement I."
+    },
+    {
+      "id": "triangles-055",
+      "question": "Let ABC be a triangle with $AB = 3$ cm and $AC = 5$ cm. If AD is a median drawn from the vertex A to the side BC, then which one of the following is correct?",
+      "options": ["AD is always greater than 4 cm but less than 5 cm", "AD is always greater than 5 cm", "AD is always less than 4 cm", "None of the above"],
+      "answer": 2,
+      "explanation": "The sum of any two sides of a triangle is greater than twice the median drawn to the third side, so $AB + AC > 2AD \\Rightarrow 3 + 5 > 2AD \\Rightarrow AD < 4$ cm."
+    },
+    {
+      "id": "triangles-056",
+      "question": "In the figure given above, $\\angle PQR = 90^{\\circ}$ and QL is a median, $PQ = 5$ cm and $QR = 12$ cm. Then, QL is equal to",
+      "options": ["5 cm", "5.5 cm", "6 cm", "6.5 cm"],
+      "answer": 3,
+      "explanation": "By Pythagoras, $PR = \\sqrt{5^2 + 12^2} = 13$ cm. The median to the hypotenuse of a right triangle is half the hypotenuse, so $QL = \\dfrac{13}{2} = 6.5$ cm."
+    },
+    {
+      "id": "triangles-057",
+      "question": "In a $\\triangle ABC$, $\\angle BCA = 90^{\\circ}$ and CD is perpendicular to AB. If $AD = 4$ cm and $BD = 9$ cm, then the value of DC will be",
+      "options": ["18 cm", "20 cm", "$\\sqrt{65}$ cm", "6 cm"],
+      "answer": 3,
+      "explanation": "The altitude to the hypotenuse satisfies $CD^2 = AD \\times BD = 4 \\times 9 = 36$, so $DC = 6$ cm."
+    },
+    {
+      "id": "triangles-059",
+      "question": "Let ABC be an equilateral triangle. If the side BC is produced to the point D so that $BC = 2CD$, then AD$^{2}$ is equal to",
+      "options": ["$3CD^2$", "$4CD^2$", "$5CD^2$", "$7CD^2$"],
+      "answer": 3,
+      "explanation": "Let $M$ be the foot of the altitude from A to BC and $CD = x$, so $BC = 2x$ and $MD = MC + CD = 2x$. Then $AM^2 = AB^2 - BM^2 = 4x^2 - x^2 = 3x^2$, and $AD^2 = AM^2 + MD^2 = 3x^2 + 4x^2 = 7x^2 = 7CD^2$."
+    },
+    {
+      "id": "triangles-060",
+      "question": "ABC is a right angled triangle such that $AB = a - b$, $BC = a$ and $CA = a + b$. D is a point on BC such that $BD = AB$. The ratio of BD : DC for any value of a and b is given by",
+      "options": ["3 : 2", "4 : 3", "5 : 4", "3 : 1"],
+      "answer": 3,
+      "explanation": "By Pythagoras, $(a - b)^2 + a^2 = (a + b)^2 \\Rightarrow a^2 - 2ab + b^2 + a^2 = a^2 + 2ab + b^2 \\Rightarrow a = 4b$. Hence $AB = 3b$, $BC = 4b$, so $BD = 3b$ and $DC = BC - BD = b$; thus BD : DC = 3 : 1."
+    },
+    {
+      "id": "triangles-061",
+      "question": "The side BC of a $\\triangle ABC$ is produced to D, and the bisectors of the $\\angle ABC$ and $\\angle ACD$ meet at P. If $\\angle BPC = x^{\\circ}$ and $\\angle BAC = y^{\\circ}$, then which one of the following option is correct?",
+      "options": ["$x^{\\circ} = y^{\\circ}$", "$x^{\\circ} + y^{\\circ} = 90^{\\circ}$", "$x^{\\circ} + y^{\\circ} = 180^{\\circ}$", "$2x^{\\circ} = y^{\\circ}$"],
+      "answer": 3,
+      "explanation": "Since the exterior angle equals the sum of the two opposite interior angles, $\\angle ACD = \\angle ABC + \\angle BAC$, i.e. $2\\angle PCD = 2\\angle PBC + y^{\\circ}$. Also $\\angle PCD = x^{\\circ} + \\angle PBC$. Substituting gives $2x^{\\circ} + 2\\angle PBC = 2\\angle PBC + y^{\\circ}$, hence $2x^{\\circ} = y^{\\circ}$."
+    },
+    {
+      "id": "triangles-062",
+      "question": "The side AC of a $\\triangle ABC$ is produced to D such that $BC = CD$. If $\\angle ACB$ is $70^{\\circ}$, then what is $\\angle ADB$ equal to?",
+      "options": ["$35^{\\circ}$", "$45^{\\circ}$", "$70^{\\circ}$", "$110^{\\circ}$"],
+      "answer": 0,
+      "explanation": "$\\angle BCD = 180^{\\circ} - 70^{\\circ} = 110^{\\circ}$ (linear pair). Since $BC = CD$, $\\angle CBD = \\angle CDB = \\dfrac{180^{\\circ} - 110^{\\circ}}{2} = 35^{\\circ}$. Hence $\\angle ADB = \\angle CDB = 35^{\\circ}$."
+    },
+    {
+      "id": "triangles-063",
+      "question": "The heights of two trees are x and y, where $x > y$. The tops of the trees are at a distance z apart. If s is the shortest distance between the trees, then what is s$^{2}$ equal to?",
+      "options": ["$x^2 + y^2 - z^2 + 2xy$", "$x^2 + y^2 - z^2$", "$x^2 + y^2 + z^2 - 2xy$", "$z^2 - x^2 - y^2 + 2xy$"],
+      "answer": 3,
+      "explanation": "The horizontal difference between the feet is s, and the top-to-top distance z is the hypotenuse of a right triangle with legs s and $x - y$. Hence $s^2 = z^2 - (x - y)^2 = z^2 - x^2 - y^2 + 2xy$."
+    },
+    {
+      "id": "triangles-064",
+      "question": "In a $\\triangle ABC$, $\\angle B = 90^{\\circ}$ and $\\angle C = 2\\angle A$, then what is AB$^{2}$ equal to?",
+      "options": ["$2BC^2$", "$3BC^2$", "$4BC^2$", "$5BC^2$"],
+      "answer": 1,
+      "explanation": "$\\angle A + \\angle C = 90^{\\circ}$ with $\\angle C = 2\\angle A$ gives $\\angle A = 30^{\\circ}$, so $BC = \\dfrac{1}{2}AC$. Then $AB^2 = AC^2 - BC^2 = 4BC^2 - BC^2 = 3BC^2$."
+    },
+    {
+      "id": "triangles-065",
+      "question": "PQR is an equilateral triangle. O is the point of intersection of altitudes PL, QM and RN. If $OP = 8$ cm, then what is the perimeter of the $\\triangle PQR$?",
+      "options": ["$8\\sqrt{3}$ cm", "$12\\sqrt{3}$ cm", "$16\\sqrt{3}$ cm", "$24\\sqrt{3}$ cm"],
+      "answer": 3,
+      "explanation": "In an equilateral triangle, altitudes are also medians and O is the centroid, so $PO : OL = 2 : 1$. With $OP = 8$ cm, $OL = 4$ cm and altitude $PL = 12$ cm. The side $a$ satisfies $\\dfrac{a\\sqrt{3}}{2} = 12$, so $a = 8\\sqrt{3}$ cm and the perimeter is $24\\sqrt{3}$ cm."
+    },
+    {
+      "id": "triangles-066",
+      "question": "$\\triangle DEF$ is formed by joining the mid-points of the sides of $\\triangle ABC$. Similarly, a $\\triangle PQR$ is formed by joining the mid-points of the sides of the $\\triangle DEF$. If the sides of the $\\triangle PQR$ are of lengths 1, 2 and 3 units, what is the perimeter of the $\\triangle ABC$?",
+      "options": ["18 units", "24 units", "48 units", "Cannot be determined"],
+      "answer": 1,
+      "explanation": "The perimeter of $\\triangle PQR$ is $1 + 2 + 3 = 6$ units. Each triangle formed by joining mid-points has half the perimeter of the previous one, so $\\triangle DEF$ has perimeter 12 units and $\\triangle ABC$ has perimeter 24 units."
+    },
+    {
+      "id": "triangles-067",
+      "question": "E is the mid-point of the median AD of a $\\triangle ABC$. If BE produced meets the side AC at F, then CF is equal to",
+      "options": ["AC/3", "2AC/3", "AC/2", "None of these"],
+      "answer": 1,
+      "explanation": "Draw DG parallel to BF. In $\\triangle ADG$, E is the mid-point of AD and EF $\\parallel$ DG, so $AF = FG$. In $\\triangle BCF$, D is the mid-point of BC and DG $\\parallel$ BF, so $FG = GC$. Hence $AF = FG = GC$ and CF $= \\dfrac{2}{3}$AC."
+    },
+    {
+      "id": "triangles-068",
+      "question": "If AD is the internal angular bisector of $\\triangle ABC$ with $AB = 3$ cm and $AC = 1$ cm, then what is BD : BC equal to?",
+      "options": ["1 : 3", "1 : 4", "2 : 3", "3 : 4"],
+      "answer": 3,
+      "explanation": "By the angle bisector theorem, $\\dfrac{BD}{DC} = \\dfrac{AB}{AC} = \\dfrac{3}{1}$, so $\\dfrac{BD}{BC} = \\dfrac{3}{4}$, i.e. BD : BC = 3 : 4."
+    },
+    {
+      "id": "triangles-069",
+      "question": "In a $\\triangle ABC$, AD is perpendicular to BC and BE is perpendicular to AC. Which of the following is correct?",
+      "options": ["CE $\\times$ CB = CA $\\times$ CD", "CE $\\times$ CA = CD $\\times$ CB", "AD $\\times$ BD = AE $\\times$ BE", "AB $\\times$ AC = AD $\\times$ BE"],
+      "answer": 1,
+      "explanation": "$\\triangle ADC \\sim \\triangle BEC$ (AA similarity, as $\\angle ADC = \\angle BEC = 90^{\\circ}$ and $\\angle C$ is common). Hence $\\dfrac{AC}{BC} = \\dfrac{CD}{CE}$, giving CE $\\times$ CA = CD $\\times$ CB."
+    },
+    {
+      "id": "triangles-070",
+      "question": "The sides of a triangle are in geometric progression with common ratio $r < 1$. If the triangle is a right angled triangle, the square of common ratio is given by",
+      "options": ["$\\dfrac{\\sqrt{5} + 1}{2}$", "$\\dfrac{\\sqrt{5} - 1}{2}$", "$\\dfrac{\\sqrt{3} + 1}{2}$", "$\\dfrac{\\sqrt{3} - 1}{2}$"],
+      "answer": 1,
+      "explanation": "Let the sides be $a$, $ar$, $ar^2$ with $r < 1$. Since $a$ is the largest side, $a^2 = (ar)^2 + (ar^2)^2$, so $r^4 + r^2 = 1$. Putting $r^2 = x$, $x^2 + x - 1 = 0$, giving $r^2 = \\dfrac{\\sqrt{5} - 1}{2}$."
+    },
+    {
+      "id": "triangles-071",
+      "question": "If triangles ABC and DEF are similar such that $2AB = DE$ and $BC = 8$ cm, then what is EF equal to?",
+      "options": ["16 cm", "12 cm", "10 cm", "8 cm"],
+      "answer": 0,
+      "explanation": "Since $DE = 2AB$, the scale factor is 2, so $EF = 2 \\times BC = 16$ cm."
+    },
+    {
+      "id": "triangles-072",
+      "question": "The sides of a right angled triangle are equal to three consecutive numbers expressed in centimetres. What can be the area of such a triangle?",
+      "options": ["6 cm$^{2}$", "8 cm$^{2}$", "10 cm$^{2}$", "12 cm$^{2}$"],
+      "answer": 0,
+      "explanation": "The three consecutive sides 3, 4, 5 satisfy Pythagoras, so the area is $\\dfrac{1}{2} \\times 3 \\times 4 = 6$ cm$^{2}$."
+    },
+    {
+      "id": "triangles-073",
+      "question": "The three sides of a triangle are 15, 25, x units. Which one of the following is correct?",
+      "options": ["$10 < x < 40$", "$10 \\leq x \\leq 40$", "$10 \\leq x < 40$", "$10 < x \\leq 40$"],
+      "answer": 0,
+      "explanation": "The sum of any two sides exceeds the third and the difference of any two sides is less than the third: $25 - 15 < x < 25 + 15$, i.e. $10 < x < 40$."
+    },
+    {
+      "id": "triangles-074",
+      "question": "In a $\\triangle ABC$, if $\\angle B = 2\\angle C = 2\\angle A$, then what is the ratio of AC to AB?",
+      "options": ["2 : 1", "3 : 1", "1 : 1", "1 : 2"],
+      "answer": 0,
+      "explanation": "Since $\\angle B = 2\\angle C = 2\\angle A$, we get $\\angle A = \\angle C$ and $\\angle B = 2\\angle A$. The angle sum gives $4\\angle A = 180^{\\circ}$, so $\\angle A = \\angle C = 45^{\\circ}$ and $\\angle B = 90^{\\circ}$. Then $AB = BC$ and $AC^2 = AB^2 + BC^2 = 2AB^2$, giving $AC : AB = 2 : 1$."
+    },
+    {
+      "id": "triangles-075",
+      "question": "Three straight lines are drawn through the three vertices of a $\\triangle ABC$, the line through each vertex being parallel to the opposite side. The $\\triangle DEF$ is bounded by these parallel lines.\nConsider the following statements in respect of the $\\triangle DEF$.\nI. Each side of $\\triangle DEF$ is double the side of $\\triangle ABC$ to which it is parallel.\nII. Area of $\\triangle DEF$ is four times the area of $\\triangle ABC$.\nWhich of the statement(s) given above is/are correct?",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "Each side of $\\triangle DEF$ is twice the corresponding parallel side of $\\triangle ABC$, since each is made up of two congruent copies. Consequently the area of $\\triangle DEF$ is four times that of $\\triangle ABC$. Both statements are correct."
+    },
+    {
+      "id": "triangles-076",
+      "question": "In a $\\triangle ABC$, AD is the median through A and E is the mid-point of AD and BE produced meets AC at F. Then, AF is equal to",
+      "options": ["AC/5", "AC/4", "AC/3", "AC/2"],
+      "answer": 2,
+      "explanation": "As in question 67, drawing DG parallel to BF gives $AF = FG$ and $FG = GC$, so $AF = \\dfrac{AC}{3}$."
+    },
+    {
+      "id": "triangles-077",
+      "question": "The point O is equidistant from the three sides of a $\\triangle ABC$.\nConsider the following statements.\nI. $\\angle OAC + \\angle OCB + \\angle OBA = 90^{\\circ}$\nII. $\\angle BOC = 2\\angle BAC$\nIII. The perpendiculars drawn from any point on OA to AB and AC are always equal.\nWhich of the above statements are correct?",
+      "options": ["I and II", "II and III", "I and III", "All of these"],
+      "answer": 2,
+      "explanation": "O is the incentre of $\\triangle ABC$, so OA, OB, OC are the angle bisectors. Statement I is true (the three half-parts of the angles sum to $90^{\\circ}$). Statement II is false, since $\\angle BOC = 90^{\\circ} + \\dfrac{1}{2}\\angle BAC$. Statement III is true, as every point on the angle bisector OA is equidistant from AB and AC."
+    },
+    {
+      "id": "triangles-078",
+      "question": "An equilateral $\\triangle BOC$ is drawn inside a square ABCD. If $\\angle AOD = 2\\theta$, what is tan $\\theta$ equal to?",
+      "options": ["$2 - \\sqrt{3}$", "$1 + \\sqrt{2}$", "$4 - \\sqrt{3}$", "$2 + \\sqrt{3}$"],
+      "answer": 3,
+      "explanation": "Let the side of the square be x. Then $BO = OC = BC = x$ and the height of the equilateral triangle is $\\dfrac{x\\sqrt{3}}{2}$, so $OQ = x - \\dfrac{x\\sqrt{3}}{2} = \\dfrac{x(2 - \\sqrt{3})}{2}$ and $AQ = \\dfrac{x}{2}$. Hence $\\tan\\theta = \\dfrac{AQ}{OQ} = \\dfrac{1}{2 - \\sqrt{3}} = 2 + \\sqrt{3}$."
+    },
+    {
+      "id": "triangles-079",
+      "question": "In a $\\triangle PQR$, point X is on PQ and point Y is on PR such that $XP = 1.5$ units, $XQ = 6$ units, $PY = 2$ units and $YR = 8$ units.\nWhich of the following are correct?\nI. QR = 5XY\nII. QR is parallel to XY.\nIII. $\\triangle PYX$ is similar to $\\triangle PRQ$.",
+      "options": ["I and II", "II and III", "I and III", "All of these"],
+      "answer": 3,
+      "explanation": "$\\dfrac{PX}{XQ} = \\dfrac{1.5}{6} = \\dfrac{1}{4}$ and $\\dfrac{PY}{YR} = \\dfrac{2}{8} = \\dfrac{1}{4}$, so by the converse of the basic proportionality theorem XY $\\parallel$ QR and $\\triangle PYX \\sim \\triangle PRQ$. Also $\\dfrac{XY}{QR} = \\dfrac{PX}{PQ} = \\dfrac{1.5}{7.5} = \\dfrac{1}{5}$, so QR = 5XY. All statements are correct."
+    },
+    {
+      "id": "triangles-080",
+      "question": "ABC is a triangle right angled at C as shown below.\nWhich one of the following is correct?",
+      "options": ["$AQ^2 + AB^2 = BP^2 + PQ^2$", "$AQ^2 + PQ^2 = AB^2 + BP^2$", "$AQ^2 + BP^2 = AB^2 + PQ^2$", "$AQ^2 + AP^2 = BK^2 + KQ^2$"],
+      "answer": 2,
+      "explanation": "Applying Pythagoras to the right triangles and adding the relations (as in question 17) gives $AB^2 + PQ^2 = AQ^2 + BP^2$, i.e. $AQ^2 + BP^2 = AB^2 + PQ^2$."
+    },
+    {
+      "id": "triangles-082",
+      "question": "ABC is an equilateral triangle and X, Y and Z are points on BC, CA and AB respectively, such that $BX = CY = AZ$.\nWhich of the following is/are correct?\nI. XYZ is an equilateral triangle.\nII. $\\triangle XYZ$ is similar to $\\triangle ABC$.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "As $BX = CY = AZ$, we also have $XC = YA = ZB$, and all angles of $\\triangle ABC$ are $60^{\\circ}$; hence $\\triangle XYC \\cong \\triangle ZYA \\cong \\triangle XZB$ (SAS). Therefore $XY = YZ = XZ$, so $\\triangle XYZ$ is equilateral and similar to $\\triangle ABC$."
+    },
+    {
+      "id": "triangles-083",
+      "question": "Let ABC and A'B'C' be two triangles in which $AB > A'B'$, $BC > B'C'$ and $CA > C'A'$. Let D, E and F be the mid-points of the sides BC, CA and AB, respectively. Let D', E' and F' be the mid-points of the sides B'C', C'A' and A'B', respectively.\nConsider the following statements.\nI. $AD > A'D'$, $BE > B'E'$ and $CF > C'F'$ are always true.\nII. $\\dfrac{AB^2 + BC^2 + CA^2}{AD^2 + BE^2 + CF^2} = \\dfrac{A'B'^2 + B'C'^2 + C'A'^2}{A'D'^2 + B'E'^2 + C'F'^2}$\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both statement I and statement II are true and statement II is the correct explanation of statement I", "Both statement I and statement II are true but statement II is not the correct explanation of statement I", "Statement I is true but statement II is false", "Statement I is false but statement II is true"],
+      "answer": 1,
+      "explanation": "The medians of a larger triangle are larger, so statement I is true. By Apollonius' theorem, three times the sum of the squares of the sides equals four times the sum of the squares of the medians, so the stated ratio equality also holds; statement II is true but it does not explain statement I."
+    },
+    {
+      "id": "triangles-085",
+      "question": "Let $\\triangle ABC$ and $\\triangle DEF$ be such that $\\angle ABC = \\angle DEF$, $\\angle ACB = \\angle DFE$ and $\\angle BAC = \\angle EDF$. Let L be the mid-point of BC and M be the mid-point of EF.\nConsider the following statements.\nI. $\\triangle ABL$ and $\\triangle DEM$ are similar.\nII. $\\triangle ALC$ is congruent to $\\triangle DMF$ even if $AC \\neq DF$.\nWhich one of the following is correct in respect of the above statements?",
+      "options": ["Both statement I and statement II are true and statement II is the correct explanation of statement I", "Both statement I and statement II are true but statement II is not the correct explanation of statement I", "Statement I is true but statement II is false", "Statement I is false but statement II is true"],
+      "answer": 2,
+      "explanation": "The triangles are similar, giving $\\dfrac{AB}{DE} = \\dfrac{BC}{EF}$. Since $BL = \\dfrac{BC}{2}$ and $EM = \\dfrac{EF}{2}$, $\\dfrac{AB}{DE} = \\dfrac{BL}{EM}$ and $\\angle ABL = \\angle DEM$, so $\\triangle ABL \\sim \\triangle DEM$ (SAS). Statement II is false, because the triangles would be congruent only if $AC = DF$."
+    },
+    {
+      "id": "triangles-086",
+      "question": "ABC is a triangle in which D is the mid-point of BC and E is the mid-point of AD.\nI. The area of $\\triangle ABC$ is equal to four times the area of $\\triangle BED$.\nII. The area of $\\triangle ADC$ is twice the area of $\\triangle BED$.\nSelect the correct answer using the codes given below.",
+      "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+      "answer": 2,
+      "explanation": "AD bisects the area of $\\triangle ABC$, so area of $\\triangle ABD = \\dfrac{1}{2}$ area of $\\triangle ABC$. BE is the median of $\\triangle ABD$, so area of $\\triangle BED = \\dfrac{1}{4}$ area of $\\triangle ABC$; statement I is correct. Also the area of $\\triangle ADC$ equals the area of $\\triangle ABD$, which is twice the area of $\\triangle BED$; statement II is also correct."
+    }
+  ]
+}

@@ -3,8 +3,8 @@ import { AuthProvider } from "@/components/auth-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "CadetDrill — AFCAT practice", template: "%s · CadetDrill" },
-  description: "Topic-wise AFCAT Numerical Ability practice and mixed mock tests.",
+  title: { default: "CadetDrill — AFCAT & CDS practice", template: "%s · CadetDrill" },
+  description: "AFCAT practice by topic and source paper, plus timed CDS Elementary Mathematics chapter tests.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#eaf0ff" };
 
