@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const tracks = [
-  { title: "AFCAT", subtitle: "Numerical Ability", description: "Topic drills and full tests from individual AFCAT source papers.", stats: "328 questions · 18 source papers", icon: "✈", tone: "from-blue-50 via-white to-indigo-50" },
+  { title: "AFCAT", subtitle: "Full papers + Numerical Ability", description: "Sit the complete source paper, or drill the 328 Numerical Ability questions by topic.", stats: "1,800 paper questions · 18 full tests", icon: "✈", tone: "from-blue-50 via-white to-indigo-50" },
   { title: "CDS", subtitle: "Elementary Mathematics", description: "Timed chapter tests with answer review and worked explanations.", stats: "1,667 questions · 28 chapters", icon: "⌖", tone: "from-emerald-50 via-white to-teal-50" },
 ];
 
@@ -19,7 +19,7 @@ export default function LandingPage() {
           <h1 className="mt-5 font-display text-5xl font-semibold leading-[1.05] tracking-tight text-cadet-ink sm:text-6xl">Prepare with purpose.<br /><span className="text-cadet-blue">Move forward ready.</span></h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-cadet-muted">A focused place to practise for defence entrance exams. Choose an exam, work through its question bank, and review your progress at your pace.</p>
           <div className="mt-7 flex flex-wrap gap-3"><Link href="/practice" className="rounded-full bg-cadet-blue px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-cadet-blue-dark">Explore practice tracks →</Link><Link href="/practice" className="rounded-full border border-cadet-line bg-white px-5 py-3 text-sm font-semibold text-cadet-ink hover:border-cadet-blue/40">Continue as guest</Link></div>
-          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-cadet-muted"><span><b className="text-lg text-cadet-ink">2</b> exam tracks</span><span><b className="text-lg text-cadet-ink">1,995</b> questions</span><span>More exams can be added</span></div>
+          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-cadet-muted"><span><b className="text-lg text-cadet-ink">2</b> exam tracks</span><span><b className="text-lg text-cadet-ink">3,467</b> questions</span><span>More exams can be added</span></div>
         </div>
         <div className="rounded-3xl border border-white bg-white/75 p-5 shadow-card sm:p-7">
           <div className="flex items-center justify-between"><span className="font-mono text-xs uppercase tracking-wider text-cadet-muted">PRACTICE LIBRARY</span><span className="rounded-full bg-blue-50 px-3 py-1.5 font-mono text-xs text-cadet-blue">AFCAT + CDS</span></div>

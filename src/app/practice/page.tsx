@@ -10,7 +10,7 @@ const exams = [
     code: "AFCAT",
     name: "Numerical Ability",
     description: "Practise by topic across the question bank, or sit a full test from one source paper.",
-    facts: ["328 questions", "18 source papers", "Topic drills + full tests"],
+    facts: ["1,800 paper questions", "328 Numerical Ability", "18 full tests"],
     path: "/afcat",
     icon: "✈",
     accent: "bg-blue-50 text-cadet-blue",

@@ -39,8 +39,10 @@ export async function saveAfcatAttempt(attempt: AfcatAttempt): Promise<void> {
   if (attempt.markedIds.some((id) => !included.has(id))) throw new Error("Invalid review state");
   if (attempt.mode === "topic" && (!attempt.topic || ids.some((id) => byId.get(id)?.topic !== attempt.topic))) throw new Error("Topic mismatch");
   if (attempt.mode === "full") {
-    const sourceQuestions = AFCAT_QUESTIONS.filter((question) => question.source === attempt.topic);
-    if (!attempt.topic || sourceQuestions.length === 0 || sourceQuestions.length !== attempt.questionIds.length || sourceQuestions.some((question, index) => question.id !== attempt.questionIds[index])) {
+    const sourceQuestions = AFCAT_QUESTIONS.filter((question) => question.source === attempt.topic).sort((a, b) => a.number - b.number);
+    const includedQuestions = ids.map((id) => byId.get(id));
+    const questionNumbers = includedQuestions.map((question) => question?.number ?? -1);
+    if (!attempt.topic || sourceQuestions.length === 0 || includedQuestions.some((question) => question?.source !== attempt.topic) || questionNumbers.some((number, index) => index > 0 && number < questionNumbers[index - 1])) {
       throw new Error("Invalid source test");
     }
   }

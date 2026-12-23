@@ -7,7 +7,7 @@ import { AFCAT_TESTS } from "@/data/afcat-tests";
 import { ACTIVE_ATTEMPT_KEY, ATTEMPT_HISTORY_KEY } from "@/lib/guest/constants";
 import { saveAfcatAttempt, type AfcatAttempt } from "./actions";
 
-const topics = [...new Set(AFCAT_QUESTIONS.map((question) => question.topic))].sort((a, b) => a.localeCompare(b));
+const topics = [...new Set(AFCAT_QUESTIONS.filter((question) => question.subject === "Numerical Ability").map((question) => question.topic))].sort((a, b) => a.localeCompare(b));
 const questionById = new Map(AFCAT_QUESTIONS.map((question) => [question.id, question]));
 type HubView = "tests" | "topics";
 
@@ -79,18 +79,18 @@ export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedI
   }, [attempt?.id, attempt?.completedAt]);
 
   const topicCards = useMemo(() => topics.map((topic) => {
-    const questions = AFCAT_QUESTIONS.filter((question) => question.topic === topic);
+    const questions = AFCAT_QUESTIONS.filter((question) => question.subject === "Numerical Ability" && question.topic === topic);
     return { topic, questions, pyq: questions.filter((question) => question.kind === "PYQ").length };
   }), []);
   const fullTestCards = useMemo(() => AFCAT_TESTS.map((test) => ({
     ...test,
-    questions: AFCAT_QUESTIONS.filter((question) => question.source === test.source),
+    questions: AFCAT_QUESTIONS.filter((question) => question.source === test.source).sort((a, b) => a.number - b.number),
   })), []);
 
   function start(mode: "full" | "topic", target: string | null = null) {
     const selected = mode === "full"
-      ? AFCAT_QUESTIONS.filter((question) => question.source === target)
-      : AFCAT_QUESTIONS.filter((question) => question.topic === target);
+      ? AFCAT_QUESTIONS.filter((question) => question.source === target).sort((a, b) => a.number - b.number)
+      : AFCAT_QUESTIONS.filter((question) => question.subject === "Numerical Ability" && question.topic === target);
     if (!selected.length) return;
     setAttempt({
       id: crypto.randomUUID(),
@@ -129,7 +129,7 @@ export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedI
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-cadet-blue">AFCAT · Numerical Ability</p>
           <h1 className="mt-2 font-display text-4xl font-semibold tracking-tight text-cadet-ink sm:text-5xl">Practice with purpose.</h1>
-          <p className="mt-3 max-w-2xl text-lg leading-relaxed text-cadet-muted">Choose how you want to practise: sit a full source paper, or drill one topic across the whole bank.</p>
+          <p className="mt-3 max-w-2xl text-lg leading-relaxed text-cadet-muted">Sit a complete source paper across all subjects, or drill Numerical Ability by topic.</p>
         </div>
         <span className="rounded-full border border-white bg-white/75 px-4 py-2 text-sm text-cadet-muted shadow-soft">{signedIn ? "Progress syncs to your account" : "Guest · saved on this device"}</span>
       </div>
@@ -153,7 +153,7 @@ export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedI
               </div>
               <p className="mt-6 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-cadet-blue">One paper per test</p>
               <h3 className="mt-2 font-display text-3xl font-semibold text-cadet-ink">Full tests</h3>
-              <p className="mt-3 max-w-sm text-sm leading-relaxed text-cadet-muted">Practise the maths questions from one source PDF at a time, just like the original paper.</p>
+              <p className="mt-3 max-w-sm text-sm leading-relaxed text-cadet-muted">Practise every question from one source paper, across all exam subjects.</p>
               <span className="mt-auto pt-6 text-sm font-semibold text-cadet-blue group-hover:underline">Open full tests →</span>
             </button>
             <button type="button" onClick={() => openView("topics")} className="group flex min-h-56 flex-col rounded-3xl border border-white bg-white/90 p-6 text-left shadow-card transition hover:-translate-y-0.5 hover:shadow-lg sm:p-8">
@@ -181,13 +181,13 @@ export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedI
       )}
 
       {view === "tests" && <section className="mt-8" aria-labelledby="full-tests-title">
-        <div className="mb-5 flex flex-wrap items-end justify-between gap-3"><div><p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-cadet-blue">One paper per test · no mixed sets</p><h2 id="full-tests-title" className="mt-1 font-display text-3xl font-semibold text-cadet-ink">Full tests</h2></div><span className="font-mono text-xs text-cadet-muted">{fullTestCards.length} PDF SOURCES</span></div>
+        <div className="mb-5 flex flex-wrap items-end justify-between gap-3"><div><p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-cadet-blue">One paper per test · no mixed sets</p><h2 id="full-tests-title" className="mt-1 font-display text-3xl font-semibold text-cadet-ink">Full tests</h2></div><span className="font-mono text-xs text-cadet-muted">{fullTestCards.length} SOURCE SETS</span></div>
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {fullTestCards.map((test) => (
             <article key={test.source} className="flex min-h-44 flex-col rounded-2xl border border-white bg-white/90 p-5 shadow-soft">
               <div className="flex items-start justify-between gap-3"><div><p className="font-mono text-[11px] uppercase tracking-wider text-cadet-blue">{test.kind === "Practice" ? "Practice paper" : "Previous paper"}</p><h3 className="mt-1 font-display text-xl font-semibold text-cadet-ink">{test.title}</h3></div><span className="rounded-full bg-blue-50 px-3 py-1 font-mono text-xs text-cadet-blue">{test.questions.length}</span></div>
-              <p className="mt-2 text-sm text-cadet-muted">{test.questions.length ? `${test.questions.length} maths questions · this paper only` : "This response PDF has no maths questions to practise."}</p>
-              <button disabled={!test.questions.length} onClick={() => start("full", test.source)} className="mt-auto min-h-10 self-start rounded-full bg-cadet-blue px-4 text-sm font-semibold text-white hover:bg-cadet-blue-dark disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500">{test.questions.length ? "Start this test →" : "No maths questions"}</button>
+              <p className="mt-2 text-sm text-cadet-muted">{test.questions.length ? `${test.questions.length} questions · all subjects · this paper only` : "No questions are available for this source yet."}</p>
+              <button disabled={!test.questions.length} onClick={() => start("full", test.source)} className="mt-auto min-h-10 self-start rounded-full bg-cadet-blue px-4 text-sm font-semibold text-white hover:bg-cadet-blue-dark disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500">{test.questions.length ? "Start this test →" : "No questions available"}</button>
             </article>
           ))}
         </div>
@@ -217,6 +217,7 @@ function QuestionSession({ attempt, now, saveLabel, update, onBack, onFinish }: 
   const question = questions[index];
   const answered = Object.keys(attempt.answers).length;
   const marked = new Set(attempt.markedIds);
+  const sourcePdf = question ? AFCAT_TESTS.find((test) => test.source === question.source)?.pdf : null;
   const elapsed = Math.max(0, Math.floor((now - new Date(attempt.startedAt).getTime()) / 1000));
   const clock = `${String(Math.floor(elapsed / 60)).padStart(2, "0")}:${String(elapsed % 60).padStart(2, "0")}`;
   const title = attempt.mode === "full" ? `${AFCAT_TESTS.find((test) => test.source === attempt.topic)?.title ?? attempt.topic} · full test` : attempt.topic ?? "Topic drill";
@@ -240,7 +241,8 @@ function QuestionSession({ attempt, now, saveLabel, update, onBack, onFinish }: 
       <div className="mb-5 h-1.5 overflow-hidden rounded-full bg-white"><div className="h-full rounded-full bg-cadet-blue transition-[width]" style={{ width: `${((index + 1) / questions.length) * 100}%` }} /></div>
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr),310px]">
         <article className="overflow-hidden rounded-2xl border border-white bg-white shadow-card">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-cadet-line/70 px-5 py-4 sm:px-7"><span className="font-mono text-xs uppercase tracking-wider text-cadet-muted">Question {String(index + 1).padStart(2, "0")} · {question.topic}</span><span className="rounded-full bg-blue-50 px-2.5 py-1 font-mono text-xs text-cadet-blue">{question.kind} · {question.source}</span></div>
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-cadet-line/70 px-5 py-4 sm:px-7"><span className="font-mono text-xs uppercase tracking-wider text-cadet-muted">Question {String(index + 1).padStart(2, "0")} · Paper Q{question.number} · {question.subject === "Numerical Ability" ? question.topic : "Full paper"}</span><span className="rounded-full bg-blue-50 px-2.5 py-1 font-mono text-xs text-cadet-blue">{question.kind} · {question.source}</span></div>
+          {question.sourcePage && sourcePdf && <div className="border-b border-cadet-line/70 px-5 py-2 text-right sm:px-7"><a href={`/papers/${sourcePdf}#page=${question.sourcePage}`} target="_blank" rel="noreferrer" className="text-xs font-medium text-cadet-blue hover:underline">Open original paper · page {question.sourcePage} ↗</a></div>}
           <div className="px-5 py-7 sm:px-8 sm:py-9"><h2 className="whitespace-pre-wrap font-display text-xl font-medium leading-relaxed text-cadet-ink sm:text-2xl">{question.question}</h2><p className="mt-5 font-mono text-xs font-semibold uppercase tracking-wider text-cadet-muted">Choose one response</p>
             <div className="mt-3 grid gap-2.5 sm:grid-cols-2">{question.options.map((option, choice) => { const selected = attempt.answers[question.id] === choice; return <button key={choice} type="button" aria-pressed={selected} onClick={() => select(choice)} className={`flex min-h-14 items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm leading-relaxed transition ${selected ? "border-cadet-blue bg-blue-50 text-cadet-blue-dark" : "border-cadet-line bg-white text-cadet-ink hover:border-cadet-blue/40 hover:bg-slate-50"}`}><span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full font-mono text-xs ${selected ? "bg-cadet-blue text-white" : "bg-slate-100 text-cadet-muted"}`}>{String.fromCharCode(65 + choice)}</span><span className="flex-1">{option}</span>{selected && <span aria-hidden="true">✓</span>}</button>; })}</div>
             <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-cadet-line/70 pt-4"><div className="flex flex-wrap items-center gap-2"><button onClick={toggleMark} className={`rounded-lg border px-3 py-2 text-sm ${marked.has(question.id) ? "border-amber-300 bg-amber-50 text-cadet-amber" : "border-cadet-line text-cadet-muted hover:bg-slate-50"}`}>{marked.has(question.id) ? "⚑ Marked for review" : "⚑ Mark for review"}</button><button disabled={attempt.answers[question.id] === undefined} onClick={clear} className="rounded-lg px-3 py-2 text-sm text-cadet-muted hover:bg-slate-50 disabled:opacity-40">Clear response</button></div><div className="flex items-center gap-2"><button disabled={index === 0} onClick={() => move(index - 1)} className="min-h-10 rounded-full border border-cadet-line px-4 text-sm font-medium text-cadet-muted disabled:opacity-40">Previous</button>{index < questions.length - 1 ? <button onClick={() => move(index + 1)} className="min-h-10 rounded-full bg-cadet-blue px-4 text-sm font-semibold text-white hover:bg-cadet-blue-dark">Save &amp; next →</button> : <button onClick={onFinish} className="min-h-10 rounded-full bg-cadet-blue px-4 text-sm font-semibold text-white hover:bg-cadet-blue-dark">Finish test ✓</button>}</div></div>
@@ -256,7 +258,7 @@ function QuestionSession({ attempt, now, saveLabel, update, onBack, onFinish }: 
 function Review({ attempt, questions, onBack }: { attempt: AfcatAttempt; questions: AfcatQuestion[]; onBack: () => void }) {
   const answered = Object.keys(attempt.answers).length;
   const title = attempt.mode === "full" ? `${AFCAT_TESTS.find((test) => test.source === attempt.topic)?.title ?? attempt.topic} · full test` : attempt.topic ?? "Topic drill";
-  return <div className="mx-auto max-w-4xl"><button onClick={onBack} className="font-mono text-sm text-cadet-muted hover:text-cadet-blue">← Back to practice</button><section className="mt-5 rounded-3xl border border-white bg-white p-6 shadow-card sm:p-9"><p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-cadet-blue">Session complete</p><h1 className="mt-2 font-display text-4xl font-semibold text-cadet-ink">Practice, reviewed.</h1><p className="mt-2 text-cadet-muted">{title} · {questions.length} questions · {answered} answered · no score calculated</p><div className="mt-5 flex flex-wrap gap-2 text-xs font-medium"><span className="rounded-full bg-emerald-50 px-3 py-2 text-cadet-green">{answered} answered</span><span className="rounded-full bg-blue-50 px-3 py-2 text-cadet-blue">{questions.length - answered} unanswered</span><span className="rounded-full bg-amber-50 px-3 py-2 text-cadet-amber">{attempt.markedIds.length} marked</span></div><p className="mt-5 rounded-xl bg-slate-50 px-4 py-3 text-sm leading-relaxed text-cadet-muted">The question data does not include a complete answer key. Your selected responses are shown without labelling them correct or incorrect.</p><div className="mt-6 space-y-3">{questions.map((question, index) => <details key={question.id} className="rounded-xl border border-cadet-line/80 bg-white px-4 py-3"><summary className="cursor-pointer"><span className="font-mono text-xs font-semibold text-cadet-blue">Q{String(index + 1).padStart(2, "0")}</span><span className="ml-3 font-medium text-cadet-ink">{question.topic}</span><span className="ml-2 text-xs text-cadet-muted">{attempt.answers[question.id] === undefined ? "Not answered" : `Your choice: ${String.fromCharCode(65 + attempt.answers[question.id])}`}</span></summary><p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-cadet-ink">{question.question}</p><div className="mt-3 grid gap-2 sm:grid-cols-2">{question.options.map((option, choice) => <p key={choice} className={`rounded-lg border px-3 py-2 text-sm ${attempt.answers[question.id] === choice ? "border-cadet-blue/40 bg-blue-50 text-cadet-blue-dark" : "border-cadet-line text-cadet-muted"}`}><span className="mr-2 font-mono text-xs">{String.fromCharCode(65 + choice)}.</span>{option}</p>)}</div></details>)}</div></section></div>;
+  return <div className="mx-auto max-w-4xl"><button onClick={onBack} className="font-mono text-sm text-cadet-muted hover:text-cadet-blue">← Back to practice</button><section className="mt-5 rounded-3xl border border-white bg-white p-6 shadow-card sm:p-9"><p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-cadet-blue">Session complete</p><h1 className="mt-2 font-display text-4xl font-semibold text-cadet-ink">Practice, reviewed.</h1><p className="mt-2 text-cadet-muted">{title} · {questions.length} questions · {answered} answered · no score calculated</p><div className="mt-5 flex flex-wrap gap-2 text-xs font-medium"><span className="rounded-full bg-emerald-50 px-3 py-2 text-cadet-green">{answered} answered</span><span className="rounded-full bg-blue-50 px-3 py-2 text-cadet-blue">{questions.length - answered} unanswered</span><span className="rounded-full bg-amber-50 px-3 py-2 text-cadet-amber">{attempt.markedIds.length} marked</span></div><p className="mt-5 rounded-xl bg-slate-50 px-4 py-3 text-sm leading-relaxed text-cadet-muted">The question data does not include a complete answer key. Your selected responses are shown without labelling them correct or incorrect.</p><div className="mt-6 space-y-3">{questions.map((question, index) => <details key={question.id} className="rounded-xl border border-cadet-line/80 bg-white px-4 py-3"><summary className="cursor-pointer"><span className="font-mono text-xs font-semibold text-cadet-blue">Q{String(index + 1).padStart(2, "0")}</span><span className="ml-3 font-medium text-cadet-ink">{question.subject === "Numerical Ability" ? question.topic : "Full paper"}</span><span className="ml-2 text-xs text-cadet-muted">{attempt.answers[question.id] === undefined ? "Not answered" : `Your choice: ${String.fromCharCode(65 + attempt.answers[question.id])}`}</span></summary><p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-cadet-ink">{question.question}</p><div className="mt-3 grid gap-2 sm:grid-cols-2">{question.options.map((option, choice) => <p key={choice} className={`rounded-lg border px-3 py-2 text-sm ${attempt.answers[question.id] === choice ? "border-cadet-blue/40 bg-blue-50 text-cadet-blue-dark" : "border-cadet-line text-cadet-muted"}`}><span className="mr-2 font-mono text-xs">{String.fromCharCode(65 + choice)}.</span>{option}</p>)}</div></details>)}</div></section></div>;
 }
 
 function Metric({ value, label }: { value: string | number; label: string }) {
