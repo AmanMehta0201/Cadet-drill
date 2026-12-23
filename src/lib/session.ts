@@ -8,10 +8,11 @@ export type SessionUser = { id: string; name?: string | null; email?: string | n
 export type Viewer = { kind: "user"; user: SessionUser } | { kind: "guest" };
 
 export async function getViewer(): Promise<Viewer | null> {
+  // Guest practice must work without requiring the OAuth or database session path.
+  if (cookies().get(GUEST_COOKIE)?.value === "1") return { kind: "guest" };
   const session = await getServerSession(authOptions);
   const user = session?.user as SessionUser | undefined;
   if (user?.id) return { kind: "user", user };
-  if (cookies().get(GUEST_COOKIE)?.value === "1") return { kind: "guest" };
   return null;
 }
 
