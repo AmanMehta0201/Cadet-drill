@@ -9,6 +9,7 @@ import { saveAfcatAttempt, type AfcatAttempt } from "./actions";
 
 const topics = [...new Set(AFCAT_QUESTIONS.filter((question) => question.subject === "Numerical Ability").map((question) => question.topic))].sort((a, b) => a.localeCompare(b));
 const questionById = new Map(AFCAT_QUESTIONS.map((question) => [question.id, question]));
+const FULL_TEST_DURATION_SECONDS = 2 * 60 * 60;
 type HubView = "tests" | "topics";
 
 export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedIn: boolean; initialAttempt: AfcatAttempt | null; recentAttempts: AfcatAttempt[] }) {
@@ -186,7 +187,7 @@ export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedI
           {fullTestCards.map((test) => (
             <article key={test.source} className="flex min-h-44 flex-col rounded-2xl border border-white bg-white/90 p-5 shadow-soft">
               <div className="flex items-start justify-between gap-3"><div><p className="font-mono text-[11px] uppercase tracking-wider text-cadet-blue">{test.kind === "Practice" ? "Practice paper" : "Previous paper"}</p><h3 className="mt-1 font-display text-xl font-semibold text-cadet-ink">{test.title}</h3></div><span className="rounded-full bg-blue-50 px-3 py-1 font-mono text-xs text-cadet-blue">{test.questions.length}</span></div>
-              <p className="mt-2 text-sm text-cadet-muted">{test.questions.length ? `${test.questions.length} questions · all subjects · this paper only` : "No questions are available for this source yet."}</p>
+              <p className="mt-2 text-sm text-cadet-muted">{test.questions.length ? `${test.questions.length} questions · all subjects · 2 hours` : "No questions are available for this source yet."}</p>
               <button disabled={!test.questions.length} onClick={() => start("full", test.source)} className="mt-auto min-h-10 self-start rounded-full bg-cadet-blue px-4 text-sm font-semibold text-white hover:bg-cadet-blue-dark disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500">{test.questions.length ? "Start this test →" : "No questions available"}</button>
             </article>
           ))}
@@ -219,8 +220,15 @@ function QuestionSession({ attempt, now, saveLabel, update, onBack, onFinish }: 
   const marked = new Set(attempt.markedIds);
   const sourcePdf = question ? AFCAT_TESTS.find((test) => test.source === question.source)?.pdf : null;
   const elapsed = Math.max(0, Math.floor((now - new Date(attempt.startedAt).getTime()) / 1000));
-  const clock = `${String(Math.floor(elapsed / 60)).padStart(2, "0")}:${String(elapsed % 60).padStart(2, "0")}`;
+  const timeValue = attempt.mode === "full" ? Math.max(0, FULL_TEST_DURATION_SECONDS - elapsed) : elapsed;
+  const clock = attempt.mode === "full"
+    ? `${String(Math.floor(timeValue / 3600)).padStart(2, "0")}:${String(Math.floor(timeValue / 60) % 60).padStart(2, "0")}:${String(timeValue % 60).padStart(2, "0")}`
+    : `${String(Math.floor(timeValue / 60)).padStart(2, "0")}:${String(timeValue % 60).padStart(2, "0")}`;
   const title = attempt.mode === "full" ? `${AFCAT_TESTS.find((test) => test.source === attempt.topic)?.title ?? attempt.topic} · full test` : attempt.topic ?? "Topic drill";
+
+  useEffect(() => {
+    if (attempt.mode === "full" && !attempt.completedAt && elapsed >= FULL_TEST_DURATION_SECONDS) onFinish();
+  }, [attempt.mode, attempt.completedAt, elapsed, onFinish]);
 
   if (attempt.completedAt) return <Review attempt={attempt} questions={questions} onBack={onBack} />;
   if (!question) return null;
@@ -236,7 +244,7 @@ function QuestionSession({ attempt, now, saveLabel, update, onBack, onFinish }: 
 
   return (
     <div className="mx-auto max-w-6xl">
-      <div className="mb-5 flex flex-wrap items-center justify-between gap-3"><button onClick={onBack} className="font-mono text-sm text-cadet-muted hover:text-cadet-blue">← Exit session</button><div className="flex items-center gap-3 text-xs text-cadet-muted"><span aria-live="polite">{saveLabel}</span><span className="rounded-full border border-white bg-white/80 px-3 py-2 font-mono tabular-nums">◷ {clock}</span></div></div>
+      <div className="mb-5 flex flex-wrap items-center justify-between gap-3"><button onClick={onBack} className="font-mono text-sm text-cadet-muted hover:text-cadet-blue">← Exit session</button><div className="flex items-center gap-3 text-xs text-cadet-muted"><span aria-live="polite">{saveLabel}</span><span className="rounded-full border border-white bg-white/80 px-3 py-2 font-mono tabular-nums">◷ {attempt.mode === "full" ? "Time left" : "Elapsed"} {clock}</span></div></div>
       <div className="mb-4 flex items-end justify-between gap-3"><div><p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-cadet-blue">AFCAT · {attempt.mode === "full" ? "PAPER TEST" : "TOPIC DRILL"}</p><h1 className="mt-1 font-display text-2xl font-semibold text-cadet-ink sm:text-3xl">{title}</h1></div><span className="font-mono text-sm tabular-nums text-cadet-muted">{index + 1} / {questions.length}</span></div>
       <div className="mb-5 h-1.5 overflow-hidden rounded-full bg-white"><div className="h-full rounded-full bg-cadet-blue transition-[width]" style={{ width: `${((index + 1) / questions.length) * 100}%` }} /></div>
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr),310px]">

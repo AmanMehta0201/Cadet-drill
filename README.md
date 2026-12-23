@@ -6,6 +6,7 @@ CadetDrill is an AFCAT and CDS practice app built with Next.js App Router, React
 
 - 328 AFCAT Numerical Ability questions organized by topic.
 - 18 complete AFCAT source tests with 100 questions per paper, including English, General Awareness, Numerical Ability, and reasoning questions.
+- AFCAT full tests have a two-hour countdown and submit automatically when time expires; topic drills remain untimed.
 - Original AFCAT question-paper and practice PDFs are available from the full-test question view for figure-based items.
 - Question palette, review marks, saved answers, and session review.
 - Guest practice saved in browser localStorage.
