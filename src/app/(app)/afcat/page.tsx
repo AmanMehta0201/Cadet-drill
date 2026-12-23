@@ -36,14 +36,17 @@ function snapshot(row: {
   };
 }
 
-export default async function AfcatPage() {
+export default async function AfcatPage({ searchParams }: { searchParams: { resume?: string } }) {
   const viewer = await requireViewer();
   let active: AfcatAttempt | null = null;
   let recent: AfcatAttempt[] = [];
-  if (viewer.kind === "user") {
+  if (viewer.kind === "user" && searchParams.resume === "1") {
     const rows = await prisma.afcatAttempt.findMany({ where: { userId: viewer.user.id }, orderBy: { startedAt: "desc" }, take: 7 });
     active = rows.map(snapshot).find((item) => item && !item.completedAt) ?? null;
     recent = rows.map(snapshot).filter((item): item is AfcatAttempt => Boolean(item?.completedAt)).slice(0, 5);
+  } else if (viewer.kind === "user") {
+    const rows = await prisma.afcatAttempt.findMany({ where: { userId: viewer.user.id, completedAt: { not: null } }, orderBy: { startedAt: "desc" }, take: 5 });
+    recent = rows.map(snapshot).filter((item): item is AfcatAttempt => Boolean(item?.completedAt));
   }
-  return <AfcatHub signedIn={viewer.kind === "user"} initialAttempt={active} recentAttempts={recent} />;
+  return <AfcatHub signedIn={viewer.kind === "user"} resumeRequested={searchParams.resume === "1"} initialAttempt={active} recentAttempts={recent} />;
 }

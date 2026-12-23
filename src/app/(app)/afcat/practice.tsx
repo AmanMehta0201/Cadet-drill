@@ -12,7 +12,7 @@ const questionById = new Map(AFCAT_QUESTIONS.map((question) => [question.id, que
 const FULL_TEST_DURATION_SECONDS = 2 * 60 * 60;
 type HubView = "tests" | "topics";
 
-export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedIn: boolean; initialAttempt: AfcatAttempt | null; recentAttempts: AfcatAttempt[] }) {
+export function AfcatHub({ signedIn, resumeRequested, initialAttempt, recentAttempts }: { signedIn: boolean; resumeRequested: boolean; initialAttempt: AfcatAttempt | null; recentAttempts: AfcatAttempt[] }) {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -24,6 +24,7 @@ export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedI
   const [now, setNow] = useState(0);
 
   useEffect(() => {
+    if (!resumeRequested) return;
     if (!signedIn) {
       try {
         const active = localStorage.getItem(ACTIVE_ATTEMPT_KEY);
@@ -48,7 +49,7 @@ export function AfcatHub({ signedIn, initialAttempt, recentAttempts }: { signedI
         localStorage.removeItem(ACTIVE_ATTEMPT_KEY);
       }
     }
-  }, [signedIn, initialAttempt]);
+  }, [signedIn, resumeRequested, initialAttempt]);
 
   useEffect(() => {
     if (!attempt) return;
