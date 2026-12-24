@@ -2,23 +2,16 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { enterGuestMode } from "@/lib/guest/store";
 
 const tracks = [
-  { title: "AFCAT", subtitle: "Full papers + Numerical Ability", description: "Sit the complete source paper, or drill the 328 Numerical Ability questions by topic.", stats: "1,800 paper questions · 18 full tests", icon: "✈", tone: "from-blue-50 via-white to-indigo-50" },
-  { title: "CDS", subtitle: "Elementary Mathematics", description: "Timed chapter tests with answer review and worked explanations.", stats: "1,667 questions · 28 chapters", icon: "⌖", tone: "from-emerald-50 via-white to-teal-50" },
+  { title: "AFCAT", subtitle: "Choose how to practise", description: "", options: [{ label: "Full mock", href: "/afcat?view=tests" }, { label: "Topic-wise questions", href: "/afcat?view=topics" }], stats: "18 full mocks · 328 topic questions", icon: "✈", tone: "from-blue-50 via-white to-indigo-50" },
+  { title: "CDS", subtitle: "Choose a chapter to practise", description: "", options: [{ label: "Chapter-wise questions", href: "/cds" }], stats: "1,667 questions · 28 chapters", icon: "⌖", tone: "from-emerald-50 via-white to-teal-50" },
 ];
 
 export default function LandingPage() {
-  const router = useRouter();
   const [query, setQuery] = useState("");
   const visibleTracks = useMemo(() => tracks.filter((track) => `${track.title} ${track.subtitle} ${track.description}`.toLowerCase().includes(query.trim().toLowerCase())), [query]);
-  const openTrack = (title: string) => {
-    enterGuestMode();
-    router.push(title === "AFCAT" ? "/afcat" : "/cds");
-    router.refresh();
-  };
   return (
     <main className="min-h-screen overflow-hidden px-5 pb-12 pt-6 sm:px-8">
       <header className="mx-auto flex max-w-6xl items-center justify-between rounded-full border border-white/90 bg-white/80 px-4 py-2.5 shadow-soft backdrop-blur-xl sm:px-5">
@@ -38,7 +31,7 @@ export default function LandingPage() {
           <div className="flex items-center justify-between"><span className="font-mono text-xs uppercase tracking-wider text-cadet-muted">PRACTICE LIBRARY</span><span className="rounded-full bg-blue-50 px-3 py-1.5 font-mono text-xs text-cadet-blue">AFCAT + CDS</span></div>
           <label className="mt-5 block"><span className="sr-only">Search exams and practice</span><input value={query} onChange={(event) => setQuery(event.target.value)} type="search" placeholder="Search exams or subjects…" className="min-h-11 w-full rounded-xl border border-cadet-line bg-white px-4 text-sm text-cadet-ink outline-none placeholder:text-cadet-muted focus:border-cadet-blue" /></label>
           <div className="mt-5 grid gap-3">
-            {visibleTracks.map((track) => <button type="button" onClick={() => openTrack(track.title)} key={track.title} className={`text-left rounded-2xl border border-white bg-gradient-to-br ${track.tone} p-5 transition hover:-translate-y-0.5 hover:shadow-soft sm:p-6`}><div className="flex items-start justify-between gap-4"><div><p className="font-mono text-xs font-semibold uppercase tracking-wider text-cadet-blue">{track.title}</p><h2 className="mt-1 font-display text-2xl font-semibold text-cadet-ink">{track.subtitle}</h2></div><span aria-hidden="true" className="grid h-11 w-11 place-items-center rounded-2xl bg-white/80 text-xl text-cadet-blue">{track.icon}</span></div><p className="mt-3 text-sm leading-relaxed text-cadet-muted">{track.description}</p><p className="mt-4 border-t border-blue-100/80 pt-3 font-mono text-[11px] text-cadet-muted">{track.stats}</p><p className="mt-3 text-sm font-semibold text-cadet-blue">Open exam hub →</p></button>)}
+            {visibleTracks.map((track) => <article key={track.title} className={`rounded-2xl border border-white bg-gradient-to-br ${track.tone} p-5 sm:p-6`}><div className="flex items-start justify-between gap-4"><div><h2 className="font-display text-4xl font-bold tracking-tight text-cadet-ink sm:text-5xl">{track.title}</h2><p className="mt-1 text-sm font-medium text-cadet-muted">{track.subtitle}</p></div><span aria-hidden="true" className="grid h-11 w-11 place-items-center rounded-2xl bg-white/80 text-xl text-cadet-blue">{track.icon}</span></div><p className="mt-4 border-t border-blue-100/80 pt-3 font-mono text-[11px] text-cadet-muted">{track.stats}</p><div className="mt-3 flex flex-wrap gap-2">{track.options.map((option) => <Link key={option.label} href={option.href} onClick={() => enterGuestMode()} className="rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-cadet-blue shadow-sm transition hover:bg-blue-50">{option.label} →</Link>)}</div></article>)}
             {!visibleTracks.length && <p className="rounded-2xl border border-dashed border-cadet-line p-6 text-sm text-cadet-muted">No exam matches “{query}”. Try AFCAT or CDS.</p>}
           </div>
           <p className="mt-4 text-center text-xs text-cadet-muted">More exam hubs can be added using this structure.</p>
