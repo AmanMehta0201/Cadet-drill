@@ -65,7 +65,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 4,
     "kind": "PYQ",
-    "question": "Tohit thenail on head",
+    "question": "To hit the nail on head",
     "options": [
       "Findexactlythe right answer",
       "To scold someone",
@@ -97,7 +97,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 6,
     "kind": "PYQ",
-    "question": "Tokeep thewolffrom thedoor",
+    "question": "To keep the wolf from the door",
     "options": [
       "Toremainalert",
       "To question others in case of doubt",
@@ -113,7 +113,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 7,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Accreditation",
       "Acreditation",
@@ -129,7 +129,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 8,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Vicarrious",
       "Viccarious",
@@ -145,7 +145,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 9,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Abbreviate",
       "Abreviate",
@@ -161,7 +161,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 10,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Acquainttance",
       "Acqquaintance",
@@ -257,7 +257,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 16,
     "kind": "PYQ",
-    "question": "What is the old name ofUSA?",
+    "question": "What is the old name of USA?",
     "options": [
       "UnitedColonies",
       "TurtleIslands",
@@ -273,7 +273,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 17,
     "kind": "PYQ",
-    "question": "Which religion was founded byAkbar?",
+    "question": "Which religion was founded by Akbar?",
     "options": [
       "Bahai",
       "Taoism",
@@ -289,7 +289,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 18,
     "kind": "PYQ",
-    "question": "WhowastheIndianArmyChiefin October 2016?",
+    "question": "Who was the Indian Army Chief in October 2016?",
     "options": [
       "BipinRawat",
       "DalbirSingh",
@@ -305,7 +305,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 19,
     "kind": "PYQ",
-    "question": "WhowastheIndian NavyChiefin October 2016? (a) NirmalKumarVerma (b) DevendraKumar Joshi (c) Robin K Dhowan (d) SunilLanba 2017-I-2 Solved Paper 2017- I 20. Yarlung Zangbo isthenameofwhich river? (a) Brahmaputra (b) Ganga (c) Narmada (d) Mahanadi 21. Which is the highest tower in theworld? (a) Tokyo Skytree (b) KVLY-TVmast (c) BurjKhalifa (d) AbrajAl BaitTowers 22. Who was elected as the Prime Minister of India in the election held after thedeath of RajivGandhi? (a) V.P.Singh (b) ChandraShekhar (c) P.V.NarasimhaRao (d) H.D. DeveGowda 23. WhodefeatedPVSindhuin thefinalin RioOlympics? (a) CarolinaMarin (b) MichelleLi (c) AkaneYamaguchi (d) None of these 24. Which is the largest diamond producing country in the world? (a) Russia (b) Botswana (c) DemocraticRepublicofCongo (d) Australia 25. In which South Korean city the Asian Games 2014 were concluded? (a) Incheon (b) Jecheon (c) Jeongeup (d) Namwon 26. Who was the first Governor General of India after Independence? (a) C.Rajagopalachari (b) Lord Mountbatten (c) ViscountWavell (d) MarquessofLinlithgow 27. WhatwasthescoreofDipa Kamarakarinthefinalroundin RioOlympics? (a) 15.253 (b) 15.966 (c) 15.066 (d) 15.216 28. On which of the following rivers the Salal project was launched? (a) Narmada (b) Godavari (c) Chenab (d) Mahanadi 29. Which port in Iran has been built byIndia? (a) ChabaharPort (b) Bandar Abbas (c) BandarAnzali (d) BandarKhomeini 30. Which port in Pakistan has been built byChina? (a) KarachiPort (b) GwadarPort (c) PortMuhammadBinQasim (d) None of these 31. Which ofthefollowing isa classical danceofKerala? (a) Bharatanatyam (b) Kuchipudi (c) Sattriya (d) Mohiniyattam 32. Which Indian state is the largest producer of banana? (a) TamilNadu (b) Gujarat (c) Maharashtra (d) Andhra Pradesh 33. WhichIndiansportsperson hasbeenappointedasamember oftheInternational OlympicCommittee? (a) DevendraJhajharia (b) SainaNehwal (c) AbhinavBindra (d) SakshiMalik 34. WhowasthefirsttirthankaraofJainism? (a) Rishabhanatha (b) Mahavira (c) Parshvanatha (d) Sambhavanatha 35. Whowas the23rdtirthankara ofJainism? (a) Mahavira (b) Neminatha (c) Sambhavanatha (d) Parshvanatha 36. Whowrotetheepicpoem 'Padmavat '? (a) MalikMuhammadJayasi (b) Tulsidas (c) Kalidas (d) Asaga 37. Who was the first governor general of India? (a) Warren Hastings (b) John Macpherson (c) John Shore (d) AluredClarke 38. Which is the oldest active volcano of the world? (a) Chimborazo (b) MountKilimanjaro (c) Mt.Etna (d) Mount Buninyong 39. Which ofthe following isnot an inert gas? (a) Argon (b) Helium (c) Hydrogen (d) Xenon 40. Which istheoldest refineryin India? (a) GuwahatiRefinery (b) VishakhapatnamRefinery (c) DigboiRefinery (d) BarauniRefinery 41. What was theold nameof Myanmar? (a) Burma (b) Newar (c) Nippon (d) Sarawak 42. Aladdin isthe character ofwhich of thefollowing books? (a) TheOneThousand and OneArabian Nights (b) Cinderella (c) SnowWhite (d) TheFrogPrince 43. Where is the office of the International Court of Justice located? (a) Hague (b) Washington (c) Moscow (d) Venice 44. What is sin bin in icehockeygame? (a) Penaltybox (b) Hockey sticks (c) Dust bin (d) Restroom 45. Which is the deepest trench in the world? (a) Tonga Trench (b) MarianaTrench (c) RomancheTrench (d) KermadecTrench 46. Who was the first cricket player to be declared out in a test cricketmatchbythirdumpire? (a) RahulDravid (b) SaurabhGanguly (c) SachinTendulkar (d) VVSLaxman 47. Whowas thefirst NSA of India? (a) Brajesh Mishra (b) JNDixit (c) M.K.Narayanan (d) Shivshankar Menon 48. Satyajit Raywas a",
+    "question": "Who was the Indian Navy Chief in October 2016? (a) Nirmal Kumar Verma (b) Devendra Kumar Joshi (c) Robin K Dhowan (d) Sunil Lanba 2017-I-2 Solved Paper 2017- I 20. Yarlung Zangbo is the name of which river? (a) Brahmaputra (b) Ganga (c) Narmada (d) Mahanadi 21. Which is the highest tower in the world? (a) Tokyo Skytree (b) KVLY-TV mast (c) Burj Khalifa (d) Abraj Al Bait Towers 22. Who was elected as the Prime Minister of India in the election held after the death of Rajiv Gandhi? (a) V.P.Singh (b) Chandra Shekhar (c) P.V.Narasimha Rao (d) H.D. Deve Gowda 23. Who defeated PV Sindhu in the final in Rio Olympics? (a) Carolina Marin (b) Michelle Li (c) Akane Yamaguchi (d) None of these 24. Which is the largest diamond producing country in the world? (a) Russia (b) Botswana (c) Democratic Republic of Congo (d) Australia 25. In which South Korean city the Asian Games 2014 were concluded? (a) Incheon (b) Jecheon (c) Jeongeup (d) Namwon 26. Who was the first Governor General of India after Independence? (a) C.Rajagopalachari (b) Lord Mountbatten (c) Viscount Wavell (d) Marquess of Linlithgow 27. What was the score of Dipa Kamarakar in the final round in Rio Olympics? (a) 15.253 (b) 15.966 (c) 15.066 (d) 15.216 28. On which of the following rivers the Salal project was launched? (a) Narmada (b) Godavari (c) Chenab (d) Mahanadi 29. Which port in Iran has been built by India? (a) Chabahar Port (b) Bandar Abbas (c) Bandar Anzali (d) Bandar Khomeini 30. Which port in Pakistan has been built by China? (a) Karachi Port (b) Gwadar Port (c) Port Muhammad Bin Qasim (d) None of these 31. Which of the following is a classical dance of Kerala? (a) Bharatanatyam (b) Kuchipudi (c) Sattriya (d) Mohiniyattam 32. Which Indian state is the largest producer of banana? (a) Tamil Nadu (b) Gujarat (c) Maharashtra (d) Andhra Pradesh 33. Which Indian sportsperson has been appointed as a member of the International Olympic Committee? (a) Devendra Jhajharia (b) Saina Nehwal (c) Abhinav Bindra (d) Sakshi Malik 34. Who was the first tirthankara of Jainism? (a) Rishabhanatha (b) Mahavira (c) Parshvanatha (d) Sambhavanatha 35. Who was the 23rd tirthankara of Jainism? (a) Mahavira (b) Neminatha (c) Sambhavanatha (d) Parshvanatha 36. Who wrote the epic poem 'Padmavat '? (a) Malik Muhammad Jayasi (b) Tulsidas (c) Kalidas (d) Asaga 37. Who was the first governor general of India? (a) Warren Hastings (b) John Macpherson (c) John Shore (d) Alured Clarke 38. Which is the oldest active volcano of the world? (a) Chimborazo (b) Mount Kilimanjaro (c) Mt. Etna (d) Mount Buninyong 39. Which of the following is not an inert gas? (a) Argon (b) Helium (c) Hydrogen (d) Xenon 40. Which is the oldest refinery in India? (a) Guwahati Refinery (b) Vishakhapatnam Refinery (c) Digboi Refinery (d) Barauni Refinery 41. What was the old name of Myanmar? (a) Burma (b) Newar (c) Nippon (d) Sarawak 42. Aladdin is the character of which of the following books? (a) The One Thousand and One Arabian Nights (b) Cinderella (c) Snow White (d) The Frog Prince 43. Where is the office of the International Court of Justice located? (a) Hague (b) Washington (c) Moscow (d) Venice 44. What is sin bin in ice hockey game? (a) Penaltybox (b) Hockey sticks (c) Dust bin (d) Restroom 45. Which is the deepest trench in the world? (a) Tonga Trench (b) Mariana Trench (c) Romanche Trench (d) Kermadec Trench 46. Who was the first cricket player to be declared out in a test cricket match by third umpire? (a) Rahul Dravid (b) Saurabh Ganguly (c) Sachin Tendulkar (d) VVS Laxman 47. Who was the first NSA of India? (a) Brajesh Mishra (b) JN Dixit (c) M.K.Narayanan (d) Shivshankar Menon 48. Satyajit Ray was a",
     "options": [
       "Politician",
       "Dancer",
@@ -321,7 +321,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 20,
     "kind": "PYQ",
-    "question": "Yarlung Zangbo isthenameofwhich river?",
+    "question": "Yarlung Zangbo is the name of which river?",
     "options": [
       "Brahmaputra",
       "Ganga",
@@ -337,7 +337,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 21,
     "kind": "PYQ",
-    "question": "Which is the highest tower in theworld?",
+    "question": "Which is the highest tower in the world?",
     "options": [
       "Tokyo Skytree",
       "KVLY-TVmast",
@@ -353,7 +353,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 22,
     "kind": "PYQ",
-    "question": "Who was elected as the Prime Minister of India in the election held after thedeath of RajivGandhi?",
+    "question": "Who was elected as the Prime Minister of India in the election held after the death of Rajiv Gandhi?",
     "options": [
       "V.P.Singh",
       "ChandraShekhar",
@@ -369,7 +369,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 23,
     "kind": "PYQ",
-    "question": "WhodefeatedPVSindhuin thefinalin RioOlympics?",
+    "question": "Who defeated PV Sindhu in the final in Rio Olympics?",
     "options": [
       "CarolinaMarin",
       "MichelleLi",
@@ -389,7 +389,7 @@ const questionSet1: AfcatQuestion[] = [
     "options": [
       "Russia",
       "Botswana",
-      "DemocraticRepublicofCongo",
+      "DemocraticRepublic ofCongo",
       "Australia"
     ],
     "subject": "Other subject",
@@ -422,7 +422,7 @@ const questionSet1: AfcatQuestion[] = [
       "C.Rajagopalachari",
       "Lord Mountbatten",
       "ViscountWavell",
-      "MarquessofLinlithgow"
+      "Marquess ofLinlithgow"
     ],
     "subject": "Other subject",
     "sourcePage": 2
@@ -433,7 +433,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 27,
     "kind": "PYQ",
-    "question": "WhatwasthescoreofDipa Kamarakarinthefinalroundin RioOlympics?",
+    "question": "What was the score of Dipa Kamarakar in the final round in Rio Olympics?",
     "options": [
       "15.253",
       "15.966",
@@ -465,7 +465,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 29,
     "kind": "PYQ",
-    "question": "Which port in Iran has been built byIndia?",
+    "question": "Which port in Iran has been built by India?",
     "options": [
       "ChabaharPort",
       "Bandar Abbas",
@@ -481,7 +481,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 30,
     "kind": "PYQ",
-    "question": "Which port in Pakistan has been built byChina?",
+    "question": "Which port in Pakistan has been built by China?",
     "options": [
       "KarachiPort",
       "GwadarPort",
@@ -497,7 +497,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 31,
     "kind": "PYQ",
-    "question": "Which ofthefollowing isa classical danceofKerala?",
+    "question": "Which of the following is a classical dance of Kerala?",
     "options": [
       "Bharatanatyam",
       "Kuchipudi",
@@ -529,7 +529,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 33,
     "kind": "PYQ",
-    "question": "WhichIndiansportsperson hasbeenappointedasamember oftheInternational OlympicCommittee?",
+    "question": "Which Indian sportsperson has been appointed as a member of the International Olympic Committee?",
     "options": [
       "DevendraJhajharia",
       "SainaNehwal",
@@ -545,7 +545,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 34,
     "kind": "PYQ",
-    "question": "WhowasthefirsttirthankaraofJainism?",
+    "question": "Who was the first tirthankara of Jainism?",
     "options": [
       "Rishabhanatha",
       "Mahavira",
@@ -561,7 +561,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 35,
     "kind": "PYQ",
-    "question": "Whowas the23rdtirthankara ofJainism?",
+    "question": "Who was the 23rd tirthankara of Jainism?",
     "options": [
       "Mahavira",
       "Neminatha",
@@ -577,7 +577,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 36,
     "kind": "PYQ",
-    "question": "Whowrotetheepicpoem 'Padmavat '?",
+    "question": "Who wrote the epic poem 'Padmavat '?",
     "options": [
       "MalikMuhammadJayasi",
       "Tulsidas",
@@ -625,7 +625,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 39,
     "kind": "PYQ",
-    "question": "Which ofthe following isnot an inert gas?",
+    "question": "Which of the following is not an inert gas?",
     "options": [
       "Argon",
       "Helium",
@@ -641,7 +641,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 40,
     "kind": "PYQ",
-    "question": "Which istheoldest refineryin India?",
+    "question": "Which is the oldest refinery in India?",
     "options": [
       "GuwahatiRefinery",
       "VishakhapatnamRefinery",
@@ -657,7 +657,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 41,
     "kind": "PYQ",
-    "question": "What was theold nameof Myanmar?",
+    "question": "What was the old name of Myanmar?",
     "options": [
       "Burma",
       "Newar",
@@ -673,7 +673,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 42,
     "kind": "PYQ",
-    "question": "Aladdin isthe character ofwhich of thefollowing books?",
+    "question": "Aladdin is the character of which of the following books?",
     "options": [
       "TheOneThousand and OneArabian Nights",
       "Cinderella",
@@ -705,7 +705,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 44,
     "kind": "PYQ",
-    "question": "What is sin bin in icehockeygame?",
+    "question": "What is sin bin in ice hockey game?",
     "options": [
       "Penaltybox",
       "Hockey sticks",
@@ -737,7 +737,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 46,
     "kind": "PYQ",
-    "question": "Who was the first cricket player to be declared out in a test cricketmatchbythirdumpire?",
+    "question": "Who was the first cricket player to be declared out in a test cricket match by third umpire?",
     "options": [
       "RahulDravid",
       "SaurabhGanguly",
@@ -753,7 +753,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 47,
     "kind": "PYQ",
-    "question": "Whowas thefirst NSA of India?",
+    "question": "Who was the first NSA of India?",
     "options": [
       "Brajesh Mishra",
       "JNDixit",
@@ -769,7 +769,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 48,
     "kind": "PYQ",
-    "question": "Satyajit Raywas a (a) Politician (b) Dancer (c) Filmmaker (d) Tablaplayer GP_4201 Solved Paper 2017- I 2017-I-3 49. Mandal Commission was established by which of the followingPrimeMinistersofIndia? (a) JawaharLalNehru (b) MorarjiDesai (c) RajivGandhi (d) VPSingh 50. Which Cuban athleteis called'horse'? (a) Dayron Robles (b) IvánGarcía (c) Alberto Juantorena (d) HéctorHerrera 51. Amanrows1kmin10minutes,alongthestreamand1kmin 20 minutes againstthestream. Thespeed ofthestream is (a) 1km/hr (b) 1.5km/hr (c) 3km/hr (d) 2.5km/hr 52. 10 years agotheaverageageof a familyof4 members was 24years.Nowtwomorebabieswerebornwith agedifference of2 yearsand averageageofthe family isstill 24. What is the present age of the youngest child? (a) 4 years (b) 6 years (c) 3 years (d) 5 years 53. 3 years back theaverageageof a familyof 4 members was 24 years. Ababy having been born, the average age of the familyis still same. What is the present age of thebaby? (a) 14 years (b) 16 years (c) 12 years (d) 10 years 54. IfA/B=4/3thenwhatisthevalueof(9A–3B)/(9A+3B)is (a) 3/5 (b) 5/3 (c) 2/5 (d) 3/7 55. The speed of a boat in standing water is 8 km/hr and the speedofthestreamis2km/hr.Ifboattakes3hr12minutesto a place and come back, then what is the distance? (a) 14km (b) 10km (c) 24km (d) 12km 56. Atrain 110mlongrunningatthespeedof60km/hr,howlong it will taketocrossa man running in the oppositedirection atthespeedif10km/hr. (a) 6 seconds (b) 8 seconds (c) 12 seconds (d) 10 seconds 57. If a sum of money placed at compound interest doubles itselfin4years,Inhowmanyyearswillitamountto4times? (a) 6 (b) 8 (c) 10 (d) 12 58. Amanbought240chocolatesat 9perdozen.Ifhesoldallof them at ` 1 each, what was his loss or gain percent? (a) 1 33 % 3 (b) 25% (c) 20% (d) 15% 59. Ashopkeeper soldtwoarticlesat `12000each. Onesoldat a loss of 25% and another one at a gain 20%. What is net total loss and gain? (a) 4% (b) 8.5% (c) 6.5% (d) 7.6% 60. If one student got 77/100, 96/150 and 103/350 in various subjects, what is the percentage average? (a) 15.33% (b) 12.25% (c) 16.33% (d) 18.15% 61. In an election between twocandidates, Bikugot 55%votes of the total valid votes, 25% of the votes were declared invalid. Iftotal populations ofthevillagewere 6000. Find the valid votes that Mahtre got, was (a) 1575 (b) 2025 (c) 2075 (d) 2175 62. If 30% of a number is subtracted from 91 gives the same number,findthenumber. (a) 80 (b) 90 (c) 70 (d) 60 63. If 50% ofa number is added to 84 gives the same number, what is thenumber? (a) 178 (b) 174 (c) 158 (d) 168 64. If381Aisdivisibleby9,whatistheleastnaturalnumberA? (a) 6 (b) 1 (c) 9 (d) 4 65. A shopkeeper sell a T.V for ` 3000 and makes a profit of 15%, he sells a different T.V at a loss of 10%. Over all, he neither gains nor loses. What is cost price of the second T.V?",
+    "question": "Satyajit Ray was a (a) Politician (b) Dancer (c) Filmmaker (d) Tablaplayer GP_4201 Solved Paper 2017- I 2017-I-3 49. Mandal Commission was established by which of the following Prime Ministersof India? (a) Jawahar Lal Nehru (b) Morarji Desai (c) Rajiv Gandhi (d) VP Singh 50. Which Cuban athlete is called'horse'? (a) Dayron Robles (b) Iván García (c) Alberto Juantorena (d) Héctor Herrera 51. A man rows 1 km in 10 minutes, along the stream and 1 km in 20 minutes against the stream. The speed of the stream is (a) 1 km/hr (b) 1.5 km/hr (c) 3 km/hr (d) 2.5 km/hr 52. 10 years ago the average age of a family of 4 members was 24 years. Now two more babies were born with age difference of 2 years and average age of the family is still 24. What is the present age of the youngest child? (a) 4 years (b) 6 years (c) 3 years (d) 5 years 53. 3 years back the average age of a family of 4 members was 24 years. A baby having been born, the average age of the family is still same. What is the present age of the baby? (a) 14 years (b) 16 years (c) 12 years (d) 10 years 54. If A/B=4/3 then what is the value of (9A–3B)/(9A+3B)is (a) 3/5 (b) 5/3 (c) 2/5 (d) 3/7 55. The speed of a boat in standing water is 8 km/hr and the speed of the stream is 2 km/hr. If boat takes 3 hr 12 minutes to a place and come back, then what is the distance? (a) 14 km (b) 10 km (c) 24 km (d) 12 km 56. A train 110 m long running at the speed of 60 km/hr, how long it will take to cross a man running in the opposite direction at the speed if 10 km/hr. (a) 6 seconds (b) 8 seconds (c) 12 seconds (d) 10 seconds 57. If a sum of money placed at compound interest doubles itself in 4 years, In how many years will it amount to 4 times? (a) 6 (b) 8 (c) 10 (d) 12 58. A man bought 240 chocolates at 9 per dozen. If he sold all of them at ` 1 each, what was his loss or gain percent? (a) 1 33 % 3 (b) 25% (c) 20% (d) 15% 59. A shopkeeper sold two articles at `12000 each. One sold at a loss of 25% and another one at a gain 20%. What is net total loss and gain? (a) 4% (b) 8.5% (c) 6.5% (d) 7.6% 60. If one student got 77/100, 96/150 and 103/350 in various subjects, what is the percentage average? (a) 15.33% (b) 12.25% (c) 16.33% (d) 18.15% 61. In an election between two candidates, Biku got 55% votes of the total valid votes, 25% of the votes were declared invalid. If total populations of the village were 6000. Find the valid votes that Mahtre got, was (a) 1575 (b) 2025 (c) 2075 (d) 2175 62. If 30% of a number is subtracted from 91 gives the same number, find the number. (a) 80 (b) 90 (c) 70 (d) 60 63. If 50% of a number is added to 84 gives the same number, what is the number? (a) 178 (b) 174 (c) 158 (d) 168 64. If 381 A is divisible by 9, what is the least natural number A? (a) 6 (b) 1 (c) 9 (d) 4 65. A shopkeeper sell a T.V for ` 3000 and makes a profit of 15%, he sells a different T.V at a loss of 10%. Over all, he neither gains nor loses. What is cost price of the second T.V?",
     "options": [
       "3913",
       "3923",
@@ -785,7 +785,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 49,
     "kind": "PYQ",
-    "question": "Mandal Commission was established by which of the followingPrimeMinistersofIndia?",
+    "question": "Mandal Commission was established by which of the following Prime Ministersof India?",
     "options": [
       "JawaharLalNehru",
       "MorarjiDesai",
@@ -801,7 +801,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 50,
     "kind": "PYQ",
-    "question": "Which Cuban athleteis called'horse'?",
+    "question": "Which Cuban athlete is called'horse'?",
     "options": [
       "Dayron Robles",
       "IvánGarcía",
@@ -817,7 +817,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 51,
     "kind": "PYQ",
-    "question": "Amanrows1kmin10minutes,alongthestreamand1kmin 20 minutes againstthestream. Thespeed ofthestream is",
+    "question": "A man rows 1 km in 10 minutes, along the stream and 1 km in 20 minutes against the stream. The speed of the stream is",
     "options": [
       "1km/hr",
       "1.5km/hr",
@@ -833,7 +833,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 52,
     "kind": "PYQ",
-    "question": "10 years agotheaverageageof a familyof4 members was 24years.Nowtwomorebabieswerebornwith agedifference of2 yearsand averageageofthe family isstill 24. What is the present age of the youngest child?",
+    "question": "10 years ago the average age of a family of 4 members was 24 years. Now two more babies were born with age difference of 2 years and average age of the family is still 24. What is the present age of the youngest child?",
     "options": [
       "4 years",
       "6 years",
@@ -849,7 +849,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 53,
     "kind": "PYQ",
-    "question": "3 years back theaverageageof a familyof 4 members was 24 years. Ababy having been born, the average age of the familyis still same. What is the present age of thebaby?",
+    "question": "3 years back the average age of a family of 4 members was 24 years. A baby having been born, the average age of the family is still same. What is the present age of the baby?",
     "options": [
       "14 years",
       "16 years",
@@ -865,7 +865,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 54,
     "kind": "PYQ",
-    "question": "IfA/B=4/3thenwhatisthevalueof(9A–3B)/(9A+3B)is",
+    "question": "If A/B=4/3 then what is the value of (9A–3B)/(9A+3B)is",
     "options": [
       "3/5",
       "5/3",
@@ -881,7 +881,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 55,
     "kind": "PYQ",
-    "question": "The speed of a boat in standing water is 8 km/hr and the speedofthestreamis2km/hr.Ifboattakes3hr12minutesto a place and come back, then what is the distance?",
+    "question": "The speed of a boat in standing water is 8 km/hr and the speed of the stream is 2 km/hr. If boat takes 3 hr 12 minutes to a place and come back, then what is the distance?",
     "options": [
       "14km",
       "10km",
@@ -897,7 +897,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 56,
     "kind": "PYQ",
-    "question": "Atrain 110mlongrunningatthespeedof60km/hr,howlong it will taketocrossa man running in the oppositedirection atthespeedif10km/hr.",
+    "question": "A train 110 m long running at the speed of 60 km/hr, how long it will take to cross a man running in the opposite direction at the speed if 10 km/hr.",
     "options": [
       "6 seconds",
       "8 seconds",
@@ -913,7 +913,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 57,
     "kind": "PYQ",
-    "question": "If a sum of money placed at compound interest doubles itselfin4years,Inhowmanyyearswillitamountto4times?",
+    "question": "If a sum of money placed at compound interest doubles itself in 4 years, In how many years will it amount to 4 times?",
     "options": [
       "6",
       "8",
@@ -929,7 +929,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 58,
     "kind": "PYQ",
-    "question": "Amanbought240chocolatesat 9perdozen.Ifhesoldallof them at ` 1 each, what was his loss or gain percent?",
+    "question": "A man bought 240 chocolates at 9 per dozen. If he sold all of them at ` 1 each, what was his loss or gain percent?",
     "options": [
       "1 33 % 3",
       "25%",
@@ -945,7 +945,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 59,
     "kind": "PYQ",
-    "question": "Ashopkeeper soldtwoarticlesat `12000each. Onesoldat a loss of 25% and another one at a gain 20%. What is net total loss and gain?",
+    "question": "A shopkeeper sold two articles at `12000 each. One sold at a loss of 25% and another one at a gain 20%. What is net total loss and gain?",
     "options": [
       "4%",
       "8.5%",
@@ -977,7 +977,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 61,
     "kind": "PYQ",
-    "question": "In an election between twocandidates, Bikugot 55%votes of the total valid votes, 25% of the votes were declared invalid. Iftotal populations ofthevillagewere 6000. Find the valid votes that Mahtre got, was",
+    "question": "In an election between two candidates, Biku got 55% votes of the total valid votes, 25% of the votes were declared invalid. If total populations of the village were 6000. Find the valid votes that Mahtre got, was",
     "options": [
       "1575",
       "2025",
@@ -993,7 +993,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 62,
     "kind": "PYQ",
-    "question": "If 30% of a number is subtracted from 91 gives the same number,findthenumber.",
+    "question": "If 30% of a number is subtracted from 91 gives the same number, find the number.",
     "options": [
       "80",
       "90",
@@ -1009,7 +1009,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 63,
     "kind": "PYQ",
-    "question": "If 50% ofa number is added to 84 gives the same number, what is thenumber?",
+    "question": "If 50% of a number is added to 84 gives the same number, what is the number?",
     "options": [
       "178",
       "174",
@@ -1025,7 +1025,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 64,
     "kind": "PYQ",
-    "question": "If381Aisdivisibleby9,whatistheleastnaturalnumberA?",
+    "question": "If 381 A is divisible by 9, what is the least natural number A?",
     "options": [
       "6",
       "1",
@@ -1057,7 +1057,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 66,
     "kind": "PYQ",
-    "question": "Ineachof thefollowingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Cow",
       "Hen",
@@ -1073,7 +1073,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 67,
     "kind": "PYQ",
-    "question": "Ineachof thefollowingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Chennai",
       "Hyderabad",
@@ -1089,7 +1089,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 68,
     "kind": "PYQ",
-    "question": "Ineachof thefollowingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Red",
       "Yellow",
@@ -1105,7 +1105,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 69,
     "kind": "PYQ",
-    "question": "Ineachof thefollowingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Australia",
       "Asia",
@@ -1121,7 +1121,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 70,
     "kind": "PYQ",
-    "question": "Ineachof thefollowingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Assam",
       "Mizoram",
@@ -1137,7 +1137,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 71,
     "kind": "PYQ",
-    "question": "Coconut: Shell:Letter :?",
+    "question": "Coconut: Shell: Letter :?",
     "options": [
       "Envelope",
       "Post",
@@ -1153,7 +1153,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 72,
     "kind": "PYQ",
-    "question": "BismillaKhan:Clarinetist::BirjuMaharaj:?",
+    "question": "Bismilla Khan: Clarinetist:: Birju Maharaj:?",
     "options": [
       "Kathak",
       "Bharatnatayam",
@@ -1169,7 +1169,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 73,
     "kind": "PYQ",
-    "question": "678:U::456:?",
+    "question": "678: U::456:?",
     "options": [
       "P",
       "O",
@@ -1185,7 +1185,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 74,
     "kind": "PYQ",
-    "question": "CALL:ACLL::COOL:?",
+    "question": "CALL: ACLL:: COOL:?",
     "options": [
       "LOOC",
       "LCOO",
@@ -1201,7 +1201,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 75,
     "kind": "PYQ",
-    "question": "Punjab:Chandigarh ::Assam",
+    "question": "Punjab: Chandigarh :: Assam",
     "options": [
       "Dispur",
       "Guwahati",
@@ -1217,7 +1217,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 76,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
     "options": [
       "A",
       "B",
@@ -1233,7 +1233,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 77,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
     "options": [
       "A",
       "B",
@@ -1249,7 +1249,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 78,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
     "options": [
       "A",
       "B",
@@ -1265,7 +1265,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 79,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
     "options": [
       "A",
       "B",
@@ -1281,7 +1281,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 80,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures: (1) (2) (3) (4) (5)",
     "options": [
       "A",
       "B",
@@ -1297,7 +1297,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 81,
     "kind": "PYQ",
-    "question": "Selectasuitablefigurefromthefour alternativesthatwould completethefigurematrix.",
+    "question": "Select a suitable figure from the four alternatives that would complete the figure matrix.",
     "options": [
       "A",
       "B",
@@ -1313,7 +1313,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 82,
     "kind": "PYQ",
-    "question": "Selectasuitablefigurefromthefour alternativesthatwould completethefigurematrix.",
+    "question": "Select a suitable figure from the four alternatives that would complete the figure matrix.",
     "options": [
       "A",
       "B",
@@ -1329,7 +1329,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 83,
     "kind": "PYQ",
-    "question": "Selectasuitablefigurefromthefour alternativesthatwould completethefigurematrix.",
+    "question": "Select a suitable figure from the four alternatives that would complete the figure matrix.",
     "options": [
       "A",
       "B",
@@ -1345,7 +1345,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 84,
     "kind": "PYQ",
-    "question": "Selectasuitablefigurefromthefour alternativesthatwould completethefigurematrix. (a) (b) (c) (d) GP_4201 Solved Paper 2017- I 2017-I-5 85. Selectasuitablefigurefromthefour alternativesthatwould completethefigurematrix.",
+    "question": "Select a suitable figure from the four alternatives that would complete the figure matrix. (a) (b) (c) (d) GP_4201 Solved Paper 2017- I 2017-I-5 85. Select a suitable figure from the four alternatives that would complete the figure matrix.",
     "options": [
       "A",
       "B",
@@ -1361,7 +1361,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 85,
     "kind": "PYQ",
-    "question": "Selectasuitablefigurefromthefour alternativesthatwould completethefigurematrix.",
+    "question": "Select a suitable figure from the four alternatives that would complete the figure matrix.",
     "options": [
       "A",
       "B",
@@ -1377,7 +1377,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 86,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -1393,7 +1393,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 87,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -1409,7 +1409,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 88,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -1425,7 +1425,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 89,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -1441,7 +1441,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 90,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -1457,7 +1457,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 91,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Travelers, Train and Bus?",
+    "question": "Which of the following diagrams indicates the best relation between Travelers, Train and Bus?",
     "options": [
       "A",
       "B",
@@ -1473,7 +1473,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 92,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Profit, Dividend and Bonus?",
+    "question": "Which of the following diagrams indicates the best relation between Profit, Dividend and Bonus?",
     "options": [
       "A",
       "B",
@@ -1489,7 +1489,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 93,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Women, Mothers and Engineers?",
+    "question": "Which of the following diagrams indicates the best relation between Women, Mothers and Engineers?",
     "options": [
       "A",
       "B",
@@ -1505,7 +1505,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 94,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation betweenAuthor, Lawyer andSinger?",
+    "question": "Which of the following diagrams indicates the best relation between Author, Lawyer and Singer?",
     "options": [
       "A",
       "B",
@@ -1521,7 +1521,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 95,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Judge,ThievesandCriminals?",
+    "question": "Which of the following diagrams indicates the best relation between Judge, Thievesand Criminals?",
     "options": [
       "A",
       "B",
@@ -1537,7 +1537,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 96,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -1553,7 +1553,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 97,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4) (a) (b) (c) (d) 2017-I-6 Solved Paper 2017- I 1. (a) Idiocy is a noun which means madness or extremely unusual behaviour. 3. (a) Passe is an adjective which means no longer fashionable or out of date. 2. (b) Harbingerisapersonorthingthatannouncesorsignals the approach of something. Omen also means a phenomenon that is believed toforetell thefuture. 4. (a) Theidiom \"Tohit the nail on head\" means tofind the correct answer ofsomething. 5. (d) The idiom \"Halycon days\" means a period of peace and happiness. 6. (c) Theidiom \"To keep the wolffrom the door\" means to have enough money to prevent hunger. 7. (a) Accreditation is a process of validation in which colleges, universities and other institutions of higher learningareevaluated. 8. (d) Vicariousmeansexperiencedintheimaginationthrough the feelings or actions of another person. 9. (a) Abbreviate is a verb which means to put shorten a word,phrase or text. 10. (d) Acquaintance is a noun which means to have knowledgeor experienceofsomething. 11. (d) Mentality of a nation is reflected by the historical experienceofthatnation. For better relation,countries shouldunderstandoneanother'shistoricalexperience and resulting mentality. ANSWERS & SOLUTIONS 1 (a) 11 (d) 21 (c) 31 (d) 41 (a) 51 (b) 61 (b) 71 (a) 81 (d) 91 (c) 2 (a) 12 (c) 22 (c) 32 (a) 42 (a) 52 (c) 62 (c) 72 (a) 82 (b) 92 (b) 3 (b) 13 (d) 23 (a) 33 (b) 43 (a) 53 (c) 63 (c) 73 (b) 83 (c) 93 (a) 4 (a) 14 (d) 24 (a) 34 (a) 44 (a) 54 (a) 64 (a) 74 (d) 84 (c) 94 (b) 5 (d) 15 (a) 25 (a) 35 (d) 45 (b) 55 (d) 65 (a) 75 (a) 85 (b) 95 (b) 6 (c) 16 (a) 26 (b) 36 (a) 46 (c) 56 (a) 66 (d) 76 (c) 86 (a) 96 (c) 7 (a) 17 (d) 27 (c) 37 (a) 47 (a) 57 (b) 67 (c) 77 (d) 87 (c) 97 (a) 8 (d) 18 (b) 28 (c) 38 (c) 48 (c) 58 (a) 68 (b) 78 (d) 88 (d) 98 (b) 9 (a) 19 (d) 29 (a) 39 (c) 49 (b) 59 (d) 69 (d) 79 (c) 89 (b) 99 (c) 10 (d) 20 (a) 30 (b) 40 (c) 50 (c) 60 (a) 70 (c) 80 (b) 90 (a) 100 (a) ANSWER KEY 12. (c) According to the author, his countrymen should have a better understanding of other nations. Better understandingavertspoliticaltensionbetweennations and promotepeaceful atmosphere. 13. (d) There will always be need for understanding between nations for better relations. 14. (d) Amending means to make changes for improvement and debasemeans degrade in valueor quality. 15. (a) Entanglemeans twisted, oppositetothe word untwist. 16. (a) In 1776, the Continental Congress formally declared the name of the new nation to be the \"United States\" ofAmerica,replacingtheterm\"UnitedColonies,\"which hadbeen in generaluse.Americas isthetermusedfor the continents of North and South America. Turtle Islands is a group of seven islands in the province of Tawi-TawiintheSouthernPhilippines. 17. (d) Din-i-Ilahiwas foundedbyMughal emperorAkbar in 1582AD, intending tomergethebest elements ofthe religions of his empire. Bahaullah was the founder of the Bahai faith. There is no known founder of Shintoism.Lao-TzuwasaChinesephilosophercredited with founding the philosophical system ofTaoism. 18. (b) Dalbir Singh served as the Chief of the Indian Army from1August2014to31December2016.Current Army ChiefisBipinRawat(31December2016-present).Other formerchiefswereBikramSingh(1June2012-31July 2014)andVKSingh(1April 2010-31May2012). 98. SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4) (a) (b) (c) (d) 99. SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4) (a) (b) (c) (d) 100. SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4) (a) (b) (c) (d) 2017-I-6 Solved Paper 2017- I 1. (a) Idiocy is a noun which means madness or extremely unusual behaviour. 3. (a) Passe is an adjective which means no longer fashionable or out of date. 2. (b) Harbingerisapersonorthingthatannouncesorsignals the approach of something. Omen also means a phenomenon that is believed to foretell the future. 4. (a) The idiom \"To hit the nail on head\" means to find the correct answer of something. 5. (d) The idiom \"Halycon days\" means a period of peace and happiness. 6. (c) The idiom \"To keep the wolf from the door\" means to have enough money to prevent hunger. 7. (a) Accreditation is a process of validation in which colleges, universities and other institutions of higher learning a reevaluated. 8. (d) Vicariousmeansexperiencedintheimaginationthrough the feelings or actions of another person. 9. (a) Abbreviate is a verb which means to put shorten a word, phrase or text. 10. (d) Acquaintance is a noun which means to have knowledge or experience of something. 11. (d) Mentality of a nation is reflected by the historical experience of that nation. For better relation, countries should understand one another'shistoricalexperience and resulting mentality. ANSWERS & SOLUTIONS 1 (a) 11 (d) 21 (c) 31 (d) 41 (a) 51 (b) 61 (b) 71 (a) 81 (d) 91 (c) 2 (a) 12 (c) 22 (c) 32 (a) 42 (a) 52 (c) 62 (c) 72 (a) 82 (b) 92 (b) 3 (b) 13 (d) 23 (a) 33 (b) 43 (a) 53 (c) 63 (c) 73 (b) 83 (c) 93 (a) 4 (a) 14 (d) 24 (a) 34 (a) 44 (a) 54 (a) 64 (a) 74 (d) 84 (c) 94 (b) 5 (d) 15 (a) 25 (a) 35 (d) 45 (b) 55 (d) 65 (a) 75 (a) 85 (b) 95 (b) 6 (c) 16 (a) 26 (b) 36 (a) 46 (c) 56 (a) 66 (d) 76 (c) 86 (a) 96 (c) 7 (a) 17 (d) 27 (c) 37 (a) 47 (a) 57 (b) 67 (c) 77 (d) 87 (c) 97 (a) 8 (d) 18 (b) 28 (c) 38 (c) 48 (c) 58 (a) 68 (b) 78 (d) 88 (d) 98 (b) 9 (a) 19 (d) 29 (a) 39 (c) 49 (b) 59 (d) 69 (d) 79 (c) 89 (b) 99 (c) 10 (d) 20 (a) 30 (b) 40 (c) 50 (c) 60 (a) 70 (c) 80 (b) 90 (a) 100 (a) ANSWER KEY 12. (c) According to the author, his countrymen should have a better understanding of other nations. Better understandingavertspoliticaltensionbetweennations and promotepeaceful atmosphere. 13. (d) There will always be need for understanding between nations for better relations. 14. (d) Amending means to make changes for improvement and debasemeans degrade in value or quality. 15. (a) Entanglemeans twisted, opposite to the word untwist. 16. (a) In 1776, the Continental Congress formally declared the name of the new nation to be the \"United States\" of America, replacing the term\"United Colonies,\"which had been in general use. Americas is the term used for the continents of North and South America. Turtle Islands is a group of seven islands in the province of Tawi-Tawiinthe Southern Philippines. 17. (d) Din-i-Ilahiwas founded by Mughal emperor Akbar in 1582 AD, intending to merge the best elements of the religions of his empire. Bahaullah was the founder of the Bahai faith. There is no known founder of Shintoism. Lao-Tzuwasa Chinesephilosophercredited with founding the philosophical system of Taoism. 18. (b) Dalbir Singh served as the Chief of the Indian Army from 1 August 2014 to 31 December 2016.Current Army Chief is Bipin Rawat (31 December 2016-present).Other former chiefs were Bikram Singh (1 June 2012-31 July 2014)and VK Singh (1 April 2010-31 May 2012). 98. Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4) (a) (b) (c) (d) 99. Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4) (a) (b) (c) (d) 100. Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -1569,7 +1569,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 98,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -1585,7 +1585,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 99,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -1601,7 +1601,7 @@ const questionSet1: AfcatQuestion[] = [
     "source": "2017 I",
     "number": 100,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -1699,7 +1699,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 6,
     "kind": "PYQ",
-    "question": "Aman ofstraw",
+    "question": "A man of straw",
     "options": [
       "Aman with nomeans",
       "Agenerous man",
@@ -1715,7 +1715,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 7,
     "kind": "PYQ",
-    "question": "Tocatch a tartar",
+    "question": "To catch a tartar",
     "options": [
       "To catch a dangerous person",
       "Tomeet with disaster",
@@ -1731,7 +1731,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 8,
     "kind": "PYQ",
-    "question": "Tohave an axetogrind",
+    "question": "To have an axe to grind",
     "options": [
       "To have a strong personal opinion",
       "To fail to arouse interest",
@@ -1763,7 +1763,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 10,
     "kind": "PYQ",
-    "question": "Togo tothe wall",
+    "question": "Togo to the wall",
     "options": [
       "Tobe ruined",
       "To be idle",
@@ -1779,7 +1779,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 11,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Varmillion",
       "Vermillion",
@@ -1795,7 +1795,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 12,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Scraptorium",
       "Scriptorium",
@@ -1811,7 +1811,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 13,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Thisaurus",
       "Thaesaurus",
@@ -1827,7 +1827,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 14,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Ultterior",
       "Ultereor",
@@ -1843,7 +1843,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 15,
     "kind": "PYQ",
-    "question": "Choosethecorrectly speltword:",
+    "question": "Choose the correctly spelt word:",
     "options": [
       "Reconnaissence",
       "Reconnaisance",
@@ -1891,7 +1891,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 18,
     "kind": "PYQ",
-    "question": "India's perception towards USSRwas always",
+    "question": "India's perception towards USS Rwas always",
     "options": [
       "Negative",
       "Counter-reactionary",
@@ -2019,7 +2019,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 26,
     "kind": "PYQ",
-    "question": "WhereisLothal,aprominentcityoftheancientIndusValley Civilization,located?",
+    "question": "Where is Lothal, a prominent city of the ancient Ind us Valley Civilization, located?",
     "options": [
       "Gujarat",
       "Rajasthan",
@@ -2035,7 +2035,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 27,
     "kind": "PYQ",
-    "question": "Which of the following films won Oscar in the best film categoryin 2017?",
+    "question": "Which of the following films won Oscar in the best film category in 2017?",
     "options": [
       "Moonlight",
       "CaptainFantastic",
@@ -2051,7 +2051,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 28,
     "kind": "PYQ",
-    "question": "Whichnavyshipwasdecommissioned in 2017?",
+    "question": "Which navy ship was decommissioned in 2017?",
     "options": [
       "INSTarangini",
       "INSVMhadei",
@@ -2099,7 +2099,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 31,
     "kind": "PYQ",
-    "question": "Which cityisthecapital ofUzbekistan?",
+    "question": "Which city is the capital of Uzbekistan?",
     "options": [
       "Hanoi",
       "Ankara",
@@ -2131,7 +2131,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 33,
     "kind": "PYQ",
-    "question": "Who was the Defence Minister of India during the Indo- ChinaWar of1962?",
+    "question": "Who was the Defence Minister of India during the Indo- China War of 1962?",
     "options": [
       "RNThapar",
       "GovindBallabh Pant",
@@ -2163,7 +2163,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 35,
     "kind": "PYQ",
-    "question": "Thelongest ship canal in theworld isthe",
+    "question": "The longest ship canal in the world is the",
     "options": [
       "St.LaurenceSeaway(USAandCanada)",
       "Suez canal, Egypt",
@@ -2179,7 +2179,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 36,
     "kind": "PYQ",
-    "question": "Indiawon itsfirst Olympichockeygold in-",
+    "question": "Indiawon its first Olympichockeygold in-",
     "options": [
       "1928",
       "1932",
@@ -2195,7 +2195,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 37,
     "kind": "PYQ",
-    "question": "Guwahati High Court isthe judicatureof",
+    "question": "Guwahati High Court is the judicature of",
     "options": [
       "Nagaland",
       "ArunachalPradesh",
@@ -2211,7 +2211,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 38,
     "kind": "PYQ",
-    "question": "FilmandTVinstituteofIndiaislocatedat",
+    "question": "Filmand T Vinstituteof Indiaislocatedat",
     "options": [
       "Pune",
       "Rajkot",
@@ -2243,7 +2243,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 40,
     "kind": "PYQ",
-    "question": "JeevMilkha Singh is associated with which sports?",
+    "question": "Jeev Milkha Singh is associated with which sports?",
     "options": [
       "Volleyball",
       "Golf",
@@ -2259,7 +2259,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 41,
     "kind": "PYQ",
-    "question": "MichaelFerreira isrelated towhich sports?",
+    "question": "Michael Ferreira is related to which sports?",
     "options": [
       "Carracing",
       "Badminton",
@@ -2275,7 +2275,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 42,
     "kind": "PYQ",
-    "question": "WhereisheadquarterofWorldHealth Organization(WHO) located?",
+    "question": "Where is headquarter of World Health Organization (WHO) located?",
     "options": [
       "Hague",
       "Washington",
@@ -2291,7 +2291,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 43,
     "kind": "PYQ",
-    "question": "Whowasnamed icecricketer oftheyear 2016?",
+    "question": "Who was named ice cricketer of the year 2016?",
     "options": [
       "ViraatKohli",
       "RavichandranAshwin",
@@ -2307,7 +2307,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 44,
     "kind": "PYQ",
-    "question": "Which of the following states won Vijay Hazare Trophy 2016-17? (a) TamilNadu (b) West Bengal (c) Kerala (d) Delhi GP_4201 Solved Paper 2017- II 2017-II -3 45. Bharatanatyam is theclassical dance ofwhich state? (a) Kerala (b) Andhra Pradesh (c) TamilNadu (d) Karnataka 46. Whowasthe IndianAir Chiefin November2016? (a) BirenderSingh Dhanoa (b) ArupRaha (c) AnilKumarBrowne (d) PradeepVasant Naik 47. KeoladeoNational Park islocated in which state? (a) Punjab (b) TamilNadu (c) Rajasthan (d) Karnataka 48. Whowon theNobelPeacePrizein 2016? (a) Juan Manuel Santos (b) InternationalCampaign toAbolish NuclearWeapons (c) TunisianNationalDialogueQuartet (d) MalalaYousafzai 49. Onwhich rivertheBagliharDamisbuilt? (a) Brahmaputra (b) Ganga (c) Chenab (d) Godavari 50. Thefirst meeting of Indian National Congress was held at whichplace? (a) Bombay (b) Delhi (c) Nagpur (d) Ahemdabad 51. A man whose speed is 4.5 kmph in still water rows to a certain upstream point and back to the starting point in a riverwhich flowsat1.5kmph,findhisaveragespeedforthe total journey? (a) 8kmph (b) 4kmph (c) 2kmph (d) 10kmph 52. Theratioofthe number ofboysand girls in a school is 3:2. If 20% of the boys and 30% of the girls are scholarship holders, the percentage of the students who are not scholarship holders is: (a) 80 (b) 72 (c) 58 (d) 76 53. Aisthriceasefficientasworkman asBandthereforeisable to finish a job in 40 days less than B to complete a work. Working together, theycan doit in: (a) 15 days (b) 18 days (c) 24 days (d) 12 days 54. Atrainmovingatacoverarateof90kmph. Crossesatunnel in 36 seconds. and other train which is 100 metres shorter moving ata cover a rateof 45 kmph. Howmuch timewillit take to go through the tunnel? (a) 54 seconds (b) 64 seconds (c) 50 seconds (d) 58 seconds 55. AandBtogethercan completeapieceofworkin 12days,B andCcan doitin 15 daysandAand Ccan doit in 20days. A, Band C together can complete it in (a) 12 days (b) 16 days (c) 10 days (d) 8 days 56. If a number exceeds 40% of itself by 56, then what is the number? (a) 150 (b) 130 (c) 160 (d) 140 57. Average weight of 15 students increased by 1.5 kg when oneperson of40kgisreplaced byanewman. Then weight ofthenewman is (a) 62.5kg (b) 58.5kg (c) 72.5kg (d) 54.5kg 58. AveragetemperatureofTuesdaytoThursdaywas38degree celsiusandthatWednesdaytoFridaywas37degreecelsius. If the temperature on Friday was 39 degree celsius. The temperature on Tuesday was? (a) 38 degreecelsius (b) 36 degreecelsius (c) 42 degreecelsius (d) 39 degreecelsius 59. Ashopkeepersell awatch forRs. 575andmakesa profitof 15%, hesellsadifferentwatch at alossof10%. Over all,he neither gains nor loses. What is cost price of the second watch? (a) 550 (b) 625 (c) 650 (d) 675 60. A men spend 1/3 of his income on food,1/4 of the rest on rent and 1/5 ofthereston clothes. Hestill has Rs.1760 left withhim.Findhisincome? (a) 4400 (b) 4200 (c) 4800 (d) 5200 61. A cloth merchant says that due to slump in the market, he sells the cloth at 10% loss but he uses a false meter scale and actuallygains 15%.Findthe actuallength ofthe scale. (a) 78.25cm (b) 75cm (c) 85cm (d) 72.25cm 62. Twonumber areintheratio12:13. If20 issubtractedfrom each, the new numbers are in the ratio 2 : 3. The smaller numberis: (a) 26 (b) 24 (c) 32 (d) 28 63. A train passes a man standingon a platform in 10 sec. and passesthe platform in 22sec. completely. Ifthe platform is 150meters long, howlong is thetrain? (a) 125m (b) 115m (c) 135m (d) 145m 64. If1/5th tankisfullandif22litresfuelpouredinit,then3/4th tank is full. Find thecapacityoftank? (a) 40litres (b) 35litres (c) 50litres (d) 45litres 65. A person distributes his pens among four friends A, B, C andDin theratio1/3:1/4: 1/5:1/6.What istheminimum number of pens that the person should have ? (a) 57 (b) 48 (c) 62 (d) 38 66. A sumis lent at simpleinterest at a certain rate for 4 years. Had itbeen put at 3%morerate, it wouldhaveearned `78 more.Findthesum?",
+    "question": "Which of the following states won Vijay Hazare Trophy 2016-17? (a) Tamil Nadu (b) West Bengal (c) Kerala (d) Delhi GP_4201 Solved Paper 2017- II 2017-II -3 45. Bharatanatyam is the classical dance of which state? (a) Kerala (b) Andhra Pradesh (c) Tamil Nadu (d) Karnataka 46. Who was the Indian Air Chief in November 2016? (a) Birender Singh Dhanoa (b) Arup Raha (c) Anil Kumar Browne (d) Pradeep Vasant Naik 47. Keoladeo National Park is located in which state? (a) Punjab (b) Tamil Nadu (c) Rajasthan (d) Karnataka 48. Who won the Nobel Peace Prizein 2016? (a) Juan Manuel Santos (b) International Campaign to Abolish Nuclear Weapons (c) Tunisian National Dialogue Quartet (d) Malala Yousafzai 49. On which river the Baglihar Damisbuilt? (a) Brahmaputra (b) Ganga (c) Chenab (d) Godavari 50. The first meeting of Indian National Congress was held at which place? (a) Bombay (b) Delhi (c) Nagpur (d) Ahemdabad 51. A man whose speed is 4.5 kmph in still water rows to a certain upstream point and back to the starting point in a river which flows at 1.5 kmph, find his average speed for the total journey? (a) 8 kmph (b) 4 kmph (c) 2 kmph (d) 10 kmph 52. The ratio of the number of boys and girls in a school is 3:2. If 20% of the boys and 30% of the girls are scholarship holders, the percentage of the students who are not scholarship holders is: (a) 80 (b) 72 (c) 58 (d) 76 53. A is thrice as efficient as workman as Bandthereforeisable to finish a job in 40 days less than B to complete a work. Working together, they can doit in: (a) 15 days (b) 18 days (c) 24 days (d) 12 days 54. A train moving at a cover a rate of 90 kmph. Crossesatunnel in 36 seconds. and other train which is 100 metres shorter moving at a cover a rate of 45 kmph. How much time will it take to go through the tunnel? (a) 54 seconds (b) 64 seconds (c) 50 seconds (d) 58 seconds 55. A and Btogethercan complete apiece of work in 12 days, B and Ccan doit in 15 days and A and Ccan doit in 20 days. A, Band C together can complete it in (a) 12 days (b) 16 days (c) 10 days (d) 8 days 56. If a number exceeds 40% of itself by 56, then what is the number? (a) 150 (b) 130 (c) 160 (d) 140 57. Average weight of 15 students increased by 1.5 kg when one person of 40 kgisreplaced by anew man. Then weight of the new man is (a) 62.5 kg (b) 58.5 kg (c) 72.5 kg (d) 54.5 kg 58. Average temperature of Tuesdayto Thursdaywas 38 degree celsiusandthat Wednesdayto Fridaywas 37 degreecelsius. If the temperature on Friday was 39 degree celsius. The temperature on Tuesday was? (a) 38 degreecelsius (b) 36 degreecelsius (c) 42 degreecelsius (d) 39 degreecelsius 59. A shopkeeper sell a watch for Rs. 575 and makes a profit of 15%, he sells a different watch at a loss of 10%. Over all, he neither gains nor loses. What is cost price of the second watch? (a) 550 (b) 625 (c) 650 (d) 675 60. A men spend 1/3 of his income on food,1/4 of the rest on rent and 1/5 ofthereston clothes. Hestill has Rs.1760 left with him. Find his income? (a) 4400 (b) 4200 (c) 4800 (d) 5200 61. A cloth merchant says that due to slump in the market, he sells the cloth at 10% loss but he uses a false meter scale and actuallygains 15%.Find the actuallength of the scale. (a) 78.25 cm (b) 75 cm (c) 85 cm (d) 72.25 cm 62. Twonumber a rein the ratio 12:13. If 20 is subtracted from each, the new numbers are in the ratio 2 : 3. The smaller number is: (a) 26 (b) 24 (c) 32 (d) 28 63. A train passes a man standing on a platform in 10 sec. and passes the platform in 22 sec. completely. If the platform is 150 meters long, how long is the train? (a) 125 m (b) 115 m (c) 135 m (d) 145 m 64. If 1/5 th tank is full and if 22 lit res fuel poured in it, then 3/4 th tank is full. Find the capacity of tank? (a) 40 litres (b) 35 litres (c) 50 litres (d) 45 litres 65. A person distributes his pens among four friends A, B, C and Din the ratio 1/3:1/4: 1/5:1/6.What is the minimum number of pens that the person should have ? (a) 57 (b) 48 (c) 62 (d) 38 66. A sum is lent at simple interest at a certain rate for 4 years. Had it been put at 3% more rate, it would have earned `78 more. Find the sum?",
     "options": [
       "750",
       "650",
@@ -2323,7 +2323,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 45,
     "kind": "PYQ",
-    "question": "Bharatanatyam is theclassical dance ofwhich state?",
+    "question": "Bharatanatyam is the classical dance of which state?",
     "options": [
       "Kerala",
       "Andhra Pradesh",
@@ -2339,7 +2339,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 46,
     "kind": "PYQ",
-    "question": "Whowasthe IndianAir Chiefin November2016?",
+    "question": "Who was the Indian Air Chief in November 2016?",
     "options": [
       "BirenderSingh Dhanoa",
       "ArupRaha",
@@ -2355,7 +2355,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 47,
     "kind": "PYQ",
-    "question": "KeoladeoNational Park islocated in which state?",
+    "question": "Keoladeo National Park is located in which state?",
     "options": [
       "Punjab",
       "TamilNadu",
@@ -2371,7 +2371,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 48,
     "kind": "PYQ",
-    "question": "Whowon theNobelPeacePrizein 2016?",
+    "question": "Who won the Nobel Peace Prizein 2016?",
     "options": [
       "Juan Manuel Santos",
       "InternationalCampaign toAbolish NuclearWeapons",
@@ -2387,7 +2387,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 49,
     "kind": "PYQ",
-    "question": "Onwhich rivertheBagliharDamisbuilt?",
+    "question": "On which river the Baglihar Damisbuilt?",
     "options": [
       "Brahmaputra",
       "Ganga",
@@ -2403,7 +2403,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 50,
     "kind": "PYQ",
-    "question": "Thefirst meeting of Indian National Congress was held at whichplace?",
+    "question": "The first meeting of Indian National Congress was held at which place?",
     "options": [
       "Bombay",
       "Delhi",
@@ -2419,7 +2419,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 51,
     "kind": "PYQ",
-    "question": "A man whose speed is 4.5 kmph in still water rows to a certain upstream point and back to the starting point in a riverwhich flowsat1.5kmph,findhisaveragespeedforthe total journey?",
+    "question": "A man whose speed is 4.5 kmph in still water rows to a certain upstream point and back to the starting point in a river which flows at 1.5 kmph, find his average speed for the total journey?",
     "options": [
       "8kmph",
       "4kmph",
@@ -2435,7 +2435,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 52,
     "kind": "PYQ",
-    "question": "Theratioofthe number ofboysand girls in a school is 3:2. If 20% of the boys and 30% of the girls are scholarship holders, the percentage of the students who are not scholarship holders is:",
+    "question": "The ratio of the number of boys and girls in a school is 3:2. If 20% of the boys and 30% of the girls are scholarship holders, the percentage of the students who are not scholarship holders is:",
     "options": [
       "80",
       "72",
@@ -2451,7 +2451,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 53,
     "kind": "PYQ",
-    "question": "Aisthriceasefficientasworkman asBandthereforeisable to finish a job in 40 days less than B to complete a work. Working together, theycan doit in:",
+    "question": "A is thrice as efficient as workman as Bandthereforeisable to finish a job in 40 days less than B to complete a work. Working together, they can doit in:",
     "options": [
       "15 days",
       "18 days",
@@ -2467,7 +2467,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 54,
     "kind": "PYQ",
-    "question": "Atrainmovingatacoverarateof90kmph. Crossesatunnel in 36 seconds. and other train which is 100 metres shorter moving ata cover a rateof 45 kmph. Howmuch timewillit take to go through the tunnel?",
+    "question": "A train moving at a cover a rate of 90 kmph. Crossesatunnel in 36 seconds. and other train which is 100 metres shorter moving at a cover a rate of 45 kmph. How much time will it take to go through the tunnel?",
     "options": [
       "54 seconds",
       "64 seconds",
@@ -2483,7 +2483,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 55,
     "kind": "PYQ",
-    "question": "AandBtogethercan completeapieceofworkin 12days,B andCcan doitin 15 daysandAand Ccan doit in 20days. A, Band C together can complete it in",
+    "question": "A and Btogethercan complete apiece of work in 12 days, B and Ccan doit in 15 days and A and Ccan doit in 20 days. A, Band C together can complete it in",
     "options": [
       "12 days",
       "16 days",
@@ -2515,7 +2515,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 57,
     "kind": "PYQ",
-    "question": "Average weight of 15 students increased by 1.5 kg when oneperson of40kgisreplaced byanewman. Then weight ofthenewman is",
+    "question": "Average weight of 15 students increased by 1.5 kg when one person of 40 kgisreplaced by anew man. Then weight of the new man is",
     "options": [
       "62.5kg",
       "58.5kg",
@@ -2531,7 +2531,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 58,
     "kind": "PYQ",
-    "question": "AveragetemperatureofTuesdaytoThursdaywas38degree celsiusandthatWednesdaytoFridaywas37degreecelsius. If the temperature on Friday was 39 degree celsius. The temperature on Tuesday was?",
+    "question": "Average temperature of Tuesdayto Thursdaywas 38 degree celsiusandthat Wednesdayto Fridaywas 37 degreecelsius. If the temperature on Friday was 39 degree celsius. The temperature on Tuesday was?",
     "options": [
       "38 degreecelsius",
       "36 degreecelsius",
@@ -2547,7 +2547,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 59,
     "kind": "PYQ",
-    "question": "Ashopkeepersell awatch forRs. 575andmakesa profitof 15%, hesellsadifferentwatch at alossof10%. Over all,he neither gains nor loses. What is cost price of the second watch?",
+    "question": "A shopkeeper sell a watch for Rs. 575 and makes a profit of 15%, he sells a different watch at a loss of 10%. Over all, he neither gains nor loses. What is cost price of the second watch?",
     "options": [
       "550",
       "625",
@@ -2563,7 +2563,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 60,
     "kind": "PYQ",
-    "question": "A men spend 1/3 of his income on food,1/4 of the rest on rent and 1/5 ofthereston clothes. Hestill has Rs.1760 left withhim.Findhisincome?",
+    "question": "A men spend 1/3 of his income on food,1/4 of the rest on rent and 1/5 ofthereston clothes. Hestill has Rs.1760 left with him. Find his income?",
     "options": [
       "4400",
       "4200",
@@ -2579,7 +2579,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 61,
     "kind": "PYQ",
-    "question": "A cloth merchant says that due to slump in the market, he sells the cloth at 10% loss but he uses a false meter scale and actuallygains 15%.Findthe actuallength ofthe scale.",
+    "question": "A cloth merchant says that due to slump in the market, he sells the cloth at 10% loss but he uses a false meter scale and actuallygains 15%.Find the actuallength of the scale.",
     "options": [
       "78.25cm",
       "75cm",
@@ -2595,7 +2595,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 62,
     "kind": "PYQ",
-    "question": "Twonumber areintheratio12:13. If20 issubtractedfrom each, the new numbers are in the ratio 2 : 3. The smaller numberis:",
+    "question": "Twonumber a rein the ratio 12:13. If 20 is subtracted from each, the new numbers are in the ratio 2 : 3. The smaller number is:",
     "options": [
       "26",
       "24",
@@ -2611,7 +2611,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 63,
     "kind": "PYQ",
-    "question": "A train passes a man standingon a platform in 10 sec. and passesthe platform in 22sec. completely. Ifthe platform is 150meters long, howlong is thetrain?",
+    "question": "A train passes a man standing on a platform in 10 sec. and passes the platform in 22 sec. completely. If the platform is 150 meters long, how long is the train?",
     "options": [
       "125m",
       "115m",
@@ -2627,7 +2627,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 64,
     "kind": "PYQ",
-    "question": "If1/5th tankisfullandif22litresfuelpouredinit,then3/4th tank is full. Find thecapacityoftank?",
+    "question": "If 1/5 th tank is full and if 22 lit res fuel poured in it, then 3/4 th tank is full. Find the capacity of tank?",
     "options": [
       "40litres",
       "35litres",
@@ -2643,7 +2643,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 65,
     "kind": "PYQ",
-    "question": "A person distributes his pens among four friends A, B, C andDin theratio1/3:1/4: 1/5:1/6.What istheminimum number of pens that the person should have ?",
+    "question": "A person distributes his pens among four friends A, B, C and Din the ratio 1/3:1/4: 1/5:1/6.What is the minimum number of pens that the person should have ?",
     "options": [
       "57",
       "48",
@@ -2659,7 +2659,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 66,
     "kind": "PYQ",
-    "question": "A sumis lent at simpleinterest at a certain rate for 4 years. Had itbeen put at 3%morerate, it wouldhaveearned `78 more.Findthesum?",
+    "question": "A sum is lent at simple interest at a certain rate for 4 years. Had it been put at 3% more rate, it would have earned `78 more. Find the sum?",
     "options": [
       "750",
       "650",
@@ -2691,7 +2691,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 68,
     "kind": "PYQ",
-    "question": "Ineachofthe followingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Parrot",
       "Bat",
@@ -2707,7 +2707,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 69,
     "kind": "PYQ",
-    "question": "Ineachofthe followingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Grapes",
       "Pomegranate",
@@ -2723,7 +2723,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 70,
     "kind": "PYQ",
-    "question": "Ineachofthe followingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "water",
       "pool",
@@ -2739,7 +2739,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 71,
     "kind": "PYQ",
-    "question": "Ineachofthe followingquestions, find the odd word /number/letters from the given alternatives.",
+    "question": "In each of the following questions, find the odd word /number/letters from the given alternatives.",
     "options": [
       "Eye",
       "Hand",
@@ -2755,7 +2755,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 72,
     "kind": "PYQ",
-    "question": "Editor:Magazine:?:?",
+    "question": "Editor: Magazine:?:?",
     "options": [
       "Novel:Writer",
       "Poem: Poet",
@@ -2771,7 +2771,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 73,
     "kind": "PYQ",
-    "question": "Taste :Tongue : :Walk : ?",
+    "question": "Taste : Tongue : : Walk : ?",
     "options": [
       "Pavement",
       "Crutch",
@@ -2787,7 +2787,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 74,
     "kind": "PYQ",
-    "question": "Chimney:Smoke::_____:____",
+    "question": "Chimney: Smoke::_____:____",
     "options": [
       "Gun:Bullet",
       "House : Roof",
@@ -2803,7 +2803,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 75,
     "kind": "PYQ",
-    "question": "DCGH:LKQP::FEJI:?",
+    "question": "DCGH: LKQP:: FEJI:?",
     "options": [
       "MLSR",
       "NMRQ",
@@ -2819,7 +2819,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 76,
     "kind": "PYQ",
-    "question": "Paw:Cat::Hoof:?",
+    "question": "Paw: Cat:: Hoof:?",
     "options": [
       "Lamb",
       "Elephant",
@@ -2835,7 +2835,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 77,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures:",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -2851,7 +2851,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 78,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures:",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -2867,7 +2867,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 79,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. ProblemFigures: AnswerFigures:",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -2883,7 +2883,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 80,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures:",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -2899,7 +2899,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 81,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhichwill continuethesameseriesasestablishedbythefiveProblem Figures. Problem Figures: Answer Figures:",
+    "question": "Select a figure from amongst the Answer Figureswhichwill continue the same series as established by the five Problem Figures. Problem Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -2915,7 +2915,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 82,
     "kind": "PYQ",
-    "question": "Identifythefigurethat completes thepattern.",
+    "question": "Identifythefigurethat completes the pattern.",
     "options": [
       "A",
       "B",
@@ -2931,7 +2931,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 83,
     "kind": "PYQ",
-    "question": "Identifythefigurethat completes thepattern.",
+    "question": "Identifythefigurethat completes the pattern.",
     "options": [
       "A",
       "B",
@@ -2947,7 +2947,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 84,
     "kind": "PYQ",
-    "question": "Identifythefigurethat completes thepattern.",
+    "question": "Identifythefigurethat completes the pattern.",
     "options": [
       "A",
       "B",
@@ -2963,7 +2963,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 85,
     "kind": "PYQ",
-    "question": "Identifythefigurethat completes thepattern.",
+    "question": "Identifythefigurethat completes the pattern.",
     "options": [
       "A",
       "B",
@@ -2979,7 +2979,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 86,
     "kind": "PYQ",
-    "question": "Identifythefigurethat completes thepattern.",
+    "question": "Identifythefigurethat completes the pattern.",
     "options": [
       "A",
       "B",
@@ -2995,7 +2995,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 87,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest. (a) (b) (c) (d) GP_4201 Solved Paper 2017- II 2017-II -5 88. Choosethefigure which is different from therest. (a) (b) (c) (d) 89. Choosethefigure which is different from therest. (a) (b) (c) (d) 90. Choosethefigure which is different from therest. (a) (b) (c) (d) 91. Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest. (a) (b) (c) (d) GP_4201 Solved Paper 2017- II 2017-II -5 88. Choose the figure which is different from the rest. (a) (b) (c) (d) 89. Choose the figure which is different from the rest. (a) (b) (c) (d) 90. Choose the figure which is different from the rest. (a) (b) (c) (d) 91. Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -3011,7 +3011,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 88,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -3027,7 +3027,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 89,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -3043,7 +3043,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 90,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -3059,7 +3059,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 91,
     "kind": "PYQ",
-    "question": "Choosethefigure which is different from therest.",
+    "question": "Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -3075,7 +3075,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 92,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between India, Haryana andWorld ?",
+    "question": "Which of the following diagrams indicates the best relation between India, Haryana and World ?",
     "options": [
       "A",
       "B",
@@ -3091,7 +3091,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 93,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Pigeon, Bird and Dog?",
+    "question": "Which of the following diagrams indicates the best relation between Pigeon, Bird and Dog?",
     "options": [
       "A",
       "B",
@@ -3107,7 +3107,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 94,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Earth, Sea andSun ?",
+    "question": "Which of the following diagrams indicates the best relation between Earth, Sea and Sun ?",
     "options": [
       "A",
       "B",
@@ -3123,7 +3123,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 95,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Hockey, Footballand Cricket ?",
+    "question": "Which of the following diagrams indicates the best relation between Hockey, Footballand Cricket ?",
     "options": [
       "A",
       "B",
@@ -3139,7 +3139,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 96,
     "kind": "PYQ",
-    "question": "Which ofthe following diagramsindicatesthebestrelation between Iron, Leadand Nitrogen?",
+    "question": "Which of the following diagrams indicates the best relation between Iron, Leadand Nitrogen?",
     "options": [
       "A",
       "B",
@@ -3155,7 +3155,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 97,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -3171,7 +3171,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 98,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -3187,7 +3187,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 99,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -3203,7 +3203,7 @@ const questionSet2: AfcatQuestion[] = [
     "source": "2017 II",
     "number": 100,
     "kind": "PYQ",
-    "question": "SelectasuitablefigurefromtheAnswer Figuresthatwould replacethequestion mark(?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
+    "question": "Select a suitable figure from the Answer Figuresthatwould replace the question mark (?). Problem Figures: Answer Figures: (1) (2) (3) (4)",
     "options": [
       "A",
       "B",
@@ -3253,7 +3253,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 3,
     "kind": "PYQ",
-    "question": "Theyyam is a tradition of which state?",
+    "question": "They yam is a tradition of which state?",
     "options": [
       "TamilNadu",
       "Karnataka",
@@ -3269,7 +3269,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 4,
     "kind": "PYQ",
-    "question": "Howmanyhurdlesaretherein 400mrace?",
+    "question": "How many hurdles are therein 400 mrace?",
     "options": [
       "6",
       "8",
@@ -3285,7 +3285,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 5,
     "kind": "PYQ",
-    "question": "In which twoyears wereAsian gamesheld in India?",
+    "question": "In which two years were Asian games held in India?",
     "options": [
       "1951,1982",
       "1982,2011",
@@ -3333,7 +3333,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 8,
     "kind": "PYQ",
-    "question": "HowmanycountriesarethereinAsia?",
+    "question": "How many countries are therein Asia?",
     "options": [
       "26",
       "39",
@@ -3349,7 +3349,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 9,
     "kind": "PYQ",
-    "question": "What isthe nameoffirst artificial satelliteofUSA?",
+    "question": "What is the name of first artificial satellite of USA?",
     "options": [
       "Explorer1",
       "Discovery",
@@ -3381,7 +3381,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 11,
     "kind": "PYQ",
-    "question": "Who is theauthor of 'India divided'?",
+    "question": "Who is the author of 'India divided'?",
     "options": [
       "JawaharLalNehru",
       "ShashiTharoor",
@@ -3413,7 +3413,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 13,
     "kind": "PYQ",
-    "question": "Which Indian made thenational record in long jump?",
+    "question": "Which Indian made the national record in long jump?",
     "options": [
       "AnkitSharma",
       "DevendraJhajharia",
@@ -3429,7 +3429,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 14,
     "kind": "PYQ",
-    "question": "Whereis NATO headquarter located?",
+    "question": "Where is NATO headquarter located?",
     "options": [
       "Ottawa, Canada",
       "Maxicocity, Mexico",
@@ -3525,7 +3525,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 20,
     "kind": "PYQ",
-    "question": "In which year was the first FIFAworld cup held?",
+    "question": "In which year was the first FIF A world cup held?",
     "options": [
       "1931",
       "1930",
@@ -3541,7 +3541,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 21,
     "kind": "PYQ",
-    "question": "Guwahati is on thebank of which river?",
+    "question": "Guwahati is on the bank of which river?",
     "options": [
       "Ganga",
       "Barak",
@@ -3557,7 +3557,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 22,
     "kind": "PYQ",
-    "question": "WhowastheGovernor GeneralofIndiaduringformationof Indian National Congress?",
+    "question": "Who was the Governor Generalof Indiaduringformationof Indian National Congress?",
     "options": [
       "Lord Dufferin",
       "Lord Mountbattern",
@@ -3573,7 +3573,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 23,
     "kind": "PYQ",
-    "question": "Who is theauthor of'Sleeping ofJupiter'?",
+    "question": "Who is the author of'Sleeping of Jupiter'?",
     "options": [
       "JhumpaLahiri",
       "Anuradha Roy",
@@ -3605,7 +3605,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 25,
     "kind": "PYQ",
-    "question": "In 1954 which French settlementsjoined toIndia?",
+    "question": "In 1954 which French settlements joined to India?",
     "options": [
       "Pondicherry",
       "Dutch",
@@ -3621,7 +3621,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 26,
     "kind": "PYQ",
-    "question": "Thesumoftwonumbersis36andtheirH.C.FandL.C.M.are 3 and 105 respectively. The sum of the reciprocals of two numbersis",
+    "question": "The sum of two numbers is 36 and their H.C.Fand L.C.M.are 3 and 105 respectively. The sum of the reciprocals of two numbers is",
     "options": [
       "2 35",
       "3 25",
@@ -3637,7 +3637,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 27,
     "kind": "PYQ",
-    "question": "A teacher wants toarrangehis studentsin an equal number ofrowsandcolumns.Ifthereare1369students,thenumber of students in the last row are",
+    "question": "A teacher wants to arrange his students in an equal number of rows and columns. If there are 1369 students, the number of students in the last row are",
     "options": [
       "37",
       "33",
@@ -3653,7 +3653,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 28,
     "kind": "PYQ",
-    "question": "Afarmer divides hisherdofn cowsamonghisfour sons, so that the first son gets one–half the herd, the second one– fourth, thethird son 1 5 and thefourth son 7 cows. Then the value of n is",
+    "question": "A farmer divides hisherdofn cows among his four sons, so that the first son gets one–half the herd, the second one– fourth, the third son 1 5 and the fourth son 7 cows. Then the value of n is",
     "options": [
       "240",
       "100",
@@ -3669,7 +3669,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 29,
     "kind": "PYQ",
-    "question": "If 2x – 1 6, 2x = then thevalueof 2 2 1 x 16x + is",
+    "question": "If 2 x – 1 6, 2 x = then the value of 2 2 1 x 16 x + is",
     "options": [
       "19 2",
       "17 2",
@@ -3685,7 +3685,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 30,
     "kind": "PYQ",
-    "question": "Ona journeyacrossKolkata,a taxiaverages50km per hour for50%ofthedistance.40 kmper hour for40%ofit and20 km per hour for the remaining. The average speed in km/ hour, for thewholejourneyis :",
+    "question": "On a journey across Kolkata, a taxiaverages 50 km per hour for 50% of the distance.40 kmper hour for 40% of it and 20 km per hour for the remaining. The average speed in km/ hour, for the whole journey is :",
     "options": [
       "42",
       "40",
@@ -3701,7 +3701,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 31,
     "kind": "PYQ",
-    "question": "The average salary of all the workers in a workshop is ` 8,000. Theaveragesalaryof7technicians is`12,000and theaveragesalaryoftherest is `6,000. Thetotalnumber of workers in the workshop is",
+    "question": "The average salary of all the workers in a workshop is ` 8,000. The average salary of 7 technicians is`12,000 and the average salary of the rest is `6,000. The total number of workers in the workshop is",
     "options": [
       "20",
       "21",
@@ -3717,7 +3717,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 32,
     "kind": "PYQ",
-    "question": "ThemonthlysalariesofAandBtogetheramountto`40,000. Aspends85%ofhissalaryand B,95%ofhissalary. Ifnow their savings are the same, then the salary(in `) ofAis",
+    "question": "The monthly salaries of A and Btogetheramountto`40,000. A spends 85% of his salary and B,95% of his salary. If now their savings are the same, then the salary (in `) of A is",
     "options": [
       "10,000",
       "12,000",
@@ -3733,7 +3733,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 33,
     "kind": "PYQ",
-    "question": "The price of table depreciates every year by 20%. If the valueofthetableafter 2yearswill be`32000, then whatis the present price (in `) ofthe table?",
+    "question": "The price of table depreciates every year by 20%. If the value of the table after 2 years will be`32000, then what is the present price (in `) of the table?",
     "options": [
       "48000",
       "44000",
@@ -3749,7 +3749,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 34,
     "kind": "PYQ",
-    "question": "Krishna purchased a number ofarticles at `10 for each and thesamenumber for `14each.Hemixedthemtogether and sold them for `13 each. Then his gain or loss percent is",
+    "question": "Krishna purchased a number of articles at `10 for each and the same number for `14 each. Hemixedthemtogether and sold them for `13 each. Then his gain or loss percent is",
     "options": [
       "Loss 1 8 % 3",
       "Gain 2 8 % 3",
@@ -3765,7 +3765,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 35,
     "kind": "PYQ",
-    "question": "The price of an article is first decreased by 20% and then increasedby30%.iftheresultingpriceis `416,theoriginal priceofthearticleis.",
+    "question": "The price of an article is first decreased by 20% and then increased by 30%.if the resulting price is `416, the original price of the article is.",
     "options": [
       "`350",
       "`405",
@@ -3781,7 +3781,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 36,
     "kind": "PYQ",
-    "question": "Asumof`12,000, depositedatcompound interestbecomes doubleafter 5years. Howmuch will it beafter 20 years?",
+    "question": "A sum of`12,000, deposited at compound interest becomes double after 5 years. How much will it be after 20 years?",
     "options": [
       "`1,44,000",
       "`1,20,000",
@@ -3797,7 +3797,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 37,
     "kind": "PYQ",
-    "question": "Asumbecomes`2,916in2yearsat8%perannumcompound interest. The simpleinterest at 9% per annumfor 3 yearson thesameamount willbe",
+    "question": "A sum becomes`2,916 in 2 years at 8% perannumcompound interest. The simple interest at 9% per annumfor 3 years on the same amount will be",
     "options": [
       "`625",
       "`600",
@@ -3813,7 +3813,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 38,
     "kind": "PYQ",
-    "question": "`700isdividedamongA, B,Cinsuch awaythattheratioof theamountofAandBis2:3andthatofBandCis4:5.Find theamounts in `each received, in theorderA, B, C.",
+    "question": "`700 is divided among A, B, Cinsuch away that the ratio of the amount of A and Bis 2:3 and that of Band Cis 4:5.Find the amounts in `each received, in the order A, B, C.",
     "options": [
       "150,250,300",
       "160,240,300",
@@ -3829,7 +3829,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 39,
     "kind": "PYQ",
-    "question": "AandBcan completeapieceofworkin 8days, BandCcan do it in 12 days, C and A can do it in 8 days. A, B and C together can completeit in",
+    "question": "A and Bcan complete apiece of work in 8 days, Band Ccan do it in 12 days, C and A can do it in 8 days. A, B and C together can complete it in",
     "options": [
       "4 days",
       "5 days",
@@ -3845,7 +3845,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 40,
     "kind": "PYQ",
-    "question": "PipeAalonecan fillatankin8hours.PipeBalonecan fillit in 6 hours. If both the pipes are opened and after 2 hours pipeAisclosed,thentheother pipewillfillthetankin",
+    "question": "Pipe A alone can fill a tank in 8 hours. Pipe Balonecan fill it in 6 hours. If both the pipes are opened and after 2 hours pipe A is closed, then the other pipe will fill the tank in",
     "options": [
       "6 hours",
       "1 3 2 hours",
@@ -3861,7 +3861,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 41,
     "kind": "PYQ",
-    "question": "Pisfour timesasefficient as Q.Pcan completea work in 45 dayslessthan Q. Ifboth ofthemworktogether, then in how manydays the work will becompleted?",
+    "question": "Pisfour times as efficient as Q.Pcan complete a work in 45 days less than Q. If both of them work together, then in how many days the work will be completed?",
     "options": [
       "10",
       "12",
@@ -3877,7 +3877,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 42,
     "kind": "PYQ",
-    "question": "Twotrains108 m and112 m in length arerunning towards eachother on theparallellinesat aspeedof45km/hr and54 km/hr respectively. To cross each other after they meet, it willtake",
+    "question": "Twotrains 108 m and 112 m in length a rerunning towards each other on the parallel lines at a speed of 45 km/hr and 54 km/hr respectively. To cross each other after they meet, it will take",
     "options": [
       "10 sec",
       "12 sec",
@@ -3893,7 +3893,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 43,
     "kind": "PYQ",
-    "question": "Aboat goes15 km upstream and 1 10 km 2 downstreamin 3 hours 15 minutes. It goes 12 km upstream and 14 km downstream in 3 hours.What isthe speed oftheboat in still water?",
+    "question": "A boat goes 15 km upstream and 1 10 km 2 downstream in 3 hours 15 minutes. It goes 12 km upstream and 14 km downstream in 3 hours. What is the speed of the boat in still water?",
     "options": [
       "4",
       "6",
@@ -3909,7 +3909,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 44,
     "kind": "PYQ",
-    "question": "QuestionFigure: AnswerFigures:",
+    "question": "Question Figure: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -3925,7 +3925,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 45,
     "kind": "PYQ",
-    "question": "QuestionFigure Answer Figures",
+    "question": "Question Figure Answer Figures",
     "options": [
       "A",
       "B",
@@ -3941,7 +3941,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 46,
     "kind": "PYQ",
-    "question": "QuestionFigure AnswerFigures (d) (a) (b) (c)",
+    "question": "Question Figure Answer Figures (d) (a) (b) (c)",
     "options": [
       "A",
       "B",
@@ -3957,7 +3957,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 47,
     "kind": "PYQ",
-    "question": "QuestionFigure: Answer Figures : (a) (b) (c) (d) GP_4201 Solved Paper 2018- I 2018-I -3 48. Find out which of the diagrams given in the alternatives correctlyrepresents the relationship stated in the question. Sharks, Whales, Turtles (a) (b) (c) (d) 49. Indicate which figure will best represent the relationship amongst thethree: Legumes Seeds, Peas, KidneyBeans (a) (b) (c) (d) 50. Find out the figure which best represents the relationship amongGarden,RoseandJasmine. (a) (b) (c) (d) 51. Identify the diagram that best represents the relationship among classesgiven below: Christians, Catholics, Pope",
+    "question": "Question Figure: Answer Figures : (a) (b) (c) (d) GP_4201 Solved Paper 2018- I 2018-I -3 48. Find out which of the diagrams given in the alternatives correctly represents the relationship stated in the question. Sharks, Whales, Turtles (a) (b) (c) (d) 49. Indicate which figure will best represent the relationship amongst the three: Legumes Seeds, Peas, Kidney Beans (a) (b) (c) (d) 50. Find out the figure which best represents the relationship among Garden, Roseand Jasmine. (a) (b) (c) (d) 51. Identify the diagram that best represents the relationship among classes given below: Christians, Catholics, Pope",
     "options": [
       "A",
       "B",
@@ -3973,7 +3973,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 48,
     "kind": "PYQ",
-    "question": "Find out which of the diagrams given in the alternatives correctlyrepresents the relationship stated in the question. Sharks, Whales, Turtles",
+    "question": "Find out which of the diagrams given in the alternatives correctly represents the relationship stated in the question. Sharks, Whales, Turtles",
     "options": [
       "A",
       "B",
@@ -3989,7 +3989,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 49,
     "kind": "PYQ",
-    "question": "Indicate which figure will best represent the relationship amongst thethree: Legumes Seeds, Peas, KidneyBeans",
+    "question": "Indicate which figure will best represent the relationship amongst the three: Legumes Seeds, Peas, Kidney Beans",
     "options": [
       "A",
       "B",
@@ -4005,7 +4005,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 50,
     "kind": "PYQ",
-    "question": "Find out the figure which best represents the relationship amongGarden,RoseandJasmine.",
+    "question": "Find out the figure which best represents the relationship among Garden, Roseand Jasmine.",
     "options": [
       "A",
       "B",
@@ -4021,7 +4021,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 51,
     "kind": "PYQ",
-    "question": "Identify the diagram that best represents the relationship among classesgiven below: Christians, Catholics, Pope",
+    "question": "Identify the diagram that best represents the relationship among classes given below: Christians, Catholics, Pope",
     "options": [
       "A",
       "B",
@@ -4037,7 +4037,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 52,
     "kind": "PYQ",
-    "question": "Flexible:Rigid::Confidence:?",
+    "question": "Flexible: Rigid:: Confidence:?",
     "options": [
       "Diffidence",
       "Indifference",
@@ -4053,7 +4053,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 53,
     "kind": "PYQ",
-    "question": "Mirage:Desert ::?",
+    "question": "Mirage: Desert ::?",
     "options": [
       "Sky: Illusion",
       "Rainbow:Sky",
@@ -4069,7 +4069,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 54,
     "kind": "PYQ",
-    "question": "Anaemia: Blood::Anarchy:?",
+    "question": "Anaemia: Blood:: Anarchy:?",
     "options": [
       "Disorder",
       "Monarchy",
@@ -4085,7 +4085,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 55,
     "kind": "PYQ",
-    "question": "Symphony: Composer ::Painter :?",
+    "question": "Symphony: Composer :: Painter :?",
     "options": [
       "Fresco",
       "Colours",
@@ -4101,7 +4101,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 56,
     "kind": "PYQ",
-    "question": "Influenza:Virus::Ringworm:?",
+    "question": "Influenza: Virus:: Ringworm:?",
     "options": [
       "Bacteria",
       "Fungi",
@@ -4117,7 +4117,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 57,
     "kind": "PYQ",
-    "question": "In question, findthe odd number/ letters/ number pair from the given alternatives.",
+    "question": "In question, find the odd number/ letters/ number pair from the given alternatives.",
     "options": [
       "Annoy",
       "Distress",
@@ -4133,7 +4133,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 58,
     "kind": "PYQ",
-    "question": "In question, findthe odd number/ letters/ number pair from the given alternatives.",
+    "question": "In question, find the odd number/ letters/ number pair from the given alternatives.",
     "options": [
       "Hurdle",
       "Disease",
@@ -4149,7 +4149,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 59,
     "kind": "PYQ",
-    "question": "In question, findthe odd number/ letters/ number pair from the given alternatives.",
+    "question": "In question, find the odd number/ letters/ number pair from the given alternatives.",
     "options": [
       "Rooster",
       "Buck",
@@ -4165,7 +4165,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 60,
     "kind": "PYQ",
-    "question": "In question, findthe odd number/ letters/ number pair from the given alternatives.",
+    "question": "In question, find the odd number/ letters/ number pair from the given alternatives.",
     "options": [
       "fastidious",
       "firm",
@@ -4181,7 +4181,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 61,
     "kind": "PYQ",
-    "question": "In question, findthe odd number/ letters/ number pair from the given alternatives.",
+    "question": "In question, find the odd number/ letters/ number pair from the given alternatives.",
     "options": [
       "Soldier–Barrack",
       "Principal–School",
@@ -4197,7 +4197,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 62,
     "kind": "PYQ",
-    "question": "Findthemissingfigureoftheseriesfromthegivenresponses. QuestionFigures: ? Answer Figures:",
+    "question": "Find the missing figure of the series from the given responses. Question Figures: ? Answer Figures:",
     "options": [
       "A",
       "B",
@@ -4213,7 +4213,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 63,
     "kind": "PYQ",
-    "question": "What comes next in the series? QuestionFigures: Answer Figures:",
+    "question": "What comes next in the series? Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -4309,7 +4309,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 69,
     "kind": "PYQ",
-    "question": "Each of the questions , out of the four figures marked (a), (b), (c) and (d). three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different fromthe rest:-",
+    "question": "Each of the questions , out of the four figures marked (a), (b), (c) and (d). three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest:-",
     "options": [
       "A",
       "B",
@@ -4325,7 +4325,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 70,
     "kind": "PYQ",
-    "question": "Each of the questions , out of the four figures marked (a), (b), (c) and (d). three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different fromthe rest:-",
+    "question": "Each of the questions , out of the four figures marked (a), (b), (c) and (d). three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest:-",
     "options": [
       "A",
       "B",
@@ -4341,7 +4341,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 71,
     "kind": "PYQ",
-    "question": "Each of the questions , out of the four figures marked (a), (b), (c) and (d). three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different fromthe rest:-",
+    "question": "Each of the questions , out of the four figures marked (a), (b), (c) and (d). three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest:-",
     "options": [
       "A",
       "B",
@@ -4357,7 +4357,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 72,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhich will continue the same series as established bythe five Problem Figures. ProblemFigures: (A) (B) (C) (D) (E) AnswerFigures:",
+    "question": "Select a figure from amongst the Answer Figureswhich will continue the same series as established by the five Problem Figures. Problem Figures: (A) (B) (C) (D) (E) Answer Figures:",
     "options": [
       "A",
       "B",
@@ -4373,7 +4373,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 73,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhich will continue the same series as established bythe five Problem Figures. ProblemFigures: (A) (B) (C) (D) (E) AnswerFigures:",
+    "question": "Select a figure from amongst the Answer Figureswhich will continue the same series as established by the five Problem Figures. Problem Figures: (A) (B) (C) (D) (E) Answer Figures:",
     "options": [
       "A",
       "B",
@@ -4389,7 +4389,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 74,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhich will continue the same series as established bythe five Problem Figures. ProblemFigures: (A) (B) (C) (D) (E) AnswerFigures:",
+    "question": "Select a figure from amongst the Answer Figureswhich will continue the same series as established by the five Problem Figures. Problem Figures: (A) (B) (C) (D) (E) Answer Figures:",
     "options": [
       "A",
       "B",
@@ -4405,7 +4405,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 75,
     "kind": "PYQ",
-    "question": "SelectafigurefromamongsttheAnswer Figureswhich will continue the same series as established bythe five Problem Figures. ProblemFigures: (A) (B) (C) (D) (E) AnswerFigures:",
+    "question": "Select a figure from amongst the Answer Figureswhich will continue the same series as established by the five Problem Figures. Problem Figures: (A) (B) (C) (D) (E) Answer Figures:",
     "options": [
       "A",
       "B",
@@ -4421,7 +4421,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 76,
     "kind": "PYQ",
-    "question": "What can you sayabout the earlylife ofDr. Carver?",
+    "question": "What can you say about the early life of Dr. Carver?",
     "options": [
       "Hewas born with silver spoon in his mouth.",
       "He was brought up in an orphanage.",
@@ -4437,7 +4437,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 77,
     "kind": "PYQ",
-    "question": "Which of thefollowing statementsshowthat hewas a great lover of mankind?",
+    "question": "Which of the following statements show that he was a great lover of mankind?",
     "options": [
       "He offered charitable services to the poor.",
       "He desired to do the greatest good to the greatest number ofpeople.",
@@ -4453,7 +4453,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 78,
     "kind": "PYQ",
-    "question": "Find out thestatement showing that hewas humble.",
+    "question": "Find out the statement showing that he was humble.",
     "options": [
       "He never felt proud of his discoveries.",
       "He always respected the women.",
@@ -4469,7 +4469,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 79,
     "kind": "PYQ",
-    "question": "What was of Dr. Carver byprofession?",
+    "question": "What was of Dr. Carver by profession?",
     "options": [
       "Doctor",
       "Politician",
@@ -4565,7 +4565,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 85,
     "kind": "PYQ",
-    "question": "Inthefollowing passagethereare some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. Intropicalcountries, certaincropsaregrown ............(85)............ theyear.These countrieshave............(86)............rainfall for the crops.Theyalsohaveplentyofsunshinethat ............(87)............ thecrops. Morefoodthan is ............(88)............can be grown in theseplaces.But thereareother countries in theworldwhereitis ............(89)............togrowcrops.",
+    "question": "In the following passage there are some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. In tropical countries, certain crops a regrown ............(85)............ the year. These countries have............(86)............rainfall for the crops. They also have plenty of sunshine that ............(87)............ the crops. Morefoodthan is ............(88)............can be grown in these places. But there are other countries in the world where itis ............(89)............to grow crops.",
     "options": [
       "Along",
       "Over",
@@ -4581,7 +4581,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 86,
     "kind": "PYQ",
-    "question": "Inthefollowing passagethereare some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. Intropicalcountries, certaincropsaregrown ............(85)............ theyear.These countrieshave............(86)............rainfall for the crops.Theyalsohaveplentyofsunshinethat ............(87)............ thecrops. Morefoodthan is ............(88)............can be grown in theseplaces.But thereareother countries in theworldwhereitis ............(89)............togrowcrops.",
+    "question": "In the following passage there are some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. In tropical countries, certain crops a regrown ............(85)............ the year. These countries have............(86)............rainfall for the crops. They also have plenty of sunshine that ............(87)............ the crops. Morefoodthan is ............(88)............can be grown in these places. But there are other countries in the world where itis ............(89)............to grow crops.",
     "options": [
       "Sufficient",
       "Little",
@@ -4597,7 +4597,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 87,
     "kind": "PYQ",
-    "question": "Inthefollowing passagethereare some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. Intropicalcountries, certaincropsaregrown ............(85)............ theyear.These countrieshave............(86)............rainfall for the crops.Theyalsohaveplentyofsunshinethat ............(87)............ thecrops. Morefoodthan is ............(88)............can be grown in theseplaces.But thereareother countries in theworldwhereitis ............(89)............togrowcrops.",
+    "question": "In the following passage there are some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. In tropical countries, certain crops a regrown ............(85)............ the year. These countries have............(86)............rainfall for the crops. They also have plenty of sunshine that ............(87)............ the crops. Morefoodthan is ............(88)............can be grown in these places. But there are other countries in the world where itis ............(89)............to grow crops.",
     "options": [
       "Opens",
       "Gathers",
@@ -4613,7 +4613,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 88,
     "kind": "PYQ",
-    "question": "Inthefollowing passagethereare some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. Intropicalcountries, certaincropsaregrown ............(85)............ theyear.These countrieshave............(86)............rainfall for the crops.Theyalsohaveplentyofsunshinethat ............(87)............ thecrops. Morefoodthan is ............(88)............can be grown in theseplaces.But thereareother countries in theworldwhereitis ............(89)............togrowcrops.",
+    "question": "In the following passage there are some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. In tropical countries, certain crops a regrown ............(85)............ the year. These countries have............(86)............rainfall for the crops. They also have plenty of sunshine that ............(87)............ the crops. Morefoodthan is ............(88)............can be grown in these places. But there are other countries in the world where itis ............(89)............to grow crops.",
     "options": [
       "Cooked",
       "Required",
@@ -4629,7 +4629,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 89,
     "kind": "PYQ",
-    "question": "Inthefollowing passagethereare some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. Intropicalcountries, certaincropsaregrown ............(85)............ theyear.These countrieshave............(86)............rainfall for the crops.Theyalsohaveplentyofsunshinethat ............(87)............ thecrops. Morefoodthan is ............(88)............can be grown in theseplaces.But thereareother countries in theworldwhereitis ............(89)............togrowcrops.",
+    "question": "In the following passage there are some numbered blanks. Fill in the blanks by selecting the most appropriate word for each blank from the given options. In tropical countries, certain crops a regrown ............(85)............ the year. These countries have............(86)............rainfall for the crops. They also have plenty of sunshine that ............(87)............ the crops. Morefoodthan is ............(88)............can be grown in these places. But there are other countries in the world where itis ............(89)............to grow crops.",
     "options": [
       "Difficult",
       "Rough",
@@ -4661,7 +4661,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 91,
     "kind": "PYQ",
-    "question": "AllGreek",
+    "question": "All Greek",
     "options": [
       "totallyclassical",
       "totallyunintelligible",
@@ -4693,7 +4693,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 93,
     "kind": "PYQ",
-    "question": "Writingon thewall",
+    "question": "Writingon the wall",
     "options": [
       "graffiti",
       "an eventindicating impendingdanger",
@@ -4725,7 +4725,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 95,
     "kind": "PYQ",
-    "question": "Nip in thebud",
+    "question": "Nip in the bud",
     "options": [
       "destroy in the beginning",
       "extremelygood start",
@@ -4741,7 +4741,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 96,
     "kind": "PYQ",
-    "question": "Ineachofthefollowingquestions, choose the correctly spelt word.",
+    "question": "In each of the following questions, choose the correctly spelt word.",
     "options": [
       "Properetry",
       "Propriatory",
@@ -4757,7 +4757,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 97,
     "kind": "PYQ",
-    "question": "Ineachofthefollowingquestions, choose the correctly spelt word.",
+    "question": "In each of the following questions, choose the correctly spelt word.",
     "options": [
       "Reharsal",
       "Rehersal",
@@ -4773,7 +4773,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 98,
     "kind": "PYQ",
-    "question": "Ineachofthefollowingquestions, choose the correctly spelt word.",
+    "question": "In each of the following questions, choose the correctly spelt word.",
     "options": [
       "Millionare",
       "Millionaire",
@@ -4789,7 +4789,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 99,
     "kind": "PYQ",
-    "question": "Ineachofthefollowingquestions, choose the correctly spelt word.",
+    "question": "In each of the following questions, choose the correctly spelt word.",
     "options": [
       "Fasist",
       "Facicl",
@@ -4805,7 +4805,7 @@ const questionSet3: AfcatQuestion[] = [
     "source": "2018 I",
     "number": 100,
     "kind": "PYQ",
-    "question": "Ineachofthefollowingquestions, choose the correctly spelt word.",
+    "question": "In each of the following questions, choose the correctly spelt word.",
     "options": [
       "Legendry",
       "Legendary",
@@ -4823,7 +4823,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 1,
     "kind": "PYQ",
-    "question": "The difference between compound interest and simple interestaccruedon an amountattheendof3rdyear atarate of10% is77.5 rupees.What isamount?",
+    "question": "The difference between compound interest and simple interest accrued on an amount at the end of 3rd year at a rate of 10% is 77.5 rupees. What is amount?",
     "options": [
       "2600",
       "2500",
@@ -4839,7 +4839,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 2,
     "kind": "PYQ",
-    "question": "Aperson sellstwohorsesfor rupees1200/each.On thefirst at a profit of20% and second at a loss of 20%. The overall profit/loss in percentage is__ ?",
+    "question": "A person sells two horses for rupees 1200/each. On the first at a profit of 20% and second at a loss of 20%. The overall profit/loss in percentage is__ ?",
     "options": [
       "4% loss",
       "4%profit",
@@ -4855,7 +4855,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 3,
     "kind": "PYQ",
-    "question": "The average of5/16 and3/8 is__?",
+    "question": "The average of 5/16 and 3/8 is__?",
     "options": [
       "0.5425",
       "0.2585",
@@ -4871,7 +4871,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 4,
     "kind": "PYQ",
-    "question": "EfficiencyofA,BandCisintheratio4:5:6.Whatistheratio ofthetime in which theycompletethework?",
+    "question": "Efficiencyof A, Band Cisintheratio 4:5:6.What is the ratio of the time in which they complete the work?",
     "options": [
       "5:4:3",
       "15:12:10",
@@ -4903,7 +4903,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 6,
     "kind": "PYQ",
-    "question": "A bank give 16% interest per annum compounded semi annually.What interestaman geton amountof ` 10000in2 years?",
+    "question": "A bank give 16% interest per annum compounded semi annually. What interest a man get on amount of ` 10000 in 2 years?",
     "options": [
       "12665",
       "13205",
@@ -4919,7 +4919,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 7,
     "kind": "PYQ",
-    "question": "Find the valueof 0.0081 + 0.0064 ?",
+    "question": "Find the value of 0.0081 + 0.0064 ?",
     "options": [
       "0.27",
       "0.7",
@@ -4935,7 +4935,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 8,
     "kind": "PYQ",
-    "question": "Findthevalueof 2160.16 ×160.18 ?",
+    "question": "Find the value of 2160.16 ×160.18 ?",
     "options": [
       "4",
       "6",
@@ -4999,7 +4999,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 12,
     "kind": "PYQ",
-    "question": "250mlofmixturecontainsmilkandwaterintheratioof7:2. How much more milk must be added to get a new mixture containingmilkand water intheratioof4:1?",
+    "question": "250 mlofmixturecontainsmilkandwaterintheratioof 7:2. How much more milk must be added to get a new mixture containing milk and water in the ratio of 4:1?",
     "options": [
       "50ml",
       "42ml",
@@ -5015,7 +5015,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 13,
     "kind": "PYQ",
-    "question": "The average age of 25 students is 16years. If a teacher is added the average age becomes 18 years. What is the age of teacher?",
+    "question": "The average age of 25 students is 16 years. If a teacher is added the average age becomes 18 years. What is the age of teacher?",
     "options": [
       "68years",
       "62years",
@@ -5031,7 +5031,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 14,
     "kind": "PYQ",
-    "question": "AandBcan doa pieceofworkin 10 days. BandC candoit in12days.AandCcan doitin15days.HowlongwillAtake to do it alone?",
+    "question": "A and Bcan doa piece of work in 10 days. Band C can doit in 12 days. A and Ccan doit in 15 days. How long will A take to do it alone?",
     "options": [
       "20 days",
       "24 days",
@@ -5047,7 +5047,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 15,
     "kind": "PYQ",
-    "question": "If (a 8) (2a 1) 3 27 + + = , then find'a'?",
+    "question": "If (a 8) (2 a 1) 3 27 + + = , then find'a'?",
     "options": [
       "1",
       "0",
@@ -5063,7 +5063,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 16,
     "kind": "PYQ",
-    "question": "Abus started itsjourneyfrom Puneand reached Mumbai in 44 minutes at its average speed of50 km/hr. Ifthe average speed ofthe bus is increased by5km/hour, howmuch time will it take tocover thesame distance?",
+    "question": "A bus started its journey from Puneand reached Mumbai in 44 minutes at its average speed of 50 km/hr. If the average speed of the bus is increased by 5 km/hour, how much time will it take to cover the same distance?",
     "options": [
       "40minutes",
       "38minutes",
@@ -5079,7 +5079,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 17,
     "kind": "PYQ",
-    "question": "The price of onions has been increased by50% in order to keep theexpenditure on onionsthesame, thepercentageof reduction in consumption has to be.",
+    "question": "The price of onions has been increased by 50% in order to keep the expenditure on onions the same, the percentage of reduction in consumption has to be.",
     "options": [
       "50%",
       "1 33 3",
@@ -5095,7 +5095,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 18,
     "kind": "PYQ",
-    "question": "Theratioofthenumbersofmalesandfemalesinaclubis5:6. If22femalesleavetheclub,theratiobecomesreversed. The number of males in the clubis",
+    "question": "The ratio of the numbers of males and females in a club is 5:6. If 22 females leave the club, the ratio becomes reversed. The number of males in the club is",
     "options": [
       "40",
       "50",
@@ -5111,7 +5111,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 19,
     "kind": "PYQ",
-    "question": "Brick, House,Bridge",
+    "question": "Brick, House, Bridge",
     "options": [
       "A",
       "B",
@@ -5159,7 +5159,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 22,
     "kind": "PYQ",
-    "question": "The following diagram represents the students who are singers, dancers and poets. B C D Q M R X Singer Dancer Poets Studythediagram and identifytheregion which represents the students who are both poets and singers but not dancers.",
+    "question": "The following diagram represents the students who are singers, dancers and poets. B C D Q M R X Singer Dancer Poets Studythediagram and identify the region which represents the students who are both poets and singers but not dancers.",
     "options": [
       "B+C +D",
       "M",
@@ -5191,7 +5191,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 24,
     "kind": "PYQ",
-    "question": "Monk:Nun ::Bachelor :?",
+    "question": "Monk: Nun :: Bachelor :?",
     "options": [
       "Spinster",
       "Woman",
@@ -5207,7 +5207,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 25,
     "kind": "PYQ",
-    "question": "Dark: Fear ::Honesty:?",
+    "question": "Dark: Fear :: Honesty:?",
     "options": [
       "Personality",
       "Money",
@@ -5239,7 +5239,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 27,
     "kind": "PYQ",
-    "question": "Ampere:Current",
+    "question": "Ampere: Current",
     "options": [
       "Sound : Waves",
       "Newton : Force",
@@ -5255,7 +5255,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 28,
     "kind": "PYQ",
-    "question": "Choosetheoddmanfromthewords given below in the question.",
+    "question": "Choose the odd man from the words given below in the question.",
     "options": [
       "APRIL",
       "JUNE",
@@ -5271,7 +5271,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 29,
     "kind": "PYQ",
-    "question": "Choosetheoddmanfromthewords given below in the question.",
+    "question": "Choose the odd man from the words given below in the question.",
     "options": [
       "HillMyna",
       "House Sparrow",
@@ -5287,7 +5287,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 30,
     "kind": "PYQ",
-    "question": "Choosetheoddmanfromthewords given below in the question.",
+    "question": "Choose the odd man from the words given below in the question.",
     "options": [
       "Anther",
       "Retina",
@@ -5335,7 +5335,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 33,
     "kind": "PYQ",
-    "question": "Identifythe figure that will complete thepattern. QuestionFigure",
+    "question": "Identifythe figure that will complete the pattern. Question Figure",
     "options": [
       "A",
       "B",
@@ -5351,7 +5351,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 34,
     "kind": "PYQ",
-    "question": "Ina rowof64girls,Anuis17th from theleft. Jagratiis11th totherightofAnu.What isJagrati'sposition from theright end of the row? (a) 36th (b) 37th (c) 38th (d) 40th GP_4201 Solved Paper 2018- II 2018-II -3 35.Considerthefollowingfigure: Which of the following alternatives should replace the question mark ? (a) (b) (c) (d) 36. Which figure completes thestatement? (a) 1 (b) 3 (c) 4 (d) 5 37. Find themissing figurefrom thegiven responses. QuestionFigures: AnswerFigures: (a) (b) (c) (d) 38. Which oneof theAnswer Figures shall completethegiven question figure? QuestionFigures: AnswerFigures: (a) (b) (c) (d) 39. Whichanswerfigurewillcompletethepattern inthequestion figure? QuestionFigure: AnswerFigure: (a) (b) (c) (d) 40. Whichanswerfigurewillcompletethepattern inthequestion figure? QuestionFigure: AnswerFigure:",
+    "question": "In a row of 64 girls, Anuis 17 th from the left. Jagratiis 11 th to the right of Anu. What is Jagrati'sposition from the right end of the row? (a) 36 th (b) 37 th (c) 38 th (d) 40 th GP_4201 Solved Paper 2018- II 2018-II -3 35.Considerthefollowingfigure: Which of the following alternatives should replace the question mark ? (a) (b) (c) (d) 36. Which figure completes the statement? (a) 1 (b) 3 (c) 4 (d) 5 37. Find the missing figure from the given responses. Question Figures: Answer Figures: (a) (b) (c) (d) 38. Which one of the Answer Figures shall complete the given question figure? Question Figures: Answer Figures: (a) (b) (c) (d) 39. Which answer figure will complete the pattern in the question figure? Question Figure: Answer Figure: (a) (b) (c) (d) 40. Which answer figure will complete the pattern in the question figure? Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5383,7 +5383,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 36,
     "kind": "PYQ",
-    "question": "Which figure completes thestatement?",
+    "question": "Which figure completes the statement?",
     "options": [
       "1",
       "3",
@@ -5399,7 +5399,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 37,
     "kind": "PYQ",
-    "question": "Find themissing figurefrom thegiven responses. QuestionFigures: AnswerFigures:",
+    "question": "Find the missing figure from the given responses. Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -5415,7 +5415,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 38,
     "kind": "PYQ",
-    "question": "Which oneof theAnswer Figures shall completethegiven question figure? QuestionFigures: AnswerFigures:",
+    "question": "Which one of the Answer Figures shall complete the given question figure? Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -5431,7 +5431,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 39,
     "kind": "PYQ",
-    "question": "Whichanswerfigurewillcompletethepattern inthequestion figure? QuestionFigure: AnswerFigure:",
+    "question": "Which answer figure will complete the pattern in the question figure? Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5447,7 +5447,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 40,
     "kind": "PYQ",
-    "question": "Whichanswerfigurewillcompletethepattern inthequestion figure? QuestionFigure: AnswerFigure:",
+    "question": "Which answer figure will complete the pattern in the question figure? Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5463,7 +5463,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 41,
     "kind": "PYQ",
-    "question": "QuestionFigure: AnswerFigure: (a) (b) (c) (d) 2018-II -4 Solved Paper 2018- II 42. QuestionFigure: AnswerFigure: (a) (b) (c) (d) 43. QuestionFigure: AnswerFigure:",
+    "question": "Question Figure: Answer Figure: (a) (b) (c) (d) 2018-II -4 Solved Paper 2018- II 42. Question Figure: Answer Figure: (a) (b) (c) (d) 43. Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5479,7 +5479,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 42,
     "kind": "PYQ",
-    "question": "QuestionFigure: AnswerFigure:",
+    "question": "Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5495,7 +5495,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 43,
     "kind": "PYQ",
-    "question": "QuestionFigure: AnswerFigure:",
+    "question": "Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5511,7 +5511,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 44,
     "kind": "PYQ",
-    "question": "QuestionFigure: AnswerFigure:",
+    "question": "Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5527,7 +5527,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 45,
     "kind": "PYQ",
-    "question": "QuestionFigure: AnswerFigure:",
+    "question": "Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5543,7 +5543,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 46,
     "kind": "PYQ",
-    "question": "QuestionFigure: AnswerFigure:",
+    "question": "Question Figure: Answer Figure:",
     "options": [
       "A",
       "B",
@@ -5559,7 +5559,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 47,
     "kind": "PYQ",
-    "question": "Statement: Noright is a left. All up areleft. Somedown are up. Conclusions: I. Noup is a right. II. At least somedown areleft.",
+    "question": "Statement: Noright is a left. All up are left. Somedown are up. Conclusions: I. Noup is a right. II. At least some down are left.",
     "options": [
       "A",
       "B",
@@ -5575,7 +5575,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 48,
     "kind": "PYQ",
-    "question": "Statements: Somecricketers arefootballers Allfootballers areboxers. Someboxers areplayers. Conclusions: I. At least some boxers arecricketers. II. Noplayer is acricketer.",
+    "question": "Statements: Somecricketers are footballers Allfootballers are boxers. Someboxers are players. Conclusions: I. At least some boxers are cricketers. II. Noplayer is a cricketer.",
     "options": [
       "A",
       "B",
@@ -5591,7 +5591,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 49,
     "kind": "PYQ",
-    "question": "Find outthe alternativefigurewhich contains figure(X)as itspart. . (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 GP_4201 Solved Paper 2018- II 2018-II -5 50. Find outthe alternativefigurewhich contains figure(X)as itspart. (X) (1) (2) (3) (4)",
+    "question": "Find out the alternative figure which contains figure (X)as its part. . (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 GP_4201 Solved Paper 2018- II 2018-II -5 50. Find out the alternative figure which contains figure (X)as its part. (X) (1) (2) (3) (4)",
     "options": [
       "1",
       "2",
@@ -5607,7 +5607,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 50,
     "kind": "PYQ",
-    "question": "Find outthe alternativefigurewhich contains figure(X)as itspart. (X) (1) (2) (3) (4)",
+    "question": "Find out the alternative figure which contains figure (X)as its part. (X) (1) (2) (3) (4)",
     "options": [
       "1",
       "2",
@@ -5639,7 +5639,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 52,
     "kind": "PYQ",
-    "question": "Accordingtotheauthor, judiciaryhas become thecenter of controversy because of",
+    "question": "According to the author, judiciary has become the center of controversy because of",
     "options": [
       "problemsarisingin dispensingjusticeintherecentpast",
       "publicinterest litigation",
@@ -5671,7 +5671,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 54,
     "kind": "PYQ",
-    "question": "Inthesameamountoftimeitwouldtakemetocorrectallthe ________________ in your report, I could write a better reportmyself.",
+    "question": "In the same amount of time it would take me to correct all the ________________ in your report, I could write a better report myself.",
     "options": [
       "mistakes",
       "problems",
@@ -5687,7 +5687,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 55,
     "kind": "PYQ",
-    "question": "I have recently used the services of his ______________ agencyto book a cruise in the Mediterranean.",
+    "question": "I have recently used the services of his ______________ agency to book a cruise in the Mediterranean.",
     "options": [
       "progress",
       "deportation",
@@ -5719,7 +5719,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 57,
     "kind": "PYQ",
-    "question": "Ina10-billion-year-old galaxythereshouldhavebeenample ________________ for at least one species to escape its ownmess, andtospreadacross thestars,filling everyniche.",
+    "question": "In a 10-billion-year-old galaxy there should have been ample ________________ for at least one species to escape its ownmess, and to spread across the stars, filling everyniche.",
     "options": [
       "negligence",
       "opportunity",
@@ -5751,7 +5751,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 59,
     "kind": "PYQ",
-    "question": "In the following passage some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives. Tibet (59)_________upimagesofamysticland.Snow-capped mountain peaks piercetheblueskyandfiercechillywindssweep the rolling grasslands. Maroon-robed Buddhist monks pray in remote monasteries and (60) ________ horsemen pound the ruggedearth.Peopleinthishighplateauperformpunishingrituals likeprostratinghundredsofmilesintatteredclothesonpilgrimage. Spirits,spellsandflyingapparitionsarepartoftheTibetanworld. In short, Tibet remainsan (61).",
+    "question": "In the following passage some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives. Tibet (59)_________upimagesofamysticland. Snow-capped mountain peaks pierce the blue sky and fierce chilly winds sweep the rolling grasslands. Maroon-robed Buddhist monks pray in remote monasteries and (60) ________ horsemen pound the ruggedearth. Peopleinthishighplateauperformpunishingrituals like prostrating hundreds of miles in tattered clothes on pilgrimage. Spirits, spells and flying apparitions are part of the Tibetanworld. In short, Tibet remains an (61).",
     "options": [
       "molds",
       "conjures",
@@ -5767,7 +5767,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 60,
     "kind": "PYQ",
-    "question": "In the following passage some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives. Tibet (59)_________upimagesofamysticland.Snow-capped mountain peaks piercetheblueskyandfiercechillywindssweep the rolling grasslands. Maroon-robed Buddhist monks pray in remote monasteries and (60) ________ horsemen pound the ruggedearth.Peopleinthishighplateauperformpunishingrituals likeprostratinghundredsofmilesintatteredclothesonpilgrimage. Spirits,spellsandflyingapparitionsarepartoftheTibetanworld. In short, Tibet remainsan (61).",
+    "question": "In the following passage some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives. Tibet (59)_________upimagesofamysticland. Snow-capped mountain peaks pierce the blue sky and fierce chilly winds sweep the rolling grasslands. Maroon-robed Buddhist monks pray in remote monasteries and (60) ________ horsemen pound the ruggedearth. Peopleinthishighplateauperformpunishingrituals like prostrating hundreds of miles in tattered clothes on pilgrimage. Spirits, spells and flying apparitions are part of the Tibetanworld. In short, Tibet remains an (61).",
     "options": [
       "sturdy",
       "wobbly",
@@ -5783,7 +5783,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 61,
     "kind": "PYQ",
-    "question": "In the following passage some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives. Tibet (59)_________upimagesofamysticland.Snow-capped mountain peaks piercetheblueskyandfiercechillywindssweep the rolling grasslands. Maroon-robed Buddhist monks pray in remote monasteries and (60) ________ horsemen pound the ruggedearth.Peopleinthishighplateauperformpunishingrituals likeprostratinghundredsofmilesintatteredclothesonpilgrimage. Spirits,spellsandflyingapparitionsarepartoftheTibetanworld. In short, Tibet remainsan (61).",
+    "question": "In the following passage some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives. Tibet (59)_________upimagesofamysticland. Snow-capped mountain peaks pierce the blue sky and fierce chilly winds sweep the rolling grasslands. Maroon-robed Buddhist monks pray in remote monasteries and (60) ________ horsemen pound the ruggedearth. Peopleinthishighplateauperformpunishingrituals like prostrating hundreds of miles in tattered clothes on pilgrimage. Spirits, spells and flying apparitions are part of the Tibetanworld. In short, Tibet remains an (61).",
     "options": [
       "inspiration",
       "abhorrent",
@@ -5799,7 +5799,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 62,
     "kind": "PYQ",
-    "question": "The Allahabad High Court on Monday dismissed a plea from private power producersseeking relieve from (A)/ an RBI diktat to banks to take cognizance of a stressed loan (B)/ifrepaymentsweremissedeven byaday. (C)/NoError (D)",
+    "question": "The Allahabad High Court on Monday dismissed a plea from private power producersseeking relieve from (A)/ an RBI diktat to banks to take cognizance of a stressed loan (B)/if repayments were missed even by a day. (C)/No Error (D)",
     "options": [
       "A",
       "B",
@@ -5815,7 +5815,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 63,
     "kind": "PYQ",
-    "question": "The Turkish lira, which has lost (A)/ almost half its value thisyear,is(B)/anothercurrencyindoldrums.(C)/NoError (D) (a) A (b) B (c) C (d) D 2018-II -6 Solved Paper 2018- II 64. The mandateof emerging market central banks in (A)/the current scenario should be to let their currencies find (B)/ theirtruevalueinasmooth manner. (C)/NoError (D) (a) A (b) B (c) C (d) D 65. Developmental activitiesof the (A)/ government cometoa standstill (B)/ dueto paucityof funds (C)/ NoError (D)",
+    "question": "The Turkish lira, which has lost (A)/ almost half its value this year, is (B)/another currency in doldrums.(C)/No Error (D) (a) A (b) B (c) C (d) D 2018-II -6 Solved Paper 2018- II 64. The mandate of emerging market central banks in (A)/the current scenario should be to let their currencies find (B)/ their true value in a smooth manner. (C)/No Error (D) (a) A (b) B (c) C (d) D 65. Developmental activities of the (A)/ government come to a standstill (B)/ due to paucity of funds (C)/ No Error (D)",
     "options": [
       "A",
       "B",
@@ -5831,7 +5831,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 64,
     "kind": "PYQ",
-    "question": "The mandateof emerging market central banks in (A)/the current scenario should be to let their currencies find (B)/ theirtruevalueinasmooth manner. (C)/NoError (D)",
+    "question": "The mandate of emerging market central banks in (A)/the current scenario should be to let their currencies find (B)/ their true value in a smooth manner. (C)/No Error (D)",
     "options": [
       "A",
       "B",
@@ -5847,7 +5847,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 65,
     "kind": "PYQ",
-    "question": "Developmental activitiesof the (A)/ government cometoa standstill (B)/ dueto paucityof funds (C)/ NoError (D)",
+    "question": "Developmental activities of the (A)/ government come to a standstill (B)/ due to paucity of funds (C)/ No Error (D)",
     "options": [
       "A",
       "B",
@@ -5895,7 +5895,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 68,
     "kind": "PYQ",
-    "question": "In alather",
+    "question": "In a lather",
     "options": [
       "Encouraged",
       "Tired",
@@ -6023,7 +6023,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 76,
     "kind": "PYQ",
-    "question": "WhatisthemaximumNumberoftimeoutsinVolleyballthat a team can take?",
+    "question": "What is the maximum Numberoftimeoutsin Volleyballthat a team can take?",
     "options": [
       "Maximumof1",
       "Maximumof2",
@@ -6039,7 +6039,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 77,
     "kind": "PYQ",
-    "question": "Who was the captain Indian hockeyteam in 1928?",
+    "question": "Who was the captain Indian hockey team in 1928?",
     "options": [
       "Lalshah Bokhari",
       "Dhyan Chand",
@@ -6055,7 +6055,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 78,
     "kind": "PYQ",
-    "question": "What istheRadcliffeLine?",
+    "question": "What is the Radcliffe Line?",
     "options": [
       "BoundarydemarcationlinebetweenIndia andPakistan.",
       "Boundarydemarcation line between India andNepal.",
@@ -6071,7 +6071,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 79,
     "kind": "PYQ",
-    "question": "Who among the following was the first posthumous recipientof BharatRatna?",
+    "question": "Who among the following was the first posthumous recipient of Bharat Ratna?",
     "options": [
       "B.R.Ambedkar",
       "LalBahadur Shastri",
@@ -6087,7 +6087,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 80,
     "kind": "PYQ",
-    "question": "In which year Goa istaken byIndia?",
+    "question": "In which year Goa is taken by India?",
     "options": [
       "November 1949",
       "December 1961",
@@ -6103,7 +6103,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 81,
     "kind": "PYQ",
-    "question": "Baltic cup isrelatedtowhich game?",
+    "question": "Baltic cup is related to which game?",
     "options": [
       "Football",
       "Hockey",
@@ -6119,7 +6119,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 82,
     "kind": "PYQ",
-    "question": "Hook pass is related to which ofthefollowing game?",
+    "question": "Hook pass is related to which of the following game?",
     "options": [
       "Football",
       "Hockey",
@@ -6135,7 +6135,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 83,
     "kind": "PYQ",
-    "question": "Who wroteHinduSanskrit Book Natya Shastra?",
+    "question": "Who wrote Hindu Sanskrit Book Natya Shastra?",
     "options": [
       "BharataMuni",
       "Manu Rishi",
@@ -6151,7 +6151,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 84,
     "kind": "PYQ",
-    "question": "When did theJallianwala Bagh Massacretakeplace?",
+    "question": "When did the Jallianwala Bagh Massacretakeplace?",
     "options": [
       "24February1919",
       "10March1919",
@@ -6167,7 +6167,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 85,
     "kind": "PYQ",
-    "question": "What was the term used for measurement of land in the DelhiSultanate period?",
+    "question": "What was the term used for measurement of land in the Delhi Sultanate period?",
     "options": [
       "Kismat-i-Ghalla",
       "GhallaBakshi",
@@ -6183,7 +6183,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 86,
     "kind": "PYQ",
-    "question": "Riga is the capital ofwhich country?",
+    "question": "Riga is the capital of which country?",
     "options": [
       "Latavia",
       "Estonia",
@@ -6199,7 +6199,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 87,
     "kind": "PYQ",
-    "question": "Who wasthe founder of BrahmoSamaj? (a) DebendranathTagor (b) Rammohan Roy (c) KeshabChandra Sen (d) Dayanand Saraswati GP_4201 Solved Paper 2018- II 2018-II -7 88. Whereis Indira Point located? (a) Nicobar Islands (b) Lakshadweep (c) KeralaCoast (d) TamilNaduCoast 89. JAXA is an aerospace agency of which of the following country? (a) Russia (b) China (c) UnitedKingdom (d) Japan 90. When did India become a member ofAsian Development Bank? (a) 1966 (b) 1972 (c) 1978 (d) 1982 91. WhichofthegivenVitaminisresponsibleforbloodclotting? (a) VitaminK (b) VitaminA (c) VitaminE (d) VitaminC 92. Which of thefollowing act is known astheBlackAct? (a) RegulatingActof1773 (b) CharterActof1813 (c) Vernacular PressAct1878 (d) RowlattAct1919 93. Taseometer isan instrument tomeasure? (a) Intensity (b) Strains (c) Sea waves (d) Speedof Storm 94. Which island is located between Russia and Japan? (a) KurilIslands (b) St Helena Island (c) Ascension Island (d) CurieuseIsland 95. \"Double fault\" is related to which of the following sport? (a) Rugby (b) Tennis (c) Basketball (d) Football 96. 'Lona' is theterm associated with which sports? (a) KhoKho (b) Kabaddi (c) LawnTennis (d) Badminton 97. Which isthe capital ofEstonia? (a) Tallinn (b) Vilnius (c) Minsk (d) Riga 98. Which war was foughtbetween SherShah andHumayun in theyear 1540AD? (a) Battleof Chausa (b) Battleof Bhojpur (c) BattleofGuzargh (d) BattleofKannauj 99. Women whowon first medal in Olympicin India was? (a) MaryKom (b) JwalaGutta (c) KarnamMalleswari (d) SakshiMalik 100. Who is the author of the book \"Underground\"?",
+    "question": "Who was the founder of Brahmo Samaj? (a) Debendranath Tagor (b) Rammohan Roy (c) Keshab Chandra Sen (d) Dayanand Saraswati GP_4201 Solved Paper 2018- II 2018-II -7 88. Where is In dir a Point located? (a) Nicobar Islands (b) Lakshadweep (c) Kerala Coast (d) Tamil Nadu Coast 89. JAXA is an aerospace agency of which of the following country? (a) Russia (b) China (c) United Kingdom (d) Japan 90. When did India become a member of Asian Development Bank? (a) 1966 (b) 1972 (c) 1978 (d) 1982 91. Which of the given Vitaminisresponsibleforbloodclotting? (a) Vitamin K (b) Vitamin A (c) Vitamin E (d) Vitamin C 92. Which of the following act is known as the Black Act? (a) Regulating Act of 1773 (b) Charter Act of 1813 (c) Vernacular Press Act 1878 (d) Rowlatt Act 1919 93. Taseometer is an instrument to measure? (a) Intensity (b) Strains (c) Sea waves (d) Speedof Storm 94. Which island is located between Russia and Japan? (a) Kuril Islands (b) St Helena Island (c) Ascension Island (d) Curieuse Island 95. \"Double fault\" is related to which of the following sport? (a) Rugby (b) Tennis (c) Basketball (d) Football 96. 'Lona' is the term associated with which sports? (a) Kho Kho (b) Kabaddi (c) Lawn Tennis (d) Badminton 97. Which is the capital of Estonia? (a) Tallinn (b) Vilnius (c) Minsk (d) Riga 98. Which war was foughtbetween Sher Shah and Humayun in the year 1540 AD? (a) Battleof Chausa (b) Battleof Bhojpur (c) Battleof Guzargh (d) Battleof Kannauj 99. Women who won first medal in Olympicin India was? (a) Mary Kom (b) Jwala Gutta (c) Karnam Malleswari (d) Sakshi Malik 100. Who is the author of the book \"Underground\"?",
     "options": [
       "Colson Whitehead",
       "KhaledHosseini",
@@ -6215,7 +6215,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 88,
     "kind": "PYQ",
-    "question": "Whereis Indira Point located?",
+    "question": "Where is In dir a Point located?",
     "options": [
       "Nicobar Islands",
       "Lakshadweep",
@@ -6247,7 +6247,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 90,
     "kind": "PYQ",
-    "question": "When did India become a member ofAsian Development Bank?",
+    "question": "When did India become a member of Asian Development Bank?",
     "options": [
       "1966",
       "1972",
@@ -6263,7 +6263,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 91,
     "kind": "PYQ",
-    "question": "WhichofthegivenVitaminisresponsibleforbloodclotting?",
+    "question": "Which of the given Vitaminisresponsibleforbloodclotting?",
     "options": [
       "VitaminK",
       "VitaminA",
@@ -6279,7 +6279,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 92,
     "kind": "PYQ",
-    "question": "Which of thefollowing act is known astheBlackAct?",
+    "question": "Which of the following act is known as the Black Act?",
     "options": [
       "RegulatingActof1773",
       "CharterActof1813",
@@ -6295,7 +6295,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 93,
     "kind": "PYQ",
-    "question": "Taseometer isan instrument tomeasure?",
+    "question": "Taseometer is an instrument to measure?",
     "options": [
       "Intensity",
       "Strains",
@@ -6343,7 +6343,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 96,
     "kind": "PYQ",
-    "question": "'Lona' is theterm associated with which sports?",
+    "question": "'Lona' is the term associated with which sports?",
     "options": [
       "KhoKho",
       "Kabaddi",
@@ -6359,7 +6359,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 97,
     "kind": "PYQ",
-    "question": "Which isthe capital ofEstonia?",
+    "question": "Which is the capital of Estonia?",
     "options": [
       "Tallinn",
       "Vilnius",
@@ -6375,7 +6375,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 98,
     "kind": "PYQ",
-    "question": "Which war was foughtbetween SherShah andHumayun in theyear 1540AD?",
+    "question": "Which war was foughtbetween Sher Shah and Humayun in the year 1540 AD?",
     "options": [
       "Battleof Chausa",
       "Battleof Bhojpur",
@@ -6391,7 +6391,7 @@ const questionSet4: AfcatQuestion[] = [
     "source": "2018 II",
     "number": 99,
     "kind": "PYQ",
-    "question": "Women whowon first medal in Olympicin India was?",
+    "question": "Women who won first medal in Olympicin India was?",
     "options": [
       "MaryKom",
       "JwalaGutta",
@@ -6425,7 +6425,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 1,
     "kind": "PYQ",
-    "question": "CarAistravellingat60kmphtowardsnorthwestcreatingan angle 420 to north and Car B is travelling towards South Westat 80kmph creatingan angle480 degreetoSouth.Both arestarted fromsamepoint.Find distancebetweenAandB after one hour?",
+    "question": "Car A is travelling at 60 kmphtowardsnorthwestcreatingan angle 420 to north and Car B is travelling towards South Westat 80 kmph creating an angle 480 degree to South. Both a restarted from same point. Find distance between A and B after one hour?",
     "options": [
       "100km",
       "120km",
@@ -6441,7 +6441,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 2,
     "kind": "PYQ",
-    "question": "Average age of n students who promoted in classVIII isY years. Three more students included in class whose ages are Y-1, Y-2 and Y+3 years. Find their average age when theypromoted in class Xth.",
+    "question": "Average age of n students who promoted in class VIII is Y years. Three more students included in class whose ages are Y-1, Y-2 and Y+3 years. Find their average age when they promoted in class Xth.",
     "options": [
       "Y",
       "Y -3",
@@ -6457,7 +6457,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 3,
     "kind": "PYQ",
-    "question": "Differencebetween twostationsXand Yis500kmonetrain starting from X move toward Y with 20 km/h and another train movetowardXfromYwiththespeed30km/h. Whatis the distance of the point where both train cross each other frompointX.",
+    "question": "Differencebetween twostations Xand Yis 500 kmonetrain starting from X move toward Y with 20 km/h and another train move toward Xfrom Ywiththespeed 30 km/h. What is the distance of the point where both train cross each other from point X.",
     "options": [
       "400km",
       "200km",
@@ -6473,7 +6473,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 4,
     "kind": "PYQ",
-    "question": "Theaveragemonthlyrainfall is2.7inch, the averageoffirst 7monthsrainfallis1.1lessthantheaverageofyearlyrainfall and rainfall ofother four months is 20.3what is theaverage rainfall ofthe last month?",
+    "question": "The average monthly rainfall is 2.7 inches. The average rainfall for the first 7 months is 1.1 inches less than the yearly average, and the rainfall for the other four months is 20.3 inches. What is the average rainfall for the last month?",
     "options": [
       "0.9",
       "10",
@@ -6489,7 +6489,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 5,
     "kind": "PYQ",
-    "question": "X,YandZhavesomemonkeyin theratio4:3:8. If2monkey run away from X and 4 monkeyrun away Z than the ratio become3:3:8 howmanymonkeytheyinitiallyhad?",
+    "question": "X, Yand Zhavesomemonkeyin the ratio 4:3:8. If 2 monkey run away from X and 4 monkeyrun away Z than the ratio become 3:3:8 how many monkey they initially had?",
     "options": [
       "10",
       "20",
@@ -6505,7 +6505,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 6,
     "kind": "PYQ",
-    "question": "Ais 5 timesefficient as ofB.Acompletesa pieceof work in 60 days less than B, how many time will they take individually?",
+    "question": "A is 5 timesefficient as of B.A completes a piece of work in 60 days less than B, how many time will they take individually?",
     "options": [
       "15 days,75 days",
       "13 days, 65 days",
@@ -6521,7 +6521,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 7,
     "kind": "PYQ",
-    "question": "Aman bought watch and pen-drive at 1564 each. And one sold for 23% profit and other sold for 23% loss. What is overall profit or loss?",
+    "question": "A man bought watch and pen-drive at 1564 each. And one sold for 23% profit and other sold for 23% loss. What is overall profit or loss?",
     "options": [
       "0%",
       "23%",
@@ -6537,7 +6537,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 8,
     "kind": "PYQ",
-    "question": "AandBearn intheratio2:1.Theyspendin theratio5:3and savein the ratio 4:1. If the total monthlysavings of bothA andBareRs.5000,themonthlyincomeofBis",
+    "question": "A and Bearn in the ratio 2:1.They spend in the ratio 5:3 and save in the ratio 4:1. If the total monthly savings of both A and Bare Rs.5000, the monthly income of Bis",
     "options": [
       "Rs.7,000",
       "Rs.14,000",
@@ -6553,7 +6553,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 9,
     "kind": "PYQ",
-    "question": "240men can finisha workin 20daysworking5 hoursaday. Tofinishtheworkwithin10daysworking8hoursa day, the minimumnumberofmenrequiredis",
+    "question": "240 men can finish a work in 20 days working 5 hours a day. To finish the work within 10 days working 8 hours a day, the minimum number of men required is",
     "options": [
       "310",
       "300",
@@ -6585,7 +6585,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 11,
     "kind": "PYQ",
-    "question": "Theaveragesalaryofall thestaffin an officeofa corporate house isRs. 5,000. The average salaryofthe officers is Rs. 14,000andthatoftherestisRs.4,000.Ifthetotalnumberof staffis 500, thenumber ofofficers is–",
+    "question": "The average salary of all the staff in an office of a corporate house is Rs. 5,000. The average salary of the officers is Rs. 14,000 and that oft heres tis Rs.4,000.If the total number of staff is 500, the number of officers is–",
     "options": [
       "10",
       "15",
@@ -6617,7 +6617,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 13,
     "kind": "PYQ",
-    "question": "Therearein all,10balls;someofthemareredandtheothers white. Theaveragecost ofall balls is Rs. 28. Ifthe average costof redballsisRs. 25andthatofwhiteballsisRs. 30, the number ofwhite ballsis:",
+    "question": "There a rein all,10 balls; some of the mare red and the others white. The average cost of all balls is Rs. 28. If the average cost of red balls is Rs. 25 and that of white balls is Rs. 30, the number of white balls is:",
     "options": [
       "3",
       "5",
@@ -6633,7 +6633,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 14,
     "kind": "PYQ",
-    "question": "Either8men or17women can painta housein 33days.The number of days required to paint three such houses by 12 men and 24 women working at thesamerate is:",
+    "question": "Either 8 men or 17 women can paint a house in 33 days. The number of days required to paint three such houses by 12 men and 24 women working at the same rate is:",
     "options": [
       "44",
       "43",
@@ -6649,7 +6649,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 15,
     "kind": "PYQ",
-    "question": "The difference between simple and compound interest on a sum ofmoneyat 5%p.a. for 2years. isRs. 100. Thesum of moneymust be.",
+    "question": "The difference between simple and compound interest on a sum of money at 5% p.a. for 2 years. is Rs. 100. The sum of money must be.",
     "options": [
       "Rs.35,000",
       "Rs.41,000",
@@ -6665,7 +6665,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 16,
     "kind": "PYQ",
-    "question": "If 2 =1.4142,find thevalueof 1 1 2 2 2 2 2 2 2 + + + +",
+    "question": "If 2 =1.4142, find the value of 1 1 2 2 2 2 2 2 2 + + + +",
     "options": [
       "1.4144",
       "2.8284",
@@ -6681,7 +6681,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 17,
     "kind": "PYQ",
-    "question": "Analloycontainscopper,zincandnickelintheratioof5:3:2. The quantityof nickel in kg that must be added to 100kg of this alloyto havethe newratio 5 : 3 :3 is",
+    "question": "An alloy contains copper, zinc and nickel in the ratio of 5:3:2. The quantity of nickel in kg that must be added to 100 kg of this alloy to have the new ratio 5 : 3 :3 is",
     "options": [
       "8",
       "10",
@@ -6697,7 +6697,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 18,
     "kind": "PYQ",
-    "question": "TheratiooftheagesofRamandRahim10yearsagowas1:3. Theratiooftheiragesfiveyearshencewillbe2:3. Then the ratio of their present ages is",
+    "question": "The ratio of the ages of Ramand Rahim 10 years ago was 1:3. The ratio of their ages five years hence will be 2:3. Then the ratio of their present ages is",
     "options": [
       "1:2",
       "3:5",
@@ -6729,7 +6729,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 20,
     "kind": "PYQ",
-    "question": "Sound : Medium : :Light : ?",
+    "question": "Sound : Medium : : Light : ?",
     "options": [
       "Air",
       "Vacuum",
@@ -6745,7 +6745,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 21,
     "kind": "PYQ",
-    "question": "Democracy:India::Communism :?",
+    "question": "Democracy: India:: Communism :?",
     "options": [
       "France",
       "China",
@@ -6761,7 +6761,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 22,
     "kind": "PYQ",
-    "question": "Inthefollowingfigure,rectanglerepresentsOpticians,circle representsArt critics, trianglerepresents Riders and square representsBoxes. Which setoflettersrepresentsArt critics who are not Riders?",
+    "question": "In the following figure, rectangle represents Opticians, circle represents Art critics, triangle represents Riders and square represents Boxes. Which set of letters represents Art critics who are not Riders?",
     "options": [
       "BLEF",
       "IJ",
@@ -6889,7 +6889,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 30,
     "kind": "PYQ",
-    "question": "Which oneofthefollowing diagramrepresents thecorrect relationshipamong Professor,MaleandFemale.",
+    "question": "Which one of the following diagram represents the correct relationship among Professor, Maleand Female.",
     "options": [
       "A",
       "B",
@@ -6905,7 +6905,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 31,
     "kind": "PYQ",
-    "question": "A’s birthday is on Friday 30th June. Find the day of the weekon which B’s birthdayin thesameyear ifBwasborn 15th November ?",
+    "question": "A’s birthday is on Friday 30 th June. Find the day of the week on which B’s birthday in the same year if Bwasborn 15 th November ?",
     "options": [
       "Tuesday",
       "Wednesday",
@@ -6921,7 +6921,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 32,
     "kind": "PYQ",
-    "question": "A piece ofpaper is folded and cut. From thefigures given, indicatehowit will appear when opened (a) (b) (c) (d) GP_4201 Solved Paper 2019- I 2019-I -3 33. Which answer figure will complete the pattern in the following question figure? (a) (b) (c) (d) 34. Which oneofthe following diagramrepresents the correct relationshipamong Pink, Blue andFruit. (a) (b) (c) (d) 35. Which oneofthe following diagramrepresents the correct relationshipamong Brain, Cerebrum,Liver andHumanbody. (a) (b) (c) (d) 36. Which figure completes thestatement? Is to as is to (a) (b) (c) (d) 37. Look at the patterns in the squares and understand their relationship to one another so as to fill in the square with missing symbols. (a) (b) (c) (d) 38. Replace‘?’bytheappropriatefigurefrom thegivenoptions. (a) (b) (c) (d) 39. Which answer figurewill completethe question figure? (a) (b) (c) (d) 40. Which answer figurewill completethe question figure?",
+    "question": "A piece of paper is folded and cut. From the figures given, indicate how it will appear when opened (a) (b) (c) (d) GP_4201 Solved Paper 2019- I 2019-I -3 33. Which answer figure will complete the pattern in the following question figure? (a) (b) (c) (d) 34. Which one of the following diagram represents the correct relationship among Pink, Blue and Fruit. (a) (b) (c) (d) 35. Which one of the following diagram represents the correct relationship among Brain, Cerebrum, Liver and Humanbody. (a) (b) (c) (d) 36. Which figure completes the statement? Is to as is to (a) (b) (c) (d) 37. Look at the patterns in the squares and understand their relationship to one another so as to fill in the square with missing symbols. (a) (b) (c) (d) 38. Replace‘?’by the appropriate figure from the given options. (a) (b) (c) (d) 39. Which answer figure will complete the question figure? (a) (b) (c) (d) 40. Which answer figure will complete the question figure?",
     "options": [
       "A",
       "B",
@@ -6953,7 +6953,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 34,
     "kind": "PYQ",
-    "question": "Which oneofthe following diagramrepresents the correct relationshipamong Pink, Blue andFruit.",
+    "question": "Which one of the following diagram represents the correct relationship among Pink, Blue and Fruit.",
     "options": [
       "A",
       "B",
@@ -6969,7 +6969,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 35,
     "kind": "PYQ",
-    "question": "Which oneofthe following diagramrepresents the correct relationshipamong Brain, Cerebrum,Liver andHumanbody.",
+    "question": "Which one of the following diagram represents the correct relationship among Brain, Cerebrum, Liver and Humanbody.",
     "options": [
       "A",
       "B",
@@ -6985,7 +6985,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 36,
     "kind": "PYQ",
-    "question": "Which figure completes thestatement? Is to as is to",
+    "question": "Which figure completes the statement? Is to as is to",
     "options": [
       "A",
       "B",
@@ -7017,7 +7017,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 38,
     "kind": "PYQ",
-    "question": "Replace‘?’bytheappropriatefigurefrom thegivenoptions.",
+    "question": "Replace‘?’by the appropriate figure from the given options.",
     "options": [
       "A",
       "B",
@@ -7033,7 +7033,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 39,
     "kind": "PYQ",
-    "question": "Which answer figurewill completethe question figure?",
+    "question": "Which answer figure will complete the question figure?",
     "options": [
       "A",
       "B",
@@ -7049,7 +7049,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 40,
     "kind": "PYQ",
-    "question": "Which answer figurewill completethe question figure?",
+    "question": "Which answer figure will complete the question figure?",
     "options": [
       "A",
       "B",
@@ -7065,7 +7065,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 41,
     "kind": "PYQ",
-    "question": "QuestionFigures: AnswerFigures:",
+    "question": "Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -7081,7 +7081,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 42,
     "kind": "PYQ",
-    "question": "QuestionFigures: AnswerFigures:",
+    "question": "Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -7097,7 +7097,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 43,
     "kind": "PYQ",
-    "question": "QuestionFigures: AnswerFigures:",
+    "question": "Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -7113,7 +7113,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 44,
     "kind": "PYQ",
-    "question": "QuestionFigures: AnswerFigures:",
+    "question": "Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -7129,7 +7129,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 45,
     "kind": "PYQ",
-    "question": "QuestionFigures: AnswerFigures:",
+    "question": "Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -7145,7 +7145,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 46,
     "kind": "PYQ",
-    "question": "QuestionFigures: AnswerFigures:",
+    "question": "Question Figures: Answer Figures:",
     "options": [
       "A",
       "B",
@@ -7161,7 +7161,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 47,
     "kind": "PYQ",
-    "question": "Statements: All shirts areskirts. No skirt is top. All tops arekurta. Conclusions: I. Allshirtsarekurta II. Somekurta areskirts.",
+    "question": "Statements: All shirts are skirts. No skirt is top. All tops are kurta. Conclusions: I. All shirts are kurta II. Somekurta are skirts.",
     "options": [
       "A",
       "B",
@@ -7177,7 +7177,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 48,
     "kind": "PYQ",
-    "question": "Statements: AllSeptember areOctober. NoOctober isNovember. NoNovember isDecember. Conclusions: I. SomeSeptember arenot Novembers II. NoOctober isDecember.",
+    "question": "Statements: All September are October. No October is November. No November is December. Conclusions: I. Some September are not Novembers II. No October is December.",
     "options": [
       "A",
       "B",
@@ -7193,7 +7193,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 49,
     "kind": "PYQ",
-    "question": "Find outthe alternativefigurewhich contains figure(X)as itspart. (X) (1) (2) (3) (4)",
+    "question": "Find out the alternative figure which contains figure (X)as its part. (X) (1) (2) (3) (4)",
     "options": [
       "1",
       "2",
@@ -7209,7 +7209,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 50,
     "kind": "PYQ",
-    "question": "Find outthe alternativefigurewhich contains figure(X)as itspart. (X) (1) (2) (3) (4)",
+    "question": "Find out the alternative figure which contains figure (X)as its part. (X) (1) (2) (3) (4)",
     "options": [
       "1",
       "2",
@@ -7321,7 +7321,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 57,
     "kind": "PYQ",
-    "question": "It was being hard to believe (A)/that my brother could be (B)/involvedin anythingsosinister. (C)/Noerror(D)",
+    "question": "It was being hard to believe (A)/that my brother could be (B)/involved in anythingsosinister. (C)/Noerror (D)",
     "options": [
       "A",
       "C",
@@ -7337,7 +7337,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 58,
     "kind": "PYQ",
-    "question": "The average age at which (A)/people die of heart diseases (B)/aredecreasing.(C)/Noerror (D)",
+    "question": "The average age at which (A)/people die of heart diseases (B)/are decreasing.(C)/Noerror (D)",
     "options": [
       "A",
       "B",
@@ -7353,7 +7353,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 59,
     "kind": "PYQ",
-    "question": "Hardly had I stepped (A)/out of my house when (B)/I saw themcoming towardsmyhouse. (C)/Noerror(D)",
+    "question": "Hardly had I stepped (A)/out of my house when (B)/I saw them coming towards my house. (C)/Noerror (D)",
     "options": [
       "A",
       "B",
@@ -7369,7 +7369,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 60,
     "kind": "PYQ",
-    "question": "ThelastMughal emperor was(A)/sendintoexile(B)/bythe British.(C)/Noerror(D).",
+    "question": "The last Mughal emperor was (A)/send into exile (B)/by the British.(C)/Noerror (D).",
     "options": [
       "A",
       "B",
@@ -7385,7 +7385,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 61,
     "kind": "PYQ",
-    "question": "Modern medicineisprimarilyconcernedwith:",
+    "question": "Modern medicine is primarily concerned with:",
     "options": [
       "promotion of good health",
       "peoplesuffering from imaginaryillnesses",
@@ -7401,7 +7401,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 62,
     "kind": "PYQ",
-    "question": "A healthyman should beconcerned with:",
+    "question": "A healthy man should be concerned with:",
     "options": [
       "his work which good health makes possible",
       "looking after hishealth",
@@ -7545,7 +7545,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 71,
     "kind": "PYQ",
-    "question": "Grandmotherhasa goodmemory;shecan rememberthings which __________ many years ago.",
+    "question": "Grandmotherhasa good memory; she can rememberthings which __________ many years ago.",
     "options": [
       "had happened",
       "have happened",
@@ -7577,7 +7577,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 73,
     "kind": "PYQ",
-    "question": "Losttimeis________again,and whatwecall timeenough always proves little enough.",
+    "question": "Losttimeis________again, and what we call time enough always proves little enough.",
     "options": [
       "found never",
       "find never",
@@ -7625,7 +7625,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 76,
     "kind": "PYQ",
-    "question": "In 4 ×100mrace, whichnation holds therecord?",
+    "question": "In 4 ×100 mrace, which nation holds the record?",
     "options": [
       "Nigeria",
       "USA",
@@ -7641,7 +7641,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 77,
     "kind": "PYQ",
-    "question": "Which Continent hasthe largest coastline?",
+    "question": "Which Continent has the largest coastline?",
     "options": [
       "Asia",
       "NorthAmerica",
@@ -7657,7 +7657,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 78,
     "kind": "PYQ",
-    "question": "Which gameisGeet Sethi associated with?",
+    "question": "Which game is Geet Sethi associated with?",
     "options": [
       "Squash",
       "TableTennis",
@@ -7673,7 +7673,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 79,
     "kind": "PYQ",
-    "question": "In which stateofIndia“Than TaDance” isrelated?",
+    "question": "In which state of India“Than Ta Dance” is related?",
     "options": [
       "Meghalaya",
       "Manipur",
@@ -7721,7 +7721,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 82,
     "kind": "PYQ",
-    "question": "The language ofAshoka’s Inscription?",
+    "question": "The language of Ashoka’s Inscription?",
     "options": [
       "Sanskrit",
       "Tamil",
@@ -7737,7 +7737,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 83,
     "kind": "PYQ",
-    "question": "Whowas awarded first Bharat Ratana?",
+    "question": "Who was awarded first Bharat Ratana?",
     "options": [
       "M. Visvesvaraya",
       "SarvepalliRadhakrishnan",
@@ -7753,7 +7753,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 84,
     "kind": "PYQ",
-    "question": "ThefirstModern Olympicheld whereand which city?",
+    "question": "The first Modern Olympicheld where and which city?",
     "options": [
       "France",
       "Britain",
@@ -7769,7 +7769,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 85,
     "kind": "PYQ",
-    "question": "OldestMountain range in India?",
+    "question": "Oldest Mountain range in India?",
     "options": [
       "Himalaya",
       "Aravali",
@@ -7785,7 +7785,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 86,
     "kind": "PYQ",
-    "question": "Number ofPlayers in Basket Ball?",
+    "question": "Number of Players in Basket Ball?",
     "options": [
       "11",
       "9",
@@ -7817,7 +7817,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 88,
     "kind": "PYQ",
-    "question": "ISRO’s Satish Bahwan SpaceCenter islocated at which place?",
+    "question": "ISRO’s Satish Bahwan Space Center is located at which place?",
     "options": [
       "Andhra Pradesh",
       "Telangana",
@@ -7833,7 +7833,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 89,
     "kind": "PYQ",
-    "question": "TheAuthor of the book “The Golden Threshold”?",
+    "question": "The Author of the book “The Golden Threshold”?",
     "options": [
       "R.KNarayan",
       "SarojiniNaidu",
@@ -7865,7 +7865,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 91,
     "kind": "PYQ",
-    "question": "Who istheFather oftheIndian Space Program? (a) VikramAmbalalSarabhai (b) A.P. J.AbdulKalam (c) HomiJehangir Bhabha (d) Satyendra Nath Bose GP_4201 Solved Paper 2019- I 2019-I -7 92. Uber cup is related to which sport? (a) Cricket (b) Badminton (c) Football (d) Tennis 93. Who is the youngest grandmaster in India? (a) ParimarjanNegi (b) D.Gukesh (c) KrishnanSasikiran (d) SuryaShekhar 94. Fromwhich countryIndiaboughtC-17 transport aircraft? (a) Iran (b) France (c) USA (d) Germany 95. Asiangamesmaximumnumberoftimes? (a) Japan (b) China (c) Thailand (d) India 96. Agra city was founded by - (a) SikandarLodhi (b) Babar (c) Akbar (d) Shah Jahan 97. The visible part ofthe sun is called – (a) Chromosphere (b) Photosphere (c) Corona (d) Core 98. Ozonelayer located in which layer - (a) Stratosphere (b) Troposphere (c) Mesosphere (d) Exosphere 99. Whoisthechairmanoftheconstitution draftingcommittee– (a) AlladiKrishnaswamiAyyar (b) N.Gopalaswami (c) B.R.Ambedkar (d) K.M Munshi 100. UN was established on?",
+    "question": "Who is the Father of the Indian Space Program? (a) Vikram Ambalal Sarabhai (b) A.P. J.Abdul Kalam (c) Homi Jehangir Bhabha (d) Satyendra Nath Bose GP_4201 Solved Paper 2019- I 2019-I -7 92. Uber cup is related to which sport? (a) Cricket (b) Badminton (c) Football (d) Tennis 93. Who is the youngest grandmaster in India? (a) Parimarjan Negi (b) D.Gukesh (c) Krishnan Sasikiran (d) Surya Shekhar 94. Fromwhich country Indiabought C-17 transport aircraft? (a) Iran (b) France (c) USA (d) Germany 95. Asian games maximum number of times? (a) Japan (b) China (c) Thailand (d) India 96. Agra city was founded by - (a) Sikandar Lodhi (b) Babar (c) Akbar (d) Shah Jahan 97. The visible part of the sun is called – (a) Chromosphere (b) Photosphere (c) Corona (d) Core 98. Ozonelayer located in which layer - (a) Stratosphere (b) Troposphere (c) Mesosphere (d) Exosphere 99. Who is the chairman of the constitution draftingcommittee– (a) Alladi Krishnaswami Ayyar (b) N.Gopalaswami (c) B.R.Ambedkar (d) K.M Munshi 100. UN was established on?",
     "options": [
       "1944",
       "1945",
@@ -7913,7 +7913,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 94,
     "kind": "PYQ",
-    "question": "Fromwhich countryIndiaboughtC-17 transport aircraft?",
+    "question": "Fromwhich country Indiabought C-17 transport aircraft?",
     "options": [
       "Iran",
       "France",
@@ -7929,7 +7929,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 95,
     "kind": "PYQ",
-    "question": "Asiangamesmaximumnumberoftimes?",
+    "question": "Asian games maximum number of times?",
     "options": [
       "Japan",
       "China",
@@ -7961,7 +7961,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 97,
     "kind": "PYQ",
-    "question": "The visible part ofthe sun is called –",
+    "question": "The visible part of the sun is called –",
     "options": [
       "Chromosphere",
       "Photosphere",
@@ -7993,7 +7993,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 99,
     "kind": "PYQ",
-    "question": "Whoisthechairmanoftheconstitution draftingcommittee–",
+    "question": "Who is the chairman of the constitution draftingcommittee–",
     "options": [
       "AlladiKrishnaswamiAyyar",
       "N.Gopalaswami",
@@ -8027,7 +8027,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 1,
     "kind": "PYQ",
-    "question": "Inanexamination,astudentwasaskedtofind 3 14 ofacertain number. Bymistake, he found 3 4 of it. His answer was 150 morethan thecorrect answer. Find thenumber.",
+    "question": "In an examination, a student was asked to find 3 14 of a certain number. Bymistake, he found 3 4 of it. His answer was 150 more than the correct answer. Find the number.",
     "options": [
       "180",
       "280",
@@ -8059,7 +8059,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 3,
     "kind": "PYQ",
-    "question": "Thewhole number which isa multipleofeverynumber is",
+    "question": "The whole number which is a multiple of every number is",
     "options": [
       "0",
       "1",
@@ -8075,7 +8075,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 4,
     "kind": "PYQ",
-    "question": "Highestcommon factor of42and162is___.",
+    "question": "Highestcommon factor of 42 and 162 is___.",
     "options": [
       "6",
       "4",
@@ -8091,7 +8091,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 5,
     "kind": "PYQ",
-    "question": "Theratiobetweentwonumbersis3:4.Ifeachnumberisincreased by6theratiobecomes4:5.Thedifferencebetweenthenumbersis",
+    "question": "The ratio between two numbers is 3:4.If each number is increased by 6th eratiobecomes 4:5.The difference between the numbers is",
     "options": [
       "1",
       "3",
@@ -8107,7 +8107,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 6,
     "kind": "PYQ",
-    "question": "Thepopulation ofatownis145530.Ifitincreasesat therate of5% per annum, what was it 2 yr ago?",
+    "question": "The population of a town is 145530.If it increases at the rate of 5% per annum, what was it 2 yr ago?",
     "options": [
       "132000",
       "142000",
@@ -8123,7 +8123,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 7,
     "kind": "PYQ",
-    "question": "Gabbar kidnapped Basanti and placed him a tunnel which hasalength of500m. He tiedherfrom200 mdistancefrom rarer side. Veeru heroicallysaved Basanti and at the same timeatrain wasapproachingthetunnel.Theyranataspeed of 10m/s to the nearer end and missed the collision very closely. Findthe speed ofthetrain (in km/hr).",
+    "question": "Gabbar kidnapped Basanti and placed him a tunnel which has a length of 500 m. He tied her from 200 mdistancefrom rarer side. Veeru heroicallysaved Basanti and at the same time a train was approaching the tunnel. They ran at a speed of 10 m/s to the nearer end and missed the collision very closely. Find the speed of the train (in km/hr).",
     "options": [
       "25",
       "70",
@@ -8139,7 +8139,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 8,
     "kind": "PYQ",
-    "question": "Marshall, Randyand Roger have somecoins. Marshall’s 5 timescoin isequal with Randy’s 8times coin. Marshall’s8 times coin is equal with Roger’s 5 times coin. Find the minimumcoin thethreehave intotal.",
+    "question": "Marshall, Randyand Roger have some coins. Marshall’s 5 times coin is equal with Randy’s 8 times coin. Marshall’s 8 times coin is equal with Roger’s 5 times coin. Find the minimum coin the three have in total.",
     "options": [
       "21",
       "129",
@@ -8155,7 +8155,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 9,
     "kind": "PYQ",
-    "question": "A seller says he sells goods at 10% loss , but he actually usesthe wrongmeasuring scale and gains15%.what is the length ofa meter scale?",
+    "question": "A seller says he sells goods at 10% loss , but he actually uses the wrongmeasuring scale and gains 15%.what is the length of a meter scale?",
     "options": [
       "0.7628",
       "0.6728",
@@ -8171,7 +8171,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 10,
     "kind": "PYQ",
-    "question": "Someone borrowed 7000 at some interest rate for 3 years andafter 3 yearsheagain borrowed 3000with samerate. If he end up giving simpleinterest of4615 after 8 years then what was his interest rate?",
+    "question": "Someone borrowed 7000 at some interest rate for 3 years and after 3 years he again borrowed 3000 with same rate. If he end up giving simple interest of 4615 after 8 years then what was his interest rate?",
     "options": [
       "6.5%",
       "7.2%",
@@ -8187,7 +8187,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 11,
     "kind": "PYQ",
-    "question": "A boat takes 22 hours to go downstream from point A to pointBthen topointC(which ismidwaybetweenAandB), find the distance between A and B if speed of boat in still water is 16km/hr andthat ofstreamis4 km/hr ?",
+    "question": "A boat takes 22 hours to go downstream from point A to point Bthen to point C (which is midway between A and B), find the distance between A and B if speed of boat in still water is 16 km/hr and that of stream is 4 km/hr ?",
     "options": [
       "200km",
       "120km",
@@ -8203,7 +8203,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 12,
     "kind": "PYQ",
-    "question": "A man earns a commission at 10%. When he sells product of value more than 20k, he earns bonus of extra 5% on the excess of sales above 20000, if he earned 2600 total commission, find bonusamount?",
+    "question": "A man earns a commission at 10%. When he sells product of value more than 20 k, he earns bonus of extra 5% on the excess of sales above 20000, if he earned 2600 total commission, find bonus amount?",
     "options": [
       "400",
       "200",
@@ -8219,7 +8219,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 13,
     "kind": "PYQ",
-    "question": "Alok’soffice is100 km from hishome. Oncehe started late from his home by 1 hour. He increased his speed by 5kph and reached office on time, find his changed speed.",
+    "question": "Alok’soffice is 100 km from his home. Once he started late from his home by 1 hour. He increased his speed by 5 kph and reached office on time, find his changed speed.",
     "options": [
       "18kmph",
       "20kmph",
@@ -8235,7 +8235,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 14,
     "kind": "PYQ",
-    "question": "A man daily goes to temple which is 4km away from his home at a speed of 4kph. Once he decided to take his dog with him. Thedog reached thetempleandreturnedbackto hisowner then turn backagain andran towardstemple,this goes on and on. Find the distance covered by dog in the direction of temple if the speed of dog is 8kph.",
+    "question": "A man daily goes to temple which is 4 km away from his home at a speed of 4 kph. Once he decided to take his dog with him. The dog reached the temple and returned back to his owner then turn back again and ran towards temple, this goes on and on. Find the distance covered by dog in the direction of temple if the speed of dog is 8 kph.",
     "options": [
       "5.5km",
       "6km",
@@ -8251,7 +8251,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 15,
     "kind": "PYQ",
-    "question": "A train has 7 compartments and two compartments have not same number of passengers. Average number of passengers is 15. And no compartment has number of passengers more than the average number of passenger. except compartments 7th. Find the least number of passengers in 7th compartment.",
+    "question": "A train has 7 compartments and two compartments have not same number of passengers. Average number of passengers is 15. And no compartment has number of passengers more than the average number of passenger. except compartments 7 th. Find the least number of passengers in 7 th compartment.",
     "options": [
       "30",
       "32",
@@ -8267,7 +8267,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 16,
     "kind": "PYQ",
-    "question": "A family consists of grandparents, parents and 4 grandchildren.Ifaverageageofgrandparentsis 67, average age of parents is 35 and average age ofgrandchildren is 6, then what is the average ageof the family?",
+    "question": "A family consists of grandparents, parents and 4 grandchildren. If average age of grandparents is 67, average age of parents is 35 and average age of grandchildren is 6, then what is the average age of the family?",
     "options": [
       "25",
       "26",
@@ -8299,7 +8299,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 18,
     "kind": "PYQ",
-    "question": "Acan finishaworkin 20days.Aworksfor 5days andleave, thenBfinishtheremainingworkin10days.Howmuchtime willberequiredtodotheworkifbothAandBworktogether?",
+    "question": "A can finish a work in 20 days. A works for 5 days and leave, then Bfinishtheremainingworkin 10 days. How much time will be required to dot he work if both A and Bworktogether?",
     "options": [
       "7 days",
       "8 days",
@@ -8315,7 +8315,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 19,
     "kind": "PYQ",
-    "question": "Ifon P, R% rate per annum is compounded half yearlythen after an year we getan amountQ. Ifon P simpleinterest of S!perannumifapplied,wegetamountQ.Whatistherelation between R and S?",
+    "question": "If on P, R% rate per annum is compounded half yearly then after an year we get an amount Q. If on P simple interest of S! perannumifapplied, we get amount Q.What is the relation between R and S?",
     "options": [
       "S=R R 1 400 æ ö + ç ÷ è ø",
       "S=R R 1– 400 æ ö ç ÷ è ø",
@@ -8331,7 +8331,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 20,
     "kind": "PYQ",
-    "question": "If the cost of rice increases by25 percent then expenditure of familyincrease by 10 percent. If familywas consuming 40kgricebeforehowmuchfamilyis consumingnow?",
+    "question": "If the cost of rice increases by 25 percent then expenditure of family increase by 10 percent. If family was consuming 40 kgricebeforehowmuchfamilyis consumingnow?",
     "options": [
       "32.2kg",
       "28.6kg",
@@ -8347,7 +8347,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 21,
     "kind": "PYQ",
-    "question": "Twotrains start towardseach other atsametimewith speeds 50kmph and60kmph, abirdperchedfirst train andstarting fromfirsttrain itwenttosecondtrain andcameback tofirst train it went back to second train. The distance between trainswas220kmandspeedofbirdwas80kmph what isthe total distancetravelled bybird?",
+    "question": "Twotrains start towards each other at same time with speeds 50 kmph and 60 kmph, a bird perched first train and starting from first train it went to second train and came back to first train it went back to second train. The distance between trains was 220 kmandspeedofbirdwas 80 kmph what is the total distance travelled by bird?",
     "options": [
       "160km",
       "180km",
@@ -8363,7 +8363,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 22,
     "kind": "PYQ",
-    "question": "The age of captain of a cricket team is 30 yrs and wicketkeeper is 1 year older. The average of the team excludingcaptainandwicketkeeperis1lessthantheaverage of the whole team. Whatis averageof wholeteam?",
+    "question": "The age of captain of a cricket team is 30 yrs and wicketkeeper is 1 year older. The average of the team excluding captain and wicketkeeper is 1 less than the average of the whole team. What is average of whole team?",
     "options": [
       "25",
       "26",
@@ -8379,7 +8379,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 23,
     "kind": "PYQ",
-    "question": "Ifa person rows aboat at thespeed of8kmph and thespeed ofstream is 1.4kmph then it takes2hrstoreach somewhere and coming back. If he increased his speed by 25percent howwill time beaffected?",
+    "question": "If a person rows a boat at the speed of 8 kmph and the speed of stream is 1.4 kmph then it takes 2 hrs to reach somewhere and coming back. If he increased his speed by 25 percent how will time be affected?",
     "options": [
       "21% increase",
       "21 % decrease",
@@ -8395,7 +8395,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 24,
     "kind": "PYQ",
-    "question": "A can do a jobin 20days. He worksfor 5 days and finishes 1/4 of the total work. Then B comes and finishes the remainingworkin15days.HowmanydaysAandBtogether will taketo finish thejob?",
+    "question": "A can do a job in 20 days. He works for 5 days and finishes 1/4 of the total work. Then B comes and finishes the remaining work in 15 days. How many days A and Btogether will take to finish the job?",
     "options": [
       "17.5days",
       "15 days",
@@ -8411,7 +8411,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 25,
     "kind": "PYQ",
-    "question": "x4 +4isequalto:",
+    "question": "x 4 +4 is equal to:",
     "options": [
       "(x2 +2)(x2 –2)",
       "(x2 +2x+2)(x2 –2x+2)",
@@ -8427,7 +8427,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 26,
     "kind": "PYQ",
-    "question": "Inthefollowingfourfigures(a),(b), (c) and (d) are given, three are similar in a certain manner. However,one figureisnotlike theotherthree.Choose thefigure which isdifferent fromthe rest.",
+    "question": "In the following four figures (a),(b), (c) and (d) are given, three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -8443,7 +8443,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 27,
     "kind": "PYQ",
-    "question": "Inthefollowingfourfigures(a),(b), (c) and (d) are given, three are similar in a certain manner. However,one figureisnotlike theotherthree.Choose thefigure which isdifferent fromthe rest.",
+    "question": "In the following four figures (a),(b), (c) and (d) are given, three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -8459,7 +8459,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 28,
     "kind": "PYQ",
-    "question": "Inthefollowingfourfigures(a),(b), (c) and (d) are given, three are similar in a certain manner. However,one figureisnotlike theotherthree.Choose thefigure which isdifferent fromthe rest.",
+    "question": "In the following four figures (a),(b), (c) and (d) are given, three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest.",
     "options": [
       "A",
       "B",
@@ -8523,7 +8523,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 32,
     "kind": "PYQ",
-    "question": "QuestionFigure Answer Figures",
+    "question": "Question Figure Answer Figures",
     "options": [
       "A",
       "B",
@@ -8539,7 +8539,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 33,
     "kind": "PYQ",
-    "question": "QuestionFigure Answer Figures",
+    "question": "Question Figure Answer Figures",
     "options": [
       "A",
       "B",
@@ -8555,7 +8555,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 34,
     "kind": "PYQ",
-    "question": "QuestionFigure Answer Figures",
+    "question": "Question Figure Answer Figures",
     "options": [
       "A",
       "B",
@@ -8571,7 +8571,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 35,
     "kind": "PYQ",
-    "question": "QuestionFigure ? Answer Figures",
+    "question": "Question Figure ? Answer Figures",
     "options": [
       "A",
       "B",
@@ -8587,7 +8587,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 36,
     "kind": "PYQ",
-    "question": "QuestionFigure ? Answer Figures",
+    "question": "Question Figure ? Answer Figures",
     "options": [
       "A",
       "B",
@@ -8667,7 +8667,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 41,
     "kind": "PYQ",
-    "question": "Nithya is Sam’s Sister. Mogan is Sam’s Father. Selvan is Rajan’sSon.Rajan isMogan’sBrother.HowisNithyarelated to Selvan?",
+    "question": "Nithya is Sam’s Sister. Mogan is Sam’s Father. Selvan is Rajan’s Son. Rajan is Mogan’s Brother. How is Nithyarelated to Selvan?",
     "options": [
       "Daughter",
       "Sister",
@@ -8683,7 +8683,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 42,
     "kind": "PYQ",
-    "question": "A boyrunning towards South, turns tohis right and runs. Then he turns to his right and finally turns to his left. Towards which direction is he runningnow?",
+    "question": "A boy running towards South, turns to his right and runs. Then he turns to his right and finally turns to his left. Towards which direction is he running now?",
     "options": [
       "East",
       "West",
@@ -8699,7 +8699,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 43,
     "kind": "PYQ",
-    "question": "Roshan is taller than Hardik who is shorter than Susheel. NizaistallerthanHarrybutshorter thanHardik.Susheelis shorter than Roshan. Who is the tallest ?",
+    "question": "Roshan is taller than Hardik who is shorter than Susheel. Nizaistallerthan Harrybutshorter than Hardik. Susheelis shorter than Roshan. Who is the tallest ?",
     "options": [
       "Roshan",
       "Susheel",
@@ -8715,7 +8715,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 44,
     "kind": "PYQ",
-    "question": "Priyankranks 6th from the bottom and 28thfrom thetop in a class. How manystudents are there in the class?",
+    "question": "Priyankranks 6 th from the bottom and 28th from the top in a class. How many students are there in the class?",
     "options": [
       "31",
       "32",
@@ -8763,7 +8763,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 47,
     "kind": "PYQ",
-    "question": "In thegiven figure, howmanyaremusical toys? 33 17 14 28 11 36 25 18 Toys Electronic Musical",
+    "question": "In the given figure, how many are musical toys? 33 17 14 28 11 36 25 18 Toys Electronic Musical",
     "options": [
       "53",
       "61",
@@ -8779,7 +8779,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 48,
     "kind": "PYQ",
-    "question": "In thegiven figure, howmanyplayers arequickand fat? 68 36 81 32 31 33 30 Players Fat Quick",
+    "question": "In the given figure, how many players are quick and fat? 68 36 81 32 31 33 30 Players Fat Quick",
     "options": [
       "31",
       "30",
@@ -8795,7 +8795,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 49,
     "kind": "PYQ",
-    "question": "Pituitary:brain ::thymus:?",
+    "question": "Pituitary: brain :: thymus:?",
     "options": [
       "Throat",
       "Chest",
@@ -8827,7 +8827,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 51,
     "kind": "PYQ",
-    "question": "Family:Home::Colleagues:?",
+    "question": "Family: Home:: Colleagues:?",
     "options": [
       "Work",
       "Office",
@@ -8843,7 +8843,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 52,
     "kind": "PYQ",
-    "question": "INDIA:PEACOCK::USA:?",
+    "question": "INDIA: PEACOCK:: USA:?",
     "options": [
       "RedKite",
       "BaldEagle",
@@ -8859,7 +8859,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 53,
     "kind": "PYQ",
-    "question": "Findtheoddword/letters/number pair/number from the given alternatives.",
+    "question": "Find the odd word/letters/number pair/number from the given alternatives.",
     "options": [
       "Albatross",
       "Ostrich",
@@ -8875,7 +8875,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 54,
     "kind": "PYQ",
-    "question": "Findtheoddword/letters/number pair/number from the given alternatives.",
+    "question": "Find the odd word/letters/number pair/number from the given alternatives.",
     "options": [
       "InternetBanking",
       "MobileBanking",
@@ -8891,7 +8891,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 55,
     "kind": "PYQ",
-    "question": "Findtheoddword/letters/number pair/number from the given alternatives.",
+    "question": "Find the odd word/letters/number pair/number from the given alternatives.",
     "options": [
       "Cathedral",
       "Mosque",
@@ -9067,7 +9067,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 66,
     "kind": "PYQ",
-    "question": "Our country(A) / does not lack (B)/ in scientists ofquality. (C)/Noerror(D).",
+    "question": "Our country (A) / does not lack (B)/ in scientists of quality. (C)/Noerror (D).",
     "options": [
       "A",
       "B",
@@ -9083,7 +9083,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 67,
     "kind": "PYQ",
-    "question": "It is feared that (A) / hundreds of people (B) / have lost lives.(C)Noerror(D).",
+    "question": "It is feared that (A) / hundreds of people (B) / have lost lives.(C)Noerror (D).",
     "options": [
       "A",
       "B",
@@ -9099,7 +9099,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 68,
     "kind": "PYQ",
-    "question": "He is (A) / one of those students (B) / who comes late regularly.(C)/Noerror(D).",
+    "question": "He is (A) / one of those students (B) / who comes late regularly.(C)/Noerror (D).",
     "options": [
       "A",
       "B",
@@ -9115,7 +9115,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 69,
     "kind": "PYQ",
-    "question": "ThisChild (A)/ was run over (B) / with a privatebus. (C) / Noerror (D).",
+    "question": "This Child (A)/ was run over (B) / with a private bus. (C) / Noerror (D).",
     "options": [
       "A",
       "B",
@@ -9131,7 +9131,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 70,
     "kind": "PYQ",
-    "question": "After thetreatment, hewas relieved ___________ the pain",
+    "question": "After the treatment, he was relieved ___________ the pain",
     "options": [
       "For",
       "Of",
@@ -9147,7 +9147,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 71,
     "kind": "PYQ",
-    "question": "Several items have been left____________ from thelist",
+    "question": "Several items have been left____________ from the list",
     "options": [
       "Out",
       "Within",
@@ -9179,7 +9179,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 73,
     "kind": "PYQ",
-    "question": "Myfather has _________ returned homefrom work.",
+    "question": "Myfather has _________ returned home from work.",
     "options": [
       "Now",
       "Never",
@@ -9211,7 +9211,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 75,
     "kind": "PYQ",
-    "question": "What is theexperiment?",
+    "question": "What is the experiment?",
     "options": [
       "a way to grow grass",
       "a wayto test an idea",
@@ -9227,7 +9227,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 76,
     "kind": "PYQ",
-    "question": "Readthefollowingpassagecarefully and answer the questions. Thepostal serviceisthegovernment agency—(76)—-handles the mail. Its job is — (77) — letters and packages topeople and businesses all over the world. Its goal is to see that your mail getstoitsdestination —(78)— possible.People—-(79)—-the postal servicetodeliver important lettersand even valuables, — (80)—timeandtotherightperson.",
+    "question": "Readthefollowingpassagecarefully and answer the questions. The postal service is the government agency—(76)—-handles the mail. Its job is — (77) — letters and packages to people and businesses all over the world. Its goal is to see that your mail gets to its destination —(78)— possible. People—-(79)—-the postal service to deliver important letters and even valuables, — (80)—time and to the right person.",
     "options": [
       "the fact that",
       "whether",
@@ -9243,7 +9243,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 77,
     "kind": "PYQ",
-    "question": "Readthefollowingpassagecarefully and answer the questions. Thepostal serviceisthegovernment agency—(76)—-handles the mail. Its job is — (77) — letters and packages topeople and businesses all over the world. Its goal is to see that your mail getstoitsdestination —(78)— possible.People—-(79)—-the postal servicetodeliver important lettersand even valuables, — (80)—timeandtotherightperson.",
+    "question": "Readthefollowingpassagecarefully and answer the questions. The postal service is the government agency—(76)—-handles the mail. Its job is — (77) — letters and packages to people and businesses all over the world. Its goal is to see that your mail gets to its destination —(78)— possible. People—-(79)—-the postal service to deliver important letters and even valuables, — (80)—time and to the right person.",
     "options": [
       "beingdelivered",
       "to be delivered",
@@ -9259,7 +9259,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 78,
     "kind": "PYQ",
-    "question": "Readthefollowingpassagecarefully and answer the questions. Thepostal serviceisthegovernment agency—(76)—-handles the mail. Its job is — (77) — letters and packages topeople and businesses all over the world. Its goal is to see that your mail getstoitsdestination —(78)— possible.People—-(79)—-the postal servicetodeliver important lettersand even valuables, — (80)—timeandtotherightperson.",
+    "question": "Readthefollowingpassagecarefully and answer the questions. The postal service is the government agency—(76)—-handles the mail. Its job is — (77) — letters and packages to people and businesses all over the world. Its goal is to see that your mail gets to its destination —(78)— possible. People—-(79)—-the postal service to deliver important letters and even valuables, — (80)—time and to the right person.",
     "options": [
       "less quickly",
       "too quickly",
@@ -9275,7 +9275,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 79,
     "kind": "PYQ",
-    "question": "Readthefollowingpassagecarefully and answer the questions. Thepostal serviceisthegovernment agency—(76)—-handles the mail. Its job is — (77) — letters and packages topeople and businesses all over the world. Its goal is to see that your mail getstoitsdestination —(78)— possible.People—-(79)—-the postal servicetodeliver important lettersand even valuables, — (80)—timeandtotherightperson.",
+    "question": "Readthefollowingpassagecarefully and answer the questions. The postal service is the government agency—(76)—-handles the mail. Its job is — (77) — letters and packages to people and businesses all over the world. Its goal is to see that your mail gets to its destination —(78)— possible. People—-(79)—-the postal service to deliver important letters and even valuables, — (80)—time and to the right person.",
     "options": [
       "back out",
       "check out",
@@ -9291,7 +9291,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 80,
     "kind": "PYQ",
-    "question": "Readthefollowingpassagecarefully and answer the questions. Thepostal serviceisthegovernment agency—(76)—-handles the mail. Its job is — (77) — letters and packages topeople and businesses all over the world. Its goal is to see that your mail getstoitsdestination —(78)— possible.People—-(79)—-the postal servicetodeliver important lettersand even valuables, — (80)—timeandtotherightperson.",
+    "question": "Readthefollowingpassagecarefully and answer the questions. The postal service is the government agency—(76)—-handles the mail. Its job is — (77) — letters and packages to people and businesses all over the world. Its goal is to see that your mail gets to its destination —(78)— possible. People—-(79)—-the postal service to deliver important letters and even valuables, — (80)—time and to the right person.",
     "options": [
       "to",
       "for",
@@ -9307,7 +9307,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 81,
     "kind": "PYQ",
-    "question": "How manytotal medals have been won byMicheal Phelps inOlympic games?",
+    "question": "How many total medals have been won by Micheal Phelps in Olympic games?",
     "options": [
       "28",
       "26",
@@ -9323,7 +9323,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 82,
     "kind": "PYQ",
-    "question": "Which dynasty established theAjanta & Ellora caves? (a) Khilji dynasty (b) Shung dynasty (c) Hindu satvahan dynasty(d) Tughlaq dynasty 2019-II -6 Solved Paper 2019- II 83. Which text of the Vedas refers to Medicine? (a) Rigveda (b) Samveda (c) Yajurveda (d) Atharvaveda 84. Duckworth-Lewis-Stern or DLSmethod isrelated towhich game? (a) Football (b) Cricket (c) Hockey (d) Basket ball 85. Which cricketer reachedfastest 10000runs in ODI? (a) SachinTendulkar (b) RahulDravid (c) ViratKohli (d) RohitSharma 86. What is the Capital ofColombia? (a) Bogota (b) Caracas (c) Quito (d) Bangkok 87. Where is the Headquarter of WHO located? (a) NewYork,America (b) Geneva,Switzerland (c) London,England (d) Paris,France 88. Who was the founder of Mughal Dynasty? (a) Akbar (b) Humayun (c) Babur (d) Aurangzeb 89. Whatwas theActual nameofGhiyas -ud-Din -Tughlaq? (a) GhaziMalik (b) Salim (c) Muhammadbin Tughlaq (d) Khurram 90. TheKhilafat Movementwasmergedwith whichmovement? (a) Non-cooperation movement (b) Civildisobedience movement (c) DandyMarch (d) QuitIndiamovement 91. What is the distance between the stumps of both sides in cricket? (a) 20Yards (b) 24Yards (c) 30Yards (d) 22Yards 92. Whorejected theMuslimLeague’s demand for Pakistan? (a) Muslim league (b) Cabinetmission (c) INC (d) MuhammadAliJinnah 93. Which ofthefollowingbookwasauthored byVikram Seth? (a) A suitable boy (b) TheGodofsmallthings (c) Train toPakistan (d) A historyof sikhs 94. Which Desert is not located in Asia? (a) Gobi desert (b) Thar desert (c) Arabian desert (d) Sahara desert 95. Who established the Indian National Congress? (a) DadaBhaiNoroji (b) MahatmaGandhi (c) Subhash Chandra Bose (d) A.OHume 96. Which lines run parallel tothe equator? (a) Longitudes (b) Latitudes (c) Slantinglines (d) straightlines 97. Who Invented Electricity? (a) Benjaminfranklin (b) ThomasEdison (c) MichaelFaraday (d) NicolaTesla 98. Which gas results in Brown CloudAtmosphere? (a) Carbon dioxide (b) Hydrogen (c) Sulphurdioxide (d) Fossil fuels and biomass 99. Which of thefollowing is a non-ferrouselement? (a) Iron (b) Silver (c) Gold (d) Copper 100. The Sun occupies how much percentage of area of Solar system?",
+    "question": "Which dynasty established the Ajanta & Ellora caves? (a) Khilji dynasty (b) Shung dynasty (c) Hindu satvahan dynasty (d) Tughlaq dynasty 2019-II -6 Solved Paper 2019- II 83. Which text of the Vedas refers to Medicine? (a) Rigveda (b) Samveda (c) Yajurveda (d) Atharvaveda 84. Duckworth-Lewis-Stern or DL Smethod is related to which game? (a) Football (b) Cricket (c) Hockey (d) Basket ball 85. Which cricketer reachedfastest 10000 runs in ODI? (a) Sachin Tendulkar (b) Rahul Dravid (c) Virat Kohli (d) Rohit Sharma 86. What is the Capital of Colombia? (a) Bogota (b) Caracas (c) Quito (d) Bangkok 87. Where is the Headquarter of WHO located? (a) New York, America (b) Geneva, Switzerland (c) London, England (d) Paris, France 88. Who was the founder of Mughal Dynasty? (a) Akbar (b) Humayun (c) Babur (d) Aurangzeb 89. What was the Actual name of Ghiyas -ud-Din -Tughlaq? (a) Ghazi Malik (b) Salim (c) Muhammadbin Tughlaq (d) Khurram 90. The Khilafat Movementwasmergedwith which movement? (a) Non-cooperation movement (b) Civildisobedience movement (c) Dandy March (d) Quit Indiamovement 91. What is the distance between the stumps of both sides in cricket? (a) 20 Yards (b) 24 Yards (c) 30 Yards (d) 22 Yards 92. Who rejected the Muslim League’s demand for Pakistan? (a) Muslim league (b) Cabinetmission (c) INC (d) Muhammad Ali Jinnah 93. Which of the following book was authored by Vikram Seth? (a) A suitable boy (b) The Godofsmallthings (c) Train to Pakistan (d) A history of sikhs 94. Which Desert is not located in Asia? (a) Gobi desert (b) Thar desert (c) Arabian desert (d) Sahara desert 95. Who established the Indian National Congress? (a) Dada Bhai Noroji (b) Mahatma Gandhi (c) Subhash Chandra Bose (d) A.O Hume 96. Which lines run parallel to the equator? (a) Longitudes (b) Latitudes (c) Slantinglines (d) straight lines 97. Who Invented Electricity? (a) Benjaminfranklin (b) Thomas Edison (c) Michael Faraday (d) Nicola Tesla 98. Which gas results in Brown Cloud Atmosphere? (a) Carbon dioxide (b) Hydrogen (c) Sulphurdioxide (d) Fossil fuels and biomass 99. Which of the following is a non-ferrouselement? (a) Iron (b) Silver (c) Gold (d) Copper 100. The Sun occupies how much percentage of area of Solar system?",
     "options": [
       "70",
       "99.8",
@@ -9355,7 +9355,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 84,
     "kind": "PYQ",
-    "question": "Duckworth-Lewis-Stern or DLSmethod isrelated towhich game?",
+    "question": "Duckworth-Lewis-Stern or DL Smethod is related to which game?",
     "options": [
       "Football",
       "Cricket",
@@ -9371,7 +9371,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 85,
     "kind": "PYQ",
-    "question": "Which cricketer reachedfastest 10000runs in ODI?",
+    "question": "Which cricketer reachedfastest 10000 runs in ODI?",
     "options": [
       "SachinTendulkar",
       "RahulDravid",
@@ -9387,7 +9387,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 86,
     "kind": "PYQ",
-    "question": "What is the Capital ofColombia?",
+    "question": "What is the Capital of Colombia?",
     "options": [
       "Bogota",
       "Caracas",
@@ -9435,7 +9435,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 89,
     "kind": "PYQ",
-    "question": "Whatwas theActual nameofGhiyas -ud-Din -Tughlaq?",
+    "question": "What was the Actual name of Ghiyas -ud-Din -Tughlaq?",
     "options": [
       "GhaziMalik",
       "Salim",
@@ -9451,7 +9451,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 90,
     "kind": "PYQ",
-    "question": "TheKhilafat Movementwasmergedwith whichmovement?",
+    "question": "The Khilafat Movementwasmergedwith which movement?",
     "options": [
       "Non-cooperation movement",
       "Civildisobedience movement",
@@ -9483,7 +9483,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 92,
     "kind": "PYQ",
-    "question": "Whorejected theMuslimLeague’s demand for Pakistan?",
+    "question": "Who rejected the Muslim League’s demand for Pakistan?",
     "options": [
       "Muslim league",
       "Cabinetmission",
@@ -9499,7 +9499,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 93,
     "kind": "PYQ",
-    "question": "Which ofthefollowingbookwasauthored byVikram Seth?",
+    "question": "Which of the following book was authored by Vikram Seth?",
     "options": [
       "A suitable boy",
       "TheGodofsmallthings",
@@ -9547,7 +9547,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 96,
     "kind": "PYQ",
-    "question": "Which lines run parallel tothe equator?",
+    "question": "Which lines run parallel to the equator?",
     "options": [
       "Longitudes",
       "Latitudes",
@@ -9579,7 +9579,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 98,
     "kind": "PYQ",
-    "question": "Which gas results in Brown CloudAtmosphere?",
+    "question": "Which gas results in Brown Cloud Atmosphere?",
     "options": [
       "Carbon dioxide",
       "Hydrogen",
@@ -9595,7 +9595,7 @@ const questionSet6: AfcatQuestion[] = [
     "source": "2019 II",
     "number": 99,
     "kind": "PYQ",
-    "question": "Which of thefollowing is a non-ferrouselement?",
+    "question": "Which of the following is a non-ferrouselement?",
     "options": [
       "Iron",
       "Silver",
@@ -9661,7 +9661,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 3,
     "kind": "PYQ",
-    "question": "IfA= x% of y and B = y% of x, then which of the following is true?",
+    "question": "If A= x% of y and B = y% of x, then which of the following is true?",
     "options": [
       "Ais smaller than B.",
       "Ais greater than B",
@@ -9773,7 +9773,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 10,
     "kind": "PYQ",
-    "question": "An accurate clock shows 8 o’clock in the morning.Through how may degrees will the hour hand rotate when the clock shows 2 o’clock in the afternoon?",
+    "question": "An accurate clock shows 8 o’clock in the morning. Through how may degrees will the hour hand rotate when the clock shows 2 o’clock in the afternoon?",
     "options": [
       "144°",
       "150°",
@@ -9805,7 +9805,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 12,
     "kind": "PYQ",
-    "question": "Present ages of Sameer and Anand are in the ratio of 5 : 4 respectively. Three years hence, the ratio of their ages will become 11 : 9 respectively. What isAnand’s present age in years?",
+    "question": "Present ages of Sameer and An and are in the ratio of 5 : 4 respectively. Three years hence, the ratio of their ages will become 11 : 9 respectively. What is An and’s present age in years?",
     "options": [
       "24 years",
       "27 years",
@@ -9821,7 +9821,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 13,
     "kind": "PYQ",
-    "question": "If a - b = 3 and a2 + b2 = 29, find the value of ab.",
+    "question": "If a - b = 3 and a 2 + b 2 = 29, find the value of ab.",
     "options": [
       "10",
       "12",
@@ -9853,7 +9853,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 15,
     "kind": "PYQ",
-    "question": "A alone can do a piece of work in 6 days and B alone in 8 days.Aand B undertook to do it for Rs. 3200.With the help of C, they completed the work in 3 days. How much is to be paid to C?",
+    "question": "A alone can do a piece of work in 6 days and B alone in 8 days. A and B undertook to do it for Rs. 3200.With the help of C, they completed the work in 3 days. How much is to be paid to C?",
     "options": [
       "375 rs.",
       "400 rs.",
@@ -9869,7 +9869,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 16,
     "kind": "PYQ",
-    "question": "Aman complete a journey in 10 hours. He travels first half of the journey at the rate of 21 km/hr and second half at the rate of 24 km/hr. Find the total journey in km.",
+    "question": "A man complete a journey in 10 hours. He travels first half of the journey at the rate of 21 km/hr and second half at the rate of 24 km/hr. Find the total journey in km.",
     "options": [
       "220km",
       "224km",
@@ -10125,7 +10125,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 32,
     "kind": "PYQ",
-    "question": "Agroup of 1200 persons consisting of captains and soldiers is travelling in a train. For every 15 soldiers there is one captain. The number of captains in the group is ?",
+    "question": "A group of 1200 persons consisting of captains and soldiers is travelling in a train. For every 15 soldiers there is one captain. The number of captains in the group is ?",
     "options": [
       "70",
       "75",
@@ -10157,7 +10157,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 34,
     "kind": "PYQ",
-    "question": "If Arun’s birthday is on May 25 which is Monday and his sister’s birthday is on July 13. Which day of the week is his sister’s birthday?",
+    "question": "If A run’s birthday is on May 25 which is Monday and his sister’s birthday is on July 13. Which day of the week is his sister’s birthday?",
     "options": [
       "Monday",
       "Wednesday",
@@ -10173,7 +10173,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 35,
     "kind": "PYQ",
-    "question": "Fill the blank in the middle of the series or end of the series. DEF, DEF2, DE2F2, _____, D2E2F3 (a) DEF3 (b) D3EF3 (c) D2E3F (d) D2E2F2 GP_4201 Solved Paper 2020-I\b 2020-I-3 36. Read all the conclusions and then decide which of the given conclusions logically follows from the given statements disregarding commonly known facts. (a) If only conclusion I follows. (b) If only conclusion II follows. (c) If either conclusion I or II follows. (d) If both conclusions I and II follow. Statements: Some Noise are steel No steel is Blood Some steel is Free Conclusion: I: Some noise are not Blood II: All Blood is noise 37. Which of the following diagrams indicates the best relation between Profit, Dividend and Bonus ? (a) (b) (c) (d) 38. Thediagramgivenbelowrepresentsthosestudentswhoplay Cricket, Football and Kabaddi. R S T U V Football Cricket Kabaddi Study the diagram and identify the students who play all the three games. (a) P+Q+R (b) V+T (c) S+T+V (d) S 39. Which of the following diagrams indicates the best relation between Hockey, Football and Cricket ? (a) (b) (c) (d) 40. In an organization of pollution control board, engineers are represented by a circle, legal experts by a square and environmentalist by a triangle. Who is most represented in the board as shown in the following figure ?",
+    "question": "Fill the blank in the middle of the series or end of the series. DEF, DEF 2, DE 2F 2, _____, D 2E 2F 3 (a) DEF 3 (b) D 3 EF 3 (c) D 2E 3F (d) D 2E 2F 2 GP_4201 Solved Paper 2020-I\b 2020-I-3 36. Read all the conclusions and then decide which of the given conclusions logically follows from the given statements disregarding commonly known facts. (a) If only conclusion I follows. (b) If only conclusion II follows. (c) If either conclusion I or II follows. (d) If both conclusions I and II follow. Statements: Some Noise are steel No steel is Blood Some steel is Free Conclusion: I: Some noise are not Blood II: All Blood is noise 37. Which of the following diagrams indicates the best relation between Profit, Dividend and Bonus ? (a) (b) (c) (d) 38. The diagram given below represents those students who play Cricket, Football and Kabaddi. R S T U V Football Cricket Kabaddi Study the diagram and identify the students who play all the three games. (a) P+Q+R (b) V+T (c) S+T+V (d) S 39. Which of the following diagrams indicates the best relation between Hockey, Football and Cricket ? (a) (b) (c) (d) 40. In an organization of pollution control board, engineers are represented by a circle, legal experts by a square and environmentalist by a triangle. Who is most represented in the board as shown in the following figure ?",
     "options": [
       "Environmentalists",
       "Legal Experts",
@@ -10221,7 +10221,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 38,
     "kind": "PYQ",
-    "question": "Thediagramgivenbelowrepresentsthosestudentswhoplay Cricket, Football and Kabaddi. R S T U V Football Cricket Kabaddi Study the diagram and identify the students who play all the three games.",
+    "question": "The diagram given below represents those students who play Cricket, Football and Kabaddi. R S T U V Football Cricket Kabaddi Study the diagram and identify the students who play all the three games.",
     "options": [
       "P+Q+R",
       "V+T",
@@ -10445,7 +10445,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 52,
     "kind": "PYQ",
-    "question": "What is theAntonym of Cajole?",
+    "question": "What is the Antonym of Cajole?",
     "options": [
       "Persuade",
       "wheedle",
@@ -10477,7 +10477,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 54,
     "kind": "PYQ",
-    "question": "What is theAntonym of Sporadic?",
+    "question": "What is the Antonym of Sporadic?",
     "options": [
       "Uneven",
       "spasmodic",
@@ -10653,7 +10653,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 65,
     "kind": "PYQ",
-    "question": "In these questions, in the follow- ing passage some of the words have been left out. Read the pas- sage carefully and choose the correct out of four alternatives. For the rule of law to be well .....65........ and enforced, we need to start at the very beginning -- mobilising our local communities. Astrong, mobilized, civil society is a necessary condition to hold the State to account. It is not about one seemingly revolutionary protest, even if the well-meaning antagonists of the CAA ......66....... believe so. When violence and lawlessness spill over into the streets and begin to constrain our work-a-day lives, as it has across India; when the police are routinely challenged by those on the wrong side of the .....67.....; when the police force is overworked andoverwhelmedbypoliticalsubterfuge, oursociety will be on the brink. As a society, we are currently engaged in a negative-sum game. The rule of law cannot, unlike riots, be engineered. It can only be practiced if we understand that liberty has to be balanced with equality; and pluralism entails a measure of negative liberty.",
+    "question": "In these questions, in the follow- ing passage some of the words have been left out. Read the pas- sage carefully and choose the correct out of four alternatives. For the rule of law to be well .....65........ and enforced, we need to start at the very beginning -- mobilising our local communities. A strong, mobilized, civil society is a necessary condition to hold the State to account. It is not about one seemingly revolutionary protest, even if the well-meaning antagonists of the CAA ......66....... believe so. When violence and lawlessness spill over into the streets and begin to constrain our work-a-day lives, as it has across India; when the police are routinely challenged by those on the wrong side of the .....67.....; when the police force is overworked and overwhelmed by political subterfuge, our society will be on the brink. As a society, we are currently engaged in a negative-sum game. The rule of law cannot, unlike riots, be engineered. It can only be practiced if we understand that liberty has to be balanced with equality; and pluralism entails a measure of negative liberty.",
     "options": [
       "Establish",
       "Establishing",
@@ -10669,7 +10669,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 66,
     "kind": "PYQ",
-    "question": "In these questions, in the follow- ing passage some of the words have been left out. Read the pas- sage carefully and choose the correct out of four alternatives. For the rule of law to be well .....65........ and enforced, we need to start at the very beginning -- mobilising our local communities. Astrong, mobilized, civil society is a necessary condition to hold the State to account. It is not about one seemingly revolutionary protest, even if the well-meaning antagonists of the CAA ......66....... believe so. When violence and lawlessness spill over into the streets and begin to constrain our work-a-day lives, as it has across India; when the police are routinely challenged by those on the wrong side of the .....67.....; when the police force is overworked andoverwhelmedbypoliticalsubterfuge, oursociety will be on the brink. As a society, we are currently engaged in a negative-sum game. The rule of law cannot, unlike riots, be engineered. It can only be practiced if we understand that liberty has to be balanced with equality; and pluralism entails a measure of negative liberty.",
+    "question": "In these questions, in the follow- ing passage some of the words have been left out. Read the pas- sage carefully and choose the correct out of four alternatives. For the rule of law to be well .....65........ and enforced, we need to start at the very beginning -- mobilising our local communities. A strong, mobilized, civil society is a necessary condition to hold the State to account. It is not about one seemingly revolutionary protest, even if the well-meaning antagonists of the CAA ......66....... believe so. When violence and lawlessness spill over into the streets and begin to constrain our work-a-day lives, as it has across India; when the police are routinely challenged by those on the wrong side of the .....67.....; when the police force is overworked and overwhelmed by political subterfuge, our society will be on the brink. As a society, we are currently engaged in a negative-sum game. The rule of law cannot, unlike riots, be engineered. It can only be practiced if we understand that liberty has to be balanced with equality; and pluralism entails a measure of negative liberty.",
     "options": [
       "genuine",
       "genuinely",
@@ -10685,7 +10685,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 67,
     "kind": "PYQ",
-    "question": "In these questions, in the follow- ing passage some of the words have been left out. Read the pas- sage carefully and choose the correct out of four alternatives. For the rule of law to be well .....65........ and enforced, we need to start at the very beginning -- mobilising our local communities. Astrong, mobilized, civil society is a necessary condition to hold the State to account. It is not about one seemingly revolutionary protest, even if the well-meaning antagonists of the CAA ......66....... believe so. When violence and lawlessness spill over into the streets and begin to constrain our work-a-day lives, as it has across India; when the police are routinely challenged by those on the wrong side of the .....67.....; when the police force is overworked andoverwhelmedbypoliticalsubterfuge, oursociety will be on the brink. As a society, we are currently engaged in a negative-sum game. The rule of law cannot, unlike riots, be engineered. It can only be practiced if we understand that liberty has to be balanced with equality; and pluralism entails a measure of negative liberty.",
+    "question": "In these questions, in the follow- ing passage some of the words have been left out. Read the pas- sage carefully and choose the correct out of four alternatives. For the rule of law to be well .....65........ and enforced, we need to start at the very beginning -- mobilising our local communities. A strong, mobilized, civil society is a necessary condition to hold the State to account. It is not about one seemingly revolutionary protest, even if the well-meaning antagonists of the CAA ......66....... believe so. When violence and lawlessness spill over into the streets and begin to constrain our work-a-day lives, as it has across India; when the police are routinely challenged by those on the wrong side of the .....67.....; when the police force is overworked and overwhelmed by political subterfuge, our society will be on the brink. As a society, we are currently engaged in a negative-sum game. The rule of law cannot, unlike riots, be engineered. It can only be practiced if we understand that liberty has to be balanced with equality; and pluralism entails a measure of negative liberty.",
     "options": [
       "face",
       "Law",
@@ -10861,7 +10861,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 78,
     "kind": "PYQ",
-    "question": "Who among the following first person to take hat-trick in a WorldCup?",
+    "question": "Who among the following first person to take hat-trick in a World Cup?",
     "options": [
       "Chetan Sharma",
       "Hardik Pandya",
@@ -10925,7 +10925,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 82,
     "kind": "PYQ",
-    "question": "Whoamongthefollowingintroducedpreambleinconstituent Assembly?",
+    "question": "Who among the following introduced preamble in constituent Assembly?",
     "options": [
       "Dr. B RAmbedkar",
       "Dr. Rajendra Prasad",
@@ -10989,7 +10989,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 86,
     "kind": "PYQ",
-    "question": "Cryolite is mainly found in which country ? (a) Canada (b) Iceland (c) Green land (d) Norway GP_4201 Solved Paper 2020-I\b 2020-I-7 87. Hargobind Khurana won the model prize in? (a) Dermatology (b) Physiology (c) Nephrology (d) Oology 88. Prime meridian is also known as? (a) Arctic Meridian (b) Latin Meridian (c) Greenwich Meridian (d) Antarctic Meridian 89. Retreating monsoon occurs during which month? (a) November (b) September (c) October (d) December 90. Dr. M.S. Subbulakshmi related with? (a) Hindustani Music (b) Dhrupad (c) Kathak (d) CarnaticClassicalMusic 91. Which case Ram Prasad Bismil related? (a) Alipore conspiracy (b) Kakori conspiracy (c) Kanpur conspiracy (d) Meerut conspiracy 92. Akbar Buland Darwaza victory over? (a) Gujarat (b) Asirgarh fort (c) Panipat Battle (d) Chittorgarh fort 93. What is the capital of Ghana? (a) Tirana (b) Tbilisi (c) Accra (d) AddisAbaba 94. Which of the following Mountain passes are not in India? (a) Rohtang Pass (b) Khyber Pass (c) Baralachala Pass (d) Lipulekh Pass 95. Who wrote the book Gone with the Wind? (a) Anand Neelakantan (b) Gita Sahgal (c) Douglas NoelAdams (d) Margaret Mitchell 96. Nautical Mile is unit of? (a) Mass (b) Work (c) Length (d) Energy 97. DravidianArt associated with? (a) Sangam period (b) Mughal Period (c) Gupta Period (d) Maurya Period 98. Where is Unido Headquarters? (a) New York (b) Brussels (c) Vienna (d) Rome 99. How many players are there in kabaddi? (a) Six (b) Eleven (c) Five (d) Seven 100. Which rivers flow into theArabian Sea?",
+    "question": "Cryolite is mainly found in which country ? (a) Canada (b) Iceland (c) Green land (d) Norway GP_4201 Solved Paper 2020-I\b 2020-I-7 87. Hargobind Khurana won the model prize in? (a) Dermatology (b) Physiology (c) Nephrology (d) Oology 88. Prime meridian is also known as? (a) Arctic Meridian (b) Latin Meridian (c) Greenwich Meridian (d) Antarctic Meridian 89. Retreating monsoon occurs during which month? (a) November (b) September (c) October (d) December 90. Dr. M.S. Subbulakshmi related with? (a) Hindustani Music (b) Dhrupad (c) Kathak (d) Carnatic Classical Music 91. Which case Ram Prasad Bismil related? (a) A lip ore conspiracy (b) Kakori conspiracy (c) Kanpur conspiracy (d) Meerut conspiracy 92. Akbar Buland Darwaza victory over? (a) Gujarat (b) Asirgarh fort (c) Panipat Battle (d) Chittorgarh fort 93. What is the capital of Ghana? (a) Tirana (b) Tbilisi (c) Accra (d) Add is A baba 94. Which of the following Mountain passes are not in India? (a) Rohtang Pass (b) Khyber Pass (c) Baralachala Pass (d) Lipulekh Pass 95. Who wrote the book Gone with the Wind? (a) An and Neelakantan (b) Gita Sahgal (c) Douglas Noel A dams (d) Margaret Mitchell 96. Nautical Mile is unit of? (a) Mass (b) Work (c) Length (d) Energy 97. Dravidian Art associated with? (a) Sangam period (b) Mughal Period (c) Gupta Period (d) Maurya Period 98. Where is Unido Headquarters? (a) New York (b) Brussels (c) Vienna (d) Rome 99. How many players are there in kabaddi? (a) Six (b) Eleven (c) Five (d) Seven 100. Which rivers flow into the Arabian Sea?",
     "options": [
       "Ganga",
       "Narmada",
@@ -11165,7 +11165,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 97,
     "kind": "PYQ",
-    "question": "DravidianArt associated with?",
+    "question": "Dravidian Art associated with?",
     "options": [
       "Sangam period",
       "Mughal Period",
@@ -11213,7 +11213,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 100,
     "kind": "PYQ",
-    "question": "Which rivers flow into theArabian Sea?",
+    "question": "Which rivers flow into the Arabian Sea?",
     "options": [
       "Ganga",
       "Narmada",
@@ -11247,7 +11247,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 2,
     "kind": "PYQ",
-    "question": "Atrain traveled from Surat to Jaipur with speed X kmph for first half distance and with speed Y kmph in another half, then what was the average speed of the train?",
+    "question": "A train traveled from Surat to Jaipur with speed X kmph for first half distance and with speed Y kmph in another half, then what was the average speed of the train?",
     "options": [
       "2 2 + XY X Y",
       "( ) + XY X Y",
@@ -11263,7 +11263,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 3,
     "kind": "PYQ",
-    "question": "If X takes 12 days to complete a task alone and Y takes 10 daystodothesametask.Theytogetherworkfor5daysthen how much work in percent is left?",
+    "question": "If X takes 12 days to complete a task alone and Y takes 10 days to dot he same task. They together work for 5 days then how much work in percent is left?",
     "options": [
       "7.3%",
       "8.33%",
@@ -11279,7 +11279,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 4,
     "kind": "PYQ",
-    "question": "ApersontravelsfromAtoBwith20kmphspeedandreturns from B toAwith 30 kmph speed then average speed of this person.",
+    "question": "A person travels from A to Bwith 20 kmphspeedandreturns from B to A with 30 kmph speed then average speed of this person.",
     "options": [
       "25 km/h",
       "24 km/h",
@@ -11295,7 +11295,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 5,
     "kind": "PYQ",
-    "question": "IfA: B = 3/4 and B : C = 7/9 thenA: B : C =?",
+    "question": "If A: B = 3/4 and B : C = 7/9 then A: B : C =?",
     "options": [
       "3 : 7 : 9",
       "3 : 4 : 9",
@@ -11327,7 +11327,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 7,
     "kind": "PYQ",
-    "question": "Aand B can do a work in 15 days and 10 days respectively. After working together for 2 days B left. In how many days whole work will be completed.",
+    "question": "A and B can do a work in 15 days and 10 days respectively. After working together for 2 days B left. In how many days whole work will be completed.",
     "options": [
       "12",
       "10",
@@ -11343,7 +11343,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 8,
     "kind": "PYQ",
-    "question": "Afly started going at 10pm fromAto B at 45 kmph while a mosquito started going towards B at 60 kmph at 10:30pm. Both meet at mid-point ofAand B. What is the distance of meeting point fromA?",
+    "question": "A fly started going at 10 pm from A to B at 45 kmph while a mosquito started going towards B at 60 kmph at 10:30 pm. Both meet at mid-point of A and B. What is the distance of meeting point from A?",
     "options": [
       "180 km",
       "90 km",
@@ -11375,7 +11375,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 10,
     "kind": "PYQ",
-    "question": "Jai traveling from Delhi to Ladakh and its distance is 375 Kms. He beats Riya (She is also traveling to Ladakh) by 50kmsor10hours.HowmuchtimeJaitaketoreachLadakh?",
+    "question": "Jai traveling from Delhi to Ladakh and its distance is 375 Kms. He beats Riya (She is also traveling to Ladakh) by 50 kmsor 10 hours. How much time Jaitaketoreach Ladakh?",
     "options": [
       "75 hr",
       "80 hr",
@@ -11407,7 +11407,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 12,
     "kind": "PYQ",
-    "question": "A man purchased an article at Rs. 12345, he sold it at 7% loss. Next time he sold the same article and get overall 12% gain.Findthepriceatwhichhesoldthearticlesecondtime.",
+    "question": "A man purchased an article at Rs. 12345, he sold it at 7% loss. Next time he sold the same article and get overall 12% gain. Find the price at which he sold the article second time.",
     "options": [
       "15712",
       "17612",
@@ -11423,7 +11423,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 13,
     "kind": "PYQ",
-    "question": "60%ofthetotalstudentsaregirls.85%ofboysgetscholarship and 92.5% girls get scholarship. Number of students who don’t get scholarship are 525. Find half of the total students who get the scholarship.",
+    "question": "60% of the total students are girls.85% of boys get scholarship and 92.5% girls get scholarship. Number of students who don’t get scholarship are 525. Find half of the total students who get the scholarship.",
     "options": [
       "2250",
       "1860",
@@ -11471,7 +11471,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 16,
     "kind": "PYQ",
-    "question": "Aperson deposits Rs. 2400, for 11 years and bank rate was 5% for 3 years 6% for 4 years, 6.5% for rest years find total SI.",
+    "question": "A person deposits Rs. 2400, for 11 years and bank rate was 5% for 3 years 6% for 4 years, 6.5% for rest years find total SI.",
     "options": [
       "` 1650",
       "` 1600",
@@ -11487,7 +11487,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 17,
     "kind": "PYQ",
-    "question": "Ashopkeepergetsalossof28(4/7)%onCP,findpercentage loss on SP.",
+    "question": "A shopkeeper gets a loss of 28(4/7)% on CP, find percentage loss on SP.",
     "options": [
       "30%",
       "200% 3",
@@ -11503,7 +11503,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 18,
     "kind": "PYQ",
-    "question": "IfA,BandCcandoaworkin20,30and60daysrespectively then when will a complete the work if he is supported by b and c on every third day.",
+    "question": "If A, Band Ccandoaworkin 20,30 and 60 days respectively then when will a complete the work if he is supported by b and c on every third day.",
     "options": [
       "15 days",
       "18 days",
@@ -11519,7 +11519,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 19,
     "kind": "PYQ",
-    "question": "Fromamongstthefigures(a),(b),(c)and(d)selectthefigure whichsatisfiesthesameconditionsofplacementofthedots as in question figure Problem Figure Answer Figure",
+    "question": "Fromamongstthefigures (a),(b),(c)and (d)select the figure which satisfies the same conditions of placement of the dots as in question figure Problem Figure Answer Figure",
     "options": [
       "A",
       "B",
@@ -11535,7 +11535,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 20,
     "kind": "PYQ",
-    "question": "Fromamongstthefigures(a),(b),(c)and(d)selectthefigure whichsatisfiesthesameconditionsofplacementofthedots as in question figure Problem Figure Answer Figure",
+    "question": "Fromamongstthefigures (a),(b),(c)and (d)select the figure which satisfies the same conditions of placement of the dots as in question figure Problem Figure Answer Figure",
     "options": [
       "A",
       "B",
@@ -12623,7 +12623,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 88,
     "kind": "PYQ",
-    "question": "Chris Evert is associatedwithwhich of thefollowingsport?",
+    "question": "Chris Evert is associated with which of the following sport?",
     "options": [
       "Tennis",
       "Shooting",
@@ -12671,7 +12671,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 91,
     "kind": "PYQ",
-    "question": "Who was the first person to hit 6 sixes in an over in a One Day International match? (a) Yuvaraj Singh (b) M. S. Dhoni (c) Herschelle Gibbs (d) BabarAzam Solved Paper 2021\b 2021-7 92. Where did the firstAsianAfrican games held? (a) Hyderabad, India (b) Algiers,Algeria (c) Delhi, India (d) Jakarta, Indonesia 93. Where was the first oil well dug in India? (a) Digboi,Assam (b) Jamnaga. Gujarat (c) Barauni, Bihar (d) Kochi, Kerala 94. The instrument hydrometer is used to determine: (a) Specific gravity (b) Atmospheric Pressure (c) Depth of the Ocean (d) Quantity of rain 95. The book ‘ The God of Small Things’is written by: (a) Arundhiti Roy (b) Sobha De (c) Sekhar Kapoor (d) Shashi Tharoor 96. Chidananda Murthy, who passed away recently was a veteran scholar in which language? (a) Tamil (b) Telugu (c) Kannada (d) Malayalam 97. Which Indian entrepreneur was recently honoured with the Australia’s highest civilian honour,‘Order ofAustralia’? (a) Azim Premji (b) Kiran Mazumdar-Shaw (c) Anand Mahindra (d) Uday Kotak 98. which IndianAirline recently appointed Vinay Dube as the new Chief executive officer? (a) IndiGo (b) Air India (c) AllianceAir (d) GoAir 99. WhichistheonlyIndiancompanytofeatureintheFortune’s ‘Top-20 Big Companies to Work For’list in 2020? (a) Wipro (b) Mahindra (c) Tata Consultancy Services (d) Infosys 100. Who won the ‘Business reformer of the year award’ at the Economic TimesAwards for Corporate Excellence?",
+    "question": "Who was the first person to hit 6 sixes in an over in a One Day International match? (a) Yuvaraj Singh (b) M. S. Dhoni (c) Herschelle Gibbs (d) Babar Azam Solved Paper 2021\b 2021-7 92. Where did the first Asian African games held? (a) Hyderabad, India (b) Algiers, Algeria (c) Delhi, India (d) Jakarta, Indonesia 93. Where was the first oil well dug in India? (a) Digboi, Assam (b) Jamnaga. Gujarat (c) Barauni, Bihar (d) Kochi, Kerala 94. The instrument hydrometer is used to determine: (a) Specific gravity (b) Atmospheric Pressure (c) Depth of the Ocean (d) Quantity of rain 95. The book ‘ The God of Small Things’is written by: (a) Arundhiti Roy (b) Sobha De (c) Sekhar Kapoor (d) Shashi Tharoor 96. Chidananda Murthy, who passed away recently was a veteran scholar in which language? (a) Tamil (b) Telugu (c) Kannada (d) Malayalam 97. Which Indian entrepreneur was recently honoured with the Australia’s highest civilian honour,‘Order of Australia’? (a) Azim Premji (b) Kiran Mazumdar-Shaw (c) An and Mahindra (d) Uday Kotak 98. which Indian Airline recently appointed Vinay Dube as the new Chief executive officer? (a) Indi Go (b) Air India (c) Alliance Air (d) Go Air 99. Which is the only Indian company to feature in the Fortune’s ‘Top-20 Big Companies to Work For’list in 2020? (a) Wipro (b) Mahindra (c) Tata Consultancy Services (d) Infosys 100. Who won the ‘Business reformer of the year award’ at the Economic Times Awards for Corporate Excellence?",
     "options": [
       "Vimal Jalan",
       "Manmohan Singh",
@@ -12687,7 +12687,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 92,
     "kind": "PYQ",
-    "question": "Where did the firstAsianAfrican games held?",
+    "question": "Where did the first Asian African games held?",
     "options": [
       "Hyderabad, India",
       "Algiers,Algeria",
@@ -12767,7 +12767,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 97,
     "kind": "PYQ",
-    "question": "Which Indian entrepreneur was recently honoured with the Australia’s highest civilian honour,‘Order ofAustralia’?",
+    "question": "Which Indian entrepreneur was recently honoured with the Australia’s highest civilian honour,‘Order of Australia’?",
     "options": [
       "Azim Premji",
       "Kiran Mazumdar-Shaw",
@@ -12783,7 +12783,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 98,
     "kind": "PYQ",
-    "question": "which IndianAirline recently appointed Vinay Dube as the new Chief executive officer?",
+    "question": "which Indian Airline recently appointed Vinay Dube as the new Chief executive officer?",
     "options": [
       "IndiGo",
       "Air India",
@@ -12799,7 +12799,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 99,
     "kind": "PYQ",
-    "question": "WhichistheonlyIndiancompanytofeatureintheFortune’s ‘Top-20 Big Companies to Work For’list in 2020?",
+    "question": "Which is the only Indian company to feature in the Fortune’s ‘Top-20 Big Companies to Work For’list in 2020?",
     "options": [
       "Wipro",
       "Mahindra",
@@ -12815,7 +12815,7 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 100,
     "kind": "PYQ",
-    "question": "Who won the ‘Business reformer of the year award’ at the Economic TimesAwards for Corporate Excellence?",
+    "question": "Who won the ‘Business reformer of the year award’ at the Economic Times Awards for Corporate Excellence?",
     "options": [
       "Vimal Jalan",
       "Manmohan Singh",
@@ -12849,7 +12849,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 2,
     "kind": "PYQ",
-    "question": "“The decomposers ________ into the soil, air, and water.” P : help in decomposing the Q:andhencehelptocleantheenvironment R : dead bodies of plants and animals S : and put back various useful elements",
+    "question": "“The decomposers ________ into the soil, air, and water.” P : help in decomposing the Q: and hence help to clean the environment R : dead bodies of plants and animals S : and put back various useful elements",
     "options": [
       "SPRQ",
       "PRQS",
@@ -12961,7 +12961,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 9,
     "kind": "PYQ",
-    "question": "“Alcoholdeaddictioncenterstryto______ behavioral changes in the lifestyle of addicts by keeping them busy in various activities.”",
+    "question": "“Alcohol dead diction centers try to______ behavioral changes in the lifestyle of addicts by keeping them busy in various activities.”",
     "options": [
       "bring about",
       "bring in",
@@ -13137,7 +13137,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 20,
     "kind": "PYQ",
-    "question": "Select the antonym of “Engender” (a) Cause (b) Subdue (c) Conserve (d) Restrain 55 AFCAT Solved Paper-II 2022 21. Choose the word that expresses the meaning of the given word. “Rout” (a) Debate (b) Discussion (c) Defeat (d) Ending 22. Choosethepairofwordsthatbestexpresses the relationship like the original pair. “Shame : Honor” (a) Hypocrisy : Deception (b) Daring : Courageous (c) Cautious : Hasty (d) Humility : Resignation 23. Choosethepairofwordsthatbestexpresses the relationship like the original pair. “Exterminate : Eradicate” (a) Dismantle : Fabricate (b) Gentle : Ferocious (c) Example : Epitome (d) Truth : Fallacy 24. Choose the part of the sentence with an error. “If I am the principal (A) / of the school (B) / I would make co-curricular activities compulsoryforeachstudent(C)/NoError (D)” (a) A (b) B (c) C (d) D 25. Choose the part of the sentence with an error. “My senior asked me (A) / whether I was interested (B) / to joining the group for the skit. (C) / No Error (D)” (a) A (b) B (c) C (d) D 26. Choose the part of the sentence with an error. “The judge was (A) / referring to the two postmortemreports(B)/thatwasreviewed by a team of forensic experts. (C) / No Error (D)” (a) A (b) B (c) C (d) D Directions (Q. No. 27-29): Read the following passage carefully and answer the question given below it: Although interactions between humans and wild animals have been explored in the literature, the mechanism for how such experiences influence wellbeing is an area needingfurtherexamination.Despiteidiographic differences between narratives, a common theme of Relationships and Connectedness between participants and nonhuman animals emerged. The expression of this indicates that human–dolphin experiences fulfill aspects of thehumanneedforconnectionandrelationships and that the experiences promote wellbeing and environmental behaviors. This is contextualized within an ongoing nature relationship and the importanceofalifelongconnectionwithwildlife, to ensure that humans see themselves as part of the natural world. The narratives reported here describe strong emotional connections, transmitted through both tangible and perceived contact with dolphins, which translate into positive senses of emotion and well-being. The connections described arepowerful:perceptions of communion and mutual exchange become articulated through the rhetoric of friendship and kinship. Importantly, it appears that dolphin encounters are signifiers of wider relationships, both with nature and people. In this case, participants are reinforcing established habits of natureconnectedness,habitsreflectingalifelong involvement with nonhuman animals. 27. Which word, mentiond in the passage, can replacethedescription“Theartofspeaking or writing effectively”? (a) Rhetoric (b) Reinforcing (c) Idiographic (d) Kinship 28. Connectionsarepowerfulbecause______. (a) Humans see themselves as part of the natural world. (b) Amechanismforhowsuchexperiences influence wellbeing is an area. (c) Communion and mutual exchange becomearticulatedthroughtherhetoric of friendship and kinship. (d) Oflifelonginvolvementwithnonhuman animals started at an early stage. 29. The strong emotional connections are transmitted through ________. (a) Lifelong involvement with nonhuman animals. (b) The ongoing relationship with nature. (c) Both tangible and perceived contact with dolphins. (d) Narrativesofhuman-dolphinexperiences. 30. Which one of the following is implied by “perceptions of communion and mutual exchange become articulated through rhetoric of friendship and kinship.”? (a) The relationship between dolphins and people is regarded as sharing and exchanging thoughts effectively through antipathy and agony. (b) Therelationshipbetweendolphinsand people becomes communicative with thehelpofeffectivepersuasionoftrust and sympathy. (c) The relationship between dolphins and peopleisregardedasnon-communicative and cannot be trustworthy. (d). The relationship between dolphins and people is regarded as sharing and exchangingperceptionswilleffectively be exchanged through hostility and trust. Numerical Ability 31. A milkman makes 20% profit by selling milk mixed with water at `8 per litre. If the cost price of pure milk is `10 per litre thentheratioofmilkandwaterinthegiven mixture? (a) 2 : 1 (b) 2 : 3 (c) 3 : 4 (d) 4 : 5 32. The ratio of efficiencies of X and Y for doing a certain work is 5 : 9. Working together, they can complete a work in 15 days. X alone will complete 2 66 % 3 of the same work in? (a) 23 days (b) 27 days (c) 28 days (d) 35 days 33. Which of the following fractions can be written as a non-terminating decimal? (a) 11 250 (b) 21 28 (c) 7 18 (d) 15 75 34. What is the compound interest on a sum of `19500investedfor 2 1 5 at10%p.ainterest compound annually? (a) `2560 (b) `2300 (c) `2250 (d) `2808 35. Simplify 1 1 1 1 11 % of 9 % of 7 % of 6 % of 11088 9 11 7 4 (a) 1 11 4 (b) 0.5 (c) 3.2 (d) 7 36. Value of the expression 2 2 2.25 1.25 2.25 1.25 − − . (a) 4.7 (b) 5.6 (c) 4.2 (d) 3.5 37. Atrain 100 metre long, moving at a speed of 50 km per hour, crosses another train 120 metre long coming from the opposite direction in 6 seconds. What is the speed of the second train? (a) 82 kmph (b) 75 kmph (c) 79 kmph (d) 88 kmph 38. AtrainleavesMeerutat5a.m.andreaches Delhi at 9 a.m. Another train leaves Delhi at 7a.m. and reaches Meerut at 10:30 a.m. At what time do the two trains cross each other?",
+    "question": "Select the antonym of “Engender” (a) Cause (b) Subdue (c) Conserve (d) Restrain 55 AFCAT Solved Paper-II 2022 21. Choose the word that expresses the meaning of the given word. “Rout” (a) Debate (b) Discussion (c) Defeat (d) Ending 22. Choose the pair of words that best expresses the relationship like the original pair. “Shame : Honor” (a) Hypocrisy : Deception (b) Daring : Courageous (c) Cautious : Hasty (d) Humility : Resignation 23. Choose the pair of words that best expresses the relationship like the original pair. “Exterminate : Eradicate” (a) Dismantle : Fabricate (b) Gentle : Ferocious (c) Example : Epitome (d) Truth : Fallacy 24. Choose the part of the sentence with an error. “If I am the principal (A) / of the school (B) / I would make co-curricular activities compulsory for each student (C)/No Error (D)” (a) A (b) B (c) C (d) D 25. Choose the part of the sentence with an error. “My senior asked me (A) / whether I was interested (B) / to joining the group for the skit. (C) / No Error (D)” (a) A (b) B (c) C (d) D 26. Choose the part of the sentence with an error. “The judge was (A) / referring to the two postmortemreports (B)/that was reviewed by a team of forensic experts. (C) / No Error (D)” (a) A (b) B (c) C (d) D Directions (Q. No. 27-29): Read the following passage carefully and answer the question given below it: Although interactions between humans and wild animals have been explored in the literature, the mechanism for how such experiences influence well being is an area needingfurtherexamination. Despiteidiographic differences between narratives, a common theme of Relationships and Connectedness between participants and nonhuman animals emerged. The expression of this indicates that human–dolphin experiences fulfill aspects of the human need for connection and relationships and that the experiences promote well being and environmental behaviors. This is contextualized within an ongoing nature relationship and the importance of a lifelong connection with wildlife, to ensure that humans see themselves as part of the natural world. The narratives reported here describe strong emotional connections, transmitted through both tangible and perceived contact with dolphins, which translate into positive senses of emotion and well-being. The connections described are powerful: perceptions of communion and mutual exchange become articulated through the rhetoric of friendship and kinship. Importantly, it appears that dolphin encounters are signifiers of wider relationships, both with nature and people. In this case, participants are reinforcing established habits of nature connectedness, habits reflecting a lifelong involvement with nonhuman animals. 27. Which word, mentiond in the passage, can replace the description“The art of speaking or writing effectively”? (a) Rhetoric (b) Reinforcing (c) Idiographic (d) Kinship 28. Connectionsarepowerfulbecause______. (a) Humans see themselves as part of the natural world. (b) A mechanism for how such experiences influence well being is an area. (c) Communion and mutual exchange become articulated through the rhetoric of friendship and kinship. (d) Of lifelong involvement with nonhuman animals started at an early stage. 29. The strong emotional connections are transmitted through ________. (a) Lifelong involvement with nonhuman animals. (b) The ongoing relationship with nature. (c) Both tangible and perceived contact with dolphins. (d) Narrativesofhuman-dolphin experiences. 30. Which one of the following is implied by “perceptions of communion and mutual exchange become articulated through rhetoric of friendship and kinship.”? (a) The relationship between dolphins and people is regarded as sharing and exchanging thoughts effectively through antipathy and agony. (b) The relationship between dolphins and people becomes communicative with the help of effective persuasion of trust and sympathy. (c) The relationship between dolphins and people is regarded as non-communicative and cannot be trustworthy. (d). The relationship between dolphins and people is regarded as sharing and exchanging perceptions will effectively be exchanged through hostility and trust. Numerical Ability 31. A milkman makes 20% profit by selling milk mixed with water at `8 per litre. If the cost price of pure milk is `10 per litre then the ratio of milk and water in the given mixture? (a) 2 : 1 (b) 2 : 3 (c) 3 : 4 (d) 4 : 5 32. The ratio of efficiencies of X and Y for doing a certain work is 5 : 9. Working together, they can complete a work in 15 days. X alone will complete 2 66 % 3 of the same work in? (a) 23 days (b) 27 days (c) 28 days (d) 35 days 33. Which of the following fractions can be written as a non-terminating decimal? (a) 11 250 (b) 21 28 (c) 7 18 (d) 15 75 34. What is the compound interest on a sum of `19500 invested for 2 1 5 at 10% p.a interest compound annually? (a) `2560 (b) `2300 (c) `2250 (d) `2808 35. Simplify 1 1 1 1 11 % of 9 % of 7 % of 6 % of 11088 9 11 7 4 (a) 1 11 4 (b) 0.5 (c) 3.2 (d) 7 36. Value of the expression 2 2 2.25 1.25 2.25 1.25 − − . (a) 4.7 (b) 5.6 (c) 4.2 (d) 3.5 37. A train 100 metre long, moving at a speed of 50 km per hour, crosses another train 120 metre long coming from the opposite direction in 6 seconds. What is the speed of the second train? (a) 82 kmph (b) 75 kmph (c) 79 kmph (d) 88 kmph 38. A train leaves Meerutat 5 a.m.and reaches Delhi at 9 a.m. Another train leaves Delhi at 7 a.m. and reaches Meerut at 10:30 a.m. At what time do the two trains cross each other?",
     "options": [
       "2 hour 48 min",
       "4 hour 58 min",
@@ -13169,7 +13169,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 22,
     "kind": "PYQ",
-    "question": "Choosethepairofwordsthatbestexpresses the relationship like the original pair. “Shame : Honor”",
+    "question": "Choose the pair of words that best expresses the relationship like the original pair. “Shame : Honor”",
     "options": [
       "Hypocrisy : Deception",
       "Daring : Courageous",
@@ -13185,7 +13185,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 23,
     "kind": "PYQ",
-    "question": "Choosethepairofwordsthatbestexpresses the relationship like the original pair. “Exterminate : Eradicate”",
+    "question": "Choose the pair of words that best expresses the relationship like the original pair. “Exterminate : Eradicate”",
     "options": [
       "Dismantle : Fabricate",
       "Gentle : Ferocious",
@@ -13201,7 +13201,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 24,
     "kind": "PYQ",
-    "question": "Choose the part of the sentence with an error. “If I am the principal (A) / of the school (B) / I would make co-curricular activities compulsoryforeachstudent(C)/NoError (D)”",
+    "question": "Choose the part of the sentence with an error. “If I am the principal (A) / of the school (B) / I would make co-curricular activities compulsory for each student (C)/No Error (D)”",
     "options": [
       "A",
       "B",
@@ -13233,7 +13233,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 26,
     "kind": "PYQ",
-    "question": "Choose the part of the sentence with an error. “The judge was (A) / referring to the two postmortemreports(B)/thatwasreviewed by a team of forensic experts. (C) / No Error (D)”",
+    "question": "Choose the part of the sentence with an error. “The judge was (A) / referring to the two postmortemreports (B)/that was reviewed by a team of forensic experts. (C) / No Error (D)”",
     "options": [
       "A",
       "B",
@@ -13249,7 +13249,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 27,
     "kind": "PYQ",
-    "question": "Which word, mentiond in the passage, can replacethedescription“Theartofspeaking or writing effectively”?",
+    "question": "Which word, mentiond in the passage, can replace the description“The art of speaking or writing effectively”?",
     "options": [
       "Rhetoric",
       "Reinforcing",
@@ -13313,7 +13313,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 31,
     "kind": "PYQ",
-    "question": "A milkman makes 20% profit by selling milk mixed with water at `8 per litre. If the cost price of pure milk is `10 per litre thentheratioofmilkandwaterinthegiven mixture?",
+    "question": "A milkman makes 20% profit by selling milk mixed with water at `8 per litre. If the cost price of pure milk is `10 per litre then the ratio of milk and water in the given mixture?",
     "options": [
       "2 : 1",
       "2 : 3",
@@ -13361,7 +13361,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 34,
     "kind": "PYQ",
-    "question": "What is the compound interest on a sum of `19500investedfor 2 1 5 at10%p.ainterest compound annually?",
+    "question": "What is the compound interest on a sum of `19500 invested for 2 1 5 at 10% p.a interest compound annually?",
     "options": [
       "`2560",
       "`2300",
@@ -13409,7 +13409,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 37,
     "kind": "PYQ",
-    "question": "Atrain 100 metre long, moving at a speed of 50 km per hour, crosses another train 120 metre long coming from the opposite direction in 6 seconds. What is the speed of the second train?",
+    "question": "A train 100 metre long, moving at a speed of 50 km per hour, crosses another train 120 metre long coming from the opposite direction in 6 seconds. What is the speed of the second train?",
     "options": [
       "82 kmph",
       "75 kmph",
@@ -13425,7 +13425,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 38,
     "kind": "PYQ",
-    "question": "AtrainleavesMeerutat5a.m.andreaches Delhi at 9 a.m. Another train leaves Delhi at 7a.m. and reaches Meerut at 10:30 a.m. At what time do the two trains cross each other?",
+    "question": "A train leaves Meerutat 5 a.m.and reaches Delhi at 9 a.m. Another train leaves Delhi at 7 a.m. and reaches Meerut at 10:30 a.m. At what time do the two trains cross each other?",
     "options": [
       "2 hour 48 min",
       "4 hour 58 min",
@@ -13489,7 +13489,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 42,
     "kind": "PYQ",
-    "question": "Outoffournumbers,theaverageofthefirst three is 16 and that of the last three is 15. If thelastnumberis21thenthefirstnumberis:",
+    "question": "Outoffournumbers, the average of the first three is 16 and that of the last three is 15. If the last number is 21 then the first number is:",
     "options": [
       "24",
       "26",
@@ -13505,7 +13505,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 43,
     "kind": "PYQ",
-    "question": "A shopkeeper buys 2 dozen bananas at `16 per dozen.After selling 18 bananas at the rate of `12 per dozen, the shopkeeper reduced the rate to `4 per dozen. find the loss percentage.",
+    "question": "A shopkeeper buys 2 dozen bananas at `16 per dozen. After selling 18 bananas at the rate of `12 per dozen, the shopkeeper reduced the rate to `4 per dozen. find the loss percentage.",
     "options": [
       "37.5%",
       "25%",
@@ -13521,7 +13521,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 44,
     "kind": "PYQ",
-    "question": "Acontainercontains40litresofmilk.From this container, 4 litres of milk were taken outandreplacedbywater.Thisprocesswas repeatedfurthertwotimes.Howmuchmilk is now contained by the container?",
+    "question": "A container contains 40 lit res of milk. From this container, 4 litres of milk were taken out and replaced by water. This process was repeatedfurthertwotimes. How much milk is now contained by the container?",
     "options": [
       "29.16 l",
       "27 l",
@@ -13553,7 +13553,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 46,
     "kind": "PYQ",
-    "question": "The denominator of a fraction is 4 more than twice the numerator. When both the numerator and denominator are decreased by 6, then the denominator becomes 12 timesthenumerator.Determinethefraction",
+    "question": "The denominator of a fraction is 4 more than twice the numerator. When both the numerator and denominator are decreased by 6, then the denominator becomes 12 times the numerator. Determinethefraction",
     "options": [
       "5 7",
       "7 22",
@@ -13601,7 +13601,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 49,
     "kind": "PYQ",
-    "question": "1 lakh books can be printed by machine P in8hours,onelakhbooksbymachineQin 10hours,andonelakhbooksbymachineR in 12 hours.The machines begin operating at 9A.M in the morning. Machine Pcloses at11A.Minthemorning,andtheothertwo machinesfinishtheirwork.Whattimewill thework(print1lakhbooks)becompleted approximately?",
+    "question": "1 lakh books can be printed by machine P in 8 hours, one lakh books by machine Qin 10 hours, and one lakh books by machine R in 12 hours. The machines begin operating at 9A.M in the morning. Machine Pcloses at 11A.Minthemorning, and the other two machinesfinishtheirwork. What time will the work (print 1 lakhbooks)be completed approximately?",
     "options": [
       "2 P.M",
       "4 P.M",
@@ -13697,7 +13697,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 55,
     "kind": "PYQ",
-    "question": "Asad Ali Khan is associated with which amongthefollowingmusicalinstruments?",
+    "question": "A sad Ali Khan is associated with which among the following musical instruments?",
     "options": [
       "Rudra veena",
       "Tabla",
@@ -13713,7 +13713,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 56,
     "kind": "PYQ",
-    "question": "With which country India has recently signed a Project Agreement (PA) for Air- Launched UnmannedAerial Vehicle?",
+    "question": "With which country India has recently signed a Project Agreement (PA) for Air- Launched Unmanned Aerial Vehicle?",
     "options": [
       "Canada",
       "Russia",
@@ -13745,7 +13745,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 58,
     "kind": "PYQ",
-    "question": "The reign of Raja Krishnadev Raya is consideredthegoldenageofwhichliterary language?",
+    "question": "The reign of Raja Krishnadev Ray a is considered the golden age of which literary language?",
     "options": [
       "Telugu",
       "Hindi",
@@ -13761,7 +13761,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 59,
     "kind": "PYQ",
-    "question": "Who wrote ‘Why I am anAtheist’?",
+    "question": "Who wrote ‘Why I am an Atheist’?",
     "options": [
       "Khushwant Singh",
       "Subhash Chandra Bose",
@@ -13793,7 +13793,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 61,
     "kind": "PYQ",
-    "question": "WithreferencetotheofficeoftheAttorney General of India, Which of the following statements is/are correct? I. He is the highest law officer in the country. II. In the performance of his official duties, the Attorney General has the right of audience in all courts in the territory of India.",
+    "question": "Withreferencetotheofficeofthe Attorney General of India, Which of the following statements is/are correct? I. He is the highest law officer in the country. II. In the performance of his official duties, the Attorney General has the right of audience in all courts in the territory of India.",
     "options": [
       "II only",
       "I only",
@@ -13857,7 +13857,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 65,
     "kind": "PYQ",
-    "question": "Which among the following do not contribute to the green house effect? (a) Ozone (b) CFCs (c) Water Vapours (d) Nitrogen 57 AFCAT Solved Paper-II 2022 66. Match List-I with the correct options of List-II. List-I (Grasslands) List-II (Region) 1. Prairies I. SouthAmerica 2. downs II. australia 3. Llanos III. USA 4. Pampas IV. Venezuela (a) 1-I, 2-II, 3-IV, 4-III (b) 1-III, 2-IV, 3-I, 4-II (c) 1-III, 2-II, 3-IV, 4-I (d) 1-IV, 2-III, 3-I, 4-II 67. Whichoneamongthefollowingsubstances does not contribute to global warming? (a) Methane (b) Oxides of Sulphur and Nitrogen (c) Carbon dioxide (d) Water vapour 68. MatchListIwiththecorrectoptionsofList II. List I (Name of the Operation) List II (Related to) 1. Operation Nistar A. Rescueoperation in Yemen 2. Operation Pawan B. ControlofJaffna Peninsula 3. Operation Trident C. Indo-Pak navy 1971 war 4. Operation Brasstacks D. 1986 Joint military exercise (a) 1-D, 2-C, 3-B, 4-A (b) 1-B, 2-A, 3-D, 4-C (c) 1-B, 2-A, 3-C, 4-D (d) 1-A, 2-B, 3-C, 4-D 69. Which of the following is a short range surface to surface missile? (a) TRISHUL (b) PRITHVI (c) AKASH (d) NAG 70. The first city to initiate a flood early warning system in India is : (a) Lucknow (b) Mumbai (c) Chennai (d) Kolkata 71. With reference to the PM CARES Fund, consider the following statements: I. The amount collected by it directly goestotheConsolidatedFundofIndia. II. It can avail donations from the foreign contributionanddonationstofundcan also avail 100% tax exemption. Which of the above statements is/are correct? (a) I only (b) II only (c) Both I and II (d) Neither I nor II 72. Which among the following factors contributes to Earthquake? 1. Location 2. Distance from the epicentre 3. Local geological conditions Select the correct answer from the code given below. (a) 2 and 3 only (b) 1 and 2 only (c) 1 and 3 only (d) 1, 2, and 3 73. Which among the following factors does not contribute to Earthquakes? (a) Distance from the epicentre (b) Location (c) Rate of Evaporation (d) Local geological conditions 74. Given below are two statements, one is labeled as Assertion (A) and the other is labeled as Reason (R). Assertion (A): The Portuguese were the first European community to discover a direct sea route to India. Reason (R): The Turks started levying too many taxes taxes on the goods passing through the routes of trade and commerce betweenAsia and Europe. Choose the most appropriate answer. (a) Ais true, but R is false (b) Ais false, but R is true. (c) Both A and R are true and R is the correct explanation ofA (d) BothAand R are true, but R is not the correct explanation ofA. 75. When we jump out of a boat, the boat movesintheoppositedirection.Thisisdue to: (a) Newton’s First Law of Motion (b) Thefactthatthenetforceactingonthe boat is to be zero (c) Newton’s Third Law of Motion (d) Newton’s Second Law of Motion Reasoning and Military Aptitude Test 76. SelecttheVenndiagramthatbestillustrates the relationship between the following classes. Oak, Maple, and Furniture (a) (b) (c) (d) 77. Select the correct option to complete thefollowing analogy. Rabbit : Hop :: Duck : ? (a) Waddle (b) Slither (c) Creep (d) Crawl 78. Which diagram correctly represents the relationship of pigeons, birds, dogs? (a) (b) (c) (d) 79. Which answer figure will complete the pattern in the question figure? ? (a) (b) (c) (d) 80. Divya travels 15 km south, turns left and travels 40 km to reach at the college gate. She then turns right and travels 50 km. Finally, she turns right and travels 40 km. How much minimum distance does she have to travel to go back to the starting point? (a) 65 km (b) 50 km (c) 40 km (d) 45 km 81. In the given diagram, circle represent water,rectanglerepresentwheatandsquare represent Rice. Find the number of rice which are not water.",
+    "question": "Which among the following do not contribute to the green house effect? (a) Ozone (b) CF Cs (c) Water Vapours (d) Nitrogen 57 AFCAT Solved Paper-II 2022 66. Match List-I with the correct options of List-II. List-I (Grasslands) List-II (Region) 1. Prairies I. South America 2. downs II. australia 3. Llanos III. USA 4. Pampas IV. Venezuela (a) 1-I, 2-II, 3-IV, 4-III (b) 1-III, 2-IV, 3-I, 4-II (c) 1-III, 2-II, 3-IV, 4-I (d) 1-IV, 2-III, 3-I, 4-II 67. Which one among the following substances does not contribute to global warming? (a) Methane (b) Oxides of Sulphur and Nitrogen (c) Carbon dioxide (d) Water vapour 68. Match List Iwiththecorrectoptionsof List II. List I (Name of the Operation) List II (Related to) 1. Operation Nistar A. Rescueoperation in Yemen 2. Operation Pawan B. Controlof Jaffna Peninsula 3. Operation Trident C. Indo-Pak navy 1971 war 4. Operation Brasstacks D. 1986 Joint military exercise (a) 1-D, 2-C, 3-B, 4-A (b) 1-B, 2-A, 3-D, 4-C (c) 1-B, 2-A, 3-C, 4-D (d) 1-A, 2-B, 3-C, 4-D 69. Which of the following is a short range surface to surface missile? (a) TRISHUL (b) PRITHVI (c) AKASH (d) NAG 70. The first city to initiate a flood early warning system in India is : (a) Lucknow (b) Mumbai (c) Chennai (d) Kolkata 71. With reference to the PM CARES Fund, consider the following statements: I. The amount collected by it directly goes to the Consolidated Fundof India. II. It can avail donations from the foreign contribution and donations to fund can also avail 100% tax exemption. Which of the above statements is/are correct? (a) I only (b) II only (c) Both I and II (d) Neither I nor II 72. Which among the following factors contributes to Earthquake? 1. Location 2. Distance from the epicentre 3. Local geological conditions Select the correct answer from the code given below. (a) 2 and 3 only (b) 1 and 2 only (c) 1 and 3 only (d) 1, 2, and 3 73. Which among the following factors does not contribute to Earthquakes? (a) Distance from the epicentre (b) Location (c) Rate of Evaporation (d) Local geological conditions 74. Given below are two statements, one is labeled as Assertion (A) and the other is labeled as Reason (R). Assertion (A): The Portuguese were the first European community to discover a direct sea route to India. Reason (R): The Turks started levying too many taxes taxes on the goods passing through the routes of trade and commerce between Asia and Europe. Choose the most appropriate answer. (a) A is true, but R is false (b) A is false, but R is true. (c) Both A and R are true and R is the correct explanation of A (d) Both A and R are true, but R is not the correct explanation of A. 75. When we jump out of a boat, the boat moves in the opposite direction. This is due to: (a) Newton’s First Law of Motion (b) The fact that the net force acting on the boat is to be zero (c) Newton’s Third Law of Motion (d) Newton’s Second Law of Motion Reasoning and Military Aptitude Test 76. Select the Venndiagramthatbestillustrates the relationship between the following classes. Oak, Maple, and Furniture (a) (b) (c) (d) 77. Select the correct option to complete the following analogy. Rabbit : Hop :: Duck : ? (a) Waddle (b) Slither (c) Creep (d) Crawl 78. Which diagram correctly represents the relationship of pigeons, birds, dogs? (a) (b) (c) (d) 79. Which answer figure will complete the pattern in the question figure? ? (a) (b) (c) (d) 80. Divya travels 15 km south, turns left and travels 40 km to reach at the college gate. She then turns right and travels 50 km. Finally, she turns right and travels 40 km. How much minimum distance does she have to travel to go back to the starting point? (a) 65 km (b) 50 km (c) 40 km (d) 45 km 81. In the given diagram, circle represent water, rectangle represent wheat and square represent Rice. Find the number of rice which are not water.",
     "options": [
       "25",
       "16",
@@ -13873,7 +13873,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 66,
     "kind": "PYQ",
-    "question": "Match List-I with the correct options of List-II. List-I (Grasslands) List-II (Region) 1. Prairies I. SouthAmerica 2. downs II. australia 3. Llanos III. USA 4. Pampas IV. Venezuela",
+    "question": "Match List-I with the correct options of List-II. List-I (Grasslands) List-II (Region) 1. Prairies I. South America 2. downs II. australia 3. Llanos III. USA 4. Pampas IV. Venezuela",
     "options": [
       "1-I, 2-II, 3-IV, 4-III",
       "1-III, 2-IV, 3-I, 4-II",
@@ -13889,7 +13889,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 67,
     "kind": "PYQ",
-    "question": "Whichoneamongthefollowingsubstances does not contribute to global warming?",
+    "question": "Which one among the following substances does not contribute to global warming?",
     "options": [
       "Methane",
       "Oxides of Sulphur and Nitrogen",
@@ -13905,7 +13905,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 68,
     "kind": "PYQ",
-    "question": "MatchListIwiththecorrectoptionsofList II. List I (Name of the Operation) List II (Related to) 1. Operation Nistar A. Rescueoperation in Yemen 2. Operation Pawan B. ControlofJaffna Peninsula 3. Operation Trident C. Indo-Pak navy 1971 war 4. Operation Brasstacks D. 1986 Joint military exercise",
+    "question": "Match List Iwiththecorrectoptionsof List II. List I (Name of the Operation) List II (Related to) 1. Operation Nistar A. Rescueoperation in Yemen 2. Operation Pawan B. Controlof Jaffna Peninsula 3. Operation Trident C. Indo-Pak navy 1971 war 4. Operation Brasstacks D. 1986 Joint military exercise",
     "options": [
       "1-D, 2-C, 3-B, 4-A",
       "1-B, 2-A, 3-D, 4-C",
@@ -13953,7 +13953,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 71,
     "kind": "PYQ",
-    "question": "With reference to the PM CARES Fund, consider the following statements: I. The amount collected by it directly goestotheConsolidatedFundofIndia. II. It can avail donations from the foreign contributionanddonationstofundcan also avail 100% tax exemption. Which of the above statements is/are correct?",
+    "question": "With reference to the PM CARES Fund, consider the following statements: I. The amount collected by it directly goes to the Consolidated Fundof India. II. It can avail donations from the foreign contribution and donations to fund can also avail 100% tax exemption. Which of the above statements is/are correct?",
     "options": [
       "I only",
       "II only",
@@ -14001,7 +14001,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 74,
     "kind": "PYQ",
-    "question": "Given below are two statements, one is labeled as Assertion (A) and the other is labeled as Reason (R). Assertion (A): The Portuguese were the first European community to discover a direct sea route to India. Reason (R): The Turks started levying too many taxes taxes on the goods passing through the routes of trade and commerce betweenAsia and Europe. Choose the most appropriate answer.",
+    "question": "Given below are two statements, one is labeled as Assertion (A) and the other is labeled as Reason (R). Assertion (A): The Portuguese were the first European community to discover a direct sea route to India. Reason (R): The Turks started levying too many taxes taxes on the goods passing through the routes of trade and commerce between Asia and Europe. Choose the most appropriate answer.",
     "options": [
       "Ais true, but R is false",
       "Ais false, but R is true.",
@@ -14017,7 +14017,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 75,
     "kind": "PYQ",
-    "question": "When we jump out of a boat, the boat movesintheoppositedirection.Thisisdue to:",
+    "question": "When we jump out of a boat, the boat moves in the opposite direction. This is due to:",
     "options": [
       "Newton’s First Law of Motion",
       "Thefactthatthenetforceactingonthe boat is to be zero",
@@ -14033,7 +14033,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 76,
     "kind": "PYQ",
-    "question": "SelecttheVenndiagramthatbestillustrates the relationship between the following classes. Oak, Maple, and Furniture",
+    "question": "Select the Venndiagramthatbestillustrates the relationship between the following classes. Oak, Maple, and Furniture",
     "options": [
       "A",
       "B",
@@ -14049,7 +14049,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 77,
     "kind": "PYQ",
-    "question": "Select the correct option to complete thefollowing analogy. Rabbit : Hop :: Duck : ?",
+    "question": "Select the correct option to complete the following analogy. Rabbit : Hop :: Duck : ?",
     "options": [
       "Waddle",
       "Slither",
@@ -14113,7 +14113,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 81,
     "kind": "PYQ",
-    "question": "In the given diagram, circle represent water,rectanglerepresentwheatandsquare represent Rice. Find the number of rice which are not water.",
+    "question": "In the given diagram, circle represent water, rectangle represent wheat and square represent Rice. Find the number of rice which are not water.",
     "options": [
       "25",
       "16",
@@ -14129,7 +14129,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 82,
     "kind": "PYQ",
-    "question": "In the given Venn diagram, the rectangle represents ‘people having blue eyes’, the triangle represents ‘people having extra fingers’, and the circle represents ‘people having dimples’. 28 55 15 12 12 33 34 The number of people who have extra fingers and blue eyes and no dimples is A 58 AFCAT Solved Papers & Practice Sets P W andifthenumberofpeoplewhohaveextra fingers and dimples and no blue eyes is B. What is the sum ofAand B? (a) 40 (b) 67 (c) 70 (d) 43 83. Find the missing character. I Q V F N ? L T Y (a) V (b) P (c) S (d) B 84. If P denotes ‘Addition’, Q denotes ‘Division’, R denotes ‘Multiplication’, and S denotes’Subtraction’, then which of the statements given below is/are correct. Statement I: 32 Q 4 P 16 S 4 R 2 = 24 Statements II: 27 Q 3 R 2 P 5 S 7 = 16 (a) Only I (b) Only II (c) Both I and II (d) Neither I nor II 85. Rearrange the jumbled-up letters in their natural sequence and find the odd one out. (a) GEPONI (b) TOGA (c) LEEGA (d) RARPOT 86. From amongst the figures (A), (B), (C), (D), and (E), select the figure that satisfies the same conditions of placement of the dots as in figure(X) Problem Figure: (X) Answer Figure: (A) (B) (C) (D) (E) (a) E (b) C (c) B (d) D 87. Fourletter–clustershavebeengivenoutof which three are alike in some manner and one is different. Select the odd one. (a) CNILPE (b) ANNABA (c) NGMAO (d) APELP 88. K walks 10 km towards north. From there, he walks 6 km towards south. Then he walks 3 km towards east. How far and in which direction is he with reference to his starting point? (a) 7 km South (b) 7 km East (c) 5 km West (d) 5kmNorth-East 89. Selectafigureamongstthefouralternatives that when placed in the blank space (?) of figure X will complete the pattern. (Rotation is not allowed) ? (a) (b) (c) (d) 90. Point B is 3m north of point A. Point C is 3m west of point B. Point D is 5m south of point C. Point E is 7m east of point D. In which of the following directions is point E, with reference to point B? (a) East (b) South- East (c) South (d) West 91. If ‘L’means ‘´’, ‘M’means ‘–’, ‘N’means ‘+’, and ‘O’ means ‘¸’, then what will be the valueof the following expression? 6 L 25 M 15 N 45 O 5 (a) 150 (b) 134 (c) 144 (d) 145 92. Select the figure from among the given options that can replace the question mark (?) in the following series. = C S + O = C S + O = C S + O = C S + O = C S + O ? (a) S C O + = (b) S C O + = (c) S C O + = (d) S C O + = 93. In a certain code language, ‘BREAD’ is written as ‘JGKXH’ and ‘DANCE’ is written as ‘KITGJ’.How will ‘CROWN’ be written in that language? (a) SCUXI (b) TCUXJ (c) TCUXI (d) TDUXI 94. If Neelam says, “Anita’s father Raj is the only son of my father-in-law Sunil,” then how is Kavita, who is the sister of Anita, related to Sunil? (a) Daughter-in-law (b) Daughter (c) Niece (d) Grand Daughter 95. A is the brother-in-law of B. B is the daughter of M who is the wife of G. J is the father of N. N isthe only son-in-law of G. B is the daughter-in-law of C who is grandparent of F. Then how is A related to F? (a) Maternal Uncle (b) Paternal Uncle (c) Grandfather (d) Brother 96. Select the related word from the given alternatives. School : Principal :: Newspaper : ? (a) Reporter (b) Editor (c) Distributor (d) Printer 97. Study the pattern in the first two pictures and then choose the number that can replace the question mark (?) in the third picture. 23 27 18 9 19 32 29 15 26 6 ? 16 (a) 22 (b) 16 (c) 18 (d) 26 98. Fromthegivenoptions,selecttheoptionin which the dot can be placed in exactly the same way as shown in figure (X) below. (X) (A) (B) (C) (D) (a) D (b) C (c) B (d) A 99. Select the figure that will come next in the following figure series. A A B A B C ? (a) A B C D (b) A B C D (c) A B C (d) A B C D 100. In a code language, the word MISTER is coded as SGWWNS and the word ‘FOREST’ is coded as ‘UUHVTL’, then the code for the word‘PERSON’, in the same code language is",
+    "question": "In the given Venn diagram, the rectangle represents ‘people having blue eyes’, the triangle represents ‘people having extra fingers’, and the circle represents ‘people having dimples’. 28 55 15 12 12 33 34 The number of people who have extra fingers and blue eyes and no dimples is A 58 AFCAT Solved Papers & Practice Sets P W and if the number of people who have extra fingers and dimples and no blue eyes is B. What is the sum of A and B? (a) 40 (b) 67 (c) 70 (d) 43 83. Find the missing character. I Q V F N ? L T Y (a) V (b) P (c) S (d) B 84. If P denotes ‘Addition’, Q denotes ‘Division’, R denotes ‘Multiplication’, and S denotes’Subtraction’, then which of the statements given below is/are correct. Statement I: 32 Q 4 P 16 S 4 R 2 = 24 Statements II: 27 Q 3 R 2 P 5 S 7 = 16 (a) Only I (b) Only II (c) Both I and II (d) Neither I nor II 85. Rearrange the jumbled-up letters in their natural sequence and find the odd one out. (a) GEPONI (b) TOGA (c) LEEGA (d) RARPOT 86. From amongst the figures (A), (B), (C), (D), and (E), select the figure that satisfies the same conditions of placement of the dots as in figure (X) Problem Figure: (X) Answer Figure: (A) (B) (C) (D) (E) (a) E (b) C (c) B (d) D 87. Fourletter–clusters have been given out of which three are alike in some manner and one is different. Select the odd one. (a) CNILPE (b) AN NAB A (c) NGMAO (d) APELP 88. K walks 10 km towards north. From there, he walks 6 km towards south. Then he walks 3 km towards east. How far and in which direction is he with reference to his starting point? (a) 7 km South (b) 7 km East (c) 5 km West (d) 5 km North-East 89. Select a figure amongst the four alternatives that when placed in the blank space (?) of figure X will complete the pattern. (Rotation is not allowed) ? (a) (b) (c) (d) 90. Point B is 3 m north of point A. Point C is 3 m west of point B. Point D is 5 m south of point C. Point E is 7 m east of point D. In which of the following directions is point E, with reference to point B? (a) East (b) South- East (c) South (d) West 91. If ‘L’means ‘´’, ‘M’means ‘–’, ‘N’means ‘+’, and ‘O’ means ‘¸’, then what will be the value of the following expression? 6 L 25 M 15 N 45 O 5 (a) 150 (b) 134 (c) 144 (d) 145 92. Select the figure from among the given options that can replace the question mark (?) in the following series. = C S + O = C S + O = C S + O = C S + O = C S + O ? (a) S C O + = (b) S C O + = (c) S C O + = (d) S C O + = 93. In a certain code language, ‘BREAD’ is written as ‘JGKXH’ and ‘DANCE’ is written as ‘KITGJ’.How will ‘CROWN’ be written in that language? (a) SCUXI (b) TCUXJ (c) TCUXI (d) TDUXI 94. If Neelam says, “A nit a’s father Raj is the only son of my father-in-law Sunil,” then how is Kavita, who is the sister of A nit a, related to Sunil? (a) Daughter-in-law (b) Daughter (c) Niece (d) Grand Daughter 95. A is the brother-in-law of B. B is the daughter of M who is the wife of G. J is the father of N. N is the only son-in-law of G. B is the daughter-in-law of C who is grandparent of F. Then how is A related to F? (a) Maternal Uncle (b) Paternal Uncle (c) Grandfather (d) Brother 96. Select the related word from the given alternatives. School : Principal :: Newspaper : ? (a) Reporter (b) Editor (c) Distributor (d) Printer 97. Study the pattern in the first two pictures and then choose the number that can replace the question mark (?) in the third picture. 23 27 18 9 19 32 29 15 26 6 ? 16 (a) 22 (b) 16 (c) 18 (d) 26 98. Fromthegivenoptions, select the option in which the dot can be placed in exactly the same way as shown in figure (X) below. (X) (A) (B) (C) (D) (a) D (b) C (c) B (d) A 99. Select the figure that will come next in the following figure series. A A B A B C ? (a) A B C D (b) A B C D (c) A B C (d) A B C D 100. In a code language, the word MISTER is coded as SGWWNS and the word ‘FOREST’ is coded as ‘UUHVTL’, then the code for the word‘PERSON’, in the same code language is",
     "options": [
       "OQVVJV",
       "OQWVKV",
@@ -14193,7 +14193,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 86,
     "kind": "PYQ",
-    "question": "From amongst the figures (A), (B), (C), (D), and (E), select the figure that satisfies the same conditions of placement of the dots as in figure(X) Problem Figure: (X) Answer Figure: (A) (B) (C) (D) (E)",
+    "question": "From amongst the figures (A), (B), (C), (D), and (E), select the figure that satisfies the same conditions of placement of the dots as in figure (X) Problem Figure: (X) Answer Figure: (A) (B) (C) (D) (E)",
     "options": [
       "E",
       "C",
@@ -14209,7 +14209,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 87,
     "kind": "PYQ",
-    "question": "Fourletter–clustershavebeengivenoutof which three are alike in some manner and one is different. Select the odd one.",
+    "question": "Fourletter–clusters have been given out of which three are alike in some manner and one is different. Select the odd one.",
     "options": [
       "CNILPE",
       "ANNABA",
@@ -14241,7 +14241,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 89,
     "kind": "PYQ",
-    "question": "Selectafigureamongstthefouralternatives that when placed in the blank space (?) of figure X will complete the pattern. (Rotation is not allowed) ?",
+    "question": "Select a figure amongst the four alternatives that when placed in the blank space (?) of figure X will complete the pattern. (Rotation is not allowed) ?",
     "options": [
       "A",
       "B",
@@ -14257,7 +14257,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 90,
     "kind": "PYQ",
-    "question": "Point B is 3m north of point A. Point C is 3m west of point B. Point D is 5m south of point C. Point E is 7m east of point D. In which of the following directions is point E, with reference to point B?",
+    "question": "Point B is 3 m north of point A. Point C is 3 m west of point B. Point D is 5 m south of point C. Point E is 7 m east of point D. In which of the following directions is point E, with reference to point B?",
     "options": [
       "East",
       "South- East",
@@ -14273,7 +14273,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 91,
     "kind": "PYQ",
-    "question": "If ‘L’means ‘´’, ‘M’means ‘–’, ‘N’means ‘+’, and ‘O’ means ‘¸’, then what will be the valueof the following expression? 6 L 25 M 15 N 45 O 5",
+    "question": "If ‘L’means ‘´’, ‘M’means ‘–’, ‘N’means ‘+’, and ‘O’ means ‘¸’, then what will be the value of the following expression? 6 L 25 M 15 N 45 O 5",
     "options": [
       "150",
       "134",
@@ -14321,7 +14321,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 94,
     "kind": "PYQ",
-    "question": "If Neelam says, “Anita’s father Raj is the only son of my father-in-law Sunil,” then how is Kavita, who is the sister of Anita, related to Sunil?",
+    "question": "If Neelam says, “A nit a’s father Raj is the only son of my father-in-law Sunil,” then how is Kavita, who is the sister of A nit a, related to Sunil?",
     "options": [
       "Daughter-in-law",
       "Daughter",
@@ -14337,7 +14337,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 95,
     "kind": "PYQ",
-    "question": "A is the brother-in-law of B. B is the daughter of M who is the wife of G. J is the father of N. N isthe only son-in-law of G. B is the daughter-in-law of C who is grandparent of F. Then how is A related to F?",
+    "question": "A is the brother-in-law of B. B is the daughter of M who is the wife of G. J is the father of N. N is the only son-in-law of G. B is the daughter-in-law of C who is grandparent of F. Then how is A related to F?",
     "options": [
       "Maternal Uncle",
       "Paternal Uncle",
@@ -14385,7 +14385,7 @@ const questionSet9: AfcatQuestion[] = [
     "source": "2022 II",
     "number": 98,
     "kind": "PYQ",
-    "question": "Fromthegivenoptions,selecttheoptionin which the dot can be placed in exactly the same way as shown in figure (X) below. (X) (A) (B) (C) (D)",
+    "question": "Fromthegivenoptions, select the option in which the dot can be placed in exactly the same way as shown in figure (X) below. (X) (A) (B) (C) (D)",
     "options": [
       "D",
       "C",
@@ -14435,7 +14435,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 1,
     "kind": "PYQ",
-    "question": "Selectthemostappropriatesynonymofthe given word: Eloquent",
+    "question": "Select the most appropriate synonym of the given word: Eloquent",
     "options": [
       "Reserved",
       "Articulate",
@@ -14467,7 +14467,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 3,
     "kind": "PYQ",
-    "question": "SelectthemostappropriateANTONYMof the given word: Candid",
+    "question": "Select the most appropriate AN TONY Mof the given word: Candid",
     "options": [
       "Deceptive",
       "Honest",
@@ -14483,7 +14483,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 4,
     "kind": "PYQ",
-    "question": "Choosethewordthatisclosestinmeaning to the given word: Ravenous",
+    "question": "Choose the word that is closest in meaning to the given word: Ravenous",
     "options": [
       "Hungry",
       "Satiated",
@@ -14515,7 +14515,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 6,
     "kind": "PYQ",
-    "question": "Choosefromthefouroptions,thewordthat best defines/substitutes the given phrase: Aperson who avoids work or effort",
+    "question": "Choose from the four options, the word that best defines/substitutes the given phrase: A person who avoids work or effort",
     "options": [
       "Slothful",
       "Indolent",
@@ -14531,7 +14531,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 7,
     "kind": "PYQ",
-    "question": "Selectthemostappropriatemeaningofthe given idiom: Abitter pill to swallow",
+    "question": "Select the most appropriate meaning of the given idiom: A bitter pill to swallow",
     "options": [
       "Adifficult task to complete",
       "An unpleasant fact that must be accepted",
@@ -14547,7 +14547,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 8,
     "kind": "PYQ",
-    "question": "In the following question, out of the four given options, select the one which best expressesthemeaningoftheidiom/phrase: Adrop in the ocean",
+    "question": "In the following question, out of the four given options, select the one which best expresses the meaning of the idiom/phrase: A drop in the ocean",
     "options": [
       "Asignificant contribution",
       "Aminorpartofamuchlargerproblem",
@@ -14595,7 +14595,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 11,
     "kind": "PYQ",
-    "question": "Find the part of the sentence with an error. The number of obese (A)/people is really (B)/highinUnitedStates.(C)/Noerror(D)",
+    "question": "Find the part of the sentence with an error. The number of obese (A)/people is really (B)/high in United States.(C)/Noerror (D)",
     "options": [
       "A",
       "B",
@@ -14611,7 +14611,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 12,
     "kind": "PYQ",
-    "question": "Identify the segment with a grammatical error. The manager was referring about the previousinstancesoflosstotheemployees during his address.",
+    "question": "Identify the segment with a grammatical error. The manager was referring about the previous instances of loss to the employees during his address.",
     "options": [
       "The manager was referring about",
       "the previous instances",
@@ -14627,7 +14627,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 13,
     "kind": "PYQ",
-    "question": "Mr. Kalpesh Mishra and Dr. Nath were spending a weekend in a UniversityTown. _________Itwasclearthatsomethingvery unusual happened. A. One evening, they received a visit of from an acquaintance Mr, Piyush Sharma. B. Mr.PiyushSharmawasatall,thinman of a nervous and excitable nature. C. On that occasion he was in a state of great agitation. D. Theywerestayinginfurnishedrooms, close to the staircase. Options:",
+    "question": "Mr. Kalpesh Mishra and Dr. Nath were spending a weekend in a University Town. _________It was clear that something very unusual happened. A. One evening, they received a visit of from an acquaintance Mr, Piyush Sharma. B. Mr. Piyush Sharmawasatall, thinman of a nervous and excitable nature. C. On that occasion he was in a state of great agitation. D. They were staying in furnished rooms, close to the staircase. Options:",
     "options": [
       "CBAD",
       "DABC",
@@ -14659,7 +14659,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 15,
     "kind": "PYQ",
-    "question": "Rearrangethejumbledpartsofthesentence. For some people patriotism ________ as much as to any one country. P: today man belongs to the whole world Q: should be condemned because R: type of patriotism is an evil and it S:meanshatredforothercountries,butthis Options:",
+    "question": "Rearrangethejumbledpartsofthesentence. For some people patriotism ________ as much as to any one country. P: today man belongs to the whole world Q: should be condemned because R: type of patriotism is an evil and it S: means hatred for other countries, but this Options:",
     "options": [
       "SRQP",
       "PQSR",
@@ -14707,7 +14707,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 18,
     "kind": "PYQ",
-    "question": "Choose the phrasal verb that best fits the blank in the given sentence: The Royale Gardens is a pleasant place to ________. (a) walk away (b) walk out (c) walk around (d) walk off 33 AFCAT Solved Paper-II 2023 19. Fillintheblankwiththeappropriatemodal in the given sentence: The battery of your phone is dead? No problem. You ________ use my phone. (a) should (b) will (c) must (d) can 20. Choose the phrasal verb that best fits the blank in the given sentence: Thesun_________onthewearytravellers, forcing them to seek the shade of a tree. (a) beat against (b) beat up (c) beat down (d) beat back Directions (Q. No. 21-25): In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. Khartal, also referred to as Kartal, kartah, Khar taal, khartaal, and khurtal, comes under the category of ___(1)___ of the self-sounding variety, where the properties of vibrator and resonator are combined by the instrument. This wooden clapper is a Ghana Vadya, which has discs or plates that ___(2)___ a clinking sound when bought together. It is traditionally made from Sheesham wood or teak __(3)___ this produces the required nadam or sound. It is learned that the best Sheesham comes from the villages__(4)___Rajasthan.Itisalsodifficultto find the right wood and is ___(5)___ expensive. 21. Whichoftheseshouldbefilledat(1)asper the context of the passage? (a) Organology (b) Colophone (c) Idiophones (d) Doggone 22. Whichoftheseshouldbefilledat(2)asper the context of the passage? (a) Produces (b) Producing (c) Produced (d) Produce 23. Whichoftheseshouldbefilledat(3)asper the context of the passage? (a) Therefore (b) Since (c) Hence (d) But 24. Whichoftheseshouldbefilledat(4)asper the context of the passage? (a) Of (b) For (c) In (d) At 25. Whichoftheseshouldbefilledat(5)asper the context of the passage? (a) Most (b) Much (c) Very (d) More Directions (Q. No. 26-30): Read the passage below and answer the questions that follow. A papal decree of 1493 had assigned all land in the New World west of 50 degrees W longitude to Spain and all the land east of that line to Portugal. Magellan offered to prove that the East Indies fell under Spanish authority. On September 20, 1519, Magellan set sail from Spainwithfiveships.Morethanayearlater,one of these ships was exploring the topography of SouthAmerica in search of a water route across the continent. This ship sank, but the remaining fourshipssearchedalongthesouthernpeninsula ofSouthAmerica.Finallytheyfoundthepassage theysoughtnear50degreesSlatitude.Magellan named this passage the Strait of All Saints, but today it is known as the Strait of Magellan. One ship deserted while in this passage and returned to Spain, so fewer sailors were privileged to gaze at that first panorama of the Pacific Ocean. Those who remained crossed the meridian now known as the International Date Line in the early spring of 1521 after 98 days on thePacificOcean.Duringthoselongdaysatsea, many of Magellan’s men died of starvation and disease. Later, Magellan became involved in an insular conflict in the Philippines and was killed in a tribal battle. Only one ship and 17 sailors under the command of the Basque navigator Elcano survived to complete the westward journey to Spain and thus prove once and for all that the world is round, with no precipice at the edge. 26. When did Magellan set sail from Spain? (a) 1493 (b) 1519 (c) 1521 (d) 1523 27. What did Magellan ultimately prove? (a) Magellanprovedthatthemoonmoves around the Earth. (b) Magellan ultimately proved that the Earth was round. (c) Magellan proved that the Earth has an edge. (d) MagellanprovedthathetheSunmoves the Earth. 28. What did Magellan name the passage he found? (a) Strait of Spain (b) Saints Strait (c) Strait ofAll Saints (d) Magellan Strait 29. What magnificent sight were few sailors privileged to witness for the first time? (a) a sunset at the ocean (b) first panorama of theAtlantic Ocean (c) first panorama of the Pacific Ocean (d) newly discovered islands 30. When did Magellan’s crew cross the International Date Line? (a) early spring of 1521 (b) early spring of 1522 (c) summer of 1521 (d) summer of 1522 Numerical Ability 31. A container contains 20 litres mixture in which there is 10% sulphuric acid. How muchsulphuricacidistobeaddedtomake thesolutiontocontain20%sulphuricacid? (a) 2 liter (b) 1 liter (c) 3.5 liter (d) 2.5 liter 32. The area of the circular base of the tent house is 462 m2, and its height is 7 3 m. Thenfindthearea(inm2)ofclothrequired to cover the curved surface area of the conical tent. (a) 462 3 (b) 308 3 (c) 334 3 (d) 306 33. A man purchases two chairs for ` 4320. By selling one chair at a profit of 20% and the other at a loss of 12% he neither gains nor losses in the whole transaction. Find the cost price of each fan. (c) ` 2650 & ` 1670 (b) ` 1620 & ` 2700 (c) ` 1780 & ` 2540 (d) ` 1870 & ` 2450 34. A sum becomes 7 times in 6 years at compound interest. In how many years the same sum will become 10 times? (a) 6 (b) 10 (c) 9 (d) 7 35. If the difference between C.I. and S.I. for 2 years at 10% per annum equals 50.What is the sum of money? (a) ` 2000 (b) ` 1000 (c) ` 2000 (d) ` 5000 36. 64(2n – 1) = (1024)3, then the value of n is: (a) 6 (b) 5 (c) 3 (d) 7 37. Twocardsaredrawnatrandomfromapack of52cards.Theprobabilitythateitherboth are Red or both are King is (a) 430 1343 (b) 335 1426 (c) 360 1456 (d) 330 1326 38. Pand Q can do a piece of work in 15 days, while Q and R can do the same in 12 days and R and P in 10 days. They all work together till 6th day, then P and R leave. How many more days will it be required for B to finish the remaining work? (a) 18 days (b) 10 days (c) 15 days (d) 25 days 39. Astudentscores30%ofmarksandfailsby 50 marks in the examination and another student scores 50% and scores 30 more marks. Find the maximum marks for the examination.",
+    "question": "Choose the phrasal verb that best fits the blank in the given sentence: The Royale Gardens is a pleasant place to ________. (a) walk away (b) walk out (c) walk around (d) walk off 33 AFCAT Solved Paper-II 2023 19. Fillintheblankwiththeappropriatemodal in the given sentence: The battery of your phone is dead? No problem. You ________ use my phone. (a) should (b) will (c) must (d) can 20. Choose the phrasal verb that best fits the blank in the given sentence: The sun_________onthewearytravellers, forcing them to seek the shade of a tree. (a) beat against (b) beat up (c) beat down (d) beat back Directions (Q. No. 21-25): In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. Khartal, also referred to as Kartal, kartah, Khar taal, khartaal, and khurtal, comes under the category of ___(1)___ of the self-sounding variety, where the properties of vibrator and resonator are combined by the instrument. This wooden clapper is a Ghana Vadya, which has discs or plates that ___(2)___ a clinking sound when bought together. It is traditionally made from Sheesham wood or teak __(3)___ this produces the required nadam or sound. It is learned that the best Sheesham comes from the villages__(4)___Rajasthan. Itis also difficult to find the right wood and is ___(5)___ expensive. 21. Which of these should be filled at (1)asper the context of the passage? (a) Organology (b) Colophone (c) Idiophones (d) Doggone 22. Which of these should be filled at (2)asper the context of the passage? (a) Produces (b) Producing (c) Produced (d) Produce 23. Which of these should be filled at (3)asper the context of the passage? (a) Therefore (b) Since (c) Hence (d) But 24. Which of these should be filled at (4)asper the context of the passage? (a) Of (b) For (c) In (d) At 25. Which of these should be filled at (5)asper the context of the passage? (a) Most (b) Much (c) Very (d) More Directions (Q. No. 26-30): Read the passage below and answer the questions that follow. A papal decree of 1493 had assigned all land in the New World west of 50 degrees W longitude to Spain and all the land east of that line to Portugal. Magellan offered to prove that the East Indies fell under Spanish authority. On September 20, 1519, Magellan set sail from Spainwithfiveships. Morethanayearlater, one of these ships was exploring the topography of South America in search of a water route across the continent. This ship sank, but the remaining four ships searched along the southern peninsula of South America. Finallytheyfoundthepassage they sought near 50 degrees Slatitude. Magellan named this passage the Strait of All Saints, but today it is known as the Strait of Magellan. One ship deserted while in this passage and returned to Spain, so fewer sailors were privileged to gaze at that first panorama of the Pacific Ocean. Those who remained crossed the meridian now known as the International Date Line in the early spring of 1521 after 98 days on the Pacific Ocean. Duringthoselongdaysatsea, many of Magellan’s men died of starvation and disease. Later, Magellan became involved in an insular conflict in the Philippines and was killed in a tribal battle. Only one ship and 17 sailors under the command of the Basque navigator Elcano survived to complete the westward journey to Spain and thus prove once and for all that the world is round, with no precipice at the edge. 26. When did Magellan set sail from Spain? (a) 1493 (b) 1519 (c) 1521 (d) 1523 27. What did Magellan ultimately prove? (a) Magellanprovedthatthemoonmoves around the Earth. (b) Magellan ultimately proved that the Earth was round. (c) Magellan proved that the Earth has an edge. (d) Magellanprovedthathethe Sunmoves the Earth. 28. What did Magellan name the passage he found? (a) Strait of Spain (b) Saints Strait (c) Strait of All Saints (d) Magellan Strait 29. What magnificent sight were few sailors privileged to witness for the first time? (a) a sunset at the ocean (b) first panorama of the Atlantic Ocean (c) first panorama of the Pacific Ocean (d) newly discovered islands 30. When did Magellan’s crew cross the International Date Line? (a) early spring of 1521 (b) early spring of 1522 (c) summer of 1521 (d) summer of 1522 Numerical Ability 31. A container contains 20 litres mixture in which there is 10% sulphuric acid. How muchsulphuricacidistobeaddedtomake the solution to contain 20% sulphuricacid? (a) 2 liter (b) 1 liter (c) 3.5 liter (d) 2.5 liter 32. The area of the circular base of the tent house is 462 m 2, and its height is 7 3 m. Then find the area (inm 2)of cloth required to cover the curved surface area of the conical tent. (a) 462 3 (b) 308 3 (c) 334 3 (d) 306 33. A man purchases two chairs for ` 4320. By selling one chair at a profit of 20% and the other at a loss of 12% he neither gains nor losses in the whole transaction. Find the cost price of each fan. (c) ` 2650 & ` 1670 (b) ` 1620 & ` 2700 (c) ` 1780 & ` 2540 (d) ` 1870 & ` 2450 34. A sum becomes 7 times in 6 years at compound interest. In how many years the same sum will become 10 times? (a) 6 (b) 10 (c) 9 (d) 7 35. If the difference between C.I. and S.I. for 2 years at 10% per annum equals 50.What is the sum of money? (a) ` 2000 (b) ` 1000 (c) ` 2000 (d) ` 5000 36. 64(2 n – 1) = (1024)3, then the value of n is: (a) 6 (b) 5 (c) 3 (d) 7 37. Twocardsaredrawnatrandomfromapack of 52 cards. The probability that either both are Red or both are King is (a) 430 1343 (b) 335 1426 (c) 360 1456 (d) 330 1326 38. Pand Q can do a piece of work in 15 days, while Q and R can do the same in 12 days and R and P in 10 days. They all work together till 6 th day, then P and R leave. How many more days will it be required for B to finish the remaining work? (a) 18 days (b) 10 days (c) 15 days (d) 25 days 39. A students cores 30% of marks and fails by 50 marks in the examination and another student scores 50% and scores 30 more marks. Find the maximum marks for the examination.",
     "options": [
       "300",
       "500",
@@ -14739,7 +14739,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 20,
     "kind": "PYQ",
-    "question": "Choose the phrasal verb that best fits the blank in the given sentence: Thesun_________onthewearytravellers, forcing them to seek the shade of a tree.",
+    "question": "Choose the phrasal verb that best fits the blank in the given sentence: The sun_________onthewearytravellers, forcing them to seek the shade of a tree.",
     "options": [
       "beat against",
       "beat up",
@@ -14755,7 +14755,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 21,
     "kind": "PYQ",
-    "question": "Whichoftheseshouldbefilledat(1)asper the context of the passage?",
+    "question": "Which of these should be filled at (1)asper the context of the passage?",
     "options": [
       "Organology",
       "Colophone",
@@ -14771,7 +14771,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 22,
     "kind": "PYQ",
-    "question": "Whichoftheseshouldbefilledat(2)asper the context of the passage?",
+    "question": "Which of these should be filled at (2)asper the context of the passage?",
     "options": [
       "Produces",
       "Producing",
@@ -14787,7 +14787,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 23,
     "kind": "PYQ",
-    "question": "Whichoftheseshouldbefilledat(3)asper the context of the passage?",
+    "question": "Which of these should be filled at (3)asper the context of the passage?",
     "options": [
       "Therefore",
       "Since",
@@ -14803,7 +14803,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 24,
     "kind": "PYQ",
-    "question": "Whichoftheseshouldbefilledat(4)asper the context of the passage?",
+    "question": "Which of these should be filled at (4)asper the context of the passage?",
     "options": [
       "Of",
       "For",
@@ -14819,7 +14819,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 25,
     "kind": "PYQ",
-    "question": "Whichoftheseshouldbefilledat(5)asper the context of the passage?",
+    "question": "Which of these should be filled at (5)asper the context of the passage?",
     "options": [
       "Most",
       "Much",
@@ -14915,7 +14915,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 31,
     "kind": "PYQ",
-    "question": "A container contains 20 litres mixture in which there is 10% sulphuric acid. How muchsulphuricacidistobeaddedtomake thesolutiontocontain20%sulphuricacid?",
+    "question": "A container contains 20 litres mixture in which there is 10% sulphuric acid. How muchsulphuricacidistobeaddedtomake the solution to contain 20% sulphuricacid?",
     "options": [
       "2 liter",
       "1 liter",
@@ -14931,7 +14931,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 32,
     "kind": "PYQ",
-    "question": "The area of the circular base of the tent house is 462 m2, and its height is 7 3 m. Thenfindthearea(inm2)ofclothrequired to cover the curved surface area of the conical tent.",
+    "question": "The area of the circular base of the tent house is 462 m 2, and its height is 7 3 m. Then find the area (inm 2)of cloth required to cover the curved surface area of the conical tent.",
     "options": [
       "462 3",
       "308 3",
@@ -14995,7 +14995,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 36,
     "kind": "PYQ",
-    "question": "64(2n – 1) = (1024)3, then the value of n is:",
+    "question": "64(2 n – 1) = (1024)3, then the value of n is:",
     "options": [
       "6",
       "5",
@@ -15011,7 +15011,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 37,
     "kind": "PYQ",
-    "question": "Twocardsaredrawnatrandomfromapack of52cards.Theprobabilitythateitherboth are Red or both are King is",
+    "question": "Twocardsaredrawnatrandomfromapack of 52 cards. The probability that either both are Red or both are King is",
     "options": [
       "430 1343",
       "335 1426",
@@ -15027,7 +15027,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 38,
     "kind": "PYQ",
-    "question": "Pand Q can do a piece of work in 15 days, while Q and R can do the same in 12 days and R and P in 10 days. They all work together till 6th day, then P and R leave. How many more days will it be required for B to finish the remaining work?",
+    "question": "Pand Q can do a piece of work in 15 days, while Q and R can do the same in 12 days and R and P in 10 days. They all work together till 6 th day, then P and R leave. How many more days will it be required for B to finish the remaining work?",
     "options": [
       "18 days",
       "10 days",
@@ -15043,7 +15043,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 39,
     "kind": "PYQ",
-    "question": "Astudentscores30%ofmarksandfailsby 50 marks in the examination and another student scores 50% and scores 30 more marks. Find the maximum marks for the examination.",
+    "question": "A students cores 30% of marks and fails by 50 marks in the examination and another student scores 50% and scores 30 more marks. Find the maximum marks for the examination.",
     "options": [
       "300",
       "500",
@@ -15075,7 +15075,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 41,
     "kind": "PYQ",
-    "question": "Asold something to B for 360 rupees with a 40% loss. B spent 90 rupees repairing it and selling C at the rate at whichAwould havegained29%.Findtheprofitearnedby B.",
+    "question": "A sold something to B for 360 rupees with a 40% loss. B spent 90 rupees repairing it and selling C at the rate at which A would have gained 29%.Find the profit earned by B.",
     "options": [
       "156 rupees",
       "256 rupees",
@@ -15091,7 +15091,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 42,
     "kind": "PYQ",
-    "question": "The diameter of a pizza is 14 cm; it will cost 280 rupees, and the diameter of other pizzas is 28 cm; it will cost 860 rupees. If thesizeofthepizzaisdirectlyproportional to the price, then find a discount on the second pizza.",
+    "question": "The diameter of a pizza is 14 cm; it will cost 280 rupees, and the diameter of other pizzas is 28 cm; it will cost 860 rupees. If the size of the pizza is directly proportional to the price, then find a discount on the second pizza.",
     "options": [
       "156 rupees",
       "256 rupees",
@@ -15107,7 +15107,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 43,
     "kind": "PYQ",
-    "question": "SubhmansoldanarticletoRinkufor ` 616 atalossof20%Rinkuspentasumof` 180 onitstransportationandsoldittoKishanat apricewhichwouldhavegivenSubhaman a profit of 28.56%.The percentage of gain for Rinku is:",
+    "question": "Subhmansoldanarticleto Rinkufor ` 616 at a loss of 20% Rinkuspentasumof` 180 on its transportation and sol ditto Kishanat a price which would have given Subhaman a profit of 28.56%.The percentage of gain for Rinku is:",
     "options": [
       "4.36%",
       "6.2%",
@@ -15123,7 +15123,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 44,
     "kind": "PYQ",
-    "question": "Thediagonalofasquareisequaltotheside of an equilateral triangle. If the area of the square is 22 3 sq. cm. What is the area (in cm2) of the equilateral triangle?",
+    "question": "The diagonal of a square is equal to the side of an equilateral triangle. If the area of the square is 22 3 sq. cm. What is the area (in cm 2) of the equilateral triangle?",
     "options": [
       "55 2",
       "23 3",
@@ -15155,7 +15155,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 46,
     "kind": "PYQ",
-    "question": "A person goes from home to the office at 80%ofhisusualspeed.Aftera2-hourrest, hereturnswiththeusualspeed.Ifhecovers 2000 km of distance during the whole journey, it takes 52 hours to complete it. Find the speed at which he goes to the office.",
+    "question": "A person goes from home to the office at 80% of his usual speed. After a 2-hour rest, he returns with the usual speed. If he covers 2000 km of distance during the whole journey, it takes 52 hours to complete it. Find the speed at which he goes to the office.",
     "options": [
       "10 m/s",
       "11 m/s",
@@ -15171,7 +15171,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 47,
     "kind": "PYQ",
-    "question": "A man bought a horse and a carriage for ` 30,000. He sold the horse at a profit of 20% and the carriage at a loss of 10%. Finallyhegains2%onthewhole.Thecost of the horse is",
+    "question": "A man bought a horse and a carriage for ` 30,000. He sold the horse at a profit of 20% and the carriage at a loss of 10%. Finallyhegains 2% on the whole. The cost of the horse is",
     "options": [
       "` 9,000",
       "` 10,000",
@@ -15187,7 +15187,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 48,
     "kind": "PYQ",
-    "question": "The HCF of two numbers is one-twentieth of their LCM. If one of the numbers is 96 andthedifferenceoftheLCMandtheHCF is 456, then what is the other number?",
+    "question": "The HCF of two numbers is one-twentieth of their LCM. If one of the numbers is 96 and the difference of the LC Mandthe HCF is 456, then what is the other number?",
     "options": [
       "48",
       "120",
@@ -15203,7 +15203,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 49,
     "kind": "PYQ",
-    "question": "Average age of 12 students of a school is 23 years. The average age of students and their mathematics and science teacher is 35 years. If the age of science teacher is 15 years more than the age of mathematics teacher,thenwhatistheageofmathematics teacher?",
+    "question": "Average age of 12 students of a school is 23 years. The average age of students and their mathematics and science teacher is 35 years. If the age of science teacher is 15 years more than the age of mathematics teacher, then what is the age of mathematics teacher?",
     "options": [
       "98.5 years",
       "101.5 years",
@@ -15219,7 +15219,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 50,
     "kind": "PYQ",
-    "question": "49000isdividedamongA,BandCinsuch a way that the share of A is the sum of B and 2 5 of B’s share, and the share of B is 3 7 of the total share of A and C. What is the share of C?",
+    "question": "49000 is divided among A, Band Cinsuch a way that the share of A is the sum of B and 2 5 of B’s share, and the share of B is 3 7 of the total share of A and C. What is the share of C?",
     "options": [
       "` 21000",
       "` 20000",
@@ -15315,7 +15315,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 56,
     "kind": "PYQ",
-    "question": "Whichcountryannouncedtheintroduction oftheDebbieHockleyMedaltohonourthe outstanding female cricketer?",
+    "question": "Which country announced the introduction of the Debbie Hockley Medaltohonourthe outstanding female cricketer?",
     "options": [
       "England",
       "West Indies",
@@ -15331,7 +15331,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 57,
     "kind": "PYQ",
-    "question": "Consider the following statements in respect of the Olympics: 1. ThefirstmodernOlympicGameswere held in 1896 inAthens (Greece). 2. ThegameswerenotheldduringWorld War II considering the turmoil across the world. 3. In1940,JapanwastobethefirstAsian country to host the Olympics. Which of the above statement is/are correct?",
+    "question": "Consider the following statements in respect of the Olympics: 1. The first modern Olympic Gameswere held in 1896 in At hens (Greece). 2. The games were not held during World War II considering the turmoil across the world. 3. In 1940, Japanwastobethefirst Asian country to host the Olympics. Which of the above statement is/are correct?",
     "options": [
       "1 and 2 only",
       "1, 2, and 3",
@@ -15363,7 +15363,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 59,
     "kind": "PYQ",
-    "question": "NationalResearchCentreforAgro-forestry is located at ________.",
+    "question": "National Research Centrefor Agro-forestry is located at ________.",
     "options": [
       "Agra",
       "Kanpur",
@@ -15427,7 +15427,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 63,
     "kind": "PYQ",
-    "question": "Consider the following statements: 1. The term of Prime Minister is five years. 2. The constitution provides that the President has to appoint the leader of the majority party in the Lok Sabha as Prime Minister. 3. NominatedmembersoftheRajyasabha cannot become the Prime Minister. Whichofthestatementsgivenaboveis/are incorrect?",
+    "question": "Consider the following statements: 1. The term of Prime Minister is five years. 2. The constitution provides that the President has to appoint the leader of the majority party in the Lok Sabha as Prime Minister. 3. Nominatedmembersofthe Rajyasabha cannot become the Prime Minister. Which of the statements given above is/are incorrect?",
     "options": [
       "1 and 3 only",
       "2 and 3 only",
@@ -15443,7 +15443,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 64,
     "kind": "PYQ",
-    "question": "Bolometer is used to measure _________. (a) Air pressure (b) Height of cloud base (c) Electromagnetic Radiation (d) Specific Gravity of liquids 35 AFCAT Solved Paper-II 2023 65. Considerthefollowingstatementsregarding theAI Supercomputer ‘AIRAWAT’and its significance in the context of India’s AI endeavors: I. AIRAWAT’s recent ranking of 75th in the Top 500 Global Supercomputing ListpositionsIndiaasaleadingnation in the field ofAI supercomputing. II. The AI Research Analytics and Knowledge Dissemination Platform (AIRAWAT) is a Proof of Concept (PoC) with a peak compute capacity of 410 AI Petaflops Mixed Precision, integrated with PARAM Siddhi-AI, contributing to India’s ambitious National Program onAI (NPAI). III. Meity has outlined plans to scale AIRAWAT to a compute capacity of 1,000 AI Petaflops Mixed Precision, aligning with Prime Minister Shri Narendra Modi’s vision of leveraging technology and AI for the welfare of citizens and socio-economic growth. Select the correct statement(s) from the options below: (a) I and II only (b) II and III only (c) I and III only (d) I, II, and III 66. Barak - 8 Missile (next generation) has been developed by India in collaboration with which of the following countries? (a) Israel (b) Russia (c) U.S.A (d) France 67. “Kavach” system introduced by Indian Railways is a/an ______. (a) Insurance scheme for passengers (b) Automatic crossing system (c) System to increase the speed of the trains (d) Automatic Train Protection System 68. Which of the following is the capital of Bulgaria? (a) Minsk (b) Sofia (c) Bridgetown (d) Zagreb 69. What is the country of origin of the winner of the 2023 International Booker Prize? (a) France (b) Sweden (c) Bulgaria (d) Denmark 70. Identify the airline that is a joint venture betweenTataSonsandSingaporeAirlines? (a) Air Pegasus (b) AirAsia India (c) VistaraAirlines (d) TurbojetAirways 71. Which is the highest peace time gallantry award in India? (a) Kirti Chakra (b) Mahavir Chakra (c) Param Vir Chakra (d) Ashok Chakra 72. From which country has India purchased Airborne Warning and Control System (AWACS)? (a) Russia (b) France (c) Israel (d) America 73. Which of the following pairs is not correctly matched? (a) Barak missile - ship-to-air, ship-to- surface (b) Nirbhay Missile - Naval, Land,Air (c) Nag Missile - Surface-to-surface and air-to-surface (d) None of the above 74. Match List-I with the correct options of List-II. List-I (Name of Operation) List-II (Related to) I. Operation Nistar A. Rescue operation in Yemen II. Operation Pawan B. Control of Jaffna peninsula III. Operation Karuna C. To provide help to cyclone-hit Myanmar IV. Operation Devi Shakti D. India evacuates citizens from war-torn Afghanistan (a) I-B, II-A, III-C, IV-D (b) I-A, II-B, III-C, IV-D (c) I-B, II-A, III-D, IV-C (d) I-D, II-C, III-B, IV-A 75. High Altitude Warfare School of Indian Army is located at? (a) Siachen (b) Leh (c) Gulmarg (d) Manali Reasoning and Military Aptitude Test 76. In the following question, five words have been given out of which three are alike in some manner, while the fourth one is different. Choose out the odd one. (a) Saxophone (b) Clarinet (c) Trumpet (d) Drum 77. Selecttheoptionrelatedtothethirdtermin the same way as the second term is related to the first term. Train: Station : Car : ? (a) Driveway (b) Garage (c) Traffic light (d) Highway 78. In each of the following questions, a series is given. Find the termthatwillreplacethe question mark. 10, 13, 19, ?, 40, 55 (a) 28 (b) 26 (c) 25 (d) 31 79. Select the option that is related to the third word in the same way as the second word is related to the first word. Basketball : Court :: Boxing : ? (a) Field (b) Ring (c) Course (d) Court 80. Identify the diagram that best represents the relationship among the given classes. Mother, aunty, women (a) (b) (c) (d) 81. SelecttheVenndiagramthatbestillustrates the relationship between the following classes. Rural residents, Learned individuals, Intellectuals (a) (b) (c) (d) 82. Select the odd number pair from the given alternatives. (a) 23 – 529 (b) 29 – 831 (c) 27 – 729 (d) 31 – 961 83. Find the missing number from the below options. 7 8 ? 9 4 169 11 10 441 (a) 321 (b) 200 (c) 225 (d) 113 84. Studythegivenpatterncarefullyandselect the number that can replace the question mark (?) in it. 90 31 3 180 287 37 ? 5 7",
+    "question": "Bolometer is used to measure _________. (a) Air pressure (b) Height of cloud base (c) Electromagnetic Radiation (d) Specific Gravity of liquids 35 AFCAT Solved Paper-II 2023 65. Considerthefollowingstatementsregarding the AI Supercomputer ‘AIR A WAT’and its significance in the context of India’s AI endeavors: I. AIR A WAT’s recent ranking of 75 th in the Top 500 Global Supercomputing Listpositions Indiaasaleadingnation in the field of AI supercomputing. II. The AI Research Analytics and Knowledge Dissemination Platform (AIR A WAT) is a Proof of Concept (Po C) with a peak compute capacity of 410 AI Petaflops Mixed Precision, integrated with PARAM Siddhi-AI, contributing to India’s ambitious National Program on AI (NPAI). III. Meity has outlined plans to scale AIR A WAT to a compute capacity of 1,000 AI Petaflops Mixed Precision, aligning with Prime Minister Shri Narendra Modi’s vision of leveraging technology and AI for the welfare of citizens and socio-economic growth. Select the correct statement (s) from the options below: (a) I and II only (b) II and III only (c) I and III only (d) I, II, and III 66. Barak - 8 Missile (next generation) has been developed by India in collaboration with which of the following countries? (a) Israel (b) Russia (c) U.S.A (d) France 67. “Kavach” system introduced by Indian Railways is a/an ______. (a) Insurance scheme for passengers (b) Automatic crossing system (c) System to increase the speed of the trains (d) Automatic Train Protection System 68. Which of the following is the capital of Bulgaria? (a) Minsk (b) Sofia (c) Bridgetown (d) Zagreb 69. What is the country of origin of the winner of the 2023 International Booker Prize? (a) France (b) Sweden (c) Bulgaria (d) Denmark 70. Identify the airline that is a joint venture between Tata Sonsand Singapore Airlines? (a) Air Pegasus (b) Air Asia India (c) Vistara Airlines (d) Turbojet Airways 71. Which is the highest peace time gallantry award in India? (a) Kirti Chakra (b) Mahavir Chakra (c) Param Vir Chakra (d) Ashok Chakra 72. From which country has India purchased Airborne Warning and Control System (AWACS)? (a) Russia (b) France (c) Israel (d) America 73. Which of the following pairs is not correctly matched? (a) Barak missile - ship-to-air, ship-to- surface (b) Nirbhay Missile - Naval, Land, Air (c) Nag Missile - Surface-to-surface and air-to-surface (d) None of the above 74. Match List-I with the correct options of List-II. List-I (Name of Operation) List-II (Related to) I. Operation Nistar A. Rescue operation in Yemen II. Operation Pawan B. Control of Jaffna peninsula III. Operation Karuna C. To provide help to cyclone-hit Myanmar IV. Operation Devi Shakti D. India evacuates citizens from war-torn Afghanistan (a) I-B, II-A, III-C, IV-D (b) I-A, II-B, III-C, IV-D (c) I-B, II-A, III-D, IV-C (d) I-D, II-C, III-B, IV-A 75. High Altitude Warfare School of Indian Army is located at? (a) Siachen (b) Leh (c) Gulmarg (d) Manali Reasoning and Military Aptitude Test 76. In the following question, five words have been given out of which three are alike in some manner, while the fourth one is different. Choose out the odd one. (a) Saxophone (b) Clarinet (c) Trumpet (d) Drum 77. Select the option related to the third term in the same way as the second term is related to the first term. Train: Station : Car : ? (a) Driveway (b) Garage (c) Traffic light (d) Highway 78. In each of the following questions, a series is given. Find the term that will replace the question mark. 10, 13, 19, ?, 40, 55 (a) 28 (b) 26 (c) 25 (d) 31 79. Select the option that is related to the third word in the same way as the second word is related to the first word. Basketball : Court :: Boxing : ? (a) Field (b) Ring (c) Course (d) Court 80. Identify the diagram that best represents the relationship among the given classes. Mother, aunty, women (a) (b) (c) (d) 81. Select the Venndiagramthatbestillustrates the relationship between the following classes. Rural residents, Learned individuals, Intellectuals (a) (b) (c) (d) 82. Select the odd number pair from the given alternatives. (a) 23 – 529 (b) 29 – 831 (c) 27 – 729 (d) 31 – 961 83. Find the missing number from the below options. 7 8 ? 9 4 169 11 10 441 (a) 321 (b) 200 (c) 225 (d) 113 84. Studythegivenpatterncarefullyandselect the number that can replace the question mark (?) in it. 90 31 3 180 287 37 ? 5 7",
     "options": [
       "39",
       "43",
@@ -15459,7 +15459,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 65,
     "kind": "PYQ",
-    "question": "Considerthefollowingstatementsregarding theAI Supercomputer ‘AIRAWAT’and its significance in the context of India’s AI endeavors: I. AIRAWAT’s recent ranking of 75th in the Top 500 Global Supercomputing ListpositionsIndiaasaleadingnation in the field ofAI supercomputing. II. The AI Research Analytics and Knowledge Dissemination Platform (AIRAWAT) is a Proof of Concept (PoC) with a peak compute capacity of 410 AI Petaflops Mixed Precision, integrated with PARAM Siddhi-AI, contributing to India’s ambitious National Program onAI (NPAI). III. Meity has outlined plans to scale AIRAWAT to a compute capacity of 1,000 AI Petaflops Mixed Precision, aligning with Prime Minister Shri Narendra Modi’s vision of leveraging technology and AI for the welfare of citizens and socio-economic growth. Select the correct statement(s) from the options below:",
+    "question": "Considerthefollowingstatementsregarding the AI Supercomputer ‘AIR A WAT’and its significance in the context of India’s AI endeavors: I. AIR A WAT’s recent ranking of 75 th in the Top 500 Global Supercomputing Listpositions Indiaasaleadingnation in the field of AI supercomputing. II. The AI Research Analytics and Knowledge Dissemination Platform (AIR A WAT) is a Proof of Concept (Po C) with a peak compute capacity of 410 AI Petaflops Mixed Precision, integrated with PARAM Siddhi-AI, contributing to India’s ambitious National Program on AI (NPAI). III. Meity has outlined plans to scale AIR A WAT to a compute capacity of 1,000 AI Petaflops Mixed Precision, aligning with Prime Minister Shri Narendra Modi’s vision of leveraging technology and AI for the welfare of citizens and socio-economic growth. Select the correct statement (s) from the options below:",
     "options": [
       "I and II only",
       "II and III only",
@@ -15539,7 +15539,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 70,
     "kind": "PYQ",
-    "question": "Identify the airline that is a joint venture betweenTataSonsandSingaporeAirlines?",
+    "question": "Identify the airline that is a joint venture between Tata Sonsand Singapore Airlines?",
     "options": [
       "Air Pegasus",
       "AirAsia India",
@@ -15651,7 +15651,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 77,
     "kind": "PYQ",
-    "question": "Selecttheoptionrelatedtothethirdtermin the same way as the second term is related to the first term. Train: Station : Car : ?",
+    "question": "Select the option related to the third term in the same way as the second term is related to the first term. Train: Station : Car : ?",
     "options": [
       "Driveway",
       "Garage",
@@ -15667,7 +15667,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 78,
     "kind": "PYQ",
-    "question": "In each of the following questions, a series is given. Find the termthatwillreplacethe question mark. 10, 13, 19, ?, 40, 55",
+    "question": "In each of the following questions, a series is given. Find the term that will replace the question mark. 10, 13, 19, ?, 40, 55",
     "options": [
       "28",
       "26",
@@ -15715,7 +15715,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 81,
     "kind": "PYQ",
-    "question": "SelecttheVenndiagramthatbestillustrates the relationship between the following classes. Rural residents, Learned individuals, Intellectuals",
+    "question": "Select the Venndiagramthatbestillustrates the relationship between the following classes. Rural residents, Learned individuals, Intellectuals",
     "options": [
       "A",
       "B",
@@ -15763,7 +15763,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 84,
     "kind": "PYQ",
-    "question": "Studythegivenpatterncarefullyandselect the number that can replace the question mark (?) in it. 90 31 3 180 287 37 ? 5 7 (a) 39 (b) 43 (c) 51 (d) 42 36 AFCAT Solved Papers & Practice Sets P W 85. Which number will complete the series? 15, 17, 21, 23, 27, ____ (a) 29 (b) 31 (c) 30 (d) 33 86. Find the missing number from the options below. 7 23 119 11 35 ? 15 47 239 (a) 169 (b) 289 (c) 159 (d) 179 87. Identifythediagramthatbestrepresentsthe relationship among classes given below Travel, ship, trampoline (a) (b) (c) (d) 88. Which of the following options best suits the Venn diagram given in the figure? (a) Men, Male, Footballer (b) Car, Engineer, Male (c) Table, Furniture, Chair (d) Animals, Birds, Tree 89. Find the odd one out: (a) 3375 (b) 2197 (c) 1331 (d) 4913 90. Pointing towards a person, Aman said to Rishita, “His mother is the only daughter of your father.” How is the Rishita related to that person? (a) Daughter (b) Sister (c) Mother (d) Wife 91. Whatistheangledegreebetweenthehands of the clock at 02: 09 am? (a) 13.5 (b) 15.5 (c) 10.5 (d) None of these 92. What is the angle made by the minute and hour hand of a clock at 9. 40 pm? (a) 50° (b) 60° (c) 40° (d) 20° 93. A number has been denoted to each of the given letters. Select the option from the following four possible arrangements of these numbers that form a meaningful word. F = 1, E = 2, D = 3, M = 4, O = 5, E = 6, R = 7 (a) 2, 7, 1, 6, 4, 5, 3 (b) 1, 7, 4, 6, 3, 5, 2 (c) 4, 3, 7, 1, 6, 5, 2 (d) 1, 7, 2, 6, 3, 5, 4 94. In a certain code language, “SAND” is writtenas“SBPG”and“BEAN”iswritten as“BFCQ”.Howwill“ROME”bewritten in that language? (a) RQNH (b) RPOH (c) RQOG (d) RPNG 95. Shivam said pointing to a photograph of a boy, ‘he is the only son of my father’s brother’s son, if so how is the boy related to Shivam? (a) Cousin (b) Father (c) Nephew (d) Son 96. Rearrange the jumbled-up letters in a meaningful sequence and find the odd one out. (a) LPTOAP (b) TBAETL (c) CIPREOMUT (d) ESPHONP 97. Which of the mathematical signs should be interchanged in the below equation to make it mathematically correct? 6 ÷ 42 + 7 × 5 – 3 = 31 (a) × and – (b) ÷ and + (c) ÷ and × (d) × and + 98. P, Q, R, S and T sit around a table. P sits in the second seat to the left of R, and Q sits in the second seat to the right of R. If S sits between Q and R, who is sitting to the immediate right of P? (a) R (b) S (c) T (d) Q 99. IfWATERiscodedasYYVCTinacertain codelanguage,howwillFLOORbecoded? (a) HJQMS (b) HJQMT (c) IJQMT (d) HJQMU 100. If ‘@’ denotes ‘×’, ‘#’ denotes ‘–’, ‘$’ denotes‘+’and‘%’denotes‘÷’,then,what willcomeinplaceofthequestionmark(?) in the following equation? 5 $ 13 @ 7 # 36 % 6 = ?",
+    "question": "Studythegivenpatterncarefullyandselect the number that can replace the question mark (?) in it. 90 31 3 180 287 37 ? 5 7 (a) 39 (b) 43 (c) 51 (d) 42 36 AFCAT Solved Papers & Practice Sets P W 85. Which number will complete the series? 15, 17, 21, 23, 27, ____ (a) 29 (b) 31 (c) 30 (d) 33 86. Find the missing number from the options below. 7 23 119 11 35 ? 15 47 239 (a) 169 (b) 289 (c) 159 (d) 179 87. Identifythediagramthatbestrepresentsthe relationship among classes given below Travel, ship, trampoline (a) (b) (c) (d) 88. Which of the following options best suits the Venn diagram given in the figure? (a) Men, Male, Footballer (b) Car, Engineer, Male (c) Table, Furniture, Chair (d) Animals, Birds, Tree 89. Find the odd one out: (a) 3375 (b) 2197 (c) 1331 (d) 4913 90. Pointing towards a person, A man said to Rishita, “His mother is the only daughter of your father.” How is the Rishita related to that person? (a) Daughter (b) Sister (c) Mother (d) Wife 91. What is the angle degree between the hands of the clock at 02: 09 am? (a) 13.5 (b) 15.5 (c) 10.5 (d) None of these 92. What is the angle made by the minute and hour hand of a clock at 9. 40 pm? (a) 50° (b) 60° (c) 40° (d) 20° 93. A number has been denoted to each of the given letters. Select the option from the following four possible arrangements of these numbers that form a meaningful word. F = 1, E = 2, D = 3, M = 4, O = 5, E = 6, R = 7 (a) 2, 7, 1, 6, 4, 5, 3 (b) 1, 7, 4, 6, 3, 5, 2 (c) 4, 3, 7, 1, 6, 5, 2 (d) 1, 7, 2, 6, 3, 5, 4 94. In a certain code language, “SAND” is written as“SBPG”and“BEAN”is written as“BFCQ”.How will“ROME”be written in that language? (a) RQNH (b) RPOH (c) RQOG (d) RPNG 95. Shivam said pointing to a photograph of a boy, ‘he is the only son of my father’s brother’s son, if so how is the boy related to Shivam? (a) Cousin (b) Father (c) Nephew (d) Son 96. Rearrange the jumbled-up letters in a meaningful sequence and find the odd one out. (a) LPTOAP (b) TBAETL (c) CIPREOMUT (d) ESPHONP 97. Which of the mathematical signs should be interchanged in the below equation to make it mathematically correct? 6 ÷ 42 + 7 × 5 – 3 = 31 (a) × and – (b) ÷ and + (c) ÷ and × (d) × and + 98. P, Q, R, S and T sit around a table. P sits in the second seat to the left of R, and Q sits in the second seat to the right of R. If S sits between Q and R, who is sitting to the immediate right of P? (a) R (b) S (c) T (d) Q 99. If WATE Riscodedas YYVC Tinacertain code language, how will FLOO Rbecoded? (a) HJQMS (b) HJQMT (c) IJQMT (d) HJQMU 100. If ‘@’ denotes ‘×’, ‘#’ denotes ‘–’, ‘$’ denotes‘+’and‘%’denotes‘÷’, then, what will come in place of the question mark (?) in the following equation? 5 $ 13 @ 7 # 36 % 6 = ?",
     "options": [
       "60",
       "90",
@@ -15859,7 +15859,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 90,
     "kind": "PYQ",
-    "question": "Pointing towards a person, Aman said to Rishita, “His mother is the only daughter of your father.” How is the Rishita related to that person?",
+    "question": "Pointing towards a person, A man said to Rishita, “His mother is the only daughter of your father.” How is the Rishita related to that person?",
     "options": [
       "Daughter",
       "Sister",
@@ -15875,7 +15875,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 91,
     "kind": "PYQ",
-    "question": "Whatistheangledegreebetweenthehands of the clock at 02: 09 am?",
+    "question": "What is the angle degree between the hands of the clock at 02: 09 am?",
     "options": [
       "13.5",
       "15.5",
@@ -15923,7 +15923,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 94,
     "kind": "PYQ",
-    "question": "In a certain code language, “SAND” is writtenas“SBPG”and“BEAN”iswritten as“BFCQ”.Howwill“ROME”bewritten in that language?",
+    "question": "In a certain code language, “SAND” is written as“SBPG”and“BEAN”is written as“BFCQ”.How will“ROME”be written in that language?",
     "options": [
       "RQNH",
       "RPOH",
@@ -16003,7 +16003,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 99,
     "kind": "PYQ",
-    "question": "IfWATERiscodedasYYVCTinacertain codelanguage,howwillFLOORbecoded?",
+    "question": "If WATE Riscodedas YYVC Tinacertain code language, how will FLOO Rbecoded?",
     "options": [
       "HJQMS",
       "HJQMT",
@@ -16019,7 +16019,7 @@ const questionSet10: AfcatQuestion[] = [
     "source": "2023 II",
     "number": 100,
     "kind": "PYQ",
-    "question": "If ‘@’ denotes ‘×’, ‘#’ denotes ‘–’, ‘$’ denotes‘+’and‘%’denotes‘÷’,then,what willcomeinplaceofthequestionmark(?) in the following equation? 5 $ 13 @ 7 # 36 % 6 = ?",
+    "question": "If ‘@’ denotes ‘×’, ‘#’ denotes ‘–’, ‘$’ denotes‘+’and‘%’denotes‘÷’, then, what will come in place of the question mark (?) in the following equation? 5 $ 13 @ 7 # 36 % 6 = ?",
     "options": [
       "60",
       "90",
@@ -16053,7 +16053,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 2,
     "kind": "PYQ",
-    "question": "The students are eagerly (a)/ awaiting for theresults(b)/oftheirfinalexams.(c)/No error (d)",
+    "question": "The students are eagerly (a)/ awaiting for the results (b)/of their final exams.(c)/No error (d)",
     "options": [
       "a",
       "b",
@@ -16101,7 +16101,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 5,
     "kind": "PYQ",
-    "question": "Howareyou_______inyournewjob?Are you enjoying it?",
+    "question": "How are you_______in your new job? Are you enjoying it?",
     "options": [
       "keeping on",
       "getting up",
@@ -16133,7 +16133,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 7,
     "kind": "PYQ",
-    "question": "I_______whatitwouldbeliketobeinside a chocolate factory.",
+    "question": "I_______what it would belike to be inside a chocolate factory.",
     "options": [
       "have always wondered",
       "am always wondered",
@@ -16261,7 +16261,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 15,
     "kind": "PYQ",
-    "question": "HowdidtheworkofHipparchuscontribute to the empirical approach in astronomy? (a) Hecalculatedthedistancebetweenthe Earth and the Sun with high accuracy. (b) Hedevelopedthebrightnessscalestill in use today and cataloged over 800 stars. (c) He discovered the elliptical orbits of planets and their retrograde motion. (d) Hecreatedthefirstdetailedmapofthe constellations based on mythological stories. 13 AFCAT Solved Paper-II 2024 16. Which of the following statements best describes how modern astronomy differs from ancient practices? (a) Modernastronomyreliesonastrology to predict celestial events. (b) Ancient astronomy was primarily theoretical, while modern astronomy is observational. (c) Ancient astronomy viewed the sky as astaticarray,whilemodernastronomy revealsdynamicphenomenalikeblack holes and galaxies. (d) Modern astronomy focuses solely on planetary science, whereas ancient astronomyincludedallcelestialobjects. 17. Which of the following statements are correct based on the passage? 1. TheGreekscontributedtotheempirical approachinastronomythroughmathe- matical and observational methods. 2. Astronomytodayencompassessubfields likeastrophysicsandcosmology,which were not part of ancient astronomy. 3. Stonehenge and the Nebra disk are examples of how ancient cultures integrated sky-watching into their dailylives. (a) 1 and 2 only (b) 2 and 3 only (c) All 1, 2, and 3 (d) 1 and 3 only Directions (Q. No. 18-20): The following questions, consists of an incomplete sentence or a sentence which is split into four parts. All four parts are jumbled up and are named as P, Q, R and S. These four parts are not given in their proper order. Arrange the jumbled parts of the sentence and find out which of the four combinations from the given options will correctly complete the sentence. 18. The first-generation small modular _____ at economical rates. P: assembled on-site with factory-made parts, to Q: technologies and power that can be sold R: reactors are expected to use low- enriched uranium in facilities S: produce waste that can be handled using existing (a) PSQR (b) RPSQ (c) PQRS (d) PRQS 19. Between the eighth and eleventh centuries A.D., _______ severe internal decline. P: theByzantineEmpirestagedanalmost unparalleled Q: it followed a long period of R: that is all the more striking because S: economic and cultural revival, a recovery (a) PSRQ (b) PQRS (c) RQPS (d) SRPQ 20. Inthetwodecadesbetween1910and1930, _______ it is claimed, between 1916 and 1918. P: had been located, and migrated to northern states, Q: overtenpercentoftheBlackpopulation of the United States left the South, R: where the preponderance of the Black population S: with the largest number moving, (a) QPRS (b) QRPS (c) RPQS (d) RPSQ Directions (Q. No. 21-23): Read the following passage and answer the given questions. Each of the following sentences in this section has a blank space with four words or group of words given. Select whichever word or group of words you consider most appropriate for the blank space and indicate your response on theAnswer Sheet accordingly. The momentary triumph of debate is ___(X)___. This does not change the thoughts of the person in front of you. Maliciousness arises in the mind, which lasts for a long time. It is more effective to influence people with your work without saying ___(Y)___. Arguing is like making noise.You cannot say for sure what effect it ___(Z)___ on the other person. Maybe he agrees with you but is angry inside. Your work should be more effective and meaningful. Therefore, if you reveal your thoughts through work, then the opponents will listen to you. 21. Select the most appropriate word from the options against X. (a) consequential (b) hollow (c) void (d) spatial 22. Select the most appropriate word from the options against Y. (a) something (b) anything (c) nothing (d) everything 23. Select the most appropriate word from the options against Z. (a) have had (b) has had (c) had had (d) had Directions (Q. No. 24-25): In the following question, out of the four alternatives, choose the one which is nearest to the meaning of the given idiom or phrase. 24. Paint the town red (a) To do something that makes it impossible to return to the previous situation later (b) To go out and enjoy yourself (c) Aspecial and memorable day (d) To greatly impress a large number of people 25. Cool one’s heels (a) To show impudent contempt (b) Win approval (c) To be kept waiting (d) To be useful 26. In the following question, out of the four alternatives, choose the one which is appropriate to fill the blank. Because it was the last day of class, the teachers _______. (a) cut us down to size. (b) cut us some slack. (c) cut us out of the class. (d) cut us short. 27. Each question consists of two words which have a certain relationship to each other followed by four pairs of related words, Select the pair which has the same relationship. Window: Panes :: Book: ? (a) Cover (b) Novel (c) Glass (d) Pages 28. In the following question there is a related pair of words given. Each pair is followed by four other pairs of words. Choose the pairfromthegivenoptionthepairofwords thatbestexpressestherelationshiplikethe original pair. Pernicious : Malignant (a) Harmful : Helpful (b) Noxious : Poisonous (c) Destructive : Constructive (d) Detrimental :Advantageous 29. Select the option that can be used as a oneword substitute for the given group of words. The fear of aging (a) Claustrophobia (b) Gerascophobia (c) Thanatophobia (d) Acrophobia 30. Select the option that can be used as a oneword substitute for the given group of words. Alover of mankind (a) Chauvinist (b) Altruist (c) Recluse (d) Termagant Numerical Ability 31. If the square of the sum of two numbers is 90 and square of their difference of is 46, what is the product of the two numbers? (a) 11 (b) 22 (c) 30 (d) 32 32. At what rate of compound interest per annumwillasumof`1200become`1348.32 in 2 years?",
+    "question": "How did the work of Hipparchuscontribute to the empirical approach in astronomy? (a) Hecalculatedthedistancebetweenthe Earth and the Sun with high accuracy. (b) Hedevelopedthebrightnessscalestill in use today and cataloged over 800 stars. (c) He discovered the elliptical orbits of planets and their retrograde motion. (d) Hecreatedthefirstdetailedmapofthe constellations based on mythological stories. 13 AFCAT Solved Paper-II 2024 16. Which of the following statements best describes how modern astronomy differs from ancient practices? (a) Modernastronomyreliesonastrology to predict celestial events. (b) Ancient astronomy was primarily theoretical, while modern astronomy is observational. (c) Ancient astronomy viewed the sky as astaticarray, while modern astronomy revealsdynamicphenomenalikeblack holes and galaxies. (d) Modern astronomy focuses solely on planetary science, whereas ancient astronomy included all celestial objects. 17. Which of the following statements are correct based on the passage? 1. The Greekscontributedtotheempirical approach in astronomy through mat he- matical and observational methods. 2. Astronomytodayencompassessubfields like astrophysics and cosmology, which were not part of ancient astronomy. 3. Stonehenge and the Nebra disk are examples of how ancient cultures integrated sky-watching into their daily lives. (a) 1 and 2 only (b) 2 and 3 only (c) All 1, 2, and 3 (d) 1 and 3 only Directions (Q. No. 18-20): The following questions, consists of an incomplete sentence or a sentence which is split into four parts. All four parts are jumbled up and are named as P, Q, R and S. These four parts are not given in their proper order. Arrange the jumbled parts of the sentence and find out which of the four combinations from the given options will correctly complete the sentence. 18. The first-generation small modular _____ at economical rates. P: assembled on-site with factory-made parts, to Q: technologies and power that can be sold R: reactors are expected to use low- enriched uranium in facilities S: produce waste that can be handled using existing (a) PSQR (b) RPSQ (c) PQRS (d) PRQS 19. Between the eighth and eleventh centuries A.D., _______ severe internal decline. P: the Byzantine Empirestagedanalmost unparalleled Q: it followed a long period of R: that is all the more striking because S: economic and cultural revival, a recovery (a) PSRQ (b) PQRS (c) RQPS (d) SRPQ 20. In the two decades between 1910 and 1930, _______ it is claimed, between 1916 and 1918. P: had been located, and migrated to northern states, Q: over ten percent of the Blackpopulation of the United States left the South, R: where the preponderance of the Black population S: with the largest number moving, (a) QPRS (b) QRPS (c) RPQS (d) RPSQ Directions (Q. No. 21-23): Read the following passage and answer the given questions. Each of the following sentences in this section has a blank space with four words or group of words given. Select whichever word or group of words you consider most appropriate for the blank space and indicate your response on the Answer Sheet accordingly. The momentary triumph of debate is ___(X)___. This does not change the thoughts of the person in front of you. Maliciousness arises in the mind, which lasts for a long time. It is more effective to influence people with your work without saying ___(Y)___. Arguing is like making noise. You cannot say for sure what effect it ___(Z)___ on the other person. Maybe he agrees with you but is angry inside. Your work should be more effective and meaningful. Therefore, if you reveal your thoughts through work, then the opponents will listen to you. 21. Select the most appropriate word from the options against X. (a) consequential (b) hollow (c) void (d) spatial 22. Select the most appropriate word from the options against Y. (a) something (b) anything (c) nothing (d) everything 23. Select the most appropriate word from the options against Z. (a) have had (b) has had (c) had had (d) had Directions (Q. No. 24-25): In the following question, out of the four alternatives, choose the one which is nearest to the meaning of the given idiom or phrase. 24. Paint the town red (a) To do something that makes it impossible to return to the previous situation later (b) To go out and enjoy yourself (c) A special and memorable day (d) To greatly impress a large number of people 25. Cool one’s heels (a) To show impudent contempt (b) Win approval (c) To be kept waiting (d) To be useful 26. In the following question, out of the four alternatives, choose the one which is appropriate to fill the blank. Because it was the last day of class, the teachers _______. (a) cut us down to size. (b) cut us some slack. (c) cut us out of the class. (d) cut us short. 27. Each question consists of two words which have a certain relationship to each other followed by four pairs of related words, Select the pair which has the same relationship. Window: Panes :: Book: ? (a) Cover (b) Novel (c) Glass (d) Pages 28. In the following question there is a related pair of words given. Each pair is followed by four other pairs of words. Choose the pair from the given option the pair of words that best expresses the relationship like the original pair. Pernicious : Malignant (a) Harmful : Helpful (b) Noxious : Poisonous (c) Destructive : Constructive (d) Detrimental : Advantageous 29. Select the option that can be used as a one word substitute for the given group of words. The fear of aging (a) Claustrophobia (b) Gerascophobia (c) Thanatophobia (d) Acrophobia 30. Select the option that can be used as a one word substitute for the given group of words. A lover of mankind (a) Chauvinist (b) Altruist (c) Recluse (d) Termagant Numerical Ability 31. If the square of the sum of two numbers is 90 and square of their difference of is 46, what is the product of the two numbers? (a) 11 (b) 22 (c) 30 (d) 32 32. At what rate of compound interest per annumwillasumof`1200 become`1348.32 in 2 years?",
     "options": [
       "5%",
       "6%",
@@ -16293,7 +16293,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 17,
     "kind": "PYQ",
-    "question": "Which of the following statements are correct based on the passage? 1. TheGreekscontributedtotheempirical approachinastronomythroughmathe- matical and observational methods. 2. Astronomytodayencompassessubfields likeastrophysicsandcosmology,which were not part of ancient astronomy. 3. Stonehenge and the Nebra disk are examples of how ancient cultures integrated sky-watching into their dailylives.",
+    "question": "Which of the following statements are correct based on the passage? 1. The Greekscontributedtotheempirical approach in astronomy through mat he- matical and observational methods. 2. Astronomytodayencompassessubfields like astrophysics and cosmology, which were not part of ancient astronomy. 3. Stonehenge and the Nebra disk are examples of how ancient cultures integrated sky-watching into their daily lives.",
     "options": [
       "1 and 2 only",
       "2 and 3 only",
@@ -16325,7 +16325,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 19,
     "kind": "PYQ",
-    "question": "Between the eighth and eleventh centuries A.D., _______ severe internal decline. P: theByzantineEmpirestagedanalmost unparalleled Q: it followed a long period of R: that is all the more striking because S: economic and cultural revival, a recovery",
+    "question": "Between the eighth and eleventh centuries A.D., _______ severe internal decline. P: the Byzantine Empirestagedanalmost unparalleled Q: it followed a long period of R: that is all the more striking because S: economic and cultural revival, a recovery",
     "options": [
       "PSRQ",
       "PQRS",
@@ -16341,7 +16341,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 20,
     "kind": "PYQ",
-    "question": "Inthetwodecadesbetween1910and1930, _______ it is claimed, between 1916 and 1918. P: had been located, and migrated to northern states, Q: overtenpercentoftheBlackpopulation of the United States left the South, R: where the preponderance of the Black population S: with the largest number moving,",
+    "question": "In the two decades between 1910 and 1930, _______ it is claimed, between 1916 and 1918. P: had been located, and migrated to northern states, Q: over ten percent of the Blackpopulation of the United States left the South, R: where the preponderance of the Black population S: with the largest number moving,",
     "options": [
       "QPRS",
       "QRPS",
@@ -16469,7 +16469,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 28,
     "kind": "PYQ",
-    "question": "In the following question there is a related pair of words given. Each pair is followed by four other pairs of words. Choose the pairfromthegivenoptionthepairofwords thatbestexpressestherelationshiplikethe original pair. Pernicious : Malignant",
+    "question": "In the following question there is a related pair of words given. Each pair is followed by four other pairs of words. Choose the pair from the given option the pair of words that best expresses the relationship like the original pair. Pernicious : Malignant",
     "options": [
       "Harmful : Helpful",
       "Noxious : Poisonous",
@@ -16485,7 +16485,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 29,
     "kind": "PYQ",
-    "question": "Select the option that can be used as a oneword substitute for the given group of words. The fear of aging",
+    "question": "Select the option that can be used as a one word substitute for the given group of words. The fear of aging",
     "options": [
       "Claustrophobia",
       "Gerascophobia",
@@ -16501,7 +16501,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 30,
     "kind": "PYQ",
-    "question": "Select the option that can be used as a oneword substitute for the given group of words. Alover of mankind",
+    "question": "Select the option that can be used as a one word substitute for the given group of words. A lover of mankind",
     "options": [
       "Chauvinist",
       "Altruist",
@@ -16533,7 +16533,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 32,
     "kind": "PYQ",
-    "question": "At what rate of compound interest per annumwillasumof`1200become`1348.32 in 2 years?",
+    "question": "At what rate of compound interest per annumwillasumof`1200 become`1348.32 in 2 years?",
     "options": [
       "5%",
       "6%",
@@ -16549,7 +16549,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 33,
     "kind": "PYQ",
-    "question": "If someone makes a profit of 30% by selling an article, then what would be the profitpercent,ifitwillbecalculatedonthe selling price instead of cost price?",
+    "question": "If someone makes a profit of 30% by selling an article, then what would be the profit percent, if it will be calculated on the selling price instead of cost price?",
     "options": [
       "21.8%",
       "20%",
@@ -16565,7 +16565,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 34,
     "kind": "PYQ",
-    "question": "A train covers a certain distance in 45 minutes.Ifitsspeedisreducedby5km/hr, it takes 3 minutes more to cover the same distance. The distance (in km ) is:",
+    "question": "A train covers a certain distance in 45 minutes. If its speed is reduced by 5 km/hr, it takes 3 minutes more to cover the same distance. The distance (in km ) is:",
     "options": [
       "50",
       "70",
@@ -16581,7 +16581,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 35,
     "kind": "PYQ",
-    "question": "If a : b = 3 : 5 and b : c = 7 : 8, then 2a : 3b : 7c is equal to ?",
+    "question": "If a : b = 3 : 5 and b : c = 7 : 8, then 2 a : 3 b : 7 c is equal to ?",
     "options": [
       "42 : 105 : 320",
       "15 : 21 : 35",
@@ -16597,7 +16597,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 36,
     "kind": "PYQ",
-    "question": "There are 4 semi-circular gardens on each sideofasquare-shapedpondwitheachside 21 m. The cost of fencing the entire plot at the rate of `12.50 per meter is",
+    "question": "There are 4 semi-circular gardens on each side of a square-shaped pond with each side 21 m. The cost of fencing the entire plot at the rate of `12.50 per meter is",
     "options": [
       "`1650",
       "`1750",
@@ -16613,7 +16613,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 37,
     "kind": "PYQ",
-    "question": "The average age of five persons is 28 yrs. If one of them is excluded the average decreasesby2yrs.Theageoftheexcluded person in yrs is:",
+    "question": "The average age of five persons is 28 yrs. If one of them is excluded the average decreases by 2 yrs. The age of the excluded person in yrs is:",
     "options": [
       "34",
       "28",
@@ -16645,7 +16645,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 39,
     "kind": "PYQ",
-    "question": "A shopkeeper bought 80 kg of rice at a discount of 10%, besides 1 kg rice was offeredfreetohimonthepurchaseofevery 20kgrice.Ifhesells thericeatthemarked price, his profit percentage will be",
+    "question": "A shopkeeper bought 80 kg of rice at a discount of 10%, besides 1 kg rice was offered free to him on the purchase of every 20 kgrice. If he sells the rice at the marked price, his profit percentage will be",
     "options": [
       "2 16 % 3",
       "15.25%",
@@ -16709,7 +16709,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 43,
     "kind": "PYQ",
-    "question": "Ifthepriceofthecookinggasrisesby15%, by what percent should a family reduce its consumptionsoasnottoexceedthebudget on cooking gas?",
+    "question": "If the price of the cooking gas rises by 15%, by what percent should a family reduce its consumptionsoasnottoexceedthebudget on cooking gas?",
     "options": [
       "1 12 % 23",
       "1 13 % 23",
@@ -16725,7 +16725,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 44,
     "kind": "PYQ",
-    "question": "A is 50% more efficient as B. In one day, C can do half of the work done byAand B together. If C alone can do the work in 40 days, thenA, B, and C together can do the work in how many days?",
+    "question": "A is 50% more efficient as B. In one day, C can do half of the work done by A and B together. If C alone can do the work in 40 days, then A, B, and C together can do the work in how many days?",
     "options": [
       "44 days 3",
       "43 days 3",
@@ -16741,7 +16741,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 45,
     "kind": "PYQ",
-    "question": "A sum of `8,400 is divided between Anuj and Brijesh such that Anuj's share at the end of 2 years is equal to Brijesh’s share atthe end of 2 2 3 years at15% p.a., interest compounded 8 - monthly. What is Aunj’s share (in `) in the given sum?",
+    "question": "A sum of `8,400 is divided between Anuj and Brijesh such that Anuj's share at the end of 2 years is equal to Brijesh’s share at the end of 2 2 3 years at 15% p.a., interest compounded 8 - monthly. What is Aunj’s share (in `) in the given sum?",
     "options": [
       "4,400",
       "4,700",
@@ -16757,7 +16757,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 46,
     "kind": "PYQ",
-    "question": "In a bag, there are 12 apples. Out of those 4 are rotten. If two apples are taken out at random from the bag, what is the probabilitytogetexactlytworottenapples?",
+    "question": "In a bag, there are 12 apples. Out of those 4 are rotten. If two apples are taken out at random from the bag, what is the probability to get exactly two rotten apples?",
     "options": [
       "2 15",
       "1 11",
@@ -16789,7 +16789,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 48,
     "kind": "PYQ",
-    "question": "A can finish the work in 25 days while B can finish the work in 16 days. If A started the work alone and B joined him after 5 days. Find outthetotaltimetaken to finish the work.",
+    "question": "A can finish the work in 25 days while B can finish the work in 16 days. If A started the work alone and B joined him after 5 days. Find out the total time taken to finish the work.",
     "options": [
       "10 days",
       "13 days",
@@ -16805,7 +16805,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 49,
     "kind": "PYQ",
-    "question": "Acow is tied by a rope of 42 feet length. If itgrazes154sqfeetperdaythenhowmuch days it will take to grave the area fully?",
+    "question": "A cow is tied by a rope of 42 feet length. If it grazes 154 sqfeetperdaythenhowmuch days it will take to grave the area fully?",
     "options": [
       "27 Days",
       "32 Days",
@@ -16821,7 +16821,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 50,
     "kind": "PYQ",
-    "question": "Aretailerpurchasesamachineatadiscount of 10% and sells it for `5940 at a profit of 10%. The amount of discount received by the retailer from the wholesaler was",
+    "question": "A retailer purchases a machine at a discount of 10% and sells it for `5940 at a profit of 10%. The amount of discount received by the retailer from the wholesaler was",
     "options": [
       "`500",
       "`600",
@@ -16837,7 +16837,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 51,
     "kind": "PYQ",
-    "question": "The rank of “Major” in the IndianArmy is equivalent to which rank in the IndianAir Force?",
+    "question": "The rank of “Major” in the Indian Army is equivalent to which rank in the Indian Air Force?",
     "options": [
       "Wing Commander",
       "Squadron Leader",
@@ -16853,7 +16853,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 52,
     "kind": "PYQ",
-    "question": "Match the List-I with List-II and select the correctanswerusingthecodegivenbelow: List-I List-II A. Lord Dalhousie 1. Introduction of local self government in India B. Lord Ripon 2. Doctrine of Lapse C. Lord Curzon 3. Abolished sati system D. LordWilliam Bentinck 4. Partition of Bengal",
+    "question": "Match the List-I with List-II and select the correct answer using the code given below: List-I List-II A. Lord Dalhousie 1. Introduction of local self government in India B. Lord Ripon 2. Doctrine of Lapse C. Lord Curzon 3. Abolished sati system D. Lord William Bentinck 4. Partition of Bengal",
     "options": [
       "A-2, B-1, C-3, D-4",
       "A-3, B-4, C-1, D-2",
@@ -16917,7 +16917,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 56,
     "kind": "PYQ",
-    "question": "Whoamongthefollowingbecamethenew Prime Minister of Nepal in July 2024? (a) Raj Sharma (b) Ram Chandra (c) Sher Bahadur Deuba (d) KP Sharma Oli 15 AFCAT Solved Paper-II 2024 57. Nalanda University built by the which of the following dynasties? (a) Gupta Dynasty (b) Chola Dynasty (c) Kanva Dynasty (d) ChalukyaDynasty 58. Whichofthefollowingseashasthehighest salinity? (a) Red sea (b) Dead Sea (c) Mediterranean Sea (d) Black Sea 59. RecentlyaddedtotheRamsarList,theNagi and Nakti Bird sanctuaries are situated in which state? (a) Uttar Pradesh (b) Bihar (c) Rajasthan (d) Haryana 60. What percentage of posts in the Supreme Court Bar Association (SCBA) must be reservedforwomenaccordingtotherecent Supreme Court directive? (a) 25% (b) 40% (c) 33% (d) 50% 61. Under which ministry is the Namami Gange Programme implemented? (a) Ministry of Environment, Forest, and Climate Change (b) Ministry of Water Resources, River Development,andGangaRejuvenation (c) Ministry of Urban Development (d) Ministry of Jal Shakti 62. How many players can be on a basketball court? (a) Four (b) Five (c) Six (d) Seven 63. Which international alliance is heavily involved in the Orion 23 military exercise alongside the IndianAir Force? (a) NATO (b) OPEC (c) BRICS (d) ASEAN 64. Which among the following sectors includes the industries where finished products are made from natural materials? (a) Primary Sector (b) Secondary Sector (c) Tertiary Sector (d) Quaternary Sector 65. “Dunk” term is associated with which of the following sports? (a) Table tennis (b) Golf (c) Volleyball (d) Basketball 66. What is the cultivation of woody plants called? (a) Sericulture (b) Horticulture (c) Viticulture (d) Arboriculture 67. Windmillsprimarilyconvertwhichtypeof energy into which other type of energy? (a) Kinetic energy into Electrical energy (b) Solar energy into Thermal energy (c) Mechanical energy into Chemical energy (d) Potential energy into Nuclear energy 68. The 46th Antarctic Treaty Consultative Meeting (ATCM) was organised in which of the following countries? (a) Greenland (b) Norway (c) India (d) Switzerland 69. Which of the following books was not written by an Indian author? (a) The God of Small Things (b) The White Tiger (c) To Kill a Mockingbird (d) Midnight’s Children 70. With reference to Ecosystem, consider the following statements: 1. Producer is a starting point of any Ecosystem. 2. Flow of nutrients in Ecosystem is cyclic. Whichofthestatementsgivenaboveis/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2 71. Which is the first state in India to impose an agriculture tax? (a) Uttar Pradesh (b) Bihar (c) Madhya Pradesh (d) Maharashtra 72. What is the length of the Atal Setu bridge in Maharashtra in kilometers? (a) 17.8 km (b) 18.8 km (c) 19.8 km (d) 21.8 km 73. What are the core values of the IndianAir Force (IAF)? (a) Mission, Integrity, Excellence (b) Touch the Sky with Glory (c) Strength, Honor, Valor (d) Service Before Self 74. INS Garuda is an Indian naval air station located in which Indian state? (a) Tamil Nadu (b) Kerala (c) Karnataka (d) Andhra Pradesh 75. “Sangeet Natak Akademi recognised Sattriya Nritya as one of the classical dance forms of India”, which among the following states represents the origin of the Sattriya Nritya dance form? (a) Odisha (b) Manipur (c) Assam (d) West Bengal Reasoning and Military Aptitude Test 76. Identifythefigurewhichsatisfiesthesame condition of placement of dots as in given figure. (a) (b) (c) (d) 77. In a certain code language, ‘SWISS’ is written as ‘HDRHH’, and ‘TABOO’ is written as ‘GZYLL’. How will ‘REHAB’ be written in that language? (a) HHGAK (b) IGASH (c) IVSZY (d) BAHRE 78. In a certain code language, “ADD” is written as “8” and “SUB” is written as “41”. How is “MUL” written in that code language? (a) 44 (b) 45 (c) 43 (d) 42 79. If 23@5=56; 6@7=26; 5@2=14; then what is the value of 7 @ 5= ? (a) 26 (b) 24 (c) 19 (d) 52 80. In a certain coded language, Red is called Blue, Blue is called Black, Black is called White, White is called Yellow, Yellow is called Pink, Pink is called Brown, and Brown is called Orange. What will be the name of the movie “Sky is Pink” in the same coded language? (a) Sky is Yellow (b) Sky is Orange (c) Sky is White (d) Sky is Brown 81. Between 2 and 3 o’clock,atwhattimewill the hands of the clock coincide. (a) 2:10 10 11 (b) 2:10 9 11 (c) 2:10 8 11 (d) 2:10 7 11 82. My parents’ wedding anniversary was celebrated on 4th December 2021 on Saturday,sowhatdaywilltheiranniversary be next year?",
+    "question": "Who among the following became the new Prime Minister of Nepal in July 2024? (a) Raj Sharma (b) Ram Chandra (c) Sher Bahadur Deuba (d) KP Sharma Oli 15 AFCAT Solved Paper-II 2024 57. Nalanda University built by the which of the following dynasties? (a) Gupta Dynasty (b) Chola Dynasty (c) Kanva Dynasty (d) Chalukya Dynasty 58. Which of the following seas has the highest salinity? (a) Red sea (b) Dead Sea (c) Mediterranean Sea (d) Black Sea 59. Recentlyaddedtothe Ramsar List, the Nagi and Nakti Bird sanctuaries are situated in which state? (a) Uttar Pradesh (b) Bihar (c) Rajasthan (d) Haryana 60. What percentage of posts in the Supreme Court Bar Association (SCBA) must be reserved for women according to the recent Supreme Court directive? (a) 25% (b) 40% (c) 33% (d) 50% 61. Under which ministry is the Namami Gange Programme implemented? (a) Ministry of Environment, Forest, and Climate Change (b) Ministry of Water Resources, River Development, and Ganga Rejuvenation (c) Ministry of Urban Development (d) Ministry of Jal Shakti 62. How many players can be on a basketball court? (a) Four (b) Five (c) Six (d) Seven 63. Which international alliance is heavily involved in the Orion 23 military exercise alongside the Indian Air Force? (a) NATO (b) OPEC (c) BRICS (d) ASEAN 64. Which among the following sectors includes the industries where finished products are made from natural materials? (a) Primary Sector (b) Secondary Sector (c) Tertiary Sector (d) Quaternary Sector 65. “Dunk” term is associated with which of the following sports? (a) Table tennis (b) Golf (c) Volleyball (d) Basketball 66. What is the cultivation of woody plants called? (a) Sericulture (b) Horticulture (c) Viticulture (d) Arboriculture 67. Windmillsprimarilyconvertwhichtypeof energy into which other type of energy? (a) Kinetic energy into Electrical energy (b) Solar energy into Thermal energy (c) Mechanical energy into Chemical energy (d) Potential energy into Nuclear energy 68. The 46 th Antarctic Treaty Consultative Meeting (ATCM) was organised in which of the following countries? (a) Greenland (b) Norway (c) India (d) Switzerland 69. Which of the following books was not written by an Indian author? (a) The God of Small Things (b) The White Tiger (c) To Kill a Mockingbird (d) Midnight’s Children 70. With reference to Ecosystem, consider the following statements: 1. Producer is a starting point of any Ecosystem. 2. Flow of nutrients in Ecosystem is cyclic. Which of the statements given above is/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2 71. Which is the first state in India to impose an agriculture tax? (a) Uttar Pradesh (b) Bihar (c) Madhya Pradesh (d) Maharashtra 72. What is the length of the Atal Setu bridge in Maharashtra in kilometers? (a) 17.8 km (b) 18.8 km (c) 19.8 km (d) 21.8 km 73. What are the core values of the Indian Air Force (IAF)? (a) Mission, Integrity, Excellence (b) Touch the Sky with Glory (c) Strength, Honor, Valor (d) Service Before Self 74. INS Garuda is an Indian naval air station located in which Indian state? (a) Tamil Nadu (b) Kerala (c) Karnataka (d) Andhra Pradesh 75. “Sangeet Natak Akademi recognised Sattriya Nritya as one of the classical dance forms of India”, which among the following states represents the origin of the Sattriya Nritya dance form? (a) Odisha (b) Manipur (c) Assam (d) West Bengal Reasoning and Military Aptitude Test 76. Identifythefigurewhichsatisfiesthesame condition of placement of dots as in given figure. (a) (b) (c) (d) 77. In a certain code language, ‘SWISS’ is written as ‘HDRHH’, and ‘TABOO’ is written as ‘GZYLL’. How will ‘REHAB’ be written in that language? (a) HHGAK (b) IGASH (c) IVSZY (d) BAHRE 78. In a certain code language, “ADD” is written as “8” and “SUB” is written as “41”. How is “MUL” written in that code language? (a) 44 (b) 45 (c) 43 (d) 42 79. If 23@5=56; 6@7=26; 5@2=14; then what is the value of 7 @ 5= ? (a) 26 (b) 24 (c) 19 (d) 52 80. In a certain coded language, Red is called Blue, Blue is called Black, Black is called White, White is called Yellow, Yellow is called Pink, Pink is called Brown, and Brown is called Orange. What will be the name of the movie “Sky is Pink” in the same coded language? (a) Sky is Yellow (b) Sky is Orange (c) Sky is White (d) Sky is Brown 81. Between 2 and 3 o’clock, at what time will the hands of the clock coincide. (a) 2:10 10 11 (b) 2:10 9 11 (c) 2:10 8 11 (d) 2:10 7 11 82. My parents’ wedding anniversary was celebrated on 4 th December 2021 on Saturday, sowhatdaywilltheiranniversary be next year?",
     "options": [
       "Sunday",
       "Tuesday",
@@ -16949,7 +16949,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 58,
     "kind": "PYQ",
-    "question": "Whichofthefollowingseashasthehighest salinity?",
+    "question": "Which of the following seas has the highest salinity?",
     "options": [
       "Red sea",
       "Dead Sea",
@@ -16965,7 +16965,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 59,
     "kind": "PYQ",
-    "question": "RecentlyaddedtotheRamsarList,theNagi and Nakti Bird sanctuaries are situated in which state?",
+    "question": "Recentlyaddedtothe Ramsar List, the Nagi and Nakti Bird sanctuaries are situated in which state?",
     "options": [
       "Uttar Pradesh",
       "Bihar",
@@ -16981,7 +16981,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 60,
     "kind": "PYQ",
-    "question": "What percentage of posts in the Supreme Court Bar Association (SCBA) must be reservedforwomenaccordingtotherecent Supreme Court directive?",
+    "question": "What percentage of posts in the Supreme Court Bar Association (SCBA) must be reserved for women according to the recent Supreme Court directive?",
     "options": [
       "25%",
       "40%",
@@ -17029,7 +17029,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 63,
     "kind": "PYQ",
-    "question": "Which international alliance is heavily involved in the Orion 23 military exercise alongside the IndianAir Force?",
+    "question": "Which international alliance is heavily involved in the Orion 23 military exercise alongside the Indian Air Force?",
     "options": [
       "NATO",
       "OPEC",
@@ -17109,7 +17109,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 68,
     "kind": "PYQ",
-    "question": "The 46th Antarctic Treaty Consultative Meeting (ATCM) was organised in which of the following countries?",
+    "question": "The 46 th Antarctic Treaty Consultative Meeting (ATCM) was organised in which of the following countries?",
     "options": [
       "Greenland",
       "Norway",
@@ -17141,7 +17141,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 70,
     "kind": "PYQ",
-    "question": "With reference to Ecosystem, consider the following statements: 1. Producer is a starting point of any Ecosystem. 2. Flow of nutrients in Ecosystem is cyclic. Whichofthestatementsgivenaboveis/are correct?",
+    "question": "With reference to Ecosystem, consider the following statements: 1. Producer is a starting point of any Ecosystem. 2. Flow of nutrients in Ecosystem is cyclic. Which of the statements given above is/are correct?",
     "options": [
       "1 only",
       "2 only",
@@ -17189,7 +17189,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 73,
     "kind": "PYQ",
-    "question": "What are the core values of the IndianAir Force (IAF)?",
+    "question": "What are the core values of the Indian Air Force (IAF)?",
     "options": [
       "Mission, Integrity, Excellence",
       "Touch the Sky with Glory",
@@ -17317,7 +17317,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 81,
     "kind": "PYQ",
-    "question": "Between 2 and 3 o’clock,atwhattimewill the hands of the clock coincide.",
+    "question": "Between 2 and 3 o’clock, at what time will the hands of the clock coincide.",
     "options": [
       "2:10 10 11",
       "2:10 9 11",
@@ -17333,7 +17333,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 82,
     "kind": "PYQ",
-    "question": "My parents’ wedding anniversary was celebrated on 4th December 2021 on Saturday,sowhatdaywilltheiranniversary be next year? (a) Sunday (b) Tuesday (c) Thursday (d) Saturday 16 AFCAT Solved Papers & Practice Sets P W 83. Kaliyais13thfromtheleftsideandGabbar is 20th from the right side in a row. They decidedtointerchangetheirpositions,now Kaliya becomes 18th from the left side. WhatwillGabbar’spositionfromtheright? (a) 22 (b) 24 (c) 25 (d) 26 84. Showing a man, a woman said, “his brother’s father is the only son of my grandfather”. How is the woman related to the man? (a) Aunt (b) Sister (c) Daughter (d) Mother 85. SelecttheVenndiagramthatbestillustrates the relationship between the following classes.Asia, India, Pakistan (a) (b) (c) (d) 86. SelecttheVenndiagramthatbestillustrates the relationship between the three given classes.Advocate, Males, Husband (a) (b) (c) (d) 87. In the given Venn diagram, the rectangle represents ‘women’, the pentagon represents ‘entrepreneurs’and the triangle represents ‘mothers’. The numbers given in the diagram represent the number of persons in that particular category. How many women are entrepreneurs but NOT mothers? (a) 21 (b) 74 (c) 50 (d) 46 88. Arrangetheselettersofeachgrouptomake a meaningful word and then find the odd one out. (a) RDAUSNO (b) EMOMCOROD (c) ANCEDOG (d) LARHSAM 89. Ifyouarrangethefollowingoptions,itwill giveyouameaningfulword.Selecttheodd word from the given alternatives. (a) EEWRSTA (b) KCTAEJ (c) EECFEL (d) ENBIAE 90. Fourletter-clustershavebeengiven,outof which three are alike in some manner and oneisdifferent.Selecttheletter-clusterthat is different. (a) MN (b) GT (c) KP (d) L 91. Inthefollowingquestion,selectthenumber whichcanbeplacedatthesignofquestion mark (?) from the given alternatives. 8 6 15 2 ? 5 96 2 60 2 120 6 (a) 3 (b) 4 (c) 8 (d) 14 92. Inthefollowingquestion,selectthenumber whichcanbeplacedatthesignofquestion mark (?) from the given alternatives. 2 8 6 5 4 9 7 5 4 14 17 ? (a) 20 (b) 19 (c) 16 (d) 18 93. Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 21 : 112 :: 36 : ? :: 51 : 272 (a) 192 (b) 252 (c) 72 (d) 198 94. Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. LOGO:PHPM::MOCK:LDPN::DEAR : ? (a) EFBS (b) SBFE (c) SCFE (d) SBEF 95. Select the related letter cluster from the given alternative. CFIL :ABCD :: ? : WXYZ (a) YBEH (b) DCBA (c) JHPS (d) XURO 96. Vilas went from his home to his college. He started his journeyfacingeast.First,he went 2 km straight; then he turned to his right and went 3 km: finally, he turned left and walked 4 km to reach his college. To which direction is Vilas’s home located in relation to his college? (a) South-west (b) North-east (c) South-East (d) North-west 97. Select the number from among the given options that can replace the question mark (?) in the following series. 1, 6, 25, 76, ?, 154 (a) 153 (b) 134 (c) 164 (d) 123 98. Select the number from the given alternatives that can replace the question mark (?) in the following series. 20, 21, 25, 34, ?, 75 (a) 45 (b) 21 (c) 55 (d) 50 99. Which answer figure will complete the pattern in the question figure? (a) (b) (c) (d) 100. Which figure should replace the question mark(?)iftheseriesweretobecontinued?",
+    "question": "My parents’ wedding anniversary was celebrated on 4 th December 2021 on Saturday, sowhatdaywilltheiranniversary be next year? (a) Sunday (b) Tuesday (c) Thursday (d) Saturday 16 AFCAT Solved Papers & Practice Sets P W 83. Kaliyais 13th from the left side and Gabbar is 20 th from the right side in a row. They decided to interchange their positions, now Kaliya becomes 18 th from the left side. What will Gabbar’spositionfromtheright? (a) 22 (b) 24 (c) 25 (d) 26 84. Showing a man, a woman said, “his brother’s father is the only son of my grandfather”. How is the woman related to the man? (a) Aunt (b) Sister (c) Daughter (d) Mother 85. Select the Venndiagramthatbestillustrates the relationship between the following classes. Asia, India, Pakistan (a) (b) (c) (d) 86. Select the Venndiagramthatbestillustrates the relationship between the three given classes. Advocate, Males, Husband (a) (b) (c) (d) 87. In the given Venn diagram, the rectangle represents ‘women’, the pentagon represents ‘entrepreneurs’and the triangle represents ‘mothers’. The numbers given in the diagram represent the number of persons in that particular category. How many women are entrepreneurs but NOT mothers? (a) 21 (b) 74 (c) 50 (d) 46 88. Arrange these letters of each group to make a meaningful word and then find the odd one out. (a) RDAUSNO (b) EMOMCOROD (c) ANCEDOG (d) LARHSAM 89. If you arrange the following options, it will give you a meaningful word. Select the odd word from the given alternatives. (a) EEWRSTA (b) KCTAEJ (c) EECFEL (d) ENBIAE 90. Fourletter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter-cluster that is different. (a) MN (b) GT (c) KP (d) L 91. In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives. 8 6 15 2 ? 5 96 2 60 2 120 6 (a) 3 (b) 4 (c) 8 (d) 14 92. In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives. 2 8 6 5 4 9 7 5 4 14 17 ? (a) 20 (b) 19 (c) 16 (d) 18 93. Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 21 : 112 :: 36 : ? :: 51 : 272 (a) 192 (b) 252 (c) 72 (d) 198 94. Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. LOGO: PHPM:: MOCK: LDPN:: DEAR : ? (a) EFBS (b) SBFE (c) SCFE (d) SBEF 95. Select the related letter cluster from the given alternative. CFIL : ABCD :: ? : WXYZ (a) YBEH (b) DCBA (c) JHPS (d) XURO 96. Vilas went from his home to his college. He started his journey facing east. First, he went 2 km straight; then he turned to his right and went 3 km: finally, he turned left and walked 4 km to reach his college. To which direction is Vilas’s home located in relation to his college? (a) South-west (b) North-east (c) South-East (d) North-west 97. Select the number from among the given options that can replace the question mark (?) in the following series. 1, 6, 25, 76, ?, 154 (a) 153 (b) 134 (c) 164 (d) 123 98. Select the number from the given alternatives that can replace the question mark (?) in the following series. 20, 21, 25, 34, ?, 75 (a) 45 (b) 21 (c) 55 (d) 50 99. Which answer figure will complete the pattern in the question figure? (a) (b) (c) (d) 100. Which figure should replace the question mark (?)if the series were to be continued?",
     "options": [
       "A",
       "B",
@@ -17349,7 +17349,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 83,
     "kind": "PYQ",
-    "question": "Kaliyais13thfromtheleftsideandGabbar is 20th from the right side in a row. They decidedtointerchangetheirpositions,now Kaliya becomes 18th from the left side. WhatwillGabbar’spositionfromtheright?",
+    "question": "Kaliyais 13th from the left side and Gabbar is 20 th from the right side in a row. They decided to interchange their positions, now Kaliya becomes 18 th from the left side. What will Gabbar’spositionfromtheright?",
     "options": [
       "22",
       "24",
@@ -17381,7 +17381,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 85,
     "kind": "PYQ",
-    "question": "SelecttheVenndiagramthatbestillustrates the relationship between the following classes.Asia, India, Pakistan",
+    "question": "Select the Venndiagramthatbestillustrates the relationship between the following classes. Asia, India, Pakistan",
     "options": [
       "A",
       "B",
@@ -17397,7 +17397,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 86,
     "kind": "PYQ",
-    "question": "SelecttheVenndiagramthatbestillustrates the relationship between the three given classes.Advocate, Males, Husband",
+    "question": "Select the Venndiagramthatbestillustrates the relationship between the three given classes. Advocate, Males, Husband",
     "options": [
       "A",
       "B",
@@ -17429,7 +17429,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 88,
     "kind": "PYQ",
-    "question": "Arrangetheselettersofeachgrouptomake a meaningful word and then find the odd one out.",
+    "question": "Arrange these letters of each group to make a meaningful word and then find the odd one out.",
     "options": [
       "RDAUSNO",
       "EMOMCOROD",
@@ -17445,7 +17445,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 89,
     "kind": "PYQ",
-    "question": "Ifyouarrangethefollowingoptions,itwill giveyouameaningfulword.Selecttheodd word from the given alternatives.",
+    "question": "If you arrange the following options, it will give you a meaningful word. Select the odd word from the given alternatives.",
     "options": [
       "EEWRSTA",
       "KCTAEJ",
@@ -17461,7 +17461,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 90,
     "kind": "PYQ",
-    "question": "Fourletter-clustershavebeengiven,outof which three are alike in some manner and oneisdifferent.Selecttheletter-clusterthat is different.",
+    "question": "Fourletter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter-cluster that is different.",
     "options": [
       "MN",
       "GT",
@@ -17477,7 +17477,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 91,
     "kind": "PYQ",
-    "question": "Inthefollowingquestion,selectthenumber whichcanbeplacedatthesignofquestion mark (?) from the given alternatives. 8 6 15 2 ? 5 96 2 60 2 120 6",
+    "question": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives. 8 6 15 2 ? 5 96 2 60 2 120 6",
     "options": [
       "3",
       "4",
@@ -17493,7 +17493,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 92,
     "kind": "PYQ",
-    "question": "Inthefollowingquestion,selectthenumber whichcanbeplacedatthesignofquestion mark (?) from the given alternatives. 2 8 6 5 4 9 7 5 4 14 17 ?",
+    "question": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives. 2 8 6 5 4 9 7 5 4 14 17 ?",
     "options": [
       "20",
       "19",
@@ -17525,7 +17525,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 94,
     "kind": "PYQ",
-    "question": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. LOGO:PHPM::MOCK:LDPN::DEAR : ?",
+    "question": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. LOGO: PHPM:: MOCK: LDPN:: DEAR : ?",
     "options": [
       "EFBS",
       "SBFE",
@@ -17541,7 +17541,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 95,
     "kind": "PYQ",
-    "question": "Select the related letter cluster from the given alternative. CFIL :ABCD :: ? : WXYZ",
+    "question": "Select the related letter cluster from the given alternative. CFIL : ABCD :: ? : WXYZ",
     "options": [
       "YBEH",
       "DCBA",
@@ -17557,7 +17557,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 96,
     "kind": "PYQ",
-    "question": "Vilas went from his home to his college. He started his journeyfacingeast.First,he went 2 km straight; then he turned to his right and went 3 km: finally, he turned left and walked 4 km to reach his college. To which direction is Vilas’s home located in relation to his college?",
+    "question": "Vilas went from his home to his college. He started his journey facing east. First, he went 2 km straight; then he turned to his right and went 3 km: finally, he turned left and walked 4 km to reach his college. To which direction is Vilas’s home located in relation to his college?",
     "options": [
       "South-west",
       "North-east",
@@ -17621,7 +17621,7 @@ const questionSet11: AfcatQuestion[] = [
     "source": "2024 II",
     "number": 100,
     "kind": "PYQ",
-    "question": "Which figure should replace the question mark(?)iftheseriesweretobecontinued?",
+    "question": "Which figure should replace the question mark (?)if the series were to be continued?",
     "options": [
       "A",
       "B",
@@ -17655,7 +17655,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 2,
     "kind": "PYQ",
-    "question": "Choosethewordwhichismostoppositein meaning to “Malevolent”.",
+    "question": "Choose the word which is most opposite in meaning to “Malevolent”.",
     "options": [
       "Vindictive",
       "Benevolent",
@@ -17751,7 +17751,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 8,
     "kind": "PYQ",
-    "question": "Select the option that can be used as a one-word substitute for the given group of words: An act of violating or showing disrespect towardssomethingsacredorholyiscalled–",
+    "question": "Select the option that can be used as a one-word substitute for the given group of words: An act of violating or showing disrespect towards something sacred or holy is called–",
     "options": [
       "Heresy",
       "Sacrilege",
@@ -17799,7 +17799,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 11,
     "kind": "PYQ",
-    "question": "TheBabylonians’useofzerowasprimarily as:",
+    "question": "The Babylonians’use of zero was primarily as:",
     "options": [
       "Atrue number with independent value",
       "Aplaceholder in positional notation",
@@ -17847,7 +17847,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 14,
     "kind": "PYQ",
-    "question": "ResistancetozeroinmedievalEuropewas due to:",
+    "question": "Resistancetozeroinmedieval Europewas due to:",
     "options": [
       "Lack of translation of Indian texts",
       "Its association withArabic culture and abstract nature",
@@ -17863,7 +17863,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 15,
     "kind": "PYQ",
-    "question": "Accordingtothepassage,zero’sacceptance was crucial in the advancement of:",
+    "question": "According to the passage, zero’sacceptance was crucial in the advancement of:",
     "options": [
       "Geometry and Trigonometry",
       "Algebra, Calculus, and Computing",
@@ -17879,7 +17879,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 16,
     "kind": "PYQ",
-    "question": "India has been a land ________________ than the warrior or the administrator. P: but in the sense that learning has always been very highly valued Q: not indeed, in the sense that education has been universal 2 AFCAT Solved Papers & Practice Sets P W R: and the learned man has been held in higher esteem S: of learning throughout the ages, (a) SPRQ (b) RQPS (c) RSQP (d) SQPR 17. While the recent ________________. P: century show that the June rainfall is Q: \u0007 of a drought, India’s rainfall data for over a R: rain may have soothed concerns S: no predictor of the monsoon’s outcome (a) PSRQ (b) RQPS (c) PQRS (d) RSPQ 18. For some people patriotism ___________ as much as to any one country. P: today man belongs to the whole world Q: should be condemned because R: type of patriotism is an evil and it S:meanshatredforothercountries,butthis (a) SRQP (b) PQSR (c) RSPQ (d) QPSR Directions (19-21): Read the following passage and answer the given questions. In the following question, there is a related pair of words given. Each pair is followed by four other pairs of words. Choose the pair from the given option that best expresses the relationship like the original pair. 19. Bee : Honey :: Cow : ____ (a) Grass (b) Milk (c) Horns (d) Farm 20. Oven : Bake :: Knife : ____ (a) Slice (b) Cook (c) Kitchen (d) Heat 21. Finger : Hand :: Leaf : ____ (a) Plant (b) Branch (c) Tree (d) Flower Directions (22-24): Read the following passage and answer the given questions. Each item in this section has a sentence with threeparts(A),(B),and (C). Read each sentence to find out whether there is any error in any underlined part and indicate your response on theanswersheetagainstthecorrespondingletter, i.e., (A) or (B) or (C). If you find no error, your response should be indicated as (D). 22. Tenkilometers(A)/arealongdistance(B)/ to walk on foot. (C)/ No error (D) (a) A (b) B (c) C (d) D 23. Neitherofthestudents(A)/havecompleted (B)/ the assignment yet. (C)/ No error (D) (a) A (b) B (c) C (d) D 24. She did not know(A)/ to whom should she (B)/ address the letter. (C)/ No error (D) (a) A (b) B (c) C (d) D Directions (25-27):Each of the following sentences in this section has a blank space and four words are given after the sentence. Select whichever word you consider most appropriate for the blank space and indicate your response on theAnswer Sheet accordingly. 25. The judge remained completely _____ while giving his verdict. (a) impartial (b) biased (c) emotional (d) hesitant 26. Hardly _____ the train left the platform when it began to rain heavily. (a) has (b) will (c) had (d) does 27. During his visit to the museum, he ________ some rare paintings of the Mughal period. (a) came across (b) came by (c) came out (d) came into Directions (28-30): Read the following passage and answer the given questions in the blanks given in the passage with a proper words: Most of our food comes from agriculture, so we tend to believe that it is independent of natural biota. This is not true. In nature, both plants and animals ________(1)_______ to the rigours of natural selection. Only the fittest survive. Consequently, wild populations have numerous traitsforcompetitiveness,resistancetoparasites, ______(2)______ to adverse conditions, and other aspects of vigour. In contrast, populations grownformanygenerationsunderthepampered conditions of agriculture tend to lose these traits, because they are selected for production, not resilience. For example, a high-producing plant that lacks resistance to drought is ______ (3)______ and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated. 28. What will come in blank (1)? (a) had been continuously subjected (b) will be continuously subject (c) continuously subjected (d) are continuously subjected 29. What will come in blank (2)? (a) withdrawal (b) tolerance (c) adaptable (d) compliance 30. What will come in blank (3)? (a) heated (b) irrigated (c) showered (d) deserted General Awareness 31. The languages used in the inscriptions of Ashoka is: (a) Sanskrit (b) Prakrit (c) Pali (d) Hindi 32. Consider the following statements regarding the Nidhi Scheme: 1. \u0007 The scheme was launched in 2014 by the Ministry of Human Resource Development. 2. \u0007 It aims to support higher education institutions to set up start-ups through incubation and innovation. 3. \u0007 The full form of NIDHI is National Initiative for Developing and Harnessing Innovations. 4. \u0007 The scheme is implemented by the Department of Science & Technology. Which of the above statements is/are correct? (a) 1, 2 and 3 (b) 1, 3 and 4 (c) 2, 3 and 4 (d) 1, 2, 3 and 4 33. The RailOne App, launched by Indian Railways in 2025, primarily aims to: (a) Provide passengers with a single- window platform for integrated services. (b) ReplacetheIRCTCe-ticketingwebsite completely. (c) Facilitate only freight and cargo tracking. (d) Operate as an exclusive platform for railway staff communication. 34. General Bipin Rawat, the first Chief of Defence Staff (CDS) of India, was commissioned into which regiment of the IndianArmy? (a) Rajput Regiment(b) Gorkha Rifles (c) Sikh Regiment (d) Jat Regiment 35. Whichofthefollowingistheprimarycause of acid rain formation? (a) Carbon monoxide emissions (b) Deforestation (c) Sulfur dioxide and nitrogen oxides emissions (d) Ozone depletion 36. Which Indian writer was awarded the International Booker Prize for the year 2025? (a) Girish Karnad (b) Geetanjali Sri (c) Banu Mushtaq (d) K. Shivaram Karanth 37. Exercise PRALAY was carried out by which armed force?",
+    "question": "India has been a land ________________ than the warrior or the administrator. P: but in the sense that learning has always been very highly valued Q: not indeed, in the sense that education has been universal 2 AFCAT Solved Papers & Practice Sets P W R: and the learned man has been held in higher esteem S: of learning throughout the ages, (a) SPRQ (b) RQPS (c) RSQP (d) SQPR 17. While the recent ________________. P: century show that the June rainfall is Q: \u0007 of a drought, India’s rainfall data for over a R: rain may have soothed concerns S: no predictor of the monsoon’s outcome (a) PSRQ (b) RQPS (c) PQRS (d) RSPQ 18. For some people patriotism ___________ as much as to any one country. P: today man belongs to the whole world Q: should be condemned because R: type of patriotism is an evil and it S: means hatred for other countries, but this (a) SRQP (b) PQSR (c) RSPQ (d) QPSR Directions (19-21): Read the following passage and answer the given questions. In the following question, there is a related pair of words given. Each pair is followed by four other pairs of words. Choose the pair from the given option that best expresses the relationship like the original pair. 19. Bee : Honey :: Cow : ____ (a) Grass (b) Milk (c) Horns (d) Farm 20. Oven : Bake :: Knife : ____ (a) Slice (b) Cook (c) Kitchen (d) Heat 21. Finger : Hand :: Leaf : ____ (a) Plant (b) Branch (c) Tree (d) Flower Directions (22-24): Read the following passage and answer the given questions. Each item in this section has a sentence with three parts (A),(B), and (C). Read each sentence to find out whether there is any error in any underlined part and indicate your response on the answer sheet against the corresponding letter, i.e., (A) or (B) or (C). If you find no error, your response should be indicated as (D). 22. Tenkilometers (A)/are along distance (B)/ to walk on foot. (C)/ No error (D) (a) A (b) B (c) C (d) D 23. Neitherofthestudents (A)/have completed (B)/ the assignment yet. (C)/ No error (D) (a) A (b) B (c) C (d) D 24. She did not know (A)/ to whom should she (B)/ address the letter. (C)/ No error (D) (a) A (b) B (c) C (d) D Directions (25-27): Each of the following sentences in this section has a blank space and four words are given after the sentence. Select whichever word you consider most appropriate for the blank space and indicate your response on the Answer Sheet accordingly. 25. The judge remained completely _____ while giving his verdict. (a) impartial (b) biased (c) emotional (d) hesitant 26. Hardly _____ the train left the platform when it began to rain heavily. (a) has (b) will (c) had (d) does 27. During his visit to the museum, he ________ some rare paintings of the Mughal period. (a) came across (b) came by (c) came out (d) came into Directions (28-30): Read the following passage and answer the given questions in the blanks given in the passage with a proper words: Most of our food comes from agriculture, so we tend to believe that it is independent of natural biota. This is not true. In nature, both plants and animals ________(1)_______ to the rigours of natural selection. Only the fittest survive. Consequently, wild populations have numerous traits for competitiveness, resistance to parasites, ______(2)______ to adverse conditions, and other aspects of vigour. In contrast, populations grown for many generations under the pampered conditions of agriculture tend to lose these traits, because they are selected for production, not resilience. For example, a high-producing plant that lacks resistance to drought is ______ (3)______ and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated. 28. What will come in blank (1)? (a) had been continuously subjected (b) will be continuously subject (c) continuously subjected (d) are continuously subjected 29. What will come in blank (2)? (a) withdrawal (b) tolerance (c) adaptable (d) compliance 30. What will come in blank (3)? (a) heated (b) irrigated (c) showered (d) deserted General Awareness 31. The languages used in the inscriptions of Ashoka is: (a) Sanskrit (b) Prakrit (c) Pali (d) Hindi 32. Consider the following statements regarding the Nidhi Scheme: 1. \u0007 The scheme was launched in 2014 by the Ministry of Human Resource Development. 2. \u0007 It aims to support higher education institutions to set up start-ups through incubation and innovation. 3. \u0007 The full form of NIDHI is National Initiative for Developing and Harnessing Innovations. 4. \u0007 The scheme is implemented by the Department of Science & Technology. Which of the above statements is/are correct? (a) 1, 2 and 3 (b) 1, 3 and 4 (c) 2, 3 and 4 (d) 1, 2, 3 and 4 33. The Rail One App, launched by Indian Railways in 2025, primarily aims to: (a) Provide passengers with a single- window platform for integrated services. (b) Replacethe IRCT Ce-ticketingwebsite completely. (c) Facilitate only freight and cargo tracking. (d) Operate as an exclusive platform for railway staff communication. 34. General Bipin Rawat, the first Chief of Defence Staff (CDS) of India, was commissioned into which regiment of the Indian Army? (a) Rajput Regiment (b) Gorkha Rifles (c) Sikh Regiment (d) Jat Regiment 35. Which of the following is the primary cause of acid rain formation? (a) Carbon monoxide emissions (b) Deforestation (c) Sulfur dioxide and nitrogen oxides emissions (d) Ozone depletion 36. Which Indian writer was awarded the International Booker Prize for the year 2025? (a) Girish Karnad (b) Geetanjali Sri (c) Banu Mushtaq (d) K. Shivaram Karanth 37. Exercise PRALAY was carried out by which armed force?",
     "options": [
       "IndianArmy",
       "Indian Navy",
@@ -17911,7 +17911,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 18,
     "kind": "PYQ",
-    "question": "For some people patriotism ___________ as much as to any one country. P: today man belongs to the whole world Q: should be condemned because R: type of patriotism is an evil and it S:meanshatredforothercountries,butthis",
+    "question": "For some people patriotism ___________ as much as to any one country. P: today man belongs to the whole world Q: should be condemned because R: type of patriotism is an evil and it S: means hatred for other countries, but this",
     "options": [
       "SRQP",
       "PQSR",
@@ -17959,7 +17959,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 21,
     "kind": "PYQ",
-    "question": "Finger : Hand :: Leaf : ____ (a) Plant (b) Branch (c) Tree (d) Flower Directions (22-24): Read the following passage and answer the given questions. Each item in this section has a sentence with threeparts(A),(B),and (C). Read each sentence to find out whether there is any error in any underlined part and indicate your response on theanswersheetagainstthecorrespondingletter, i.e.,",
+    "question": "Finger : Hand :: Leaf : ____ (a) Plant (b) Branch (c) Tree (d) Flower Directions (22-24): Read the following passage and answer the given questions. Each item in this section has a sentence with three parts (A),(B), and (C). Read each sentence to find out whether there is any error in any underlined part and indicate your response on the answer sheet against the corresponding letter, i.e.,",
     "options": [
       "or",
       "or",
@@ -17975,7 +17975,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 22,
     "kind": "PYQ",
-    "question": "Tenkilometers(A)/arealongdistance(B)/ to walk on foot. (C)/ No error (D)",
+    "question": "Tenkilometers (A)/are along distance (B)/ to walk on foot. (C)/ No error (D)",
     "options": [
       "A",
       "B",
@@ -17991,7 +17991,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 23,
     "kind": "PYQ",
-    "question": "Neitherofthestudents(A)/havecompleted (B)/ the assignment yet. (C)/ No error (D)",
+    "question": "Neitherofthestudents (A)/have completed (B)/ the assignment yet. (C)/ No error (D)",
     "options": [
       "A",
       "B",
@@ -18007,7 +18007,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 24,
     "kind": "PYQ",
-    "question": "She did not know(A)/ to whom should she (B)/ address the letter. (C)/ No error (D)",
+    "question": "She did not know (A)/ to whom should she (B)/ address the letter. (C)/ No error (D)",
     "options": [
       "A",
       "B",
@@ -18151,7 +18151,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 33,
     "kind": "PYQ",
-    "question": "The RailOne App, launched by Indian Railways in 2025, primarily aims to:",
+    "question": "The Rail One App, launched by Indian Railways in 2025, primarily aims to:",
     "options": [
       "Provide passengers with a single- window platform for integrated services.",
       "ReplacetheIRCTCe-ticketingwebsite completely.",
@@ -18167,7 +18167,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 34,
     "kind": "PYQ",
-    "question": "General Bipin Rawat, the first Chief of Defence Staff (CDS) of India, was commissioned into which regiment of the IndianArmy?",
+    "question": "General Bipin Rawat, the first Chief of Defence Staff (CDS) of India, was commissioned into which regiment of the Indian Army?",
     "options": [
       "Rajput Regiment",
       "Gorkha Rifles",
@@ -18183,7 +18183,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 35,
     "kind": "PYQ",
-    "question": "Whichofthefollowingistheprimarycause of acid rain formation?",
+    "question": "Which of the following is the primary cause of acid rain formation?",
     "options": [
       "Carbon monoxide emissions",
       "Deforestation",
@@ -18215,7 +18215,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 37,
     "kind": "PYQ",
-    "question": "Exercise PRALAY was carried out by which armed force? (a) IndianArmy (b) Indian Navy (c) IndianAir Force (d) Indian Coast Guard 3 AFCAT Solved Paper-II 2025 38. Project 75, under which India is constructing Scorpene–class submarines, is being executed by which company? (a) HindustanAeronauticsLimited(HAL) (b) Mazagon Dock Shipbuilders Limited (MDL) (c) Bharat Electronics Limited (BEL) (d) Garden Reach Shipbuilders & Engineers (GRSE) 39. Which rocket is used to launch theAxiom Mission4(Ax-4)totheInternationalSpace Station? (a) PSLV (b) GSLV Mk III (c) Ariane 5 (d) Falcon9Block5 40. Recently launched, which among the following was the purpose of ‘Operation Sindhu’? (a) Tosendreliefmaterialtofloodaffected areas. (b) To protect the sea coasts. (c) To hold peace talks inAfghanistan. (d) To safely evacuate Indians stranded in Iran. 41. WhoestablishedtheArchaeologicalSurvey of India (ASI)? (a) Lord Dalhousie (b) SirAlexander Cunningham (c) Lord Curzon (d) James Prinsep 42. With reference to the “DAKSH” portal, consider the following statements: 1. \u0007 TheportalwaslaunchedbytheReserve Bank of India. 2. \u0007‘DAKSH’standsfortheReserveBank’s Advanced Supervisory Monitoring System. 3. \u0007 It is a web-based workflow application formonitoringcompliancerequirements of supervised entities. Which of the statements given above is/ are correct? (a) 1 and 2 only (b) 2 and 3 only (c) 1 and 3 only (d) 1, 2 and 3 43. Whatistheprimaryaimofthe“100Million for 100 Million” campaign launched in 2016? (a) To provide free meals to 100 million children worldwide (b) To mobilize 100 million youth to support 100 million children denied basic rights and freedom (c) To vaccinate 100 million children against deadly diseases (d) To build schools for 100 million poor children 44. Who is known as the “Father of the Lok Sabha”? (a) Ganesh Vasudev Mavalankar (b) Hukam Singh (c) AnanthasayanamAyyangar (d) N. Sanjiva Reddy 45. Theworkingprincipleofwashingmachine is– (a) Centrifugation (b) reverse osmosis (c) dialysis (d) diffusion 46. Cumulonimbus clouds are typically associated with which type of weather? (a) Fair weather (b) Thunderstorms (c) Drizzle (d) Fog 47. WhatwasthepositionoftheIndianfootball team in the 1956 Melbourne Olympics? (a) 1st (b) 2nd (c) 3rd (d) 4th 48. With reference to isotopes, isobars, and isotones, consider the following statements: 1. \u0007 Isotopes have the same atomic number but different mass numbers. 2. \u0007 Isobars have the same number of neutrons but different atomic numbers. 3. \u0007 Isotones have the same number of neutrons but different atomic and mass numbers. Which of the statements given above is/ are correct? (a) 1 and 2 only (b) 1 and 3 only (c) 2 and 3 only (d) 1, 2 and 3 49. ThePechorasurface-to-airmissilesystem, currently in service with the Indian Air Force, was originally developed by which country? (a) United States ofAmerica (b) Israel (c) Russia (former Soviet Union) (d) France 50. The Subroto Cup was started in which year? (a) 1949 (b) 1958 (c) 1960 (d) 1965 51. Who persuaded Mahatma Gandhi to come to Champaran to take up the cause of exploited indigo planters? (a) Bal Gangadhar Tilak (b) Raj Kumar Shukla (c) Gopal Krishna Gokhale (d) Acharya J.B. Kripalani 52. Considerthefollowingstatementsregarding the DIKSHA (Digital Infrastructure for Knowledge Sharing) Scheme: 1. \u0007 It is a national platform developed by the Ministry of Education to provide digital resources for school education. 2. \u0007 It provides e-content and QR-coded Energised Textbooks (ETBs) for teachers and students across states and UTs. Which of the above statements is/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2 53. Which of the following reactions involves achainreactionmechanismthatstartswith a ketone group? (a) Aldol condensation (b) Wolff–Kishner reduction (c) Base-catalyzed haloform reaction (d) Tollen’s test 54. With reference to Biomagnification, consider the following statements: 1. \u0007 Biomagnification refers to the increase intheconcentrationofatoxicsubstance at successive trophic levels in a food chain. 2. \u0007 Water-solublepollutantsaremorelikely to undergo biomagnification than fat- soluble pollutants. 3. \u0007 Top carnivores are generally the most affected organisms in a food chain due to biomagnification. Which of the statements given above is/ are correct? (a) 1 and 2 only (b) 1 and 3 only (c) 2 and 3 only (d) 1, 2 and 3 55. Which of the following features best describes the Nirbhay missile? (a) Ballistic missile (b) Cruise missile (c) Anti-tank missile (d) Surface-to-air missile Numerical Ability 56. If the simple interest (SI) on a sum of money for 2 years at a rate of 5% per annum is `6000, what will be the compound interest (CI) on the same sum, at the same rate and time? (a) `6150 (b) `6000 (c) `5250 (d) `3150 57. 1234567891011121314151617181920 divided by 16 then remainder is? (a) 4 (b) 2 (c) 6 (d) 0 58. In a box 3 yellow balls,5redballs,4green balls are there. If 3 balls are taken out randomly then what is the probability of getting 2 green balls?",
+    "question": "Exercise PRALAY was carried out by which armed force? (a) Indian Army (b) Indian Navy (c) Indian Air Force (d) Indian Coast Guard 3 AFCAT Solved Paper-II 2025 38. Project 75, under which India is constructing Scorpene–class submarines, is being executed by which company? (a) Hindustan Aeronautics Limited (HAL) (b) Mazagon Dock Shipbuilders Limited (MDL) (c) Bharat Electronics Limited (BEL) (d) Garden Reach Shipbuilders & Engineers (GRSE) 39. Which rocket is used to launch the Axiom Mission 4(Ax-4)to the International Space Station? (a) PSLV (b) GSLV Mk III (c) Ariane 5 (d) Falcon 9 Block 5 40. Recently launched, which among the following was the purpose of ‘Operation Sindhu’? (a) To send relief material to flood affected areas. (b) To protect the sea coasts. (c) To hold peace talks in Afghanistan. (d) To safely evacuate Indians stranded in Iran. 41. Who established the Archaeological Survey of India (ASI)? (a) Lord Dalhousie (b) Sir Alexander Cunningham (c) Lord Curzon (d) James Prinsep 42. With reference to the “DAKSH” portal, consider the following statements: 1. \u0007 The portal was launched by the Reserve Bank of India. 2. \u0007‘DAKSH’stands for the Reserve Bank’s Advanced Supervisory Monitoring System. 3. \u0007 It is a web-based workflow application for monitoring compliance requirements of supervised entities. Which of the statements given above is/ are correct? (a) 1 and 2 only (b) 2 and 3 only (c) 1 and 3 only (d) 1, 2 and 3 43. What is the primary aim of the“100 Million for 100 Million” campaign launched in 2016? (a) To provide free meals to 100 million children worldwide (b) To mobilize 100 million youth to support 100 million children denied basic rights and freedom (c) To vaccinate 100 million children against deadly diseases (d) To build schools for 100 million poor children 44. Who is known as the “Father of the Lok Sabha”? (a) Ganesh Vasudev Mavalankar (b) Hukam Singh (c) Ananthasayanam Ayyangar (d) N. Sanjiva Reddy 45. The working principle of washing machine is– (a) Centrifugation (b) reverse osmosis (c) dialysis (d) diffusion 46. Cumulonimbus clouds are typically associated with which type of weather? (a) Fair weather (b) Thunderstorms (c) Drizzle (d) Fog 47. What was the position of the Indian football team in the 1956 Melbourne Olympics? (a) 1 st (b) 2 nd (c) 3 rd (d) 4 th 48. With reference to isotopes, isobars, and isotones, consider the following statements: 1. \u0007 Isotopes have the same atomic number but different mass numbers. 2. \u0007 Isobars have the same number of neutrons but different atomic numbers. 3. \u0007 Isotones have the same number of neutrons but different atomic and mass numbers. Which of the statements given above is/ are correct? (a) 1 and 2 only (b) 1 and 3 only (c) 2 and 3 only (d) 1, 2 and 3 49. The Pechorasurface-to-air missile system, currently in service with the Indian Air Force, was originally developed by which country? (a) United States of America (b) Israel (c) Russia (former Soviet Union) (d) France 50. The Subroto Cup was started in which year? (a) 1949 (b) 1958 (c) 1960 (d) 1965 51. Who persuaded Mahatma Gandhi to come to Champaran to take up the cause of exploited indigo planters? (a) Bal Gangadhar Tilak (b) Raj Kumar Shukla (c) Gopal Krishna Gokhale (d) A chary a J.B. Kripalani 52. Considerthefollowingstatementsregarding the DIKSHA (Digital Infrastructure for Knowledge Sharing) Scheme: 1. \u0007 It is a national platform developed by the Ministry of Education to provide digital resources for school education. 2. \u0007 It provides e-content and QR-coded Energised Textbooks (ET Bs) for teachers and students across states and U Ts. Which of the above statements is/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2 53. Which of the following reactions involves a chain reaction mechanism that starts with a ketone group? (a) Aldol condensation (b) Wolff–Kishner reduction (c) Base-catalyzed haloform reaction (d) Tollen’s test 54. With reference to Biomagnification, consider the following statements: 1. \u0007 Biomagnification refers to the increase in the concentration of a toxic substance at successive trophic levels in a food chain. 2. \u0007 Water-soluble pollutants are more likely to undergo biomagnification than fat- soluble pollutants. 3. \u0007 Top carnivores are generally the most affected organisms in a food chain due to biomagnification. Which of the statements given above is/ are correct? (a) 1 and 2 only (b) 1 and 3 only (c) 2 and 3 only (d) 1, 2 and 3 55. Which of the following features best describes the Nirbhay missile? (a) Ballistic missile (b) Cruise missile (c) Anti-tank missile (d) Surface-to-air missile Numerical Ability 56. If the simple interest (SI) on a sum of money for 2 years at a rate of 5% per annum is `6000, what will be the compound interest (CI) on the same sum, at the same rate and time? (a) `6150 (b) `6000 (c) `5250 (d) `3150 57. 1234567891011121314151617181920 divided by 16 then remainder is? (a) 4 (b) 2 (c) 6 (d) 0 58. In a box 3 yellow balls,5 red balls,4 green balls are there. If 3 balls are taken out randomly then what is the probability of getting 2 green balls?",
     "options": [
       "4 15",
       "12 55",
@@ -18247,7 +18247,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 39,
     "kind": "PYQ",
-    "question": "Which rocket is used to launch theAxiom Mission4(Ax-4)totheInternationalSpace Station?",
+    "question": "Which rocket is used to launch the Axiom Mission 4(Ax-4)to the International Space Station?",
     "options": [
       "PSLV",
       "GSLV Mk III",
@@ -18279,7 +18279,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 41,
     "kind": "PYQ",
-    "question": "WhoestablishedtheArchaeologicalSurvey of India (ASI)?",
+    "question": "Who established the Archaeological Survey of India (ASI)?",
     "options": [
       "Lord Dalhousie",
       "SirAlexander Cunningham",
@@ -18295,7 +18295,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 42,
     "kind": "PYQ",
-    "question": "With reference to the “DAKSH” portal, consider the following statements: 1. \u0007 TheportalwaslaunchedbytheReserve Bank of India. 2. \u0007‘DAKSH’standsfortheReserveBank’s Advanced Supervisory Monitoring System. 3. \u0007 It is a web-based workflow application formonitoringcompliancerequirements of supervised entities. Which of the statements given above is/ are correct?",
+    "question": "With reference to the “DAKSH” portal, consider the following statements: 1. \u0007 The portal was launched by the Reserve Bank of India. 2. \u0007‘DAKSH’stands for the Reserve Bank’s Advanced Supervisory Monitoring System. 3. \u0007 It is a web-based workflow application for monitoring compliance requirements of supervised entities. Which of the statements given above is/ are correct?",
     "options": [
       "1 and 2 only",
       "2 and 3 only",
@@ -18311,7 +18311,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 43,
     "kind": "PYQ",
-    "question": "Whatistheprimaryaimofthe“100Million for 100 Million” campaign launched in 2016?",
+    "question": "What is the primary aim of the“100 Million for 100 Million” campaign launched in 2016?",
     "options": [
       "To provide free meals to 100 million children worldwide",
       "To mobilize 100 million youth to support 100 million children denied basic rights and freedom",
@@ -18343,7 +18343,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 45,
     "kind": "PYQ",
-    "question": "Theworkingprincipleofwashingmachine is–",
+    "question": "The working principle of washing machine is–",
     "options": [
       "Centrifugation",
       "reverse osmosis",
@@ -18375,7 +18375,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 47,
     "kind": "PYQ",
-    "question": "WhatwasthepositionoftheIndianfootball team in the 1956 Melbourne Olympics?",
+    "question": "What was the position of the Indian football team in the 1956 Melbourne Olympics?",
     "options": [
       "1st",
       "2nd",
@@ -18407,7 +18407,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 49,
     "kind": "PYQ",
-    "question": "ThePechorasurface-to-airmissilesystem, currently in service with the Indian Air Force, was originally developed by which country?",
+    "question": "The Pechorasurface-to-air missile system, currently in service with the Indian Air Force, was originally developed by which country?",
     "options": [
       "United States ofAmerica",
       "Israel",
@@ -18455,7 +18455,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 52,
     "kind": "PYQ",
-    "question": "Considerthefollowingstatementsregarding the DIKSHA (Digital Infrastructure for Knowledge Sharing) Scheme: 1. \u0007 It is a national platform developed by the Ministry of Education to provide digital resources for school education. 2. \u0007 It provides e-content and QR-coded Energised Textbooks (ETBs) for teachers and students across states and UTs. Which of the above statements is/are correct?",
+    "question": "Considerthefollowingstatementsregarding the DIKSHA (Digital Infrastructure for Knowledge Sharing) Scheme: 1. \u0007 It is a national platform developed by the Ministry of Education to provide digital resources for school education. 2. \u0007 It provides e-content and QR-coded Energised Textbooks (ET Bs) for teachers and students across states and U Ts. Which of the above statements is/are correct?",
     "options": [
       "1 only",
       "2 only",
@@ -18471,7 +18471,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 53,
     "kind": "PYQ",
-    "question": "Which of the following reactions involves achainreactionmechanismthatstartswith a ketone group?",
+    "question": "Which of the following reactions involves a chain reaction mechanism that starts with a ketone group?",
     "options": [
       "Aldol condensation",
       "Wolff–Kishner reduction",
@@ -18487,7 +18487,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 54,
     "kind": "PYQ",
-    "question": "With reference to Biomagnification, consider the following statements: 1. \u0007 Biomagnification refers to the increase intheconcentrationofatoxicsubstance at successive trophic levels in a food chain. 2. \u0007 Water-solublepollutantsaremorelikely to undergo biomagnification than fat- soluble pollutants. 3. \u0007 Top carnivores are generally the most affected organisms in a food chain due to biomagnification. Which of the statements given above is/ are correct?",
+    "question": "With reference to Biomagnification, consider the following statements: 1. \u0007 Biomagnification refers to the increase in the concentration of a toxic substance at successive trophic levels in a food chain. 2. \u0007 Water-soluble pollutants are more likely to undergo biomagnification than fat- soluble pollutants. 3. \u0007 Top carnivores are generally the most affected organisms in a food chain due to biomagnification. Which of the statements given above is/ are correct?",
     "options": [
       "1 and 2 only",
       "1 and 3 only",
@@ -18551,7 +18551,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 58,
     "kind": "PYQ",
-    "question": "In a box 3 yellow balls,5redballs,4green balls are there. If 3 balls are taken out randomly then what is the probability of getting 2 green balls?",
+    "question": "In a box 3 yellow balls,5 red balls,4 green balls are there. If 3 balls are taken out randomly then what is the probability of getting 2 green balls?",
     "options": [
       "4 15",
       "12 55",
@@ -18583,7 +18583,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 60,
     "kind": "PYQ",
-    "question": "Apersontravelsacertaindistanceat3km/ hrandreaches15minuteslate.Ifhetravels at 4 km/hr, he reaches 15 minutes earlier. The distance he has to travel is",
+    "question": "A person travels a certain distance at 3 km/ hrandreaches 15 minutes late. If he travels at 4 km/hr, he reaches 15 minutes earlier. The distance he has to travel is",
     "options": [
       "4.5 km",
       "6 km",
@@ -18599,7 +18599,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 61,
     "kind": "PYQ",
-    "question": "A rectangular sheet has a length of 30 cm andabreadthof15cm.Amarginof2.5cm from the length side and 1.5 cm from the breadth side is cut out on all sides. What percentage of the original area is left for writing?",
+    "question": "A rectangular sheet has a length of 30 cm and a breadth of 15 cm. A margin of 2.5 cm from the length side and 1.5 cm from the breadth side is cut out on all sides. What percentage of the original area is left for writing?",
     "options": [
       "66.66%",
       "50%",
@@ -18631,7 +18631,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 63,
     "kind": "PYQ",
-    "question": "2 mixtures of milk and water are given. Oneis8litrehas2litrewaterwhileanother mixture is 14 litre with ratio of milk and water 6 : 1.After mixing both find ratio of water to milk in a new mixture.",
+    "question": "2 mixtures of milk and water are given. One is 8 litrehas 2 litrewaterwhileanother mixture is 14 litre with ratio of milk and water 6 : 1.After mixing both find ratio of water to milk in a new mixture.",
     "options": [
       "2 : 9",
       "2 : 7",
@@ -18647,7 +18647,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 64,
     "kind": "PYQ",
-    "question": "Pcalculateshisprofit%oncostpricewhile Q calculates his profit % on the selling price.They find that the difference in their profits is `600. If the selling price of both the men are the same, Q gets 50% profit and P gets 40% profit. Find their selling price.",
+    "question": "Pcalculateshisprofit% on cost price while Q calculates his profit % on the selling price. They find that the difference in their profits is `600. If the selling price of both the men are the same, Q gets 50% profit and P gets 40% profit. Find their selling price.",
     "options": [
       "`3600",
       "`2500",
@@ -18663,7 +18663,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 65,
     "kind": "PYQ",
-    "question": "8 years ago a family of 5 members had an average age of 25 years. Since then, two children have been born with an age differenceof4years.Currently,theaverage age of the family remains the same. What is the age of the youngest child?",
+    "question": "8 years ago a family of 5 members had an average age of 25 years. Since then, two children have been born with an age difference of 4 years. Currently, the average age of the family remains the same. What is the age of the youngest child?",
     "options": [
       "6 years",
       "3 years",
@@ -18679,7 +18679,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 66,
     "kind": "PYQ",
-    "question": "Atrucktravellingat70kilometresperhour uses 30% more diesel to travel a certain distance than it does when it travels at the speed of 50 kilometres per hour. If the truck can travel 19.5 kilometres on a litre of diesel at 50 kilometres per hour, then how far can the truck travel on 10 litres of dieselataspeedof70kilometresperhour?",
+    "question": "A truck travelling at 70 kilometresperhour uses 30% more diesel to travel a certain distance than it does when it travels at the speed of 50 kilometres per hour. If the truck can travel 19.5 kilometres on a litre of diesel at 50 kilometres per hour, then how far can the truck travel on 10 litres of diesel at a speed of 70 kilometresperhour?",
     "options": [
       "150 km",
       "200 km",
@@ -18711,7 +18711,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 68,
     "kind": "PYQ",
-    "question": "Suppose, C1, C2, C3, C4, and C5 are five companies. The profits made by C1, C2 and C3 are in the ratio 9 : 10 : 8 while the profits made by C2, C4 and C5 are in the ratio 18 : 19 : 20. If C5 has made a profit of `19 crore more than C1, then the total profit (in `.) made by all five companies is",
+    "question": "Suppose, C 1, C 2, C 3, C 4, and C 5 are five companies. The profits made by C 1, C 2 and C 3 are in the ratio 9 : 10 : 8 while the profits made by C 2, C 4 and C 5 are in the ratio 18 : 19 : 20. If C 5 has made a profit of `19 crore more than C 1, then the total profit (in `.) made by all five companies is",
     "options": [
       "441 cr",
       "444 cr",
@@ -18743,7 +18743,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 70,
     "kind": "PYQ",
-    "question": "Rakesh and Ramesh both sell an article at the same selling price. Ramesh calculates profit on cost price i.e., 25% while Rakesh calculates profit on selling price i.e., 25%. Ifthedifferenceintheirprofitis`100.Find the selling price?",
+    "question": "Rakesh and Ramesh both sell an article at the same selling price. Ramesh calculates profit on cost price i.e., 25% while Rakesh calculates profit on selling price i.e., 25%. If the difference in their profit is`100.Find the selling price?",
     "options": [
       "` 3000",
       "` 2000",
@@ -18791,7 +18791,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 73,
     "kind": "PYQ",
-    "question": "A circle of radius 21 cm is converted into a rectangle. If the length and breadth are in theratio6:5,findtheareaoftherectangle.",
+    "question": "A circle of radius 21 cm is converted into a rectangle. If the length and breadth are in the ratio 6:5, find the area of the rectangle.",
     "options": [
       "1124 cm2",
       "1056 cm2",
@@ -18887,7 +18887,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 79,
     "kind": "PYQ",
-    "question": "If the first half of the English alphabet is reversed and then the second half is reversed,whichletterwillbethe10thfrom the right?",
+    "question": "If the first half of the English alphabet is reversed and then the second half is reversed, which letter will be the 10th from the right?",
     "options": [
       "Z",
       "D",
@@ -18903,7 +18903,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 80,
     "kind": "PYQ",
-    "question": "From the given options, select the option in which the dot can be placed in exactly the same way as shown in the figure (X) below. (X) (A) (B) (C) (D) (a) A (b) B (c) C (d) D 5 AFCAT Solved Paper-II 2025 81. Select the figure which satisfies the same condition of placement of the dots as figure–X. (X) (A) (B) (C) (D) (a) A (b) B (c) C (d) D 82. P and Q are brothers. P is the father of S. R is the only son of Q and is married to U. How is U related to S? (a) Sister-in-law (b) Mother-in-law (c) Sister (d) Mother 83. In the same manner that the second term is connected to the first term, pick the option that is associated with the third phrase. FNB V EMA S GPC Z : :: :? (a) EOB V (b) FOB W (c) GOB W (d) FOB V 84. In the question figure given below, two pairsoffiguresaregiven.Findtheshapeof the second pair based on the same relation as the shapes of the first pair are related to each other. ? (a) (b) (c) (d) 85. Threeofthefollowingfourwordsarealike in a certain way and one is different. Pick the odd word out. (a) Political Science (b) Biology (c) History (d) Sociology 86. Select the odd number from the given alternatives. (a) 10 (b) 20 (c) 15 (d) 30 87. In a certain code language, ‘MOBILE’ is codedasBJFZLKand‘TABLET’iscoded asQCIZXR.Howwill‘KINDLE’becoded in the same language? (a) BJALFI (b) BJBKFI (c) CIBKGC (d) CJBLGI 88. ‘A+ B’means ‘Ais the brother of B’ ‘A– B’means ‘Ais the wife of B’ ‘A× B’means ‘Ais the son of B’ ‘A÷ B’means ‘Ais the husband of B’ If P+Q–S+R×L÷M,thenwhichofthe following statements is correct? (a) Q is the sister of M. (b) P is S’s wife’s brother. (c) L is the father of P. (d) P is the brother of S. 89. Shilpagoestoaparkeverydayforwalking. Onemorning,shestartedwalkingfromher homeandwalked40kmtowardsthenorth. Then she turned to the right and walked 60 km.Again, she turned right and walked 40 km. Lastly, she took a left turn and walked 30 km. How far is she from her home? (a) 140 km (b) 90 km (c) 100 km (d) 60 km 90. The water image of the given below figure is: (a) (b) (c) (d) 91. In the following figure, the triangle represents ‘football players’, the circle represents ‘kho-kho players’, and the rectangle represents ‘kabaddi players’. How many players play both kabaddi and football only? 3 9 7 5 8 12 10 13 (a) 9 (b) 26 (c) 13 (d) 19 92. Select the number from among the given options that can replace the question mark (?) in the following series. 39, 53, ?, 108, 149, 199 (a) 81 (b) 72 (c) 79 (d) 76 93. Select the figure from the given options that will replace the question mark (?) in the figure given below and complete the pattern. ? (a) (b) (c) (d) 94. Whatwillcomeintheplaceofthequestion mark (?) in the following equation, if ‘+’ and‘×’areinterchangedand‘–’and‘÷’are interchanged? 105 − 15 ÷ 13 + 3 × 27 = ? (a) 58 (b) –5 (c) 16 (d) 23 95. Select the option that will come next in the following figure series. S S S = = × × = × × S (a) S (b) S (c) (d) C × 96. Which figure should replace the question mark(?)iftheseriesweretobecontinued? T N N A O E O T A Z A T O ? N O N A",
+    "question": "From the given options, select the option in which the dot can be placed in exactly the same way as shown in the figure (X) below. (X) (A) (B) (C) (D) (a) A (b) B (c) C (d) D 5 AFCAT Solved Paper-II 2025 81. Select the figure which satisfies the same condition of placement of the dots as figure–X. (X) (A) (B) (C) (D) (a) A (b) B (c) C (d) D 82. P and Q are brothers. P is the father of S. R is the only son of Q and is married to U. How is U related to S? (a) Sister-in-law (b) Mother-in-law (c) Sister (d) Mother 83. In the same manner that the second term is connected to the first term, pick the option that is associated with the third phrase. FNB V EMA S GPC Z : :: :? (a) EOB V (b) FOB W (c) GOB W (d) FOB V 84. In the question figure given below, two pairs of figures a regiven. Find the shape of the second pair based on the same relation as the shapes of the first pair are related to each other. ? (a) (b) (c) (d) 85. Threeofthefollowingfourwordsarealike in a certain way and one is different. Pick the odd word out. (a) Political Science (b) Biology (c) History (d) Sociology 86. Select the odd number from the given alternatives. (a) 10 (b) 20 (c) 15 (d) 30 87. In a certain code language, ‘MOBILE’ is coded as BJFZL Kand‘TABLET’is coded as QCIZXR.How will‘KINDLE’be coded in the same language? (a) BJALFI (b) BJBKFI (c) CIBKGC (d) CJBLGI 88. ‘A+ B’means ‘A is the brother of B’ ‘A– B’means ‘A is the wife of B’ ‘A× B’means ‘A is the son of B’ ‘A÷ B’means ‘A is the husband of B’ If P+Q–S+R×L÷M, then which of the following statements is correct? (a) Q is the sister of M. (b) P is S’s wife’s brother. (c) L is the father of P. (d) P is the brother of S. 89. Shilpagoestoaparkeverydayforwalking. One morning, she started walking from her home and walked 40 kmtowardsthenorth. Then she turned to the right and walked 60 km. Again, she turned right and walked 40 km. Lastly, she took a left turn and walked 30 km. How far is she from her home? (a) 140 km (b) 90 km (c) 100 km (d) 60 km 90. The water image of the given below figure is: (a) (b) (c) (d) 91. In the following figure, the triangle represents ‘football players’, the circle represents ‘kho-kho players’, and the rectangle represents ‘kabaddi players’. How many players play both kabaddi and football only? 3 9 7 5 8 12 10 13 (a) 9 (b) 26 (c) 13 (d) 19 92. Select the number from among the given options that can replace the question mark (?) in the following series. 39, 53, ?, 108, 149, 199 (a) 81 (b) 72 (c) 79 (d) 76 93. Select the figure from the given options that will replace the question mark (?) in the figure given below and complete the pattern. ? (a) (b) (c) (d) 94. What will come in the place of the question mark (?) in the following equation, if ‘+’ and‘×’are interchanged and‘–’and‘÷’are interchanged? 105 − 15 ÷ 13 + 3 × 27 = ? (a) 58 (b) –5 (c) 16 (d) 23 95. Select the option that will come next in the following figure series. S S S = = × × = × × S (a) S (b) S (c) (d) C × 96. Which figure should replace the question mark (?)if the series were to be continued? T N N A O E O T A Z A T O ? N O N A",
     "options": [
       "A N O E",
       "E A O N",
@@ -18967,7 +18967,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 84,
     "kind": "PYQ",
-    "question": "In the question figure given below, two pairsoffiguresaregiven.Findtheshapeof the second pair based on the same relation as the shapes of the first pair are related to each other. ?",
+    "question": "In the question figure given below, two pairs of figures a regiven. Find the shape of the second pair based on the same relation as the shapes of the first pair are related to each other. ?",
     "options": [
       "A",
       "B",
@@ -19015,7 +19015,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 87,
     "kind": "PYQ",
-    "question": "In a certain code language, ‘MOBILE’ is codedasBJFZLKand‘TABLET’iscoded asQCIZXR.Howwill‘KINDLE’becoded in the same language?",
+    "question": "In a certain code language, ‘MOBILE’ is coded as BJFZL Kand‘TABLET’is coded as QCIZXR.How will‘KINDLE’be coded in the same language?",
     "options": [
       "BJALFI",
       "BJBKFI",
@@ -19031,7 +19031,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 88,
     "kind": "PYQ",
-    "question": "‘A+ B’means ‘Ais the brother of B’ ‘A– B’means ‘Ais the wife of B’ ‘A× B’means ‘Ais the son of B’ ‘A÷ B’means ‘Ais the husband of B’ If P+Q–S+R×L÷M,thenwhichofthe following statements is correct?",
+    "question": "‘A+ B’means ‘A is the brother of B’ ‘A– B’means ‘A is the wife of B’ ‘A× B’means ‘A is the son of B’ ‘A÷ B’means ‘A is the husband of B’ If P+Q–S+R×L÷M, then which of the following statements is correct?",
     "options": [
       "Q is the sister of M.",
       "P is S’s wife’s brother.",
@@ -19047,7 +19047,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 89,
     "kind": "PYQ",
-    "question": "Shilpagoestoaparkeverydayforwalking. Onemorning,shestartedwalkingfromher homeandwalked40kmtowardsthenorth. Then she turned to the right and walked 60 km.Again, she turned right and walked 40 km. Lastly, she took a left turn and walked 30 km. How far is she from her home?",
+    "question": "Shilpagoestoaparkeverydayforwalking. One morning, she started walking from her home and walked 40 kmtowardsthenorth. Then she turned to the right and walked 60 km. Again, she turned right and walked 40 km. Lastly, she took a left turn and walked 30 km. How far is she from her home?",
     "options": [
       "140 km",
       "90 km",
@@ -19127,7 +19127,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 94,
     "kind": "PYQ",
-    "question": "Whatwillcomeintheplaceofthequestion mark (?) in the following equation, if ‘+’ and‘×’areinterchangedand‘–’and‘÷’are interchanged? 105 − 15 ÷ 13 + 3 × 27 = ?",
+    "question": "What will come in the place of the question mark (?) in the following equation, if ‘+’ and‘×’are interchanged and‘–’and‘÷’are interchanged? 105 − 15 ÷ 13 + 3 × 27 = ?",
     "options": [
       "58",
       "–5",
@@ -19159,7 +19159,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 96,
     "kind": "PYQ",
-    "question": "Which figure should replace the question mark(?)iftheseriesweretobecontinued? T N N A O E O T A Z A T O ? N O N A",
+    "question": "Which figure should replace the question mark (?)if the series were to be continued? T N N A O E O T A Z A T O ? N O N A",
     "options": [
       "A N O E",
       "E A O N",
@@ -19175,7 +19175,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 97,
     "kind": "PYQ",
-    "question": "Five girls, Amita, Fauzia, Gargi, Ranjita and Sucheta, are sitting in a straight line. All are facing the north direction. Sucheta sits second to the left of Gargi. Fauzia sits third to the right of Sucheta. Only one girl is sitting betweenAmita and Ranjita.Amita is notsittingatanyoftheextremeends.Which two girls are sitting at the extreme ends? 6 AFCAT Solved Papers & Practice Sets P W (a) Ranjita and Fauzia (b) Gargi and Sucheta (c) Sucheta and Fauzia (d) Ranjita and Gargi 98. Inthefollowingquestion,threestatements are given followed by two conclusions (I) and (II). You have to consider the three statementstobetrueeveniftheyseemtobe at variance from commonly known facts. You have to decide which of the given conclusions, if any, follow from the given statements. Statements: 50% windows are benches. Some benches are walls. 50% walls are bus. Conclusions: I.All bus are benches. II. At least some buses are bench is possibility. (a) Only I follows. (b) Only II follows. (c) Both I and II follow. (d) None of these follows. 99. Select the option figure in which the given figure is embedded (rotation is NOT allowed). (a) (b) (c) (d) 100. Selecttheoptionfigurethatcanreplacethe ‘?’to complete the pattern in the question figure. ?",
+    "question": "Five girls, Amita, Fauzia, Gargi, Ranjita and Sucheta, are sitting in a straight line. All are facing the north direction. Sucheta sits second to the left of Gargi. Fauzia sits third to the right of Sucheta. Only one girl is sitting between Amita and Ranjita. Amita is not sitting at any of the extreme ends. Which two girls are sitting at the extreme ends? 6 AFCAT Solved Papers & Practice Sets P W (a) Ranjita and Fauzia (b) Gargi and Sucheta (c) Sucheta and Fauzia (d) Ranjita and Gargi 98. In the following question, three statements are given followed by two conclusions (I) and (II). You have to consider the three statements to be true even if they seem to be at variance from commonly known facts. You have to decide which of the given conclusions, if any, follow from the given statements. Statements: 50% windows are benches. Some benches are walls. 50% walls are bus. Conclusions: I.All bus are benches. II. At least some buses are bench is possibility. (a) Only I follows. (b) Only II follows. (c) Both I and II follow. (d) None of these follows. 99. Select the option figure in which the given figure is embedded (rotation is NOT allowed). (a) (b) (c) (d) 100. Select the option figure that can replace the ‘?’to complete the pattern in the question figure. ?",
     "options": [
       "A",
       "B",
@@ -19191,7 +19191,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 98,
     "kind": "PYQ",
-    "question": "Inthefollowingquestion,threestatements are given followed by two conclusions (I) and (II). You have to consider the three statementstobetrueeveniftheyseemtobe at variance from commonly known facts. You have to decide which of the given conclusions, if any, follow from the given statements. Statements: 50% windows are benches. Some benches are walls. 50% walls are bus. Conclusions: I.All bus are benches. II. At least some buses are bench is possibility.",
+    "question": "In the following question, three statements are given followed by two conclusions (I) and (II). You have to consider the three statements to be true even if they seem to be at variance from commonly known facts. You have to decide which of the given conclusions, if any, follow from the given statements. Statements: 50% windows are benches. Some benches are walls. 50% walls are bus. Conclusions: I.All bus are benches. II. At least some buses are bench is possibility.",
     "options": [
       "Only I follows.",
       "Only II follows.",
@@ -19223,7 +19223,7 @@ const questionSet12: AfcatQuestion[] = [
     "source": "2025 II Shift 1",
     "number": 100,
     "kind": "PYQ",
-    "question": "Selecttheoptionfigurethatcanreplacethe ‘?’to complete the pattern in the question figure. ?",
+    "question": "Select the option figure that can replace the ‘?’to complete the pattern in the question figure. ?",
     "options": [
       "A",
       "B",
@@ -19321,7 +19321,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 6,
     "kind": "PYQ",
-    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The narrative presents an archetypal hero whose journey conforms precisely to established mythic patterns rather than deviating into idiosyncratic or experimental forms of characterisation.",
+    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The narrative presents an archetypal hero whose journey conforms precisely to established mythic patterns rather than deviating into idiosyncratic or experimental forms of character is ation.",
     "options": [
       "fortuitous",
       "anomalous",
@@ -19465,7 +19465,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 15,
     "kind": "PYQ",
-    "question": "Read the sentence carefully to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. Spot the error from the given options. The supervisor disapproved of the researcher submitting sensitive data (a)/ without proper authorisation (b)/ during the preliminary phase of the study. (c)/ no error (d)/",
+    "question": "Read the sentence carefully to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. Spot the error from the given options. The supervisor disapproved of the researcher submitting sensitive data (a)/ without proper author is ation (b)/ during the preliminary phase of the study. (c)/ no error (d)/",
     "options": [
       "c",
       "d",
@@ -19753,7 +19753,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 33,
     "kind": "PYQ",
-    "question": "Which of the following is the primary function of AILA, the AI agent introduced by IIT (Indian Institute of Technology) Delhi in 2025?",
+    "question": "Which of the following is the primary function of AIL A, the AI agent introduced by IIT (Indian Institute of Technology) Delhi in 2025?",
     "options": [
       "Carrying out scientific experiments from start to finish, much like a human scientist",
       "Automating daily class schedule, routine laboratory maintenance, and equipment handling",
@@ -19769,7 +19769,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 34,
     "kind": "PYQ",
-    "question": "With reference to Aero India, Asia’s Largest Air Show, consider the following statements. 1. Aero India is an annual air show and aviation exhibition held in Bengaluru and is organised by the Defence Exhibition Organisation under the Department of Defence Production, Ministry of Defence. 2. Aero India 2025, the 15th edition of the event, had a broad theme, “The Runway to a Billion Opportunities”. Which of the statements given above is/are correct?",
+    "question": "With reference to Aero India, Asia’s Largest Air Show, consider the following statements. 1. Aero India is an annual air show and aviation exhibition held in Bengaluru and is organised by the Defence Exhibition Organisation under the Department of Defence Production, Ministry of Defence. 2. Aero India 2025, the 15 th edition of the event, had a broad theme, “The Runway to a Billion Opportunities”. Which of the statements given above is/are correct?",
     "options": [
       "2 only",
       "Both 1 and 2",
@@ -19801,7 +19801,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 36,
     "kind": "PYQ",
-    "question": "Siliserh Lake, which has been designated as a Ramsar site and recognised as India’s 96th wetland of international importance, is located in which State?",
+    "question": "Siliserh Lake, which has been designated as a Ramsar site and recognised as India’s 96 th wetland of international importance, is located in which State?",
     "options": [
       "Rajasthan",
       "Madhya Pradesh",
@@ -19849,7 +19849,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 39,
     "kind": "PYQ",
-    "question": "The 22nd ASEAN–India Summit held in 2025 declared the year 2026 as which of the following?",
+    "question": "The 22 nd ASEAN–India Summit held in 2025 declared the year 2026 as which of the following?",
     "options": [
       "The ASEAN-India Year of Economic Collaboration",
       "The ASEAN-India Year of Digital Connectivity",
@@ -20057,7 +20057,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 52,
     "kind": "PYQ",
-    "question": "In January 2026, Bulgaria became the 21st member of the eurozone. Which of the following European Union countries have NOT adopted the euro by January 2026?",
+    "question": "In January 2026, Bulgaria became the 21 st member of the eurozone. Which of the following European Union countries have NOT adopted the euro by January 2026?",
     "options": [
       "Poland, Czech Republic, Hungary",
       "Slovenia, Slovakia, Croatia",
@@ -20089,7 +20089,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 54,
     "kind": "PYQ",
-    "question": "Select the correct option based on the given Assertion (A) and Reason (R). . Assertion (A): The 43rd Constitutional Amendment Act introduced the concept of Fundamental Duties into the Indian Constitution. Reason (R): Fundamental Duties were added to promote responsible citizenship and encourage individuals to contribute to national development.",
+    "question": "Select the correct option based on the given Assertion (A) and Reason (R). . Assertion (A): The 43 rd Constitutional Amendment Act introduced the concept of Fundamental Duties into the Indian Constitution. Reason (R): Fundamental Duties were added to promote responsible citizenship and encourage individuals to contribute to national development.",
     "options": [
       "A is false but R is true.",
       "Both A and R are true, and R is the correct explanation of A.",
@@ -20425,7 +20425,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 75,
     "kind": "PYQ",
-    "question": "A regular hexagon has the same perimeter as a square whose side is 36 m. Find the area (in m2 ) of the hexagon.",
+    "question": "A regular hexagon has the same perimeter as a square whose side is 36 m. Find the area (in m 2 ) of the hexagon.",
     "options": [
       "A",
       "B",
@@ -20457,7 +20457,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 77,
     "kind": "PYQ",
-    "question": "In a certain code language, ‘camera angle reverse settings’ is coded as ‘p6 a5 q7 y4’ and ‘methods shown before work’ is coded as ‘u3 z5 k6 q4’. What is the probable code for ‘venn diagram’?",
+    "question": "In a certain code language, ‘camera angle reverse settings’ is coded as ‘p 6 a 5 q 7 y 4’ and ‘methods shown before work’ is coded as ‘u 3 z 5 k 6 q 4’. What is the probable code for ‘venn diagram’?",
     "options": [
       "t3 b6",
       "u5 c6",
@@ -20649,7 +20649,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 89,
     "kind": "PYQ",
-    "question": "In a row of students facing north, Rahul is 22nd from the left end and Diya is 16th from the right end. If there are exactly 8 people sitting between them, what are the maximum (x) and minimum (y) possible numbers of students in the row?",
+    "question": "In a row of students facing north, Rahul is 22 nd from the left end and Diya is 16 th from the right end. If there are exactly 8 people sitting between them, what are the maximum (x) and minimum (y) possible numbers of students in the row?",
     "options": [
       "x=46, y=28",
       "x=46, y=24",
@@ -20843,7 +20843,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 1,
     "kind": "Practice",
-    "question": "Thecommanderwentroundthecampatmidnightbecausehe",
+    "question": "The commander went round the camp at midnight because he",
     "options": [
       "was too tired from the day’s battle to go to sleep",
       "wished to check if his soldiers had obeyed his order",
@@ -20891,7 +20891,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 4,
     "kind": "Practice",
-    "question": "Select the most appropriate word from the options against each number : Onefinemorning a(4) manknockedatthedoorsofthehomefor theagedrunbynuns.Hetoldthenun in chargethatashewas(5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)shewasan orphan.Thenun(8) her sayingthatshehadgotan excellenmaster.",
+    "question": "Select the most appropriate word from the options against each number : Onefinemorning a (4) man knocked at the doors of the home for the aged run by nuns. Hetoldthenun in charge that a she was (5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)she was an orphan. The nun (8) her saying that she had got an excellenmaster.",
     "options": [
       "gentle",
       "bad",
@@ -20907,7 +20907,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 5,
     "kind": "Practice",
-    "question": "Select the most appropriate word from the options against each number : Onefinemorning a(4) manknockedatthedoorsofthehomefor theagedrunbynuns.Hetoldthenun in chargethatashewas(5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)shewasan orphan.Thenun(8) her sayingthatshehadgotan excellenmaster.",
+    "question": "Select the most appropriate word from the options against each number : Onefinemorning a (4) man knocked at the doors of the home for the aged run by nuns. Hetoldthenun in charge that a she was (5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)she was an orphan. The nun (8) her saying that she had got an excellenmaster.",
     "options": [
       "moved",
       "shifted",
@@ -20923,7 +20923,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 6,
     "kind": "Practice",
-    "question": "Select the most appropriate word from the options against each number : Onefinemorning a(4) manknockedatthedoorsofthehomefor theagedrunbynuns.Hetoldthenun in chargethatashewas(5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)shewasan orphan.Thenun(8) her sayingthatshehadgotan excellenmaster.",
+    "question": "Select the most appropriate word from the options against each number : Onefinemorning a (4) man knocked at the doors of the home for the aged run by nuns. Hetoldthenun in charge that a she was (5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)she was an orphan. The nun (8) her saying that she had got an excellenmaster.",
     "options": [
       "care",
       "home",
@@ -20939,7 +20939,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 7,
     "kind": "Practice",
-    "question": "Select the most appropriate word from the options against each number : Onefinemorning a(4) manknockedatthedoorsofthehomefor theagedrunbynuns.Hetoldthenun in chargethatashewas(5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)shewasan orphan.Thenun(8) her sayingthatshehadgotan excellenmaster.",
+    "question": "Select the most appropriate word from the options against each number : Onefinemorning a (4) man knocked at the doors of the home for the aged run by nuns. Hetoldthenun in charge that a she was (5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)she was an orphan. The nun (8) her saying that she had got an excellenmaster.",
     "options": [
       "because",
       "and",
@@ -20955,7 +20955,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 8,
     "kind": "Practice",
-    "question": "Select the most appropriate word from the options against each number : Onefinemorning a(4) manknockedatthedoorsofthehomefor theagedrunbynuns.Hetoldthenun in chargethatashewas(5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)shewasan orphan.Thenun(8) her sayingthatshehadgotan excellenmaster.",
+    "question": "Select the most appropriate word from the options against each number : Onefinemorning a (4) man knocked at the doors of the home for the aged run by nuns. Hetoldthenun in charge that a she was (5) to Delhi, he wanted to leave his servant-maid to the (6) of the nuns. He assured the nun of sending some money every month (7)she was an orphan. The nun (8) her saying that she had got an excellenmaster.",
     "options": [
       "loved",
       "praised",
@@ -21019,7 +21019,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 12,
     "kind": "Practice",
-    "question": "Gregarious (a) Sociable (b) Societal (c) Unsociable (d) Solitary INSTRUCTIONS 1. This practicesetcomprises four sections. SectionA :VerbalAbilityin English; Section B : NumericalAbility; SectionC : Reasoning and MilitaryAptitude; SectionD :GeneralAwareness. 2. Theset will consist of100 questions and each questions will beof3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. Thereisone-thirdnegative markingin theset. Ti Time:2hrs. Max. Marks: 300 Practice Set 1 Practice Set - 1 13. Pragmatic",
+    "question": "Gregarious (a) Sociable (b) Societal (c) Unsociable (d) Solitary INSTRUCTIONS 1. This practicesetcomprises four sections. Section A : Verbal Ability in English; Section B : Numerical Ability; Section C : Reasoning and Military Aptitude; Section D : General Awareness. 2. The set will consist of 100 questions and each questions will be of 3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. The reis one-third negative marking in the set. Ti Time:2 hrs. Max. Marks: 300 Practice Set 1 Practice Set - 1 13. Pragmatic",
     "options": [
       "Indefinite",
       "Vague",
@@ -21131,7 +21131,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 19,
     "kind": "Practice",
-    "question": "Inthe followingquestions,aword has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
+    "question": "In the following questions, a word has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
     "options": [
       "Dysentary",
       "Dysantery",
@@ -21147,7 +21147,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 20,
     "kind": "Practice",
-    "question": "Inthe followingquestions,aword has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
+    "question": "In the following questions, a word has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
     "options": [
       "Rejevanation",
       "Rejuvenation",
@@ -21163,7 +21163,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 21,
     "kind": "Practice",
-    "question": "Inthe followingquestions,aword has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
+    "question": "In the following questions, a word has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
     "options": [
       "accomodate",
       "acommodate",
@@ -21179,7 +21179,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 22,
     "kind": "Practice",
-    "question": "Inthe followingquestions,aword has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
+    "question": "In the following questions, a word has been spelt in four different ways, one of which is correct. Choose the correctly spelt word.",
     "options": [
       "vegeterian",
       "vegetarian",
@@ -21243,7 +21243,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 26,
     "kind": "Practice",
-    "question": "465 coinsconsists of1 rupee, 50 paiseand 25 paise coins. Theirvaluesareintheratio5:3:1.Thenumberofeachtype of coins respectively is",
+    "question": "465 coins consists of 1 rupee, 50 paiseand 25 paise coins. Their values a rein the ratio 5:3:1.The number of each type of coins respectively is",
     "options": [
       "155,186,124",
       "154,187,124",
@@ -21259,7 +21259,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 27,
     "kind": "Practice",
-    "question": "A car covers four successive 6 km stretches at speeds of 25kmph, 50kmph,75kmph and150kmph respectively.Its average speed over this distance is",
+    "question": "A car covers four successive 6 km stretches at speeds of 25 kmph, 50 kmph,75 kmph and 150 kmph respectively. Its average speed over this distance is",
     "options": [
       "25kmph",
       "50kmph",
@@ -21275,7 +21275,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 28,
     "kind": "Practice",
-    "question": "Kabirbuysanarticlewith25%discountonitsmarkedprice. Hemakes aprofit of10%bysellingit at `660.Themarked priceis",
+    "question": "Kabirbuysanarticlewith 25% discount on its marked price. Hemakes a profit of 10% by selling it at `660.The marked price is",
     "options": [
       "`600",
       "`685",
@@ -21291,7 +21291,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 29,
     "kind": "Practice",
-    "question": "In a class of 250 students, 75.8% took French and 49.4% tookLatin.HowmanystudentstookbothFrenchandLatin?",
+    "question": "In a class of 250 students, 75.8% took French and 49.4% took Latin. How many students took both Frenchand Latin?",
     "options": [
       "189.0",
       "123.0",
@@ -21307,7 +21307,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 30,
     "kind": "Practice",
-    "question": "Ais3 timesmoreefficientthan B.Hence, hetakes 60days less in painting a room. In how many days, work will be completed, ifAand Bboth work together ?",
+    "question": "A is 3 times more efficient than B.Hence, he takes 60 days less in painting a room. In how many days, work will be completed, if A and Bboth work together ?",
     "options": [
       "30 days",
       "45 days",
@@ -21323,7 +21323,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 31,
     "kind": "Practice",
-    "question": "Inafamily, acouplehasa son anddaughter.Theageofthe father is threetimes that ofhis daughter andtheageofthe son ishalfofhis mother.Thewifeis nineyears younger to her husband and the brother is seven years older than his sister. What is the age ofthe mother ?",
+    "question": "In a family, a couple has a son and daughter. The age of the father is three times that of his daughter and the age of the son is half of his mother. The wife is nineyears younger to her husband and the brother is seven years older than his sister. What is the age of the mother ?",
     "options": [
       "40 years",
       "45 years",
@@ -21339,7 +21339,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 32,
     "kind": "Practice",
-    "question": "ThemonthlyincomeofKomal andAsha arein the ratioof 4:3.Theirmonthlyexpensesareintheratioof3:2.However, both save ` 600 per month. What is their total monthly income?",
+    "question": "The monthly income of Komal and Ash a a rein the ratio of 4:3.Their monthly expenses a rein the ratio of 3:2.However, both save ` 600 per month. What is their total monthly income?",
     "options": [
       "`8,400",
       "`5,600",
@@ -21355,7 +21355,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 33,
     "kind": "Practice",
-    "question": "Aworker reacheshisfactory3minuteslateifhisspeedfrom his housetothefactoryis 5km/hr Ifhewalks ata speed of 6 km/hr, then he reaches the factory 7 minutes early. The distance of the factoryfrom his house is",
+    "question": "A worker reaches his factory 3 minutes late if his speed from his house to the factory is 5 km/hr If he walks at a speed of 6 km/hr, then he reaches the factory 7 minutes early. The distance of the factory from his house is",
     "options": [
       "4km",
       "5km",
@@ -21371,7 +21371,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 34,
     "kind": "Practice",
-    "question": "One local and another express train were proceeding in the same direction on parallel tracks at 29 km/hour and 65 km/hour respectively. The driver of the former noticed that it took exactly16secondsfor thefaster train to passby him. What is the length ofthefaster train ?",
+    "question": "One local and another express train were proceeding in the same direction on parallel tracks at 29 km/hour and 65 km/hour respectively. The driver of the former noticed that it took exactly 16 seconds for the faster train to pass by him. What is the length of the faster train ?",
     "options": [
       "60m",
       "120m",
@@ -21387,7 +21387,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 35,
     "kind": "Practice",
-    "question": "Agardener increased theareaofhis rectangular garden by increasing its length by 40% and decreasing its width by 20%. Theareaofthenewgarden",
+    "question": "A gardener increased the area of his rectangular garden by increasing its length by 40% and decreasing its width by 20%. The area of the new garden",
     "options": [
       "has increased by20%.",
       "has increased by12%.",
@@ -21403,7 +21403,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 36,
     "kind": "Practice",
-    "question": "TherearetwocandidatesBhikuandMhatreforanelection. Bhiku gets 65 % of the total valid votes. If the total votes were6,000, whatisthenumber ofvalidvotesthat theother candidate Mhatre gets if 25 % of the total votes were declared invalid ?",
+    "question": "There are two candidates Bhikuand Mhatreforanelection. Bhiku gets 65 % of the total valid votes. If the total votes were 6,000, what is the number of valid votes that the other candidate Mhatre gets if 25 % of the total votes were declared invalid ?",
     "options": [
       "1575",
       "1625",
@@ -21419,7 +21419,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 37,
     "kind": "Practice",
-    "question": "Asumof`5,000lent onsimpleinterestamounts to `5,700 in two years. If the rate of interest is increased by four percentage,then whatwouldthesumamounttoin thesame period ?",
+    "question": "A sum of`5,000 lent on simple interest amounts to `5,700 in two years. If the rate of interest is increased by four percentage, then what would the sum amount to in the same period ?",
     "options": [
       "`5,980",
       "`6,100",
@@ -21435,7 +21435,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 38,
     "kind": "Practice",
-    "question": "Mira’s expenditure and savings are in the ratio 3 : 2. Her income increases by 10%. Her expenditure also increases by12%. Byhowmuch % doher savings increase ?",
+    "question": "Mira’s expenditure and savings are in the ratio 3 : 2. Her income increases by 10%. Her expenditure also increases by 12%. Byhowmuch % doher savings increase ?",
     "options": [
       "7%",
       "9%",
@@ -21451,7 +21451,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 39,
     "kind": "Practice",
-    "question": "The difference between the simple interest and the compoundinterestcompoundedannuallyattherateof12% perannum on Rs5000for twoyearswillbe:",
+    "question": "The difference between the simple interest and the compound interest compounded annually at the rate of 12% perannum on Rs 5000 for two years will be:",
     "options": [
       "`47.50",
       "`63",
@@ -21467,7 +21467,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 40,
     "kind": "Practice",
-    "question": "A pipe can fill a cistern in 6 hours. Due to a leak in its bottom,itisfilledin7hours.Whenthecisternisfull,in how much timewill it beemptied bytheleak ?",
+    "question": "A pipe can fill a cistern in 6 hours. Due to a leak in its bottom, itis filled in 7 hours. When the cistern is full, in how much time will it be emptied by the leak ?",
     "options": [
       "42hours",
       "40hours",
@@ -21483,7 +21483,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 41,
     "kind": "Practice",
-    "question": "A man in a train notices that he can count 21 telephone postsinoneminute.Iftheyareknowntobe50metresapart, then at what speed isthetrain travelling ?",
+    "question": "A man in a train notices that he can count 21 telephone posts in one minute. If the yare known to be 50 metres apart, then at what speed is the train travelling ?",
     "options": [
       "45km/h",
       "60km/h",
@@ -21499,7 +21499,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 42,
     "kind": "Practice",
-    "question": "AandBruna5kmraceonaroundcourseof400m. Iftheir speeds bein theratio5 : 4, howoften does thewinner pass the other?",
+    "question": "A and Bruna 5 kmraceonaroundcourseof 400 m. If their speeds be in the ratio 5 : 4, how often does the winner pass the other?",
     "options": [
       "1 4 2 times",
       "3 2 4 times",
@@ -21515,7 +21515,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 43,
     "kind": "Practice",
-    "question": "Whichofthefollowingpairoffractionsaddsuptoanumber greaterthan 5?",
+    "question": "Which of the following pair of fractions add sup to a number greater than 5?",
     "options": [
       "6 11 , 5 13",
       "3 8 , 4 11",
@@ -21531,7 +21531,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 44,
     "kind": "Practice",
-    "question": "If the fractions 7 5 , 11 8 , 3 2 , 13 9 are arranged in ascending order, then thecorrect sequence is :",
+    "question": "If the fractions 7 5 , 11 8 , 3 2 , 13 9 are arranged in ascending order, then the correct sequence is :",
     "options": [
       "7 5 , 11 8 , 3 2 , 13 9",
       "11 8 , 7 5 , 13 9 , 3 2",
@@ -21547,7 +21547,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 45,
     "kind": "Practice",
-    "question": "Acistern hasthreepipes,A, BandC.ThepipesAandBcan fillitin4and5hoursrespectivelyandpipeCcanemptyitin 2 hours. If the pipes are opened in an order at 1, 2 and 3 A.M., when will thecistern beempty?",
+    "question": "A cistern has three pipes, A, Band C.The pipes A and Bcan fill it in 4 and 5 hours respectively and pipe Ccanemptyitin 2 hours. If the pipes are opened in an order at 1, 2 and 3 A.M., when will the cistern be empty?",
     "options": [
       "3P.M.",
       "7P.M.",
@@ -21563,7 +21563,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 46,
     "kind": "Practice",
-    "question": "Identify the diagram that best represents the relationship among the classes given below : Liquids,Milk, Riverwater",
+    "question": "Identify the diagram that best represents the relationship among the classes given below : Liquids, Milk, Riverwater",
     "options": [
       "A",
       "B",
@@ -21579,7 +21579,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 47,
     "kind": "Practice",
-    "question": "Identify the diagram that best represents the relationship amongmilk,goat, cow,hen? Answer figures : (a) (b) (c) (d) Practice Set - 1 48. Identify the figure which best represents the relationship amongTree, Plant, and House. Answer figures : (a) (b) (c) (d) 49. Identifythediagramwhichrepresenttherelationshipamong thefollowing:- Capsules,Antibiotics,Injection. (a) (b) (c) (d) 50. Identifythe diagramwhich representsthe best relationship amongathletes, football players andcricket-players.",
+    "question": "Identify the diagram that best represents the relationship among milk, goat, cow, hen? Answer figures : (a) (b) (c) (d) Practice Set - 1 48. Identify the figure which best represents the relationship among Tree, Plant, and House. Answer figures : (a) (b) (c) (d) 49. Identifythediagramwhichrepresenttherelationshipamong the following:- Capsules, Antibiotics, Injection. (a) (b) (c) (d) 50. Identifythe diagram which represents the best relationship amongathletes, football players and cricket-players.",
     "options": [
       "A",
       "B",
@@ -21595,7 +21595,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 48,
     "kind": "Practice",
-    "question": "Identify the figure which best represents the relationship amongTree, Plant, and House. Answer figures :",
+    "question": "Identify the figure which best represents the relationship among Tree, Plant, and House. Answer figures :",
     "options": [
       "A",
       "B",
@@ -21611,7 +21611,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 49,
     "kind": "Practice",
-    "question": "Identifythediagramwhichrepresenttherelationshipamong thefollowing:- Capsules,Antibiotics,Injection.",
+    "question": "Identifythediagramwhichrepresenttherelationshipamong the following:- Capsules, Antibiotics, Injection.",
     "options": [
       "A",
       "B",
@@ -21627,7 +21627,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 50,
     "kind": "Practice",
-    "question": "Identifythe diagramwhich representsthe best relationship amongathletes, football players andcricket-players.",
+    "question": "Identifythe diagram which represents the best relationship amongathletes, football players and cricket-players.",
     "options": [
       "A",
       "B",
@@ -21643,7 +21643,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 51,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions, four words have been given out of which four are alike in some manner,while thefourthoneisdifferent.Choosethe wordwhich isdifferent fromthe rest.",
+    "question": "In each of the following questions, four words have been given out of which four are alike in some manner, while the fourth one is different. Choose the word which is different from the rest.",
     "options": [
       "Pear",
       "Apple",
@@ -21659,7 +21659,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 52,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions, four words have been given out of which four are alike in some manner,while thefourthoneisdifferent.Choosethe wordwhich isdifferent fromthe rest.",
+    "question": "In each of the following questions, four words have been given out of which four are alike in some manner, while the fourth one is different. Choose the word which is different from the rest.",
     "options": [
       "Chameleon",
       "Crocodile",
@@ -21675,7 +21675,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 53,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions, four words have been given out of which four are alike in some manner,while thefourthoneisdifferent.Choosethe wordwhich isdifferent fromthe rest.",
+    "question": "In each of the following questions, four words have been given out of which four are alike in some manner, while the fourth one is different. Choose the word which is different from the rest.",
     "options": [
       "Cumin",
       "Groundnut",
@@ -21691,7 +21691,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 54,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions, four words have been given out of which four are alike in some manner,while thefourthoneisdifferent.Choosethe wordwhich isdifferent fromthe rest.",
+    "question": "In each of the following questions, four words have been given out of which four are alike in some manner, while the fourth one is different. Choose the word which is different from the rest.",
     "options": [
       "Sleet",
       "Mist",
@@ -21707,7 +21707,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 55,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions, four words have been given out of which four are alike in some manner,while thefourthoneisdifferent.Choosethe wordwhich isdifferent fromthe rest.",
+    "question": "In each of the following questions, four words have been given out of which four are alike in some manner, while the fourth one is different. Choose the word which is different from the rest.",
     "options": [
       "Zinc",
       "Iron",
@@ -21755,7 +21755,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 58,
     "kind": "Practice",
-    "question": "Cassock:Priest::?:Graduate",
+    "question": "Cassock: Priest::?: Graduate",
     "options": [
       "Cap",
       "Tie",
@@ -21771,7 +21771,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 59,
     "kind": "Practice",
-    "question": "Ornithologist:Bird::Archealogist :?",
+    "question": "Ornithologist: Bird:: Arc he a log ist :?",
     "options": [
       "Islands",
       "Mediators",
@@ -21787,7 +21787,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 60,
     "kind": "Practice",
-    "question": "Cloth :Mill::Newspaper :?",
+    "question": "Cloth : Mill:: Newspaper :?",
     "options": [
       "Editor",
       "Reader",
@@ -21803,7 +21803,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 61,
     "kind": "Practice",
-    "question": "Which oneof thefollowingisalways in 'Sentiment'?",
+    "question": "Which one of the following is always in 'Sentiment'?",
     "options": [
       "Cruelty",
       "Insight",
@@ -21851,7 +21851,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 64,
     "kind": "Practice",
-    "question": "Ifwearegoing earlyin themorning towardsthesouth the sun will bevisibleat our left:",
+    "question": "If we are going early in the morning towards the south the sun will be visible at our left:",
     "options": [
       "Always",
       "Never",
@@ -21979,7 +21979,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 72,
     "kind": "Practice",
-    "question": "Inthefollowingquestionsthereis some relationship between the two figure on the left of (::) the same relationship exists between the two terms on the right, of which one is missing. Find the missing one from the given alternative.",
+    "question": "In the following questions the reis some relationship between the two figure on the left of (::) the same relationship exists between the two terms on the right, of which one is missing. Find the missing one from the given alternative.",
     "options": [
       "A",
       "B",
@@ -22027,7 +22027,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 75,
     "kind": "Practice",
-    "question": "Ineachofthefollowingquestions four figures are given. One of these figures does not fit with the rest of the figures. Find out that correct serial number.",
+    "question": "In each of the following questions four figures are given. One of these figures does not fit with the rest of the figures. Find out that correct serial number.",
     "options": [
       "A",
       "B",
@@ -22059,7 +22059,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 77,
     "kind": "Practice",
-    "question": "(1) (2) (3) (4) (a) (b) (c) (d) Practice Set - 1 78. (1) (2) (3) (4) (a) (b) (c) (d) 79. (a) (b) (c) (d) 80. ? (a) (b) (c) (d) SECTION-D : GENERAL AWARENESS 81. Under whichArticle oftheConstitution can an individual movetotheSupremeCourtdirectlyin caseofanyviolation ofFundamental Rights? (a) Article31 (b) Article32 (c) Article28 (d) Article29 82. TheDandi MarchofGandhi-isan exampleof (a) Non-Coopefation (b) DirectAction (c) Boycott (d) CivilDisobedience 83. Which one of the following inscriptions relate to the Chalukyaking,Pulakesin II? (a) Nasik (b) Maski (c) Hathigumpha (d) Aihole 84. Thefiltration unit ofkidneyis (a) yellowfiber (b) axon (c) nephron (d) neuron 85. Yeast is an important sourceof (a) protein (b) vitaminB (c) invertase (d) vitaminC 86. Thelongest river ofpeninsular India is (a) Godavari (b) Krishna (c) Kaveri (d) Narmada 87. Minorities Rights Dayis observed in India on (a) 18th December (b) 23rd December (c) 5th September (d) 1st December 88. \"Sattriya Nritya” recognised as a classical dance form of IndiabytheSangeetNatakAkademionlyin2000,originated from (a) Tripura (b) Assam (c) Karnataka (d) Gujarat 89. Which oneof thefollowingNational Park/Sanctuaryisnot in Rajasthan ? (a) SariskaNationalPark (b) SambarWildlifeSanctuary (c) RajajiNationalPark (d) RhanthamboreNationalPark 90. Which ofthe followingisassociatedwith Panchayati Raj? (a) NanavatiCommission (b) BalwantRaiMehtaCommittee (c) LibrahanCommission (d) ShahCommission 91. ‘PehliUdaan’ isa namegiven to (a) LaunchingofAir AsiainIndia (b) SBI'sSavingsAccount Schemefor children (c) ProposedBulletTrain inIndia (d) Satellitesent toMars 92. Jean Tirole has won Nobel Prize in which of the below category? (a) Literature (b) Physics (c) Chemistry (d) Economics 93. What does ‘Ozone Layer’ absorb? (a) g-rays (b) Infraredrays (c) Ultravioletrays (d) X-rays 94. Whoamong thefollowingisthe author of\"Thescatter here is too great\"? (a) KedarnathSingh (b) BilalTanweer (c) DeeptiKapoor (d) Mahesh Rao 95. The Pilotlesstarget aircraft, fabricated at theAeronautical DevelopmentEstablishment, Bengaluru,is:",
+    "question": "(1) (2) (3) (4) (a) (b) (c) (d) Practice Set - 1 78. (1) (2) (3) (4) (a) (b) (c) (d) 79. (a) (b) (c) (d) 80. ? (a) (b) (c) (d) SECTION-D : GENERAL AWARENESS 81. Under which Article of the Constitution can an individual move to the Supreme Courtdirectlyin case of any violation of Fundamental Rights? (a) Article 31 (b) Article 32 (c) Article 28 (d) Article 29 82. The Dandi Marchof Gandhi-is an example of (a) Non-Coopefation (b) Direct Action (c) Boycott (d) Civil Disobedience 83. Which one of the following inscriptions relate to the Chalukyaking, Pulakesin II? (a) Nasik (b) Maski (c) Hathigumpha (d) Aihole 84. The filtration unit of kidney is (a) yellowfiber (b) axon (c) nephron (d) neuron 85. Yeast is an important source of (a) protein (b) vitamin B (c) invertase (d) vitamin C 86. The longest river of peninsular India is (a) Godavari (b) Krishna (c) Kaveri (d) Narmada 87. Minorities Rights Dayis observed in India on (a) 18 th December (b) 23 rd December (c) 5 th September (d) 1 st December 88. \"Sattriya Nritya” recognised as a classical dance form of Indiabythe Sangeet Natak Aka demi only in 2000, originated from (a) Tripura (b) Assam (c) Karnataka (d) Gujarat 89. Which one of the following National Park/Sanctuaryisnot in Rajasthan ? (a) Sariska National Park (b) Sambar Wildlife Sanctuary (c) Rajaji National Park (d) Rhanthambore National Park 90. Which of the following is associated with Panchayati Raj? (a) Nanavati Commission (b) Balwant Rai Mehta Committee (c) Librahan Commission (d) Shah Commission 91. ‘Pehli Udaan’ is a name given to (a) Launchingof Air Asiain India (b) SBI's Savings Account Schemefor children (c) Proposed Bullet Train in India (d) Satellitesent to Mars 92. Jean Tirole has won Nobel Prize in which of the below category? (a) Literature (b) Physics (c) Chemistry (d) Economics 93. What does ‘Ozone Layer’ absorb? (a) g-rays (b) Infraredrays (c) Ultravioletrays (d) X-rays 94. Who among the following is the author of\"The scatter here is too great\"? (a) Kedarnath Singh (b) Bilal Tanweer (c) Deepti Kapoor (d) Mahesh Rao 95. The Pilotlesstarget aircraft, fabricated at the Aeronautical Development Establishment, Bengaluru, is:",
     "options": [
       "Lakshya",
       "Cheetah",
@@ -22091,7 +22091,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 79,
     "kind": "Practice",
-    "question": "Ineachofthequestions,thereis a big figure at the top having a vacant chamber. Identify one figure from the given choices which will fit into the vacant chamber.",
+    "question": "In each of the questions, the reis a big figure at the top having a vacant chamber. Identify one figure from the given choices which will fit into the vacant chamber.",
     "options": [
       "A",
       "B",
@@ -22123,7 +22123,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 81,
     "kind": "Practice",
-    "question": "Under whichArticle oftheConstitution can an individual movetotheSupremeCourtdirectlyin caseofanyviolation ofFundamental Rights?",
+    "question": "Under which Article of the Constitution can an individual move to the Supreme Courtdirectlyin case of any violation of Fundamental Rights?",
     "options": [
       "Article31",
       "Article32",
@@ -22139,7 +22139,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 82,
     "kind": "Practice",
-    "question": "TheDandi MarchofGandhi-isan exampleof",
+    "question": "The Dandi Marchof Gandhi-is an example of",
     "options": [
       "Non-Coopefation",
       "DirectAction",
@@ -22155,7 +22155,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 83,
     "kind": "Practice",
-    "question": "Which one of the following inscriptions relate to the Chalukyaking,Pulakesin II?",
+    "question": "Which one of the following inscriptions relate to the Chalukyaking, Pulakesin II?",
     "options": [
       "Nasik",
       "Maski",
@@ -22171,7 +22171,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 84,
     "kind": "Practice",
-    "question": "Thefiltration unit ofkidneyis",
+    "question": "The filtration unit of kidney is",
     "options": [
       "yellowfiber",
       "axon",
@@ -22187,7 +22187,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 85,
     "kind": "Practice",
-    "question": "Yeast is an important sourceof",
+    "question": "Yeast is an important source of",
     "options": [
       "protein",
       "vitaminB",
@@ -22203,7 +22203,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 86,
     "kind": "Practice",
-    "question": "Thelongest river ofpeninsular India is",
+    "question": "The longest river of peninsular India is",
     "options": [
       "Godavari",
       "Krishna",
@@ -22235,7 +22235,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 88,
     "kind": "Practice",
-    "question": "\"Sattriya Nritya” recognised as a classical dance form of IndiabytheSangeetNatakAkademionlyin2000,originated from",
+    "question": "\"Sattriya Nritya” recognised as a classical dance form of Indiabythe Sangeet Natak Aka demi only in 2000, originated from",
     "options": [
       "Tripura",
       "Assam",
@@ -22251,7 +22251,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 89,
     "kind": "Practice",
-    "question": "Which oneof thefollowingNational Park/Sanctuaryisnot in Rajasthan ?",
+    "question": "Which one of the following National Park/Sanctuaryisnot in Rajasthan ?",
     "options": [
       "SariskaNationalPark",
       "SambarWildlifeSanctuary",
@@ -22267,7 +22267,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 90,
     "kind": "Practice",
-    "question": "Which ofthe followingisassociatedwith Panchayati Raj?",
+    "question": "Which of the following is associated with Panchayati Raj?",
     "options": [
       "NanavatiCommission",
       "BalwantRaiMehtaCommittee",
@@ -22283,7 +22283,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 91,
     "kind": "Practice",
-    "question": "‘PehliUdaan’ isa namegiven to",
+    "question": "‘Pehli Udaan’ is a name given to",
     "options": [
       "LaunchingofAir AsiainIndia",
       "SBI'sSavingsAccount Schemefor children",
@@ -22331,7 +22331,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 94,
     "kind": "Practice",
-    "question": "Whoamong thefollowingisthe author of\"Thescatter here is too great\"?",
+    "question": "Who among the following is the author of\"The scatter here is too great\"?",
     "options": [
       "KedarnathSingh",
       "BilalTanweer",
@@ -22347,7 +22347,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 95,
     "kind": "Practice",
-    "question": "The Pilotlesstarget aircraft, fabricated at theAeronautical DevelopmentEstablishment, Bengaluru,is: (a) Lakshya (b) Cheetah (c) Nishant (d) Arjun Practice Set - 1 96. Whichofthefollowingstatementsaretrueabouttheimpact ofAlexander’sinvasion ofIndia? (a) Alexander destroyed the power of petty states in the north (b) The invasion opened up four distinct routes by land and sea (c) Greek settlements such as Buoukephala on the Indus were established (d) His invasion helps as to build Indian chronology for subsequent events on a definite basis. 97. TheBlueRevolution isrelated with (a) Fish production (b) Foodgrain production (c) Oilseed production (d) Milkproduction 98. Which one of the following is not a line of demarcation between two countries ? (a) DurandLine (b) MacMahon Line (c) PlimsollLine (d) MaginotLine 99. Who among the following first propounded the idea of BasicEducation? (a) JawaharLalNehru (b) RajaRamMohanRoy (c) MahatmaGandhi (d) DayanandSaraswati 100. WhichofthefollowingCountrieswill thehostfor the2020 OlympicGames?",
+    "question": "The Pilotlesstarget aircraft, fabricated at the Aeronautical Development Establishment, Bengaluru, is: (a) Lakshya (b) Cheetah (c) Nishant (d) Arjun Practice Set - 1 96. Which of the following statements are true about the impact of Alexander’sinvasion of India? (a) Alexander destroyed the power of petty states in the north (b) The invasion opened up four distinct routes by land and sea (c) Greek settlements such as Buoukephala on the Ind us were established (d) His invasion helps as to build Indian chronology for subsequent events on a definite basis. 97. The Blue Revolution is related with (a) Fish production (b) Foodgrain production (c) Oilseed production (d) Milkproduction 98. Which one of the following is not a line of demarcation between two countries ? (a) Durand Line (b) Mac Mahon Line (c) Plimsoll Line (d) Maginot Line 99. Who among the following first propounded the idea of Basic Education? (a) Jawahar Lal Nehru (b) Raja Ram Mohan Roy (c) Mahatma Gandhi (d) Dayanand Saraswati 100. Which of the following Countrieswill the host for the 2020 Olympic Games?",
     "options": [
       "SouthAfrica",
       "Netherlands",
@@ -22363,7 +22363,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 96,
     "kind": "Practice",
-    "question": "Whichofthefollowingstatementsaretrueabouttheimpact ofAlexander’sinvasion ofIndia?",
+    "question": "Which of the following statements are true about the impact of Alexander’sinvasion of India?",
     "options": [
       "Alexander destroyed the power of petty states in the north",
       "The invasion opened up four distinct routes by land and sea",
@@ -22379,7 +22379,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 97,
     "kind": "Practice",
-    "question": "TheBlueRevolution isrelated with",
+    "question": "The Blue Revolution is related with",
     "options": [
       "Fish production",
       "Foodgrain production",
@@ -22411,7 +22411,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 99,
     "kind": "Practice",
-    "question": "Who among the following first propounded the idea of BasicEducation?",
+    "question": "Who among the following first propounded the idea of Basic Education?",
     "options": [
       "JawaharLalNehru",
       "RajaRamMohanRoy",
@@ -22427,7 +22427,7 @@ const questionSet14: AfcatQuestion[] = [
     "source": "Practice Set 1",
     "number": 100,
     "kind": "Practice",
-    "question": "WhichofthefollowingCountrieswill thehostfor the2020 OlympicGames?",
+    "question": "Which of the following Countrieswill the host for the 2020 Olympic Games?",
     "options": [
       "SouthAfrica",
       "Netherlands",
@@ -22621,7 +22621,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 12,
     "kind": "Practice",
-    "question": "Anyonecanfreehimselffromtheclutchesofdifficulties,ifhe",
+    "question": "Anyone can free himself from the clutches of difficulties, if he",
     "options": [
       "eliminatesnarrowoutlook",
       "fulfilshisresponsibilities",
@@ -22637,7 +22637,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 13,
     "kind": "Practice",
-    "question": "WhathasfreedomundeniablyofferedtothecitizensofIndia? (a) New opportunities (b) New outlook (c) Newresponsibilities (d) New values INSTRUCTIONS 1. This practicesetcomprises four sections. SectionA : VerbalAbilityin English; SectionB : NumericalAbility; SectionC : Reasoning and MilitaryAptitude; SectionD :GeneralAwareness. 2. Theset will consist of100 questions and each questions will beof3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. Thereisone-thirdnegative markingin theset. Ti Time:2hrs. Max. Marks: 300 Practice Set 2 Practice Set - 2 14. One thing needs to bestressed more than anything else in this newset-up. It is that people should (a) discard narrowness of outlook (b) discipline themselves suitably (c) worktotheir fullcapacity (d) substitute old values with new ones 15. Work should be the motto ofour citizens. (a) Resourceful (b) Incessant (c) Productive (d) Ingenious 16. Nothing else can give us joy except",
+    "question": "What has freedom undeniably offered to the citizens of India? (a) New opportunities (b) New outlook (c) Newresponsibilities (d) New values INSTRUCTIONS 1. This practicesetcomprises four sections. Section A : Verbal Ability in English; Section B : Numerical Ability; Section C : Reasoning and Military Aptitude; Section D : General Awareness. 2. The set will consist of 100 questions and each questions will be of 3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. The reis one-third negative marking in the set. Ti Time:2 hrs. Max. Marks: 300 Practice Set 2 Practice Set - 2 14. One thing needs to be stressed more than anything else in this new set-up. It is that people should (a) discard narrowness of outlook (b) discipline themselves suitably (c) work to their full capacity (d) substitute old values with new ones 15. Work should be the motto of our citizens. (a) Resourceful (b) Incessant (c) Productive (d) Ingenious 16. Nothing else can give us joy except",
     "options": [
       "service",
       "idleness",
@@ -22653,7 +22653,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 14,
     "kind": "Practice",
-    "question": "One thing needs to bestressed more than anything else in this newset-up. It is that people should",
+    "question": "One thing needs to be stressed more than anything else in this new set-up. It is that people should",
     "options": [
       "discard narrowness of outlook",
       "discipline themselves suitably",
@@ -22669,7 +22669,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 15,
     "kind": "Practice",
-    "question": "Work should be the motto ofour citizens.",
+    "question": "Work should be the motto of our citizens.",
     "options": [
       "Resourceful",
       "Incessant",
@@ -22717,7 +22717,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 18,
     "kind": "Practice",
-    "question": "Tocrywolf.",
+    "question": "To cry wolf.",
     "options": [
       "Tolisten eagerly",
       "Togivefalsealarm",
@@ -22749,7 +22749,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 20,
     "kind": "Practice",
-    "question": "Tohavean axetogrind.",
+    "question": "To have an axe to grind.",
     "options": [
       "a private end to serve",
       "to fail to arouse interest",
@@ -22765,7 +22765,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 21,
     "kind": "Practice",
-    "question": "Todrivehome.",
+    "question": "To drive home.",
     "options": [
       "To find one’s root",
       "To return to place of rest",
@@ -22781,7 +22781,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 22,
     "kind": "Practice",
-    "question": "In the following questions four wordsare given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackeningtheappropriate rectangle [ ].",
+    "question": "In the following questions four words are given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackening the appropriate rectangle [ ].",
     "options": [
       "garulous",
       "garrulous",
@@ -22797,7 +22797,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 23,
     "kind": "Practice",
-    "question": "In the following questions four wordsare given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackeningtheappropriate rectangle [ ].",
+    "question": "In the following questions four words are given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackening the appropriate rectangle [ ].",
     "options": [
       "marquee",
       "markue",
@@ -22813,7 +22813,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 24,
     "kind": "Practice",
-    "question": "In the following questions four wordsare given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackeningtheappropriate rectangle [ ].",
+    "question": "In the following questions four words are given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackening the appropriate rectangle [ ].",
     "options": [
       "puissant",
       "puiscant",
@@ -22829,7 +22829,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 25,
     "kind": "Practice",
-    "question": "In the following questions four wordsare given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackeningtheappropriate rectangle [ ].",
+    "question": "In the following questions four words are given in each question, out of which only one word is correctly spelt. Find the correctly spelt word and indicate it in the Answer-Sheet by blackening the appropriate rectangle [ ].",
     "options": [
       "disconncerting",
       "disconserting",
@@ -22845,7 +22845,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 26,
     "kind": "Practice",
-    "question": "Divide50 intotwopartssothatthesum oftheir reciprocals is1/12.",
+    "question": "Divide 50 into two parts sot hat the sum of their reciprocals is 1/12.",
     "options": [
       "28,22",
       "35,15",
@@ -22861,7 +22861,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 27,
     "kind": "Practice",
-    "question": "Rakesh got 273 marks in an examination and scored 5% more than the pass %. If Lokesh got 312 marks, then by what % abovethepass mark did he pass theexamination?",
+    "question": "Rakesh got 273 marks in an examination and scored 5% more than the pass %. If Lokesh got 312 marks, then by what % above the pass mark did he pass the examination?",
     "options": [
       "20%",
       "27%",
@@ -22877,7 +22877,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 28,
     "kind": "Practice",
-    "question": "Aman sold anarticleat a lossof 20%.Ifhesells thearticle for `12more, hewouldhavegained10%. Thecostpriceof thearticleis",
+    "question": "A man sold an article at a loss of 20%.If he sells the article for `12 more, he would have gained 10%. The cost price of the article is",
     "options": [
       "`60",
       "`40",
@@ -22893,7 +22893,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 29,
     "kind": "Practice",
-    "question": "Whatistheleastfractionwhich,whenaddedtoorsubtracted from 29 15 12 16 + ,willmaketheresult awholenumber?",
+    "question": "What is the least fraction which, when added to or subtracted from 29 15 12 16 + , will make the result a whole number?",
     "options": [
       "38 21",
       "38 31",
@@ -22909,7 +22909,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 30,
     "kind": "Practice",
-    "question": "Among the goods purchased by a trader, two-fifth were soldat20%loss, andthereamaining weresoldat a profit.If onthewhole10%profitismade, whatper centofprofitdid thetrader makeon theremaining goods?",
+    "question": "Among the goods purchased by a trader, two-fifth were sold at 20% loss, and there amain ing were sold at a profit. If on the whole 10% profit is made, what per cent of profit did the trader make on the remaining goods?",
     "options": [
       "15%",
       "20%",
@@ -22925,7 +22925,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 31,
     "kind": "Practice",
-    "question": "Twoequal sumsofmoneywereinvested,oneat4%andthe other at 4.5%. At the end of 7 years, the simple interest receivedfrom thelatter exceeded tothatreceivedfromthe formerby`31.50. Each sumwas:",
+    "question": "Twoequal sums of money were invested, one at 4% and the other at 4.5%. At the end of 7 years, the simple interest received from the latter exceeded to that received from the former by`31.50. Each sum was:",
     "options": [
       "`1,200",
       "`600",
@@ -22941,7 +22941,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 32,
     "kind": "Practice",
-    "question": "ThreebrothersA,BandCdividedasumamongthemselves and their mother in theratio3 : 3 : 3 :4. Iftheir mother got ` 5,000 morethan each son, howmuch amount did all the three brothers get ?",
+    "question": "Threebrothers A, Band Cdividedasumamongthemselves and their mother in the ratio 3 : 3 : 3 :4. If their mother got ` 5,000 more than each son, how much amount did all the three brothers get ?",
     "options": [
       "`15,000",
       "`65,000",
@@ -22957,7 +22957,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 33,
     "kind": "Practice",
-    "question": "A train 100 metres long meets a man going in opposite Directionsat 5 km/hr and passeshimin 1 7 5 seconds. What is thespeed ofthe train in km/hr ?",
+    "question": "A train 100 metres long meets a man going in opposite Directionsat 5 km/hr and passes him in 1 7 5 seconds. What is the speed of the train in km/hr ?",
     "options": [
       "45km/hr",
       "60km/hr",
@@ -22973,7 +22973,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 34,
     "kind": "Practice",
-    "question": "Ifx+ y> 5and x–y> 3, then which ofthefollowinggives all possible values of x ?",
+    "question": "Ifx+ y> 5 and x–y> 3, then which of the following gives all possible values of x ?",
     "options": [
       "x>3",
       "x>4",
@@ -22989,7 +22989,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 35,
     "kind": "Practice",
-    "question": "After having spent 35% of the moneyon machinery, 40% on raw material and 10% on staff, a person is left with ` 60,000. The total amount of moneyspent on machinery andrawmaterialis :",
+    "question": "After having spent 35% of the money on machinery, 40% on raw material and 10% on staff, a person is left with ` 60,000. The total amount of money spent on machinery and raw material is :",
     "options": [
       "`1,76,000",
       "`1,70,000",
@@ -23005,7 +23005,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 36,
     "kind": "Practice",
-    "question": "Anaeroplanetravelsdistances2500km,1200kmand500km attherateof500km/hr,400km/hr,and250km/hr,respectively. The average speed is",
+    "question": "An aero plane travels distances 2500 km,1200 kmand 500 km at the rate of 500 km/hr,400 km/hr, and 250 km/hr, respectively. The average speed is",
     "options": [
       "420km/hr",
       "405km/hr",
@@ -23021,7 +23021,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 37,
     "kind": "Practice",
-    "question": "The population of a village is 10,000. If the population increases by 10% in the first year, by 20% in the second year and due to mass exodus, it decreases by 5 % in the third year, what will beits population after 3 years?",
+    "question": "The population of a village is 10,000. If the population increases by 10% in the first year, by 20% in the second year and due to mass exodus, it decreases by 5 % in the third year, what will be its population after 3 years?",
     "options": [
       "13,860",
       "11,540",
@@ -23037,7 +23037,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 38,
     "kind": "Practice",
-    "question": "Aplaneleft30min laterthanitsscheduledtimetoreach its destination1500kmaway.Inorder toreachintimeitincrea ses itsspeed by250 km/h. What is its original speed ?",
+    "question": "A plane left 30 min later than its scheduled time to reach its destination 1500 kmaway. In order toreachintimeitincrea ses its speed by 250 km/h. What is its original speed ?",
     "options": [
       "1000km/h",
       "750km/h",
@@ -23053,7 +23053,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 39,
     "kind": "Practice",
-    "question": "X and Y can do a piece of work in 30 days. They work togetherfor 6daysandthen Xquits and Yfinishesthework in 32 more days. In how many days can Y do the piece of work alone ?",
+    "question": "X and Y can do a piece of work in 30 days. They work together for 6 days and then Xquits and Yfinishesthework in 32 more days. In how many days can Y do the piece of work alone ?",
     "options": [
       "30 days",
       "32 days",
@@ -23069,7 +23069,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 40,
     "kind": "Practice",
-    "question": "The ratio of two numbers is 3 : 4. If 5 is added to both the numbers,theratiobecomes4:5.Theproductofthenumbers added to the sum of the squares of the numbers is",
+    "question": "The ratio of two numbers is 3 : 4. If 5 is added to both the numbers, the ratio becomes 4:5.The product of the numbers added to the sum of the squares of the numbers is",
     "options": [
       "950",
       "925",
@@ -23085,7 +23085,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 41,
     "kind": "Practice",
-    "question": "Acisternhas aleakwhich wouldemptyitin 8 hours.Atap isturned on which admits6 litresa minuteintothecistern andit isnowemptied in 12 hours. Thecistern can hold",
+    "question": "A cistern has a leak which would empty it in 8 hours. A tap is turned on which admits 6 lit res a minute into the cistern and it is now emptied in 12 hours. The cistern can hold",
     "options": [
       "7860litres",
       "6840litres",
@@ -23101,7 +23101,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 42,
     "kind": "Practice",
-    "question": "Ifa%of xis equaltob% ofy, then c% ofyiswhat %of x ?",
+    "question": "If a% of xis equaltob% ofy, then c% ofyiswhat % of x ?",
     "options": [
       "c%",
       "% b ac",
@@ -23133,7 +23133,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 44,
     "kind": "Practice",
-    "question": "Two numbers are such as that square of one is 224 less than 8 times the square of the other. If the numbers are in theratioof3:4, theyare:",
+    "question": "Two numbers are such as that square of one is 224 less than 8 times the square of the other. If the numbers are in the ratio of 3:4, the yare:",
     "options": [
       "12,16",
       "6,8",
@@ -23149,7 +23149,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 45,
     "kind": "Practice",
-    "question": "Atrain 300mlongis runningata speedof90 km/hr. How manysecondswillittaketocrossa200mlongtrainrunning in theoppositedirection at a speed of 60 km/hr ?",
+    "question": "A train 300 m long is running at a speed of 90 km/hr. How many seconds will it take to cross a 200 m long train running in the opposite direction at a speed of 60 km/hr ?",
     "options": [
       "1 7 5 sec",
       "60 sec",
@@ -23165,7 +23165,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 46,
     "kind": "Practice",
-    "question": "YVP,WTN,URL,?",
+    "question": "YVP, WTN, URL,?",
     "options": [
       "SPJ",
       "TQLS",
@@ -23181,7 +23181,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 47,
     "kind": "Practice",
-    "question": "BD,FH,JL, NP,?",
+    "question": "BD, FH, JL, NP,?",
     "options": [
       "PQ",
       "RS",
@@ -23197,7 +23197,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 48,
     "kind": "Practice",
-    "question": "IfA=1,ACE= 9,thenART=?",
+    "question": "If A=1, ACE= 9, then ART=?",
     "options": [
       "29",
       "38",
@@ -23213,7 +23213,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 49,
     "kind": "Practice",
-    "question": "IfA=26,SUN=27, then CAT=_________",
+    "question": "If A=26, SUN=27, then CAT=_________",
     "options": [
       "27",
       "72",
@@ -23229,7 +23229,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 50,
     "kind": "Practice",
-    "question": "IfO= 16,FOR=42, then whatisFRONTequalto?",
+    "question": "If O= 16, FOR=42, then what is FRON Tequalto?",
     "options": [
       "61",
       "65",
@@ -23245,7 +23245,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 51,
     "kind": "Practice",
-    "question": "Choosethewordwhichisleastlike the other words in the group.",
+    "question": "Choose the word which is least like the other words in the group.",
     "options": [
       "Skull",
       "Appendix",
@@ -23261,7 +23261,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 52,
     "kind": "Practice",
-    "question": "Choosethewordwhichisleastlike the other words in the group.",
+    "question": "Choose the word which is least like the other words in the group.",
     "options": [
       "Island",
       "Coast",
@@ -23277,7 +23277,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 53,
     "kind": "Practice",
-    "question": "Choosethewordwhichisleastlike the other words in the group.",
+    "question": "Choose the word which is least like the other words in the group.",
     "options": [
       "Tonnes",
       "Quintals",
@@ -23293,7 +23293,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 54,
     "kind": "Practice",
-    "question": "Choosethewordwhichisleastlike the other words in the group.",
+    "question": "Choose the word which is least like the other words in the group.",
     "options": [
       "Tomato",
       "Carrot",
@@ -23309,7 +23309,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 55,
     "kind": "Practice",
-    "question": "Choosethewordwhichisleastlike the other words in the group.",
+    "question": "Choose the word which is least like the other words in the group.",
     "options": [
       "Verse",
       "Rhyme",
@@ -23325,7 +23325,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 56,
     "kind": "Practice",
-    "question": "Ice:Coldness::Earth :?",
+    "question": "Ice: Coldness:: Earth :?",
     "options": [
       "Weight",
       "Jungle",
@@ -23341,7 +23341,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 57,
     "kind": "Practice",
-    "question": "Physician :Treatment::Judge:?",
+    "question": "Physician : Treatment:: Judge:?",
     "options": [
       "Punishment",
       "Judgement",
@@ -23357,7 +23357,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 58,
     "kind": "Practice",
-    "question": "Flow:River::Stagnant:?",
+    "question": "Flow: River:: Stagnant:?",
     "options": [
       "Rain",
       "Stream",
@@ -23373,7 +23373,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 59,
     "kind": "Practice",
-    "question": "Country: President ::State :?",
+    "question": "Country: President :: State :?",
     "options": [
       "Governor",
       "M.P",
@@ -23389,7 +23389,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 60,
     "kind": "Practice",
-    "question": "Melt:Liquid::Freeze:?",
+    "question": "Melt: Liquid:: Freeze:?",
     "options": [
       "Ice",
       "Condense",
@@ -23405,7 +23405,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 61,
     "kind": "Practice",
-    "question": "Statement: The situation of this area still continues to be tenseand out ofcontrol. Peoplearerequestedtobein their homes only. Assumptions: I. Therehad been someserious incidents. II.Peoplewill not gototheoffice. III.Normalcywillberestoredshortly.",
+    "question": "Statement: The situation of this area still continues to be tense and out of control. Peoplearerequestedtobein their homes only. Assumptions: I. There had been someserious incidents. II.Peoplewill not gototheoffice. III.Normalcywillberestoredshortly.",
     "options": [
       "OnlyIisimplicit",
       "OnlyIandIIareimplicit",
@@ -23421,7 +23421,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 62,
     "kind": "Practice",
-    "question": "Statement: Toimprove theemployment situation in India, there is a need to recast the present educational system towardsimplementation ofscientificdiscoveriesin dailylife. Assumptions: I. Thestudents after completingsuch education maybe abletoearn theirlivelihood. II. This maybring meaning ofeducation in themindsof the youth. III. The state may earn more revenue as more and more peoplewill engage themselvesin self-employment.",
+    "question": "Statement: To improve the employment situation in India, there is a need to recast the present educational system towardsimplementation of scientific discoveries in daily life. Assumptions: I. The students after completingsuch education maybe able to earn theirlivelihood. II. This may bring meaning of education in the minds of the youth. III. The state may earn more revenue as more and more people will engage themselves in self-employment.",
     "options": [
       "OnlyIandIIareimplicit",
       "OnlyIIIisimplicit",
@@ -23437,7 +23437,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 63,
     "kind": "Practice",
-    "question": "Statement: Pramod decided to get the railwayreservation inMay,for thejourneyhewantstomakein July, toMadras. Practice Set - 2 Assumptions: I. Therailways issuesreservationstwomonths in advance. II. Therearemorethan onetrains toMadras. III. Therewillbevacancyin thedesiredclass.",
+    "question": "Statement: Pramod decided to get the railwayreservation in May, for the journey he wants to make in July, to Madras. Practice Set - 2 Assumptions: I. The railways issuesreservationstwomonths in advance. II. There are more than one trains to Madras. III. There will be vacancy in the desired class.",
     "options": [
       "OnlyIisimplicit",
       "OnlyIIandIIIareimplicit",
@@ -23453,7 +23453,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 64,
     "kind": "Practice",
-    "question": "(A) Toforgiveis divine.Divinefactsarerare.Forgiveness is rare. (B) G is the brother of A and the father of L. B is the wife of A. L is the daughter of G. (C) Pepsi contains added flavour. Coke contains permitted colours. Pepsi and Coke are cold drinks. (D) Some beer is wine and some beer is vodka. All wine is vodka. All beer must be vodka or wine.",
+    "question": "(A) To forgive is divine. Divinefactsarerare. Forgiveness is rare. (B) G is the brother of A and the father of L. B is the wife of A. L is the daughter of G. (C) Pepsi contains added flavour. Coke contains permitted colours. Pepsi and Coke are cold drinks. (D) Some beer is wine and some beer is vodka. All wine is vodka. All beer must be vodka or wine.",
     "options": [
       "Only A",
       "A & B",
@@ -23469,7 +23469,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 65,
     "kind": "Practice",
-    "question": "(A) All Jadoo is Magic. Some magic is witchcraft. Some Jadoo is witchcraft. (B) Floor C is two storeys above floor D. Floor E & A are adjacent and above the floor C. In the Storey complex, Floor D is the ground Floor. (C) IntheKingdomofLemonGrass,TomYarnis400km from Jom Yarn. Tom Kha is 300 km from Jom Yorn, and away from Tom Yarn. Tom Kha and Tom Yarn are700 km apart. (D) Ford 1 km is a josh machine. Hyundai Santro is the complete family car. There is little josh in Santro.",
+    "question": "(A) All Jadoo is Magic. Some magic is witchcraft. Some Jadoo is witchcraft. (B) Floor C is two storeys above floor D. Floor E & A are adjacent and above the floor C. In the Storey complex, Floor D is the ground Floor. (C) In the Kingdomof Lemon Grass, Tom Yarnis 400 km from Jom Yarn. Tom Kha is 300 km from Jom Yorn, and away from Tom Yarn. Tom Kha and Tom Yarn are 700 km apart. (D) Ford 1 km is a josh machine. Hyundai Santro is the complete family car. There is little josh in Santro.",
     "options": [
       "A & C",
       "Only B",
@@ -23549,7 +23549,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 70,
     "kind": "Practice",
-    "question": "In each of thequestions, a part of the figure is given. Select one from the given four figures in which that part is embedded.",
+    "question": "In each of the questions, a part of the figure is given. Select one from the given four figures in which that part is embedded.",
     "options": [
       "A",
       "B",
@@ -23565,7 +23565,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 71,
     "kind": "Practice",
-    "question": "In each of thequestions, a part of the figure is given. Select one from the given four figures in which that part is embedded.",
+    "question": "In each of the questions, a part of the figure is given. Select one from the given four figures in which that part is embedded.",
     "options": [
       "A",
       "B",
@@ -23597,7 +23597,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 73,
     "kind": "Practice",
-    "question": "In each of thequestions, a part of the figure is given. Select one from the given four figures in which that part is embedded.",
+    "question": "In each of the questions, a part of the figure is given. Select one from the given four figures in which that part is embedded.",
     "options": [
       "A",
       "B",
@@ -23677,7 +23677,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 78,
     "kind": "Practice",
-    "question": "Ineachofthe questions,whichone ofthe fournumberedfiguresfromtherightsiderowwillreplace the question mark in the left side row so as to maintain the sequence ?",
+    "question": "In each of the questions, which one of the four numbered figures from the right side row will replace the question mark in the left side row so as to maintain the sequence ?",
     "options": [
       "A",
       "B",
@@ -23741,7 +23741,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 82,
     "kind": "Practice",
-    "question": "Theprogrammeof‘OperationFlood’was concentratedon",
+    "question": "The programme of‘Operation Flood’was concentrated on",
     "options": [
       "increasingirrigation facilities.",
       "flood control.",
@@ -23757,7 +23757,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 83,
     "kind": "Practice",
-    "question": "Article324 of theIndian Constitution deals with the",
+    "question": "Article 324 of the Indian Constitution deals with the",
     "options": [
       "imposition ofPresident’s Rulein States.",
       "appointmentofFinanceCommission.",
@@ -23789,7 +23789,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 85,
     "kind": "Practice",
-    "question": "WhichGeneral,whocommandedtheBritish forcesagainst theAmericans in their War of Independence later became Governor-GeneralofIndia?",
+    "question": "Which General, who commanded the British forcesagainst the Americans in their War of Independence later became Governor-Generalof India?",
     "options": [
       "Dalhousie",
       "WilliamBentinck",
@@ -23805,7 +23805,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 86,
     "kind": "Practice",
-    "question": "The Constitutional Amendment Act that has introduced safeguards against the misuse of proclamation of national emergencyis the",
+    "question": "The Constitutional Amendment Act that has introduced safeguards against the misuse of proclamation of national emergency is the",
     "options": [
       "42ndAmendmentAct",
       "43rdAmendmentAct",
@@ -23853,7 +23853,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 89,
     "kind": "Practice",
-    "question": "ThecityofPrayagwasnamedAllahabad-thecityofGodby",
+    "question": "The city of Prayagwasnamed Allahabad-the city of Godby",
     "options": [
       "Aurangzeb",
       "Akbar",
@@ -23885,7 +23885,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 91,
     "kind": "Practice",
-    "question": "Which oneofthefollowing is awarm ocean current ?",
+    "question": "Which one of the following is a warm ocean current ?",
     "options": [
       "GulfStream",
       "Kurile",
@@ -23901,7 +23901,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 92,
     "kind": "Practice",
-    "question": "ThemainadvantageofRainWater Harvesting(RWH)is",
+    "question": "The main advantage of Rain Water Harvesting (RWH)is",
     "options": [
       "Avoid soil erosion",
       "Rechargeground water",
@@ -23917,7 +23917,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 93,
     "kind": "Practice",
-    "question": "Who was the first posthumous recipient ofBharat Ratna?",
+    "question": "Who was the first posthumous recipient of Bharat Ratna?",
     "options": [
       "M.G.Ramachandran",
       "B.R.Ambedkar",
@@ -23949,7 +23949,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 95,
     "kind": "Practice",
-    "question": "LakshmibaiNationalInstituteofPhysicalEducation(LNIPE) isin:",
+    "question": "Lakshmibai National Institute of Physical Education (LNIPE) is in:",
     "options": [
       "Patiala",
       "Gwalior",
@@ -23981,7 +23981,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 97,
     "kind": "Practice",
-    "question": "Yakshaganaisa folkdance-dramaof:",
+    "question": "Yakshaganaisa folk dance-drama of:",
     "options": [
       "Maharashtra",
       "Karnataka",
@@ -24013,7 +24013,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 99,
     "kind": "Practice",
-    "question": "The‘YashsviniHealthInsurance’schemeisassociatedwith which of the following states?",
+    "question": "The‘Yashsvini Health Insurance’scheme is associated with which of the following states?",
     "options": [
       "Punjab",
       "Karnataka",
@@ -24029,7 +24029,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 100,
     "kind": "Practice",
-    "question": "Which ofthefollowing pairsis incorrect ?",
+    "question": "Which of the following pairs is incorrect ?",
     "options": [
       "Amirkhusro– Sarod",
       "BhimSen Joshi–Vocalmusic",
@@ -24047,7 +24047,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 1,
     "kind": "Practice",
-    "question": "ThedomeofSt.Peter'sBasilica:",
+    "question": "The dome of St. Peter's Basilica:",
     "options": [
       "bears no relation tothe onein themodel",
       "was destroyed after the model was built",
@@ -24095,7 +24095,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 4,
     "kind": "Practice",
-    "question": "Which of thefollowing ismeaning toword ‘dome’ as used in passage?",
+    "question": "Which of the following is meaning to word ‘dome’ as used in passage?",
     "options": [
       "Floor",
       "Archedpartofceiling",
@@ -24175,7 +24175,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 9,
     "kind": "Practice",
-    "question": "Thatwhich hasa doublemeaning",
+    "question": "That which has a double meaning",
     "options": [
       "doubtless",
       "uncertain",
@@ -24191,7 +24191,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 10,
     "kind": "Practice",
-    "question": "Incapableofmakingerrors (a) infallible (b) incorrigible (c) impervious (d) inexplicable INSTRUCTIONS 1. This practicesetcomprises four sections. SectionA :VerbalAbilityin English; Section B : NumericalAbility; SectionC : Reasoning and MilitaryAptitude; SectionD :GeneralAwareness. 2. Theset will consist of100 questions and each questions will beof3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. Thereisone-thirdnegative markingin theset. Ti Time:2hrs. Max. Marks: 300 Practice Set 3 Practice Set - 3 11. Governed by a sense of duty (a) conscious (b) sensible (c) intelligent (d) conscientious 12. The depository where state records and documents are preserved (a) museum (b) library (c) emporium (d) archive 13. That which is nolonger fashionableor in use (a) unused (b) ancient (c) obsolete (d) old 14. Murder ofaking",
+    "question": "Incapable of making errors (a) infallible (b) incorrigible (c) impervious (d) inexplicable INSTRUCTIONS 1. This practicesetcomprises four sections. Section A : Verbal Ability in English; Section B : Numerical Ability; Section C : Reasoning and Military Aptitude; Section D : General Awareness. 2. The set will consist of 100 questions and each questions will be of 3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. The reis one-third negative marking in the set. Ti Time:2 hrs. Max. Marks: 300 Practice Set 3 Practice Set - 3 11. Governed by a sense of duty (a) conscious (b) sensible (c) intelligent (d) conscientious 12. The depository where state records and documents are preserved (a) museum (b) library (c) emporium (d) archive 13. That which is nolonger fashionable or in use (a) unused (b) ancient (c) obsolete (d) old 14. Murder of a king",
     "options": [
       "homicide",
       "fratricide",
@@ -24239,7 +24239,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 13,
     "kind": "Practice",
-    "question": "That which is nolonger fashionableor in use",
+    "question": "That which is nolonger fashionable or in use",
     "options": [
       "unused",
       "ancient",
@@ -24255,7 +24255,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 14,
     "kind": "Practice",
-    "question": "Murder ofaking",
+    "question": "Murder of a king",
     "options": [
       "homicide",
       "fratricide",
@@ -24271,7 +24271,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 15,
     "kind": "Practice",
-    "question": "Toturn over a newleaf",
+    "question": "To turn over a new leaf",
     "options": [
       "To change completely one’s course of action",
       "To shift attention to new problems",
@@ -24303,7 +24303,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 17,
     "kind": "Practice",
-    "question": "AllAgog",
+    "question": "All Agog",
     "options": [
       "Everybody",
       "Allready",
@@ -24319,7 +24319,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 18,
     "kind": "Practice",
-    "question": "Totakewith a grain ofsalt",
+    "question": "To take with a grain of salt",
     "options": [
       "Totakewith somereservation",
       "Totakewith total disbelief",
@@ -24367,7 +24367,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 21,
     "kind": "Practice",
-    "question": "Choosethecorrectspellingofthe given word.",
+    "question": "Choose the correct spelling of the given word.",
     "options": [
       "Efflorascence",
       "Efflorescence",
@@ -24383,7 +24383,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 22,
     "kind": "Practice",
-    "question": "Choosethecorrectspellingofthe given word.",
+    "question": "Choose the correct spelling of the given word.",
     "options": [
       "Aliennate",
       "Allienate",
@@ -24399,7 +24399,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 23,
     "kind": "Practice",
-    "question": "Choosethecorrectspellingofthe given word.",
+    "question": "Choose the correct spelling of the given word.",
     "options": [
       "Forefiet",
       "Forefeit",
@@ -24415,7 +24415,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 24,
     "kind": "Practice",
-    "question": "Choosethecorrectspellingofthe given word.",
+    "question": "Choose the correct spelling of the given word.",
     "options": [
       "Comemorate",
       "Commemmorate",
@@ -24431,7 +24431,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 25,
     "kind": "Practice",
-    "question": "Choosethecorrectspellingofthe given word.",
+    "question": "Choose the correct spelling of the given word.",
     "options": [
       "Exemple",
       "Exampel",
@@ -24447,7 +24447,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 26,
     "kind": "Practice",
-    "question": "Theprizemoneyof `1,800isdivided among3studentsA, BandCin such awaythat4timestheshareofAisequalto 6times theshareofB, which isequal to3timestheshareof C. ThenA’s shareis",
+    "question": "The prize money of `1,800 is divided among 3 students A, Band Cin such away that 4 times the share of A is equal to 6 times the share of B, which is equal to 3 times the share of C. Then A’s share is",
     "options": [
       "`400",
       "`600",
@@ -24463,7 +24463,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 27,
     "kind": "Practice",
-    "question": "The average of5 consecutivenumbers is n. Ifthenext two numbers are also included, the average of the 7 numbers will",
+    "question": "The average of 5 consecutivenumbers is n. If the next two numbers are also included, the average of the 7 numbers will",
     "options": [
       "increase by 2",
       "increase by 1",
@@ -24495,7 +24495,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 29,
     "kind": "Practice",
-    "question": "If the numerator and the denominator ofa proper fraction are increased by the same quantity, then the resulting fractionis:",
+    "question": "If the numerator and the denominator of a proper fraction are increased by the same quantity, then the resulting fraction is:",
     "options": [
       "alwaysgreater than theoriginalfraction",
       "alwaysless than the original fraction",
@@ -24511,7 +24511,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 30,
     "kind": "Practice",
-    "question": "Outof40boysin a class, averageweight of30is60 kgand theaverageweight of theremaining is 56 kg. Theaverage weight (in kilogram)ofthewholeclassis",
+    "question": "Outof 40 boys in a class, average weight of 30 is 60 kgand the average weight of the remaining is 56 kg. The average weight (in kilogram)of the whole classis",
     "options": [
       "58.5",
       "58",
@@ -24527,7 +24527,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 31,
     "kind": "Practice",
-    "question": "ACDwassoldat aprofitof 1 12 % 2 . Ifithad beensoldata profitof15%,itwouldhavegainedhim `10more. Thecost pricesofCD is(in `)",
+    "question": "AC Dwassoldat a profit of 1 12 % 2 . If it had been sol data profit of 15%, it would have gained him `10 more. The cost prices of CD is (in `)",
     "options": [
       "450",
       "500",
@@ -24543,7 +24543,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 32,
     "kind": "Practice",
-    "question": "Mr.X’ssalaryisincreasedby20%.Ontheincrease,thetaxrate is10%higher.Thepercentageincreaseinhistaxliabilityis:",
+    "question": "Mr. X’ssalaryisincreasedby 20%.On the increase, the tax rate is 10% higher. The percentage increase in his tax liability is:",
     "options": [
       "20",
       "22",
@@ -24559,7 +24559,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 33,
     "kind": "Practice",
-    "question": "Halfthegirlsandone-thirdoftheboysofacollegeresidein thehostel.Whatfractionalpartofthestudentbodyishostle dwellersifthetotalnumberofgirlsinthecollegeis100 and is 4 1 of the total student strength ?",
+    "question": "Halfthegirlsandone-third of the boy sofa college reside in the hostel. Whatfractionalpartofthestudentbodyishostle dwellers if the total number of girls in the college is 100 and is 4 1 of the total student strength ?",
     "options": [
       "5 3",
       "8 5",
@@ -24575,7 +24575,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 34,
     "kind": "Practice",
-    "question": "A train covers 180 km distance in 4 hours. Another train coversthesamedistancein 1hour less. What isthediffer- ence in the distances covered bythese trains in one hour ?",
+    "question": "A train covers 180 km distance in 4 hours. Another train covers the same distance in 1 hour less. What is the differ- ence in the distances covered by these trains in one hour ?",
     "options": [
       "45km",
       "9km",
@@ -24591,7 +24591,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 35,
     "kind": "Practice",
-    "question": "Aman sellsanarticleat5%profit.Ifhehadboughtit at5% lessandsoldit for `1less, hewould havegained10%.The cost priceofthearticleis :",
+    "question": "A man sells an article at 5% profit. If he had bought it at 5% less and sold it for `1 less, he would have gained 10%.The cost price of the article is :",
     "options": [
       "`200",
       "`150",
@@ -24607,7 +24607,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 36,
     "kind": "Practice",
-    "question": "Abag contains `216 in theformofonerupee,50paiseand 25paisecoinsintheratioof2:3:4.Thenumberof50paise coins is :",
+    "question": "A bag contains `216 in the form of one rupee,50 paiseand 25 paisecoinsintheratioof 2:3:4.The number of 50 paise coins is :",
     "options": [
       "96",
       "144",
@@ -24623,7 +24623,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 37,
     "kind": "Practice",
-    "question": "A can do 50% more work as B can do in the same time. B alonecan doa pieceof workin 20 hours.A, with helpofB, can finish thesamework in howmanyhours ?",
+    "question": "A can do 50% more work as B can do in the same time. B alone can doa piece of work in 20 hours. A, with help of B, can finish the same work in how many hours ?",
     "options": [
       "12Hours",
       "8 Hours",
@@ -24639,7 +24639,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 38,
     "kind": "Practice",
-    "question": "Anilcalculatedthatitwilltake45minutestocover adistance of60km byhiscar. Howlongwill it taketocover thesame distanceif thespeed of his car is reduced by15 km/hr?",
+    "question": "Anil calculated that it will take 45 minutes to cover a distance of 60 km by his car. How long will it take to cover the same distance if the speed of his car is reduced by 15 km/hr?",
     "options": [
       "36min",
       "55.38min",
@@ -24655,7 +24655,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 39,
     "kind": "Practice",
-    "question": "Atrader hasaweighingbalancethatshows1,200gm for a kilogram.Hefurthermarksuphiscostpriceby10%.Then the net profit percentage is",
+    "question": "A trader has a weighing balance that shows 1,200 gm for a kilogram. Hefurthermarksuphiscostpriceby 10%.Then the net profit percentage is",
     "options": [
       "32%",
       "23%",
@@ -24671,7 +24671,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 40,
     "kind": "Practice",
-    "question": "` 6500 were divided equally among a certain number of persons. Hadtherebeen 15 morepersons each would have got ` 30less. Find the original number ofpersons.",
+    "question": "` 6500 were divided equally among a certain number of persons. Hadtherebeen 15 more persons each would have got ` 30 less. Find the original number of persons.",
     "options": [
       "45",
       "50",
@@ -24687,7 +24687,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 41,
     "kind": "Practice",
-    "question": "Anumber offriendsdecidedtogoon apicnicandplanned tospend `96on eatables.Four ofthem,didnotturn up.As a consequence, the remaining ones had to contribute ` 4 each extra. The number of those who attended the picnic was ?",
+    "question": "A number of friends decided to goon a picnic and planned to spend `96 on eatables. Four of them, did not turn up. As a consequence, the remaining ones had to contribute ` 4 each extra. The number of those who attended the picnic was ?",
     "options": [
       "8",
       "16",
@@ -24703,7 +24703,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 42,
     "kind": "Practice",
-    "question": "Ravi’ssalaryis150%ofAmit’ssalary.Amit’ssalaryis80% ofRam’ssalary.WhatistheratioofRam’s salarytoRavi’s salary?",
+    "question": "Ravi’ssalaryis 150% of Amit’ssalary. Amit’ssalaryis 80% of Ram’ssalary. What is the ratio of Ram’s salary to Ravi’s salary?",
     "options": [
       "1:2",
       "2:3",
@@ -24719,7 +24719,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 43,
     "kind": "Practice",
-    "question": "` 5,887 is divided between Shyam and Ram, such that Shyam’sshareat theendof 9yearsisequaltoRam’sshare at theend of11 years, compounded annuallyat therate of 5%. TheshareofShyamis",
+    "question": "` 5,887 is divided between Shyam and Ram, such that Shyam’ssh are at the end of 9 years is equal to Ram’ssh are at the end of 11 years, compounded annually at the rate of 5%. The share of Shyamis",
     "options": [
       "`2,088",
       "`2,000",
@@ -24735,7 +24735,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 44,
     "kind": "Practice",
-    "question": "The average monthly salary of employees, consisting of officers and workers, of an organisation is ` 6000. The averagesalaryofanofficer is `15000whilethatofaworker is`4000permonth. Ifthereareatotal600employeesinthe organisation, findthenumber ofWorkers.",
+    "question": "The average monthly salary of employees, consisting of officers and workers, of an organisation is ` 6000. The average salary of an officer is `15000 while that of a worker is`4000 per month. If there area total 600 employees in the organisation, find the number of Workers.",
     "options": [
       "491",
       "320",
@@ -24751,7 +24751,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 45,
     "kind": "Practice",
-    "question": "A car owner buys petrol at ` 7.50, ` 8.00 and ` 8.50 per litre for three successiveyears. What approximatelyis his average cost per litre of petrol if he spends ` 4000 each year ?",
+    "question": "A car owner buys petrol at ` 7.50, ` 8.00 and ` 8.50 per litre for three successive years. What approximately is his average cost per litre of petrol if he spends ` 4000 each year ?",
     "options": [
       "` 8",
       "` 9",
@@ -24767,7 +24767,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 46,
     "kind": "Practice",
-    "question": "'Rabbit'isrelatedto'Burrow'in thesamewayas'Lunatic'is relatedto:",
+    "question": "'Rabbit'is related to'Burrow'in the same way as'Lunatic'is related to:",
     "options": [
       "Prison",
       "Cell",
@@ -24783,7 +24783,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 47,
     "kind": "Practice",
-    "question": "'Smoke' is related to'Pollution' in thesamewayas 'War' is relatedto:",
+    "question": "'Smoke' is related to'Pollution' in the same way as 'War' is related to:",
     "options": [
       "Victory",
       "Treaty",
@@ -24799,7 +24799,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 48,
     "kind": "Practice",
-    "question": "Walk'isrelatedto'Run'inthesamewayas'Breeze'isrelatedto:",
+    "question": "Walk'is related to'Run'in the same way as'Breeze'is related to:",
     "options": [
       "Cold",
       "Dust",
@@ -24831,7 +24831,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 50,
     "kind": "Practice",
-    "question": "Clutch,Brake,Horn",
+    "question": "Clutch, Brake, Horn",
     "options": [
       "Car",
       "Scooter",
@@ -24847,7 +24847,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 51,
     "kind": "Practice",
-    "question": "Thermometer:Temperature",
+    "question": "Thermometer: Temperature",
     "options": [
       "Millimeter:Scale",
       "Length :Breadth",
@@ -24879,7 +24879,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 53,
     "kind": "Practice",
-    "question": "Platform:Train (a) Aeroplane:Aerodrome (b) Hotel:Tourist (c) Quay: Ship (d) Footpath :Traveller Practice Set - 3 54. Scales:Fish (a) Bear:Fur (b) Woman: Dress (c) Skin:Man (d) Tree: Leaves 55. Numismatist:Coins",
+    "question": "Platform: Train (a) Aero plane: Aerodrome (b) Hotel: Tourist (c) Quay: Ship (d) Footpath : Traveller Practice Set - 3 54. Scales: Fish (a) Bear: Fur (b) Woman: Dress (c) Skin: Man (d) Tree: Leaves 55. Numismatist: Coins",
     "options": [
       "Jeweller:Jewels",
       "Cartographer :Maps",
@@ -24895,7 +24895,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 54,
     "kind": "Practice",
-    "question": "Scales:Fish",
+    "question": "Scales: Fish",
     "options": [
       "Bear:Fur",
       "Woman: Dress",
@@ -24911,7 +24911,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 55,
     "kind": "Practice",
-    "question": "Numismatist:Coins",
+    "question": "Numismatist: Coins",
     "options": [
       "Jeweller:Jewels",
       "Cartographer :Maps",
@@ -24927,7 +24927,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 56,
     "kind": "Practice",
-    "question": "Mammals,Cows, Crows",
+    "question": "Mammals, Cows, Crows",
     "options": [
       "E",
       "B",
@@ -24975,7 +24975,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 59,
     "kind": "Practice",
-    "question": "Colour,Cloth, Merchant",
+    "question": "Colour, Cloth, Merchant",
     "options": [
       "A",
       "B",
@@ -24991,7 +24991,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 60,
     "kind": "Practice",
-    "question": "Konark,Pushkar, India",
+    "question": "Konark, Pushkar, India",
     "options": [
       "E",
       "D",
@@ -25039,7 +25039,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 63,
     "kind": "Practice",
-    "question": "Findthemissing(?)figure? Questionfigures : . . . :: : ? Answerfigures",
+    "question": "Find the missing (?)figure? Questionfigures : . . . :: : ? Answer figures",
     "options": [
       "A",
       "B",
@@ -25087,7 +25087,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 66,
     "kind": "Practice",
-    "question": "(b) 67. (b) 68. (b) 69. (c) 70. (c) Practice Set - 3 71. (b) 72. (d) 73. (d) 74. (a) 75. (c) 76. (c) Infig. (X), oneofthedots liesintheregion commonto thesquareand thetriangleand another dot liesin the region common tothecircleand the triangle. In each ofthealternatives(1),(2)and(4), theregion common to the square and the triangle lies within the circle. Therefore, in each of these figures, there is noregion common tothesquareandthetriangleonly. Onlythe alternative (3) consists of a region common to the square and the triangle only and another region common tothecircleandthetriangleonly. Hence, fig. (3)istheanswer. 77. (c) In fig.(X), one ofthedots liesin the region common to the circle and the triangle only, another dot lies in the circlealoneandthethirddotliesintheregioncommonto thecircleandthesquareonly.Infig.(1)thereisnoregion commontothecircleandthetriangleonly,infig.(2),there isnoregion commontothecircle andthesquareand in fig. (4), thereisnoregionwhich liesin thecirclealone. Only, fig. (3)consistsofall thethreetypesofregions. 78. (d) Infig. (X), oneofthedots liesintheregion commonto thecircle and therectangleonlyand theother dot lies in the region common tothe circle, thesquare andthe triangleonly.Ineachofthefigures(1)and(2),thereis noregioncommon tothecircleandtherectangleonly. Infig. (3),thereisnoregioncommon tothecircle,the square and the triangle only. Onlyfig. (4) consists of both the types of regions. 79. (a) In fig. (X), one of the dots lies in the square alone, another dot liesin thetrianglealoneand thethird dot liesin theregion common tothecircleand thesquare. In fig. (2) there is no region that lies in the square alone,infig.(3)thereisnoregionthatliesinthetriangle alone and in fig. (4) there is noregion that liesin the region common tothecircleand the squareonly. Only fig. (1) consists of all the three types of regions. 80. (c) In fig. (X), one of the dots lies in the square alone, another dot lies in the region common to the square andthetriangleonlyandthethirddotliesin theregion common tothecircleandthetriangle. In fig. (1),there is noregion which lies in thesquarealone. In each of the figures (2) and (4), there is no region common to thecircleand the triangleonly. Only, fig. (3) consists of all the three types of regions. 81. (a) AccordingtotheIndianConstitution, 14memberscan benominated toboth thehouses ofparliament bythe President.ThisisthelegislativepowerofthePresident where he nominates 12 members to the Rajya Sabha and if not adequately represented 2 Anglo-Indian memberstotheLokSabha. 82. (d) A presidential system is a republican system of governmentwherea headofgovernmentis alsohead ofstateand leadsan executivebranch that is separate from the legislative branch. The United States, for instance, has a presidential system. Popular election ofPresident,nooverlapinmembershipandfixedterm of office are the main criteria ofPresidential form of Government. 83. (d) Akbar introduced the Mansabdari system. This systemcameunderthemilitaryreformsofAkbar.Under thissystemeachofficerwasassigneda rank(mansab). Varying from 10 to 10,000, the mansab carried the Zat(the personal status and salary) and Sawar (the number ofcavalrymen to bemaintained. 84. (d) Moraines are formed in glacial regions. Moraine is accumulation of rock debris(till)carried or deposited byaglacier.The material, which ranges in sizefrom blocksor boulders(usuallyfacetedor striated)tosand and clay, is unstratified when dropped bythe glacier and shows no sorting or bedding. 85. (d) 86. (c) 87. (d) Agniisa surfacetosurfacemissile developed in India underIntegratedGuidedMissileProgramme. 88. (b) 89. (a) Mahabalipuramtempleisknown as‘Seven-Pagodas’. 90. (d) 91. (d) 92. (a) Ministry of Culture and the Rupayan Sansthan has signed an MoU to set up a National Cultural Audio- Visual Archives in Jodhpur with the aim to preserve cultural heritageofthecountry. 93. (c) 94. (c) 95. (d) 96. (d) 97. (d) 98. (c) 99. (a) 100.(d)",
+    "question": "(b) 67. (b) 68. (b) 69. (c) 70. (c) Practice Set - 3 71. (b) 72. (d) 73. (d) 74. (a) 75. (c) 76. (c) In fig. (X), one of the dots lies in the region common to the square and the triangle and another dot lies in the region common to the circle and the triangle. In each of the alternatives (1),(2)and (4), the region common to the square and the triangle lies within the circle. Therefore, in each of these figures, there is noregion common to the square and the triangle only. Only the alternative (3) consists of a region common to the square and the triangle only and another region common to the circle and the triangle only. Hence, fig. (3)is the answer. 77. (c) In fig.(X), one of the dots lies in the region common to the circle and the triangle only, another dot lies in the circle alone and the third dot lies in the region common to the circle and the square only. In fig.(1)thereisnoregion common to the circle and the triangle only, in fig.(2), there isnoregion common to the circle and the square and in fig. (4), thereisnoregionwhich lies in the circle alone. Only, fig. (3)consists of all the three types of regions. 78. (d) In fig. (X), one of the dots lies in the region common to the circle and the rectangle only and the other dot lies in the region common to the circle, the square and the triangle only. In each of the figures (1)and (2), the reis noregioncommon to the circle and the rectangle only. In fig. (3), thereisnoregioncommon to the circle, the square and the triangle only. Only fig. (4) consists of both the types of regions. 79. (a) In fig. (X), one of the dots lies in the square alone, another dot lies in the triangle alone and the third dot lies in the region common to the circle and the square. In fig. (2) there is no region that lies in the square alone, in fig.(3)thereisnoregionthatliesinthetriangle alone and in fig. (4) there is noregion that lies in the region common to the circle and the square only. Only fig. (1) consists of all the three types of regions. 80. (c) In fig. (X), one of the dots lies in the square alone, another dot lies in the region common to the square and the triangle only and the third dot lies in the region common to the circle and the triangle. In fig. (1), there is noregion which lies in the square alone. In each of the figures (2) and (4), there is no region common to the circle and the triangle only. Only, fig. (3) consists of all the three types of regions. 81. (a) According to the Indian Constitution, 14 members can be nominated to both the houses of parliament by the President. This is the legislative power of the President where he nominates 12 members to the Rajya Sabha and if not adequately represented 2 Anglo-Indian members to the Lok Sabha. 82. (d) A presidential system is a republican system of government where a head of government is also head of state and leads an executive branch that is separate from the legislative branch. The United States, for instance, has a presidential system. Popular election of President, nooverlapinmembershipandfixedterm of office are the main criteria of Presidential form of Government. 83. (d) Akbar introduced the Mansabdari system. This system came under the military reforms of Akbar. Under this system each officer was assigned a rank (mansab). Varying from 10 to 10,000, the mansab carried the Zat (the personal status and salary) and Sawar (the number of cavalrymen to be maintained. 84. (d) Moraines are formed in glacial regions. Moraine is accumulation of rock debris (till)carried or deposited by a glacier. The material, which ranges in size from blocks or boulders (usually faceted or striated)to sand and clay, is unstratified when dropped by the glacier and shows no sorting or bedding. 85. (d) 86. (c) 87. (d) Agniisa surface to surface missile developed in India under Integrated Guided Missile Programme. 88. (b) 89. (a) Mahabalipuramtempleisknown as‘Seven-Pagodas’. 90. (d) 91. (d) 92. (a) Ministry of Culture and the Rupayan Sansthan has signed an Mo U to set up a National Cultural Audio- Visual Archives in Jodhpur with the aim to preserve cultural heritage of the country. 93. (c) 94. (c) 95. (d) 96. (d) 97. (d) 98. (c) 99. (a) 100.(d)",
     "options": [
       "A",
       "B",
@@ -25263,7 +25263,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 77,
     "kind": "Practice",
-    "question": "(X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 Practice Set - 3 78. Select the figure which satisfies the same conditions of placement ofthedots asin Figure-X. (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 79. (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 80. (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 SECTION-D : GENERAL AWARENESS 81. Howmanymembers can benominated toboth theHouses oftheParliament bythePresident ? (a) 14 (b) 16 (c) 10 (d) 12 82. Presidential form of government consistsofthefollowing : (a) Popular election ofthePresident (b) Nooverlap in membershipbetween theexecutiveand thelegislature (c) Fixedtermofoffice (d) All of the above 83. Who among the following introduced the Mansabdari system ? (a) Jahangir (b) ShahJahan (c) SherShah (d) Akbar 84. Morainesareformedin (a) Monsoon region (b) Riverdeltas (c) Aridregions (d) Glacialregions 85. Whohas won the55th JnanpithAward2019? (a) APGour (b) VikramSeth (c) Piyush Govind (d) AkkithamAchuthan Namboothiri 86. Longest cell in human bodyis: (a) Bloodcell (b) Bonecell (c) Nervecell (d) Musclecell 87. Which is NOT the name of the missile developed by the Defense Research and Development Organisation (DRDO)? (a) Shaurya (b) Pinaka (c) Brahmos (d) Agni 88. ‘NewHorizons’spacecraftwaslaunchedbyNASAtoStudy which ofthe following Planet? (a) Mars (b) Pluto (c) Jupiter (d) Mercury 89. Which ofthe following is known as ‘Seven Pagodas’? (a) Mahabalipuramtemple (b) Karlecaves (c) Chaityas (d) Elephanta caves 90. Whois the author ofthebook India 2020? (a) NibalSingh (b) R.K.Narayan (c) SidneyShelton (d) Dr.A.P.J.AbdulKalam 91 When is the World Population Day observed? (a) May31 (b) October 4 (c) December10 (d) July11 92. The Government of India has decided to set up National CulturalAudio-VisualArchivesat (a) Jodhpur (b) Vadodara (c) Jalandhar (d) Ernakulam 93. Who has been crowned miss universe of the year 2019? (a) Modison Anderson (b) AshleyAlvidrez (c) ZozibiniTunzi (d) None of the above 94. The studyof lakeis called (a) Topology (b) Hydrology (c) Limnology (d) Potomology 95. Which countries are separated by the McMahon line? (a) India and Bangladesh (b) India and Pakistan (c) China and Tibet (d) India and China 96. The ‘Chipko Movement’ is related to (a) Wildlifepreservation (b) Scientificagriculture (c) Forest conservation (d) Deforestation 97. Israel built \"Spike\", which has been decided to be bought byIndia is a/an (a) Radar system (b) Anti-aircraftmissile (c) Stealth ship (d) Antitankmissile 98. With how many permanent members of United Nations SecurityCouncil India has civil nuclear pact signed? (a) Two (b) Three (c) Four (d) Five 99. What is the name given to military exercises conducted between India and Nepal? (a) SuryaKiran (b) Malabar (c) Indra (d) VarunaExercise 100. Theunion governmenthasannouncedanationwidescheme “Rashtriya Gokul Mission” which aimsto",
+    "question": "(X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 Practice Set - 3 78. Select the figure which satisfies the same conditions of placement of the dots a sin Figure-X. (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 79. (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 80. (X) (1) (2) (3) (4) (a) 1 (b) 2 (c) 3 (d) 4 SECTION-D : GENERAL AWARENESS 81. How many members can be nominated to both the Houses of the Parliament by the President ? (a) 14 (b) 16 (c) 10 (d) 12 82. Presidential form of government consists of the following : (a) Popular election of the President (b) Nooverlap in membershipbetween the executive and the legislature (c) Fixedtermofoffice (d) All of the above 83. Who among the following introduced the Mansabdari system ? (a) Jahangir (b) Shah Jahan (c) Sher Shah (d) Akbar 84. Morainesareformedin (a) Monsoon region (b) Riverdeltas (c) Aridregions (d) Glacialregions 85. Who has won the 55 th Jnanpith Award 2019? (a) AP Gour (b) Vikram Seth (c) Piyush Govind (d) Akkitham Achuthan Namboothiri 86. Longest cell in human body is: (a) Bloodcell (b) Bonecell (c) Nervecell (d) Musclecell 87. Which is NOT the name of the missile developed by the Defense Research and Development Organisation (DRDO)? (a) Shaurya (b) Pinaka (c) Brahmos (d) Agni 88. ‘New Horizons’spacecraft was launched by NAS A to Study which of the following Planet? (a) Mars (b) Pluto (c) Jupiter (d) Mercury 89. Which of the following is known as ‘Seven Pagodas’? (a) Mahabalipuramtemple (b) Karlecaves (c) Chaityas (d) Elephanta caves 90. Who is the author of the book India 2020? (a) Nibal Singh (b) R.K.Narayan (c) Sidney Shelton (d) Dr. A.P.J.Abdul Kalam 91 When is the World Population Day observed? (a) May 31 (b) October 4 (c) December 10 (d) July 11 92. The Government of India has decided to set up National Cultural Audio-Visual Archives at (a) Jodhpur (b) Vadodara (c) Jalandhar (d) Ernakulam 93. Who has been crowned miss universe of the year 2019? (a) Modison Anderson (b) Ashley Alvidrez (c) Zozibini Tunzi (d) None of the above 94. The study of lake is called (a) Topology (b) Hydrology (c) Limnology (d) Potomology 95. Which countries are separated by the Mc Mahon line? (a) India and Bangladesh (b) India and Pakistan (c) China and Tibet (d) India and China 96. The ‘Chipko Movement’ is related to (a) Wildlifepreservation (b) Scientificagriculture (c) Forest conservation (d) Deforestation 97. Israel built \"Spike\", which has been decided to be bought by India is a/an (a) Radar system (b) Anti-aircraft missile (c) Stealth ship (d) Antitankmissile 98. With how many permanent members of United Nations Security Council India has civil nuclear pact signed? (a) Two (b) Three (c) Four (d) Five 99. What is the name given to military exercises conducted between India and Nepal? (a) Surya Kiran (b) Malabar (c) Indra (d) Varuna Exercise 100. The union government has announced a nationwide scheme “Rashtriya Gokul Mission” which aims to",
     "options": [
       "Eliminate diseases ofcattle",
       "Increasemilkproduction",
@@ -25279,7 +25279,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 78,
     "kind": "Practice",
-    "question": "Select the figure which satisfies the same conditions of placement ofthedots asin Figure-X. (X) (1) (2) (3) (4)",
+    "question": "Select the figure which satisfies the same conditions of placement of the dots a sin Figure-X. (X) (1) (2) (3) (4)",
     "options": [
       "1",
       "2",
@@ -25327,7 +25327,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 81,
     "kind": "Practice",
-    "question": "Howmanymembers can benominated toboth theHouses oftheParliament bythePresident ?",
+    "question": "How many members can be nominated to both the Houses of the Parliament by the President ?",
     "options": [
       "14",
       "16",
@@ -25343,7 +25343,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 82,
     "kind": "Practice",
-    "question": "Presidential form of government consistsofthefollowing :",
+    "question": "Presidential form of government consists of the following :",
     "options": [
       "Popular election ofthePresident",
       "Nooverlap in membershipbetween theexecutiveand thelegislature",
@@ -25391,7 +25391,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 85,
     "kind": "Practice",
-    "question": "Whohas won the55th JnanpithAward2019?",
+    "question": "Who has won the 55 th Jnanpith Award 2019?",
     "options": [
       "APGour",
       "VikramSeth",
@@ -25407,7 +25407,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 86,
     "kind": "Practice",
-    "question": "Longest cell in human bodyis:",
+    "question": "Longest cell in human body is:",
     "options": [
       "Bloodcell",
       "Bonecell",
@@ -25439,7 +25439,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 88,
     "kind": "Practice",
-    "question": "‘NewHorizons’spacecraftwaslaunchedbyNASAtoStudy which ofthe following Planet?",
+    "question": "‘New Horizons’spacecraft was launched by NAS A to Study which of the following Planet?",
     "options": [
       "Mars",
       "Pluto",
@@ -25455,7 +25455,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 89,
     "kind": "Practice",
-    "question": "Which ofthe following is known as ‘Seven Pagodas’?",
+    "question": "Which of the following is known as ‘Seven Pagodas’?",
     "options": [
       "Mahabalipuramtemple",
       "Karlecaves",
@@ -25471,7 +25471,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 90,
     "kind": "Practice",
-    "question": "Whois the author ofthebook India 2020?",
+    "question": "Who is the author of the book India 2020?",
     "options": [
       "NibalSingh",
       "R.K.Narayan",
@@ -25503,7 +25503,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 92,
     "kind": "Practice",
-    "question": "The Government of India has decided to set up National CulturalAudio-VisualArchivesat",
+    "question": "The Government of India has decided to set up National Cultural Audio-Visual Archives at",
     "options": [
       "Jodhpur",
       "Vadodara",
@@ -25535,7 +25535,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 94,
     "kind": "Practice",
-    "question": "The studyof lakeis called",
+    "question": "The study of lake is called",
     "options": [
       "Topology",
       "Hydrology",
@@ -25551,7 +25551,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 95,
     "kind": "Practice",
-    "question": "Which countries are separated by the McMahon line?",
+    "question": "Which countries are separated by the Mc Mahon line?",
     "options": [
       "India and Bangladesh",
       "India and Pakistan",
@@ -25583,7 +25583,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 97,
     "kind": "Practice",
-    "question": "Israel built \"Spike\", which has been decided to be bought byIndia is a/an",
+    "question": "Israel built \"Spike\", which has been decided to be bought by India is a/an",
     "options": [
       "Radar system",
       "Anti-aircraftmissile",
@@ -25599,7 +25599,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 98,
     "kind": "Practice",
-    "question": "With how many permanent members of United Nations SecurityCouncil India has civil nuclear pact signed?",
+    "question": "With how many permanent members of United Nations Security Council India has civil nuclear pact signed?",
     "options": [
       "Two",
       "Three",
@@ -25631,7 +25631,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 100,
     "kind": "Practice",
-    "question": "Theunion governmenthasannouncedanationwidescheme “Rashtriya Gokul Mission” which aimsto",
+    "question": "The union government has announced a nationwide scheme “Rashtriya Gokul Mission” which aims to",
     "options": [
       "Eliminate diseases ofcattle",
       "Increasemilkproduction",
@@ -25665,7 +25665,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 2,
     "kind": "Practice",
-    "question": "Describing the element of worship \"Open to attack\", the author impliesthatit:",
+    "question": "Describing the element of worship \"Open to attack\", the author implies that it:",
     "options": [
       "is unnecessary",
       "leadstonational sacrifice",
@@ -25873,7 +25873,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 15,
     "kind": "Practice",
-    "question": "Theteacher aswell as his students,",
+    "question": "The teacher a swell as his students,",
     "options": [
       "A",
       "B",
@@ -25889,7 +25889,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 16,
     "kind": "Practice",
-    "question": "Thehuman mind seems tohave built-in ________against originalthought.",
+    "question": "The human mind seems to have built-in ________against original thought.",
     "options": [
       "prejudices",
       "ideas",
@@ -25921,7 +25921,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 18,
     "kind": "Practice",
-    "question": "A child is the future ofa family_________ nation.",
+    "question": "A child is the future of a family_________ nation.",
     "options": [
       "just as",
       "as a",
@@ -26049,7 +26049,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 26,
     "kind": "Practice",
-    "question": "Astudent wasaskedtodivideanumber by6andadd 12to thequotient.He,however,firstadded 12tothenumber and then divided itby6, getting112astheanswer. Thecorrect answer should have been :",
+    "question": "A student was asked to divide a number by 6 and add 12 to the quotient. He, however, first added 12 to the number and then divided it by 6, getting 112 as the answer. The correct answer should have been :",
     "options": [
       "122",
       "118",
@@ -26065,7 +26065,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 27,
     "kind": "Practice",
-    "question": "One-fourth of Nikhil’s money is equal to one-sixth of Yogesh’s money. Ifboth together have Rs 600, what is the differencebetween their amounts?",
+    "question": "One-fourth of Nikhil’s money is equal to one-sixth of Yogesh’s money. If both together have Rs 600, what is the difference between their amounts?",
     "options": [
       "`160",
       "`240",
@@ -26081,7 +26081,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 28,
     "kind": "Practice",
-    "question": "Ram spends20% ofhis monthlyincome on his household expenditure, 15% of the rest on books, 30% of the rest on clothes and saves therest. On counting, hecomes toknow that hehas finallysaved `9,520.Findhismonthlyincome.",
+    "question": "Ram spends 20% of his monthly income on his household expenditure, 15% of the rest on books, 30% of the rest on clothes and saves the rest. On counting, he comes to know that he has finallysaved `9,520.Find his monthly income.",
     "options": [
       "`15,000",
       "`10,000",
@@ -26097,7 +26097,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 29,
     "kind": "Practice",
-    "question": "Thepriceofpetrolisincreasedby25%.Howmuch percent must a car owner reduce his consumption of petrol so as not to increasehis expenditureon petrol ?",
+    "question": "The price of petrol is increased by 25%.How much percent must a car owner reduce his consumption of petrol so as not to increase his expenditure on petrol ?",
     "options": [
       "50%",
       "30%",
@@ -26113,7 +26113,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 30,
     "kind": "Practice",
-    "question": "If books bought at prices ranging from ` 150 to ` 300 are soldatpricesrangingfrom`250to`350,whatisthegreatest possibleprofitthat might bemadein selling 15books?",
+    "question": "If books bought at prices ranging from ` 150 to ` 300 are sold at prices ranging from`250 to`350, what is the greatest possible profit that might be made in selling 15 books?",
     "options": [
       "`3,000",
       "Cannotbedetermined",
@@ -26129,7 +26129,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 31,
     "kind": "Practice",
-    "question": "Theaverageof30numbersis40andthatofother 40numbers is30. The averageofall the numbersis",
+    "question": "The average of 30 numbers is 40 and that of other 40 numbers is 30. The average of all the numbers is",
     "options": [
       "34.5",
       "2 34 7",
@@ -26145,7 +26145,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 32,
     "kind": "Practice",
-    "question": "Aman soldtwoarticlesat`375each.Onone,hegains25% and on the other, he loses 25%. The gain or loss% on the wholetransaction is:",
+    "question": "A man sold two articles at`375 each. On one, he gains 25% and on the other, he loses 25%. The gain or loss% on the whole transaction is:",
     "options": [
       "6%",
       "1 4 % 6",
@@ -26161,7 +26161,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 33,
     "kind": "Practice",
-    "question": "In a school, the ratioofboystogirlsis 4: 3 and theratioof girls toteachersis8 : 1. Theratio ofstudent toteachers is:",
+    "question": "In a school, the ratio of boys to girls is 4: 3 and the ratio of girls to teachers is 8 : 1. The ratio of student to teachers is:",
     "options": [
       "56:3",
       "55:1",
@@ -26177,7 +26177,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 34,
     "kind": "Practice",
-    "question": "RandS start walkingeach other at 10AM at thespeeds of 3km/hrand4km/hrrespectively.Theywereinitially17.5km apart.At what time dotheymeet ?",
+    "question": "Rand S start walkingeach other at 10 AM at the speeds of 3 km/hrand 4 km/hrrespectively. They were initially 17.5 km apart. At what time dotheymeet ?",
     "options": [
       "2:30PM",
       "11:30AM",
@@ -26209,7 +26209,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 36,
     "kind": "Practice",
-    "question": "Theaverageweightof12crewmen in aboatisincreasedby 1 3 kg, when one of the crewmen whose weight is 55 kg is replaced by a new man. What is the weight of that new men ?",
+    "question": "The average weight of 12 crewmen in a boat is increased by 1 3 kg, when one of the crewmen whose weight is 55 kg is replaced by a new man. What is the weight of that new men ?",
     "options": [
       "58",
       "60",
@@ -26225,7 +26225,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 37,
     "kind": "Practice",
-    "question": "Asumof ` 8,000lent on simpleinterestamountsto`8,800 in two years. If the rate of interest is decreased by two percentage,then whatwouldthesumamounttoin thesame period ?",
+    "question": "A sum of ` 8,000 lent on simple interest amounts to`8,800 in two years. If the rate of interest is decreased by two percentage, then what would the sum amount to in the same period ?",
     "options": [
       "`8,680",
       "`8,480",
@@ -26241,7 +26241,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 38,
     "kind": "Practice",
-    "question": "Twotrainsare2kmapartandtheirlengthsare200mand300 m. Theyareapproaching towards each other with a speed of20m/sand30m/s, respectively.Afterhowmuch timewill they cross each other ?",
+    "question": "Twotrainsare 2 kmapartandtheirlengthsare 200 mand 300 m. The yare approaching towards each other with a speed of 20 m/sand 30 m/s, respectively. After how much time will they cross each other ?",
     "options": [
       "50s",
       "100s",
@@ -26273,7 +26273,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 40,
     "kind": "Practice",
-    "question": "Deepak and Sanjeet run a 10km raceon a round courseof 200m. Iftheirspeedsbeintheratio5:4,howoften doesthe winner pass the other ?",
+    "question": "Deepak and Sanjeet run a 10 km race on a round course of 200 m. If their speeds be in the ratio 5:4, how often does the winner pass the other ?",
     "options": [
       "8times",
       "12times",
@@ -26289,7 +26289,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 41,
     "kind": "Practice",
-    "question": "TwopipesPandQwouldfillacisternin24and32minutes, respectively. Both pipes are kept open. When should the first pipebeturned offsothat thecistern maybejust filled in16minutes?",
+    "question": "Twopipes Pand Qwouldfillacisternin 24 and 32 minutes, respectively. Both pipes are kept open. When should the first pipe be turned offsothat the cistern maybe just filled in 16 minutes?",
     "options": [
       "After 10minutes",
       "After 12minutes",
@@ -26305,7 +26305,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 42,
     "kind": "Practice",
-    "question": "Ifthelength ofacertainrectangleisdecreasedby4 cmand thewidth is increased by3 cm, asquarewith the samearea astheoriginal rectanglewould result. The perimeter ofthe originalrectangle(in centimetres)is:",
+    "question": "If the length of a certain rectangle is decreased by 4 cmand the width is increased by 3 cm, a square with the same area as the original rectangle would result. The perimeter of the original rectangle (in centimetres)is:",
     "options": [
       "44",
       "46",
@@ -26321,7 +26321,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 43,
     "kind": "Practice",
-    "question": "A,B, Ctogether earn `1450andspend60%,65%and70% oftheir salariesrespectively.Iftheir savingsarein theratio 14:21 :15,thesalaryofBis",
+    "question": "A, B, Ctogether earn `1450 and spend 60%,65% and 70% of their salariesrespectively. If their savings a rein the ratio 14:21 :15, the salary of Bis",
     "options": [
       "`500",
       "`600",
@@ -26337,7 +26337,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 44,
     "kind": "Practice",
-    "question": "Rahul can row a certain distance downstream in 6 hours and return the same distance in 9 hours. If the speed of Rahulinstillwateris12km/hr, findthespeedofthestream.",
+    "question": "Rahul can row a certain distance downstream in 6 hours and return the same distance in 9 hours. If the speed of Rahulinstillwateris 12 km/hr, find the speed of the stream.",
     "options": [
       "2km/hr",
       "2.4km/hr",
@@ -26353,7 +26353,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 45,
     "kind": "Practice",
-    "question": "Two trains, 130 m and 110 m long, are going in the same direction. The faster train takes one minute to pass the othercompletely.Iftheyaremovingin oppositedirections, they pass each other completely in 3 seconds. Find the speed of each train.",
+    "question": "Two trains, 130 m and 110 m long, are going in the same direction. The faster train takes one minute to pass the other completely. If the yare moving in opposite directions, they pass each other completely in 3 seconds. Find the speed of each train.",
     "options": [
       "38m/sec, 36m/sec",
       "42m/sec, 38m/sec",
@@ -26369,7 +26369,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 46,
     "kind": "Practice",
-    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bearacertaincommonrelationship.Choosethepairinwhichthewords aredifferentlyrelated.",
+    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bear a certain common relationship. Choose the pair in which the words are differently related.",
     "options": [
       "Newspaper : Editor",
       "Film : Director",
@@ -26385,7 +26385,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 47,
     "kind": "Practice",
-    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bearacertaincommonrelationship.Choosethepairinwhichthewords aredifferentlyrelated.",
+    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bear a certain common relationship. Choose the pair in which the words are differently related.",
     "options": [
       "Steel : Utensils",
       "Bronze : Statue",
@@ -26401,7 +26401,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 48,
     "kind": "Practice",
-    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bearacertaincommonrelationship.Choosethepairinwhichthewords aredifferentlyrelated.",
+    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bear a certain common relationship. Choose the pair in which the words are differently related.",
     "options": [
       "Fish : Pisciculture",
       "Birds : Horticulture",
@@ -26417,7 +26417,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 49,
     "kind": "Practice",
-    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bearacertaincommonrelationship.Choosethepairinwhichthewords aredifferentlyrelated.",
+    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bear a certain common relationship. Choose the pair in which the words are differently related.",
     "options": [
       "Principal : School",
       "Soldier : Barrack",
@@ -26433,7 +26433,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 50,
     "kind": "Practice",
-    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bearacertaincommonrelationship.Choosethepairinwhichthewords aredifferentlyrelated.",
+    "question": "In each of the following questions, certain pairs of words are given, out of which the words in all pairs except one, bear a certain common relationship. Choose the pair in which the words are differently related.",
     "options": [
       "Cow : Fodder",
       "Crow : Carrion",
@@ -26449,7 +26449,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 51,
     "kind": "Practice",
-    "question": "In each of the following questions, five wordshavebeen given outofwhich fourarealikein somemanner,while thefifth oneisdifferent.Choosetheword which isdifferentfrom therest.",
+    "question": "In each of the following questions, five words have been given out of which four are alike in some manner, while the fifth one is different. Choose the word which is different from the rest.",
     "options": [
       "Inch",
       "Foot",
@@ -26465,7 +26465,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 52,
     "kind": "Practice",
-    "question": "In each of the following questions, five wordshavebeen given outofwhich fourarealikein somemanner,while thefifth oneisdifferent.Choosetheword which isdifferentfrom therest.",
+    "question": "In each of the following questions, five words have been given out of which four are alike in some manner, while the fifth one is different. Choose the word which is different from the rest.",
     "options": [
       "Mercury",
       "Bromine",
@@ -26481,7 +26481,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 53,
     "kind": "Practice",
-    "question": "In each of the following questions, five wordshavebeen given outofwhich fourarealikein somemanner,while thefifth oneisdifferent.Choosetheword which isdifferentfrom therest.",
+    "question": "In each of the following questions, five words have been given out of which four are alike in some manner, while the fifth one is different. Choose the word which is different from the rest.",
     "options": [
       "Mariana",
       "Nigar",
@@ -26497,7 +26497,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 54,
     "kind": "Practice",
-    "question": "In each of the following questions, five wordshavebeen given outofwhich fourarealikein somemanner,while thefifth oneisdifferent.Choosetheword which isdifferentfrom therest.",
+    "question": "In each of the following questions, five words have been given out of which four are alike in some manner, while the fifth one is different. Choose the word which is different from the rest.",
     "options": [
       "Arc",
       "Diagonal",
@@ -26513,7 +26513,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 55,
     "kind": "Practice",
-    "question": "In each of the following questions, five wordshavebeen given outofwhich fourarealikein somemanner,while thefifth oneisdifferent.Choosetheword which isdifferentfrom therest.",
+    "question": "In each of the following questions, five words have been given out of which four are alike in some manner, while the fifth one is different. Choose the word which is different from the rest.",
     "options": [
       "Granite",
       "Lignite",
@@ -26529,7 +26529,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 56,
     "kind": "Practice",
-    "question": "Spinach : Fenugreek : Celery (a) These are cactus plants. (b) These are wild flowers. (c) These are wild plants. (d) These are leafy vegetables. Practice Set - 4 57. Pulpit : Pews : Steeple (a) They are connected with a glacier valley. (b) They are connected with church. (c) The terms are connected with race-course. (d) They are parts of a plant. 58. Petrol :Phosphorus : Cooking gas Options: (a) They are fuels. (b) They are highly inflammable. (c) They can`t be sold without permit. (d) India has to import them. 59. Chlorine : Fluorine : Iodine (a) These are names of inert gases. (b) These are gases at room temperature. (c) These are transition elements. (d) These are halogens. 60. Species : Genera : Family (a) These are biological terms. (b) These give information about living things for classification. (c) These are traits of animal kingdom. (d) These are groups of animals. DIRECTION (Qs. 61-65) : In each of the following questions, selecta figure from amongst the four alternatives which when placed in the blank space of figure (X) would complete the pattern. 61. (X) (a) (b) (c) (d) 62. ? (X) (a) (b) (c) (d) 63 ? (X) (a) (b) (c) (d) 64. ? (a) (b) (c) (d) 65. ?",
+    "question": "Spinach : Fenugreek : Celery (a) These are cactus plants. (b) These are wild flowers. (c) These are wild plants. (d) These are leafy vegetables. Practice Set - 4 57. Pulpit : Pews : Steeple (a) They are connected with a glacier valley. (b) They are connected with church. (c) The terms are connected with race-course. (d) They are parts of a plant. 58. Petrol : Phosphorus : Cooking gas Options: (a) They are fuels. (b) They are highly inflammable. (c) They can`t be sold without permit. (d) India has to import them. 59. Chlorine : Fluorine : Iodine (a) These are names of inert gases. (b) These are gases at room temperature. (c) These are transition elements. (d) These are halogens. 60. Species : Genera : Family (a) These are biological terms. (b) These give information about living things for classification. (c) These are traits of animal kingdom. (d) These are groups of animals. DIRECTION (Qs. 61-65) : In each of the following questions, select a figure from amongst the four alternatives which when placed in the blank space of figure (X) would complete the pattern. 61. (X) (a) (b) (c) (d) 62. ? (X) (a) (b) (c) (d) 63 ? (X) (a) (b) (c) (d) 64. ? (a) (b) (c) (d) 65. ?",
     "options": [
       "A",
       "B",
@@ -26561,7 +26561,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 58,
     "kind": "Practice",
-    "question": "Petrol :Phosphorus : Cooking gas Options:",
+    "question": "Petrol : Phosphorus : Cooking gas Options:",
     "options": [
       "They are fuels.",
       "They are highly inflammable.",
@@ -26641,7 +26641,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 63,
     "kind": "Practice",
-    "question": "(b) 64. (c) 65. (a) 66. (d) As 4 dots are formed with intersecting lines in the 4 sidedfigureso6dotswillformwith intersectinglines in the 6 sided figure. Again the dots will be in the middleofeach sideasin Figure2. 67. (a) A box surrounds the figure and the inner figure is removed, onlyboundaryis left. 68. (c) Shadedposition ismoved45degreesin anticlockwise direction. 69. (b) Outer figureonesideisincreased and inner linesone line is decreased and line position also change from verticaltohorizontal. 70. (d) Onesideisincreasedin thefigureandouter linetaken inside and kept down opening upwards in ‘V’ shape. 71. (b) All the figures have shaded circle placed opposite to each other. Hence (b) is odd one out. 72. (b) In every shaded sector have three unshaded sector between them. Hence, (b) is odd one out. 73. (d) All images have double sided arrow except the last one. 74. (c) Everyfigurehavesomesidesexcept (c). 75. (d) Each imageshave 3linesintersectingwhile(d) have4 linesintersecting. 76. (d) Fivelinesegments areadded in each step tocomplete the squares in anACWdirection. 77. (d) One of the pins gets inverted in each step. The pins getsinverted sequentiallyfrom right toleft. 78. (c) In one step, the existing element enlarges and a new element appears insidethis element. In thenext step, theouter element is lost 79. (d) In each step, both theelementsmoveonespace(each space is equal to half-a-side of the square boundary) downwards. Once any of the two elements reaches thelowermostposition, theninthenextstep,itreaches theuppermostposition inthenextcolumn totheright. 80. (b) Similarfigurerepeats ineverythirdstepandeachtime a figure reappearsit gets verticallyinverted. 81. (d) Theconcept ofConcurrentListin IndianConstitution is borrowed from the Constitution of Australia. The Concurrent List or List-III isa list of52 items(though the last item is numbered 47) given in Part XI of the Constitution of India, concerned with relations between the Union and States. This part is divided between legislative and administrative powers. The legislative section is divided into three lists: Union List, StateList and Concurrent List. 82. (a) Calcutta with Robert Cliveiswronglymatched. Lord Curzon was associated with Calcutta. Lord Curzon felt that the Bengal province was too big to be administered efficiently and so he wanted to split it into two provinces, one of which had Dacca as its capital. 83. (d) The Crimean War came to an end by the treaty of Paris.CrimeanWar,(October1853-February1856),war fought mainly on theCrimean Peninsula between the Russians and the British, French, and Ottoman Turkish,with support fromJanuary1855bythearmy of Sardinia-Piedmont.The resulting Treaty of Paris, signedon March 30,1856,guaranteedtheintegrityof Ottoman Turkey and obliged Russia to surrender southern Bessarabia, at themouth of the Danube. 84. (a) TheHimalayan Mountain Rangeisan exampleoffold mountain.Theyareknown asfold mountainsbecause themountainsextendfor 2500km in lengthin aseries of parallel ridges or folds and consist of three folds namelyHimadri,Himachal,Shiwalik. 85. (a) The depletion of Ozone layer is mainly due to chlorofluorocarbons. A chlorofluorocarbon is an organic compound that contains only carbon, chlorine,andfluorine,producedasavolatilederivative of methane, ethane, and propane. They are also commonlyknown bytheDuPont brand nameFreon. 86. (d) Sankaradeva wasan eruditescholar,aprolificwriter,a versatile saint-poet of unlimited merit, a lyricist of universal acceptance, a musician of high calibre, a pioneer in the field of Assamese prose, drama and dramatic performances, a painter and above all the greatest religious teacher-preacher-leader of the medievalVaisnavamovementinAssamwhichisrightly known as theSankaradeva Movement. 87. (c) Saffron, a spicederived from thedriedstigmasofthe saffron crocus. (crocus sativus) a small plant about a foot tall.Each flower hasthreefemale parts.(stigmas) twomaleparts. (stamens) each stigmasis red or dark red in color towards the top and yellow towards the bottomofthestigma,whereitisattachedtotheflower. 88. (d) 89. (c) 90. (d) 91. (b) TwohomeRuleleagueswerestartedin 1915-16–one undertheleadershipofLokmanyaTilakat Poonaand other under the leadership of Anne Basent and S. Subramanya Iyer at Madras. 92. (c) Three-tier system ofPanchayati Raj consistsofGram Panchayat, PanchayatSamitiandZila Parishad. 93. (d) ‘Sarva Siksha Abhiyan’ is aimed at the education of childrenbetween 6-14years. 94. (b) 95. (a) 96. (a) 97. (a) 98. (a) 99. (a) 100. (c) Middleluminouszoneofacandleflameisthehottest.",
+    "question": "(b) 64. (c) 65. (a) 66. (d) As 4 dots are formed with intersecting lines in the 4 sidedfigureso 6 dots will form with intersectinglines in the 6 sided figure. Again the dots will be in the middle of each side a sin Figure 2. 67. (a) A box surrounds the figure and the inner figure is removed, only boundary is left. 68. (c) Shadedposition is moved 45 degrees in anticlockwise direction. 69. (b) Outer figure one side is increased and inner lines one line is decreased and line position also change from vertical to horizontal. 70. (d) One side is increased in the figure and outer line taken inside and kept down opening upwards in ‘V’ shape. 71. (b) All the figures have shaded circle placed opposite to each other. Hence (b) is odd one out. 72. (b) In every shaded sector have three unshaded sector between them. Hence, (b) is odd one out. 73. (d) All images have double sided arrow except the last one. 74. (c) Every figure have some sides except (c). 75. (d) Each images have 3 linesintersectingwhile (d) have 4 linesintersecting. 76. (d) Fivelinesegments are added in each step to complete the squares in an AC Wdirection. 77. (d) One of the pins gets inverted in each step. The pins getsinverted sequentially from right to left. 78. (c) In one step, the existing element enlarges and a new element appears inside this element. In the next step, the outer element is lost 79. (d) In each step, both the elements move one space (each space is equal to half-a-side of the square boundary) downwards. Once any of the two elements reaches the lowermost position, then in the next step, it reaches the uppermost position in the next column to the right. 80. (b) Similarfigurerepeats in every third step and each time a figure reappears it gets verticallyinverted. 81. (d) The concept of Concurrent Listin Indian Constitution is borrowed from the Constitution of Australia. The Concurrent List or List-III is a list of 52 items (though the last item is numbered 47) given in Part XI of the Constitution of India, concerned with relations between the Union and States. This part is divided between legislative and administrative powers. The legislative section is divided into three lists: Union List, State List and Concurrent List. 82. (a) Calcutta with Robert Cliveiswronglymatched. Lord Curzon was associated with Calcutta. Lord Curzon felt that the Bengal province was too big to be administered efficiently and so he wanted to split it into two provinces, one of which had Dacca as its capital. 83. (d) The Crimean War came to an end by the treaty of Paris. Crimean War,(October 1853-February 1856), war fought mainly on the Crimean Peninsula between the Russians and the British, French, and Ottoman Turkish, with support from January 1855 by the army of Sardinia-Piedmont. The resulting Treaty of Paris, signed on March 30,1856, guaranteed the integrity of Ottoman Turkey and obliged Russia to surrender southern Bessarabia, at the mouth of the Danube. 84. (a) The Himalayan Mountain Rangeisan example of fold mountain. The yare known as fold mountainsbecause the mountains extend for 2500 km in length in a series of parallel ridges or folds and consist of three folds namely Himadri, Himachal, Shiwalik. 85. (a) The depletion of Ozone layer is mainly due to chlorofluorocarbons. A chlorofluorocarbon is an organic compound that contains only carbon, chlorine, and fluorine, produced as a volatile derivative of methane, ethane, and propane. They are also commonly known by the Du Pont brand name Freon. 86. (d) Sankaradeva was an eruditescholar, a prolific writer, a versatile saint-poet of unlimited merit, a lyricist of universal acceptance, a musician of high calibre, a pioneer in the field of Assamese prose, drama and dramatic performances, a painter and above all the greatest religious teacher-preacher-leader of the medieval Vaisnavamovementin Assamwhichisrightly known as the Sankaradeva Movement. 87. (c) Saffron, a spicederived from the dried stigmas of the saffron crocus. (crocus sativus) a small plant about a foot tall. Each flower has three female parts.(stigmas) two male parts. (stamens) each stigmas is red or dark red in color towards the top and yellow towards the bottom of the stigma, where itis attached to the flower. 88. (d) 89. (c) 90. (d) 91. (b) Twohome Ruleleagueswerestartedin 1915-16–one under the leadership of Lokmanya Tilakat Poonaand other under the leadership of Anne Basent and S. Subramanya Iyer at Madras. 92. (c) Three-tier system of Panchayati Raj consists of Gram Panchayat, Panchayat Samitiand Zila Parishad. 93. (d) ‘Sarva Siksha Abhiyan’ is aimed at the education of children between 6-14 years. 94. (b) 95. (a) 96. (a) 97. (a) 98. (a) 99. (a) 100. (c) Middleluminouszoneofacandleflameisthehottest.",
     "options": [
       "A",
       "B",
@@ -26769,7 +26769,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 71,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
+    "question": "In each of the following questions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
     "options": [
       "A",
       "B",
@@ -26785,7 +26785,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 72,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
+    "question": "In each of the following questions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
     "options": [
       "A",
       "B",
@@ -26801,7 +26801,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 73,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
+    "question": "In each of the following questions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
     "options": [
       "A",
       "B",
@@ -26817,7 +26817,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 74,
     "kind": "Practice",
-    "question": "Ineachof thefollowingquestions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
+    "question": "In each of the following questions there are four figures which are alike in some respect and one is different from others. Find out the odd figure in each questions and indicate your answer.",
     "options": [
       "A",
       "B",
@@ -26833,7 +26833,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 75,
     "kind": "Practice",
-    "question": "(a) (b) (c) (d) Practice Set - 4 DIRECTION (Qs. 76 - 80) : Each of the following questions consists of five problem figures marked A, B, C, D and E.From the answer figures marked (a), (b), (c) and (d) select a figure which will continue the series. 76. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 77. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 78. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 79. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 80. Problem Figures \\ (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) SECTION-D : GENERAL AWARENESS 81. The concept of Concurrent List in Indian Constitution is borrowed from theConstitution of (a) U.S.A. (b) Japan (c) Canada (d) Australia 82. Which one of the following cities and the personalities associated with their establishment is wrongly matched ? (a) Calcutta-RobertClive (b) Pondicherry- FrancisMartin (c) Ahmedabad-Ahmad Shah I (d) Madras- FrancisDay 83. TheCrimean War cametoan endbythe (a) TreatyofSt.Germain (b) TreatyofTrianon (c) TreatyofVersailles (d) TreatyofParis 84. TheHimalayan mountainrangeisan exampleof (a) Foldmountain (b) Volcanicmountain (c) Residual mountain (d) Blockmountain 85. The depletion ofOzonelayer is mainlydue to (a) Chlorofluorocarbons(b) Volcaniceruptions (c) Aviation fuels (d) Radioactive rays 86. The use ofwhich of the following regional languages was popularisedbytheBhaktileader, Shankaradeva? (a) Bengali (b) Brijbhasha (c) Avadhi (d) Assamese 87. Which part of the plant is used as 'saffron'?",
+    "question": "(a) (b) (c) (d) Practice Set - 4 DIRECTION (Qs. 76 - 80) : Each of the following questions consists of five problem figures marked A, B, C, D and E.From the answer figures marked (a), (b), (c) and (d) select a figure which will continue the series. 76. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 77. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 78. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 79. Problem Figures (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) 80. Problem Figures \\ (A) (B) (C) (D) (E) Answer Figures (a) (b) (c) (d) SECTION-D : GENERAL AWARENESS 81. The concept of Concurrent List in Indian Constitution is borrowed from the Constitution of (a) U.S.A. (b) Japan (c) Canada (d) Australia 82. Which one of the following cities and the personalities associated with their establishment is wrongly matched ? (a) Calcutta-Robert Clive (b) Pondicherry- Francis Martin (c) Ahmedabad-Ahmad Shah I (d) Madras- Francis Day 83. The Crimean War came to an end by the (a) Treatyof St. Germain (b) Treatyof Trianon (c) Treatyof Versailles (d) Treatyof Paris 84. The Himalayan mountain range is an example of (a) Foldmountain (b) Volcanicmountain (c) Residual mountain (d) Blockmountain 85. The depletion of Ozonelayer is mainly due to (a) Chlorofluorocarbons (b) Volcaniceruptions (c) Aviation fuels (d) Radioactive rays 86. The use of which of the following regional languages was popularisedbythe Bhaktileader, Shankaradeva? (a) Bengali (b) Brijbhasha (c) Avadhi (d) Assamese 87. Which part of the plant is used as 'saffron'?",
     "options": [
       "Petals",
       "Stamens",
@@ -26929,7 +26929,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 81,
     "kind": "Practice",
-    "question": "The concept of Concurrent List in Indian Constitution is borrowed from theConstitution of",
+    "question": "The concept of Concurrent List in Indian Constitution is borrowed from the Constitution of",
     "options": [
       "U.S.A.",
       "Japan",
@@ -26961,7 +26961,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 83,
     "kind": "Practice",
-    "question": "TheCrimean War cametoan endbythe",
+    "question": "The Crimean War came to an end by the",
     "options": [
       "TreatyofSt.Germain",
       "TreatyofTrianon",
@@ -26977,7 +26977,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 84,
     "kind": "Practice",
-    "question": "TheHimalayan mountainrangeisan exampleof",
+    "question": "The Himalayan mountain range is an example of",
     "options": [
       "Foldmountain",
       "Volcanicmountain",
@@ -26993,7 +26993,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 85,
     "kind": "Practice",
-    "question": "The depletion ofOzonelayer is mainlydue to",
+    "question": "The depletion of Ozonelayer is mainly due to",
     "options": [
       "Chlorofluorocarbons",
       "Volcaniceruptions",
@@ -27009,7 +27009,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 86,
     "kind": "Practice",
-    "question": "The use ofwhich of the following regional languages was popularisedbytheBhaktileader, Shankaradeva?",
+    "question": "The use of which of the following regional languages was popularisedbythe Bhaktileader, Shankaradeva?",
     "options": [
       "Bengali",
       "Brijbhasha",
@@ -27025,7 +27025,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 87,
     "kind": "Practice",
-    "question": "Which part of the plant is used as 'saffron'? (a) Petals (b) Stamens (c) Styleand Stigma (d) Sepals Practice Set - 4 88. Suspended colloidal particlesin thewater can beremoved by the process of : (a) Filtration (b) Adsorption (c) Absorption (d) Coagulation 89. When and by whom were the Asokan inscriptions deciphered for the first time? (a) 1787-JohnTower (b) 1825-CharlesMetcalfe (c) 1837-JamesPrinsep (d) 1810-HarrySmith 90. Which gupta emperor is said to have founded Nalanda University? (a) Skandagupta (b) Buddhagupta (c) Purugupta (d) Kumaragupta I 91. Other than AnnieBesant, whoamongthe followingalso launcheda HomeRuleMovement in India? (a) Aurobindo Ghosh (b) BalGangadharTilak (c) GopalKrishnaGokhale (d) MotiLalNehru. 92. Three-tier system of Panchayati Raj consists of (a) GramPanchayat,PanchayatSamiti,BlockSamiti (b) GramPanchayat,BlockSamiti,ZilaParishad (c) GramPanchayat,PanchayatSamiti,ZilaParishad (d) None of these 93. ‘SarvaSikshaAbhiyan’isaimedattheeducation ofwhich ofthefollowing? (a) Engineeringandtechnicaleducation (b) Education ofgirls uptograduation level (c) Collegeeducation (d) Educationofchildren between6-14years 94. ‘ApnaKhet,Apna Kaam’,anewscheme under MNREGA has been initiated in which state? (a) Punjab (b) Rajasthan (c) UttraPradesh (d) Madhya Pradesh 95. WhichofthefollowingplacesisfamousforChikankariwork, which is a traditionalart ofembroidery? (a) Lucknow (b) Hyderabad (c) Jaipur (d) Mysore 96. The secondhighest Gallantryaward is (a) MahavirChakra (b) VirChakra (c) ArjunaAward (d) AshokChakra 97. Thehighest peacetimegallantryawardis (a) AshokChakra (b) ParamVirChakra (c) KirtiChakra (d) VirChakra 98. Whohasauthoredthebook-\"IndiaandtheGlobalFinancial Crisis\"? (a) Y.V.Reddy (b) ShankarAcharya (c) Rakesh Mohan (d) C.Rangarajan 99. Which ofthefollowingis a pair namesofthe samegame? (a) Soccer - Football (b) Golf-Polo (c) Billiards-Carrom (d) Volleyball–Squash 100. Which zone ofa candleflame isthe hottest ? (a) Darkinnermostzone (b) Outermostzone (c) Middleluminouszone(d) Centralzone ANSWERS &SOLUTIONS 1. (a) Tofind a suitabletitleoneshouldfirst find thecentral theme of the passage-Patriotism of the four given options (a) is the most appropriate because the other three options only talk about a particular idea discussed in the passage whereas none of them receivesroleimportanceallofthemarementionedand discussthereforea general titleelements ofpatriotism willincludeallfailureandwellbethemostappropriate title for the given passage 2. (d) “Open to attack” would mean it can be questioned or criticized.Cooperingthismeaningtothegivenoptions (a) is not necessarilytrue, (b) is wrong, (c) is alsonot necessarily true, (d) on the other hand is nearest to this meaning. Even in the larger senseof thepassage (d) is the most possible answer. 3. (d) Thuscanbedonethroughelimination",
+    "question": "Which part of the plant is used as 'saffron'? (a) Petals (b) Stamens (c) Styleand Stigma (d) Sepals Practice Set - 4 88. Suspended colloidal particles in the water can be removed by the process of : (a) Filtration (b) Adsorption (c) Absorption (d) Coagulation 89. When and by whom were the Asokan inscriptions deciphered for the first time? (a) 1787-John Tower (b) 1825-Charles Metcalfe (c) 1837-James Prinsep (d) 1810-Harry Smith 90. Which gupta emperor is said to have founded Nalanda University? (a) Skandagupta (b) Buddhagupta (c) Purugupta (d) Kumaragupta I 91. Other than Annie Besant, who among the following also launched a Home Rule Movement in India? (a) Aurobindo Ghosh (b) Bal Gangadhar Tilak (c) Gopal Krishna Gokhale (d) Moti Lal Nehru. 92. Three-tier system of Panchayati Raj consists of (a) Gram Panchayat, Panchayat Samiti, Block Samiti (b) Gram Panchayat, Block Samiti, Zila Parishad (c) Gram Panchayat, Panchayat Samiti, Zila Parishad (d) None of these 93. ‘Sarva Siksha Abhiyan’is aimed at the education of which of the following? (a) Engineeringandtechnicaleducation (b) Education of girls uptograduation level (c) Collegeeducation (d) Educationofchildren between 6-14 years 94. ‘Apna Khet, Apna Kaam’, anewscheme under MNREGA has been initiated in which state? (a) Punjab (b) Rajasthan (c) Uttra Pradesh (d) Madhya Pradesh 95. Which of the following places is famous for Chikankariwork, which is a traditionalart of embroidery? (a) Lucknow (b) Hyderabad (c) Jaipur (d) Mysore 96. The second highest Gallantryaward is (a) Mahavir Chakra (b) Vir Chakra (c) Arjuna Award (d) Ashok Chakra 97. The highest peacetime gallantry award is (a) Ashok Chakra (b) Param Vir Chakra (c) Kirti Chakra (d) Vir Chakra 98. Who has authored the book-\"Indiaandthe Global Financial Crisis\"? (a) Y.V.Reddy (b) Shankar A chary a (c) Rakesh Mohan (d) C.Rangarajan 99. Which of the following is a pair names of the same game? (a) Soccer - Football (b) Golf-Polo (c) Billiards-Carrom (d) Volleyball–Squash 100. Which zone of a candleflame is the hottest ? (a) Darkinnermostzone (b) Outermostzone (c) Middleluminouszone (d) Centralzone ANSWERS &SOLUTIONS 1. (a) To find a suitable title one should first find the central theme of the passage-Patriotism of the four given options (a) is the most appropriate because the other three options only talk about a particular idea discussed in the passage whereas none of them receives role importance all of the mare mentioned and discuss therefore a general title elements of patriotism will include all failure and well be the most appropriate title for the given passage 2. (d) “Open to attack” would mean it can be questioned or criticized. Cooperingthismeaningtothegivenoptions (a) is not necessarily true, (b) is wrong, (c) is also not necessarily true, (d) on the other hand is nearest to this meaning. Even in the larger sense of the passage (d) is the most possible answer. 3. (d) Thuscanbedonethroughelimination",
     "options": [
       "isincorrect, passage is not critical of any thing, it is rather bent morepositivelytowardspatriotism.",
       "isalsoincorrect because there is no description as such of a process.",
@@ -27041,7 +27041,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 88,
     "kind": "Practice",
-    "question": "Suspended colloidal particlesin thewater can beremoved by the process of :",
+    "question": "Suspended colloidal particles in the water can be removed by the process of :",
     "options": [
       "Filtration",
       "Adsorption",
@@ -27089,7 +27089,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 91,
     "kind": "Practice",
-    "question": "Other than AnnieBesant, whoamongthe followingalso launcheda HomeRuleMovement in India?",
+    "question": "Other than Annie Besant, who among the following also launched a Home Rule Movement in India?",
     "options": [
       "Aurobindo Ghosh",
       "BalGangadharTilak",
@@ -27121,7 +27121,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 93,
     "kind": "Practice",
-    "question": "‘SarvaSikshaAbhiyan’isaimedattheeducation ofwhich ofthefollowing?",
+    "question": "‘Sarva Siksha Abhiyan’is aimed at the education of which of the following?",
     "options": [
       "Engineeringandtechnicaleducation",
       "Education ofgirls uptograduation level",
@@ -27137,7 +27137,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 94,
     "kind": "Practice",
-    "question": "‘ApnaKhet,Apna Kaam’,anewscheme under MNREGA has been initiated in which state?",
+    "question": "‘Apna Khet, Apna Kaam’, anewscheme under MNREGA has been initiated in which state?",
     "options": [
       "Punjab",
       "Rajasthan",
@@ -27153,7 +27153,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 95,
     "kind": "Practice",
-    "question": "WhichofthefollowingplacesisfamousforChikankariwork, which is a traditionalart ofembroidery?",
+    "question": "Which of the following places is famous for Chikankariwork, which is a traditionalart of embroidery?",
     "options": [
       "Lucknow",
       "Hyderabad",
@@ -27169,7 +27169,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 96,
     "kind": "Practice",
-    "question": "The secondhighest Gallantryaward is",
+    "question": "The second highest Gallantryaward is",
     "options": [
       "MahavirChakra",
       "VirChakra",
@@ -27185,7 +27185,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 97,
     "kind": "Practice",
-    "question": "Thehighest peacetimegallantryawardis",
+    "question": "The highest peacetime gallantry award is",
     "options": [
       "AshokChakra",
       "ParamVirChakra",
@@ -27201,7 +27201,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 98,
     "kind": "Practice",
-    "question": "Whohasauthoredthebook-\"IndiaandtheGlobalFinancial Crisis\"?",
+    "question": "Who has authored the book-\"Indiaandthe Global Financial Crisis\"?",
     "options": [
       "Y.V.Reddy",
       "ShankarAcharya",
@@ -27217,7 +27217,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 99,
     "kind": "Practice",
-    "question": "Which ofthefollowingis a pair namesofthe samegame?",
+    "question": "Which of the following is a pair names of the same game?",
     "options": [
       "Soccer - Football",
       "Golf-Polo",
@@ -27233,7 +27233,7 @@ const questionSet17: AfcatQuestion[] = [
     "source": "Practice Set 4",
     "number": 100,
     "kind": "Practice",
-    "question": "Which zone ofa candleflame isthe hottest ? (a) Darkinnermostzone (b) Outermostzone (c) Middleluminouszone(d) Centralzone ANSWERS &SOLUTIONS 1. (a) Tofind a suitabletitleoneshouldfirst find thecentral theme of the passage-Patriotism of the four given options (a) is the most appropriate because the other three options only talk about a particular idea discussed in the passage whereas none of them receivesroleimportanceallofthemarementionedand discussthereforea general titleelements ofpatriotism willincludeallfailureandwellbethemostappropriate title for the given passage 2. (d) “Open to attack” would mean it can be questioned or criticized.Cooperingthismeaningtothegivenoptions (a) is not necessarilytrue, (b) is wrong, (c) is alsonot necessarily true, (d) on the other hand is nearest to this meaning. Even in the larger senseof thepassage (d) is the most possible answer. 3. (d) Thuscanbedonethroughelimination",
+    "question": "Which zone of a candleflame is the hottest ? (a) Darkinnermostzone (b) Outermostzone (c) Middleluminouszone (d) Centralzone ANSWERS &SOLUTIONS 1. (a) To find a suitable title one should first find the central theme of the passage-Patriotism of the four given options (a) is the most appropriate because the other three options only talk about a particular idea discussed in the passage whereas none of them receives role importance all of the mare mentioned and discuss therefore a general title elements of patriotism will include all failure and well be the most appropriate title for the given passage 2. (d) “Open to attack” would mean it can be questioned or criticized. Cooperingthismeaningtothegivenoptions (a) is not necessarily true, (b) is wrong, (c) is also not necessarily true, (d) on the other hand is nearest to this meaning. Even in the larger sense of the passage (d) is the most possible answer. 3. (d) Thuscanbedonethroughelimination",
     "options": [
       "isincorrect, passage is not critical of any thing, it is rather bent morepositivelytowardspatriotism.",
       "isalsoincorrect because there is no description as such of a process.",
@@ -27251,7 +27251,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 1,
     "kind": "Practice",
-    "question": "What didthe man find?",
+    "question": "What did the man find?",
     "options": [
       "a coconut",
       "a cocoplum",
@@ -27299,7 +27299,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 4,
     "kind": "Practice",
-    "question": "Whathappenedafter themanhadsnippedofftheremaining bit of the cocoon?",
+    "question": "What happened after the man had snipped off the remaining bit of the cocoon?",
     "options": [
       "The butterflydied instantly",
       "Thebutterflyflewin to theair",
@@ -27315,7 +27315,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 5,
     "kind": "Practice",
-    "question": "Whatdidthemannotunderstandinhiskindnessandhaste?",
+    "question": "What did the man not understand in his kindness and haste?",
     "options": [
       "It was nature's way of forcing fluid from the body of the butterflyinto its wings.",
       "It was nature's wayof forcing liquid from the bodyof the butterflyinto its wings.",
@@ -27363,7 +27363,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 8,
     "kind": "Practice",
-    "question": "( ) Riding across the battle field a / ( ) the famous Bhishm b / ( ) saw a large number of dead warriors. c / ( ) No Error. d INSTRUCTIONS 1. This practicesetcomprises four sections. SectionA :VerbalAbilityin English; Section B : NumericalAbility; SectionC : Reasoning and MilitaryAptitude; SectionD :GeneralAwareness. 2. Theset will consist of100 questions and each questions will beof3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. Thereisone-thirdnegative markingin theset. Ti Time:2hrs. Max. Marks: 300 Practice Set 5 Practice Set - 5 9. ( ) My Aunt a / ( ) was first b / ( ) to get a degree c / ( ) No Error. d 10. ( ) Padmini had not rarely missed a / ( ) a dance performance or festival since b / ( ) she was eight years old. c / ( ) No Error. d 11. ( ) Krupa and Kavya studied a / ( ) in the Delhi Public School b / ( ) and so does Kamya. c / ( ) No Error. d",
+    "question": "( ) Riding across the battle field a / ( ) the famous Bhishm b / ( ) saw a large number of dead warriors. c / ( ) No Error. d INSTRUCTIONS 1. This practicesetcomprises four sections. Section A : Verbal Ability in English; Section B : Numerical Ability; Section C : Reasoning and Military Aptitude; Section D : General Awareness. 2. The set will consist of 100 questions and each questions will be of 3 marks. 3. Each questions have four options, of which one is correct. The students are advised to read all the options thoroughly. 4. The reis one-third negative marking in the set. Ti Time:2 hrs. Max. Marks: 300 Practice Set 5 Practice Set - 5 9. ( ) My Aunt a / ( ) was first b / ( ) to get a degree c / ( ) No Error. d 10. ( ) Padmini had not rarely missed a / ( ) a dance performance or festival since b / ( ) she was eight years old. c / ( ) No Error. d 11. ( ) Krupa and Kavya studied a / ( ) in the Delhi Public School b / ( ) and so does Kamya. c / ( ) No Error. d",
     "options": [
       "A",
       "B",
@@ -27427,7 +27427,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 12,
     "kind": "Practice",
-    "question": "Select themostappropriateword from the options against each number : Ipeeredat theriver through agapin therootsofthe strangler fig. Thethickbranchesofthetree 12 mewithoutreallyprotecting me.Inoticedthegentlestofripplesinthewaterandthensomething 13 began toemergefromitsdepths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I hadtorefrainfromlettingoutafrightened 14 !Thetimefor retreating into the depths of the forest had arrived and I knew that it was 15 .",
+    "question": "Select the most appropriate word from the options against each number : Ipeeredat the river through agapin the roots of the strangler fig. The thick branches of the tree 12 me without really protecting me. Inoticedthegentlestofripplesinthewaterandthensomething 13 began to emerge from its depths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I had to refrain from letting out a frightened 14 ! The time for retreating into the depths of the forest had arrived and I knew that it was 15 .",
     "options": [
       "either sooner rather than later",
       "either nowor never",
@@ -27443,7 +27443,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 13,
     "kind": "Practice",
-    "question": "Select themostappropriateword from the options against each number : Ipeeredat theriver through agapin therootsofthe strangler fig. Thethickbranchesofthetree 12 mewithoutreallyprotecting me.Inoticedthegentlestofripplesinthewaterandthensomething 13 began toemergefromitsdepths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I hadtorefrainfromlettingoutafrightened 14 !Thetimefor retreating into the depths of the forest had arrived and I knew that it was 15 .",
+    "question": "Select the most appropriate word from the options against each number : Ipeeredat the river through agapin the roots of the strangler fig. The thick branches of the tree 12 me without really protecting me. Inoticedthegentlestofripplesinthewaterandthensomething 13 began to emerge from its depths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I had to refrain from letting out a frightened 14 ! The time for retreating into the depths of the forest had arrived and I knew that it was 15 .",
     "options": [
       "magnificentyetterrifying",
       "frightening yet scary",
@@ -27459,7 +27459,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 14,
     "kind": "Practice",
-    "question": "Select themostappropriateword from the options against each number : Ipeeredat theriver through agapin therootsofthe strangler fig. Thethickbranchesofthetree 12 mewithoutreallyprotecting me.Inoticedthegentlestofripplesinthewaterandthensomething 13 began toemergefromitsdepths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I hadtorefrainfromlettingoutafrightened 14 !Thetimefor retreating into the depths of the forest had arrived and I knew that it was 15 .",
+    "question": "Select the most appropriate word from the options against each number : Ipeeredat the river through agapin the roots of the strangler fig. The thick branches of the tree 12 me without really protecting me. Inoticedthegentlestofripplesinthewaterandthensomething 13 began to emerge from its depths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I had to refrain from letting out a frightened 14 ! The time for retreating into the depths of the forest had arrived and I knew that it was 15 .",
     "options": [
       "“Phew!”",
       "“Aah!”",
@@ -27475,7 +27475,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 15,
     "kind": "Practice",
-    "question": "Select themostappropriateword from the options against each number : Ipeeredat theriver through agapin therootsofthe strangler fig. Thethickbranchesofthetree 12 mewithoutreallyprotecting me.Inoticedthegentlestofripplesinthewaterandthensomething 13 began toemergefromitsdepths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I hadtorefrainfromlettingoutafrightened 14 !Thetimefor retreating into the depths of the forest had arrived and I knew that it was 15 .",
+    "question": "Select the most appropriate word from the options against each number : Ipeeredat the river through agapin the roots of the strangler fig. The thick branches of the tree 12 me without really protecting me. Inoticedthegentlestofripplesinthewaterandthensomething 13 began to emerge from its depths. An enormousheadupon a slender neck rose about the surface. I looked into the beast’s cold, reptilian eyes. I couldsenseno mind or soul behind them. I had to refrain from letting out a frightened 14 ! The time for retreating into the depths of the forest had arrived and I knew that it was 15 .",
     "options": [
       "werehiding",
       "hiding",
@@ -27507,7 +27507,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 17,
     "kind": "Practice",
-    "question": "Rajesh’scar wasn’t __________Ramesh’s,soweweretoo exhausted bythetimewereached home.",
+    "question": "Rajesh’scar wasn’t __________Ramesh’s, soweweretoo exhausted by the time were ached home.",
     "options": [
       "such comfortable",
       "as comfortable as",
@@ -27523,7 +27523,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 18,
     "kind": "Practice",
-    "question": "I don’t suppose that Pramod will be elected __________ how hard he struggles as he is not completely supported bythe committee.",
+    "question": "I don’t suppose that Pramod will be elected __________ how hard he struggles as he is not completely supported by the committee.",
     "options": [
       "although",
       "seeing as",
@@ -27651,7 +27651,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 26,
     "kind": "Practice",
-    "question": "If3x – 1 4y = 6, then thevalueof4x – 1 3y is",
+    "question": "If 3 x – 1 4 y = 6, then the value of 4 x – 1 3 y is",
     "options": [
       "2",
       "4",
@@ -27667,7 +27667,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 27,
     "kind": "Practice",
-    "question": "Ashopkeepermarksanarticleatapricewhichgivesaprofit of25%.After allowing certain discount, theprofit reduces to 1 12 % 2 . The discount percent is",
+    "question": "A shopkeeper marks an article at a price which gives a profit of 25%.After allowing certain discount, the profit reduces to 1 12 % 2 . The discount percent is",
     "options": [
       "12%",
       "12.5%",
@@ -27683,7 +27683,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 28,
     "kind": "Practice",
-    "question": "Thesmallestpositiveintegerwhichwhenmultipliedby392, gives a perfect square is",
+    "question": "The smallest positive integer which when multiplied by 392, gives a perfect square is",
     "options": [
       "2",
       "3",
@@ -27699,7 +27699,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 29,
     "kind": "Practice",
-    "question": "IfA:B=6 :7andB:C= 8:9. Find thevalueofC :A?",
+    "question": "If A: B=6 :7 and B: C= 8:9. Find the value of C : A?",
     "options": [
       "9 6",
       "16 21",
@@ -27715,7 +27715,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 30,
     "kind": "Practice",
-    "question": "Out of a group of swans, 7/2 times the square root of the number is playing on the shore of the pond. The two remainingare insidethepond. What isthetotal number of swans?",
+    "question": "Out of a group of swans, 7/2 times the square root of the number is playing on the shore of the pond. The two remaining are inside the pond. What is the total number of swans?",
     "options": [
       "10",
       "14",
@@ -27731,7 +27731,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 31,
     "kind": "Practice",
-    "question": "Anthonygot30%ofthemaximummarksinanexamination andfailedby10marks.However,Amarwhotook thesame examination, got 40% of the total marks and got 15 more than the passingmarks in theexamination. What werethe passingmarksin theexamination?",
+    "question": "Anthonygot 30% of the maximum marks in an examination and failed by 10 marks. However, A mar who took the same examination, got 40% of the total marks and got 15 more than the passing marks in the examination. What were the passing marks in the examination?",
     "options": [
       "35",
       "250",
@@ -27747,7 +27747,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 32,
     "kind": "Practice",
-    "question": "Thelength oftheractangularfield isincreasedby25%.By what per cent must thewidth be reduced sothat the area in each caseremainsthesame?",
+    "question": "The length oft her act angular field is increased by 25%.By what per cent must the width be reduced sothat the area in each case remains the same?",
     "options": [
       "15%",
       "17%",
@@ -27779,7 +27779,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 34,
     "kind": "Practice",
-    "question": "Atrain100metreslongmovingataspeedof50km/hr.crosses atrain 120metreslongcoming fromoppositedirection in6 sec. The speed of the second train is",
+    "question": "A train 100 metres long moving at a speed of 50 km/hr.crosses a train 120 metres long coming from opposite direction in 6 sec. The speed of the second train is",
     "options": [
       "60km/hr.",
       "82km/hr.",
@@ -27795,7 +27795,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 35,
     "kind": "Practice",
-    "question": "Ashopkeepermarksuphisgoodstogain35%.Butheallows 10% discount for cash payment. His profit on the cash transaction in percentage, is",
+    "question": "A shopkeeper mark sup his goods toga in 35%.Butheallows 10% discount for cash payment. His profit on the cash transaction in percentage, is",
     "options": [
       "1 13 2",
       "25",
@@ -27811,7 +27811,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 36,
     "kind": "Practice",
-    "question": "Dhiraj purchased 150 kgofrice. Hesold 1 rd 3 ofit at 10% loss. At what per cent of profit must he sell the remaining rice sothat hecan make10% profit on thewhole ?",
+    "question": "Dhiraj purchased 150 kgofrice. Hesold 1 rd 3 of it at 10% loss. At what per cent of profit must he sell the remaining rice sothat he can make 10% profit on the whole ?",
     "options": [
       "20%",
       "15%",
@@ -27827,7 +27827,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 37,
     "kind": "Practice",
-    "question": "The average monthly salary of employees, consisting of officers and workers, of an organisation is ` 3000. The averagesalaryofanofficer is`10,000whilethatofaworker is `2000per month. Iftherearetotal400 employeesin the organisation, find the number ofofficers.",
+    "question": "The average monthly salary of employees, consisting of officers and workers, of an organisation is ` 3000. The average salary of an officer is`10,000 while that of a worker is `2000 per month. If there are total 400 employees in the organisation, find the number of officers.",
     "options": [
       "60",
       "50",
@@ -27843,7 +27843,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 38,
     "kind": "Practice",
-    "question": "Amangains10%bysellingacertainarticleforacertainprice. Ifhesellsit atdoubletheprice,then theprofitmadeis:",
+    "question": "A man gains 10% by selling a certain article for a certain price. If he sells it at double the price, then the profit made is:",
     "options": [
       "120%",
       "60%",
@@ -27859,7 +27859,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 39,
     "kind": "Practice",
-    "question": "A 4 cm cube is cut into 1 cm cubes. Find the percentage decreasein surfacearea.",
+    "question": "A 4 cm cube is cut into 1 cm cubes. Find the percentage decrease in surface area.",
     "options": [
       "200%",
       "94%",
@@ -27875,7 +27875,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 40,
     "kind": "Practice",
-    "question": "In whattimewill`500give`50asinterestatthe rateof5% per annum on simpleinterest ?",
+    "question": "In what time will`500 give`50 as interest at the rate of 5% per annum on simple interest ?",
     "options": [
       "2 years",
       "3 years",
@@ -27891,7 +27891,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 41,
     "kind": "Practice",
-    "question": "What is themissing figurein the expression given below? 1 7 9 7 9 7 9 7 * 7 16 7 16 = ´ + ´ - ´",
+    "question": "What is the missing figure in the expression given below? 1 7 9 7 9 7 9 7 * 7 16 7 16 = ´ + ´ - ´",
     "options": [
       "1",
       "7",
@@ -27907,7 +27907,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 42,
     "kind": "Practice",
-    "question": "IftheratioofboystogirlsinaclassisBandtheratioofgirls toboys isG, then 3 (B+G) is:",
+    "question": "If the ratio of boys to girls in a classis Bandtheratioofgirls to boys is G, then 3 (B+G) is:",
     "options": [
       "equal to 3",
       "less than 3",
@@ -27923,7 +27923,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 43,
     "kind": "Practice",
-    "question": "Inamixtureof45litres,theratioofmilkand wateris4 :1. Howmuch water must beadded tomakethe mixtureratio 3:2?",
+    "question": "In a mixture of 45 litres, the ratio of milk and water is 4 :1. How much water must be added to make the mixture ratio 3:2?",
     "options": [
       "72litres",
       "24litres",
@@ -27939,7 +27939,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 44,
     "kind": "Practice",
-    "question": "Two men starting from the same place walk at the rate of 5km/h and5.5km/h respectively. What timewill theytake tobe 8.5km apart, iftheywalk inthe samedirection?",
+    "question": "Two men starting from the same place walk at the rate of 5 km/h and 5.5 km/h respectively. What time will they take to be 8.5 km apart, if they walk in the same direction?",
     "options": [
       "16h",
       "8h30min",
@@ -27955,7 +27955,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 45,
     "kind": "Practice",
-    "question": "If the cost of 12 pencils is equal to the selling price of 10 pencils, theprofit percent in the transaction is :",
+    "question": "If the cost of 12 pencils is equal to the selling price of 10 pencils, the profit percent in the transaction is :",
     "options": [
       "1 16 % 3",
       "% 2 1 22",
@@ -28099,7 +28099,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 54,
     "kind": "Practice",
-    "question": "YesterdayI sawan ice cube which had alreadymelted due to heat of a nearbyfurnace.",
+    "question": "Yesterday I saw an ice cube which had alreadymelted due to heat of a nearbyfurnace.",
     "options": [
       "Always",
       "Never",
@@ -28147,7 +28147,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 57,
     "kind": "Practice",
-    "question": "Amirroralways",
+    "question": "A mirror always",
     "options": [
       "Retracts",
       "Distorts",
@@ -28179,7 +28179,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 59,
     "kind": "Practice",
-    "question": "Statement: \"Ifyoutroubleme,Iwillslapyou.\"-Amother warnsher child. Assumptions: I. With thewarning, thechild maystop troubling her. II. Allchildrenarebasicallynaughty.",
+    "question": "Statement: \"If you trouble me, Iwillslapyou.\"-A mother warns her child. Assumptions: I. With the warning, the child maystop troubling her. II. All children are basically naughty.",
     "options": [
       "OnlyassumptionI isimplicit",
       "OnlyassumptionIIisimplicit",
@@ -28195,7 +28195,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 60,
     "kind": "Practice",
-    "question": "Statement: The State government has decided to appoint four thousand primary school teachers during the next fi- nancialyear. Assumptions: I. There are enough schools in the state to accommo- date four thousand additional primary school teach- ers. II. Theeligiblecandidates maynot beinterested toapply asthegovernmentmaynotfinallyappointsuch alarge number ofprimaryschoolteachers.",
+    "question": "Statement: The State government has decided to appoint four thousand primary school teachers during the next fi- nancialyear. Assumptions: I. There are enough schools in the state to accommo- date four thousand additional primary school teach- ers. II. The eligible candidates may not be interested to apply as the government may not finally appoint such a large number of primary schoolteachers.",
     "options": [
       "OnlyassumptionI isimplicit",
       "OnlyassumptionIIisimplicit",
@@ -28211,7 +28211,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 61,
     "kind": "Practice",
-    "question": "QuestionFigure : Answer Figures:",
+    "question": "Question Figure : Answer Figures:",
     "options": [
       "A",
       "B",
@@ -28227,7 +28227,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 62,
     "kind": "Practice",
-    "question": "QuestionFigure : Answer Figures:",
+    "question": "Question Figure : Answer Figures:",
     "options": [
       "A",
       "B",
@@ -28243,7 +28243,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 63,
     "kind": "Practice",
-    "question": "QuestionFigure : Answer Figures:",
+    "question": "Question Figure : Answer Figures:",
     "options": [
       "A",
       "B",
@@ -28259,7 +28259,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 64,
     "kind": "Practice",
-    "question": "Questionfigure AnswerFigure (a) (b) (c) (d) Practice Set - 5 65. Question Figure : ? Answer Figures:",
+    "question": "Questionfigure Answer Figure (a) (b) (c) (d) Practice Set - 5 65. Question Figure : ? Answer Figures:",
     "options": [
       "A",
       "B",
@@ -28531,7 +28531,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 81,
     "kind": "Practice",
-    "question": "HiuenTsangvisitedthePallavakingdomduringthereignof?",
+    "question": "Hiuen Tsangvisitedthe Pallavakingdomduringthereignof?",
     "options": [
       "NarasimhavarmanI",
       "MahendravarmanI",
@@ -28547,7 +28547,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 82,
     "kind": "Practice",
-    "question": "Thefirstsermon ofBuddhamadeat Saranath iscalled",
+    "question": "The first sermon of Buddhamadeat Saranath is called",
     "options": [
       "DharmachakraParivartan",
       "DharmaSansthapan",
@@ -28595,7 +28595,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 85,
     "kind": "Practice",
-    "question": "Whofounded theFortWilliam College at Calcutta?",
+    "question": "Who founded the Fort William College at Calcutta?",
     "options": [
       "LordCornwallis",
       "LordEllenborough",
@@ -28611,7 +28611,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 86,
     "kind": "Practice",
-    "question": "Whoabolished theDual Government ofBengal?",
+    "question": "Who abolished the Dual Government of Bengal?",
     "options": [
       "Cornwallis",
       "RobertClive",
@@ -28643,7 +28643,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 88,
     "kind": "Practice",
-    "question": "Which comet appears every76 years?",
+    "question": "Which comet appears every 76 years?",
     "options": [
       "Halley’s",
       "Holme’s",
@@ -28659,7 +28659,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 89,
     "kind": "Practice",
-    "question": "Thewaterfall‘Victoria’isassociatedwith theriver",
+    "question": "The waterfall‘Victoria’is associated with the river",
     "options": [
       "Amazon",
       "Missouri",
@@ -28675,7 +28675,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 90,
     "kind": "Practice",
-    "question": "Which one of the following rights has been described by Dr.Ambedkar as'The heart and soulofthe constitution'?",
+    "question": "Which one of the following rights has been described by Dr. Ambedkar as'The heart and soul of the constitution'?",
     "options": [
       "RightsofEquality",
       "Righttofreedom",
@@ -28691,7 +28691,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 91,
     "kind": "Practice",
-    "question": "Theelectricchargeisstored in a device called (a) Inductor (b) Capacitor (c) Resister (d) Transformer Practice Set - 5 92. The folk dance‘Chhau’ belongs to (a) Odisha (b) Uttarakhand (c) Jharkhand (d) Assam 93. Whichcountryis thewinner ofDavis Cup-2019? (a) Serbia (b) USA (c) Spain (d) Russia 94. Whoamongthefollowingplayers has receivedtheArjuna Awardin2019? (a) AjayThakur (b) MaryKom (c) M SDhoni (d) SardarSingh 95. Dr. APJ Abdul Kalam was formally conferred the title of HonoraryProfessor bywhich of the following university? (a) ShanghaiUniversity (b) University of Hong Kong (c) PekingUniversity (d) Tsinghua University 96. RichardFlanaganrecentlywonManBookerPrizeforwhich of the following book? (a) TheNarrowRoad totheDeep North (b) The Sound of OneHand Clapping (c) Death ofaRiver Guide (d) TheUnknown Terrorist 97. PatrickMadianohasbeenawardedwithNobelPrizeinwhich of the following category? (a) Medicine (b) Economics (c) Physics (d) Literature 98. Fertilizationoccursnormallyinthe (a) Cervix (b) Vagina (c) Fallopian tube (d) Uterus 99. Which oneofthefollowing correctlydescribesAGNI ? (a) Afighter plane (b) Aversatiletank (c) Along-rangemissile (d) Along-range gun 100. According to a resolution adopted by the United Nations GeneralAssembly, ‘InternationalDayofPeace’isobserved every year on",
+    "question": "The electric charge is stored in a device called (a) Inductor (b) Capacitor (c) Resister (d) Transformer Practice Set - 5 92. The folk dance‘Chhau’ belongs to (a) Odisha (b) Uttarakhand (c) Jharkhand (d) Assam 93. Which country is the winner of Davis Cup-2019? (a) Serbia (b) USA (c) Spain (d) Russia 94. Who among the following players has received the Arjuna Award in 2019? (a) A jay Thakur (b) Mary Kom (c) M S Dhoni (d) Sardar Singh 95. Dr. APJ Abdul Kalam was formally conferred the title of Honorary Professor by which of the following university? (a) Shanghai University (b) University of Hong Kong (c) Peking University (d) Tsinghua University 96. Richard Flanaganrecentlywon Man Booker Prizeforwhich of the following book? (a) The Narrow Road to the Deep North (b) The Sound of One Hand Clapping (c) Death of a River Guide (d) The Unknown Terrorist 97. Patrick Madianohasbeenawardedwith Nobel Prizeinwhich of the following category? (a) Medicine (b) Economics (c) Physics (d) Literature 98. Fertilizationoccursnormallyinthe (a) Cervix (b) Vagina (c) Fallopian tube (d) Uterus 99. Which one of the following correctly describes AGNI ? (a) A fighter plane (b) A versatile tank (c) Along-range missile (d) Along-range gun 100. According to a resolution adopted by the United Nations General Assembly, ‘International Dayof Peace’is observed every year on",
     "options": [
       "September1",
       "September14",
@@ -28723,7 +28723,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 93,
     "kind": "Practice",
-    "question": "Whichcountryis thewinner ofDavis Cup-2019?",
+    "question": "Which country is the winner of Davis Cup-2019?",
     "options": [
       "Serbia",
       "USA",
@@ -28739,7 +28739,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 94,
     "kind": "Practice",
-    "question": "Whoamongthefollowingplayers has receivedtheArjuna Awardin2019?",
+    "question": "Who among the following players has received the Arjuna Award in 2019?",
     "options": [
       "AjayThakur",
       "MaryKom",
@@ -28755,7 +28755,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 95,
     "kind": "Practice",
-    "question": "Dr. APJ Abdul Kalam was formally conferred the title of HonoraryProfessor bywhich of the following university?",
+    "question": "Dr. APJ Abdul Kalam was formally conferred the title of Honorary Professor by which of the following university?",
     "options": [
       "ShanghaiUniversity",
       "University of Hong Kong",
@@ -28771,7 +28771,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 96,
     "kind": "Practice",
-    "question": "RichardFlanaganrecentlywonManBookerPrizeforwhich of the following book?",
+    "question": "Richard Flanaganrecentlywon Man Booker Prizeforwhich of the following book?",
     "options": [
       "TheNarrowRoad totheDeep North",
       "The Sound of OneHand Clapping",
@@ -28787,7 +28787,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 97,
     "kind": "Practice",
-    "question": "PatrickMadianohasbeenawardedwithNobelPrizeinwhich of the following category?",
+    "question": "Patrick Madianohasbeenawardedwith Nobel Prizeinwhich of the following category?",
     "options": [
       "Medicine",
       "Economics",
@@ -28819,7 +28819,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 99,
     "kind": "Practice",
-    "question": "Which oneofthefollowing correctlydescribesAGNI ?",
+    "question": "Which one of the following correctly describes AGNI ?",
     "options": [
       "Afighter plane",
       "Aversatiletank",
@@ -28835,7 +28835,7 @@ const questionSet18: AfcatQuestion[] = [
     "source": "Practice Set 5",
     "number": 100,
     "kind": "Practice",
-    "question": "According to a resolution adopted by the United Nations GeneralAssembly, ‘InternationalDayofPeace’isobserved every year on",
+    "question": "According to a resolution adopted by the United Nations General Assembly, ‘International Dayof Peace’is observed every year on",
     "options": [
       "September1",
       "September14",
