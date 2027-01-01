@@ -5,6 +5,7 @@ export type AfcatQuestion = {
   number: number;
   kind: "PYQ" | "Practice";
   question: string;
+  figure?: string;
   options: string[];
   subject?: string;
   sourcePage?: number;
@@ -7497,7 +7498,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 68,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Some scholars, while exploring the forests of America, discovered some buildings that were in ruins. These buildings were (68) ______ ruined by encroaching forest. They were remnants of a (69) ______ civilization. The scholars got interested. They excavated more and discovered (70) ______ their utmost surprise the remains of a flourishing civilization—the Mayas as they named it. Choose the word for blank (68).",
     "options": [
       "reasonably",
       "surely",
@@ -7513,7 +7514,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 69,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Some scholars, while exploring the forests of America, discovered some buildings that were in ruins. These buildings were (68) ______ ruined by encroaching forest. They were remnants of a (69) ______ civilization. The scholars got interested. They excavated more and discovered (70) ______ their utmost surprise the remains of a flourishing civilization—the Mayas as they named it. Choose the word for blank (69).",
     "options": [
       "great",
       "invisible",
@@ -7529,7 +7530,7 @@ const questionSet5: AfcatQuestion[] = [
     "source": "2019 I",
     "number": 70,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Some scholars, while exploring the forests of America, discovered some buildings that were in ruins. These buildings were (68) ______ ruined by encroaching forest. They were remnants of a (69) ______ civilization. The scholars got interested. They excavated more and discovered (70) ______ their utmost surprise the remains of a flourishing civilization—the Mayas as they named it. Choose the word for blank (70).",
     "options": [
       "at",
       "for",
@@ -9949,7 +9950,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 21,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Three of the words below are in the same classification; one does not belong. Choose the odd word.",
     "options": [
       "Parsley",
       "Basil",
@@ -9965,7 +9966,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 22,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Three of the words below are in the same classification; one does not belong. Choose the odd word.",
     "options": [
       "Tulip",
       "Rose",
@@ -9981,7 +9982,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 23,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Three of the words below are in the same classification; one does not belong. Choose the odd word.",
     "options": [
       "Rye",
       "Sourdough",
@@ -9997,7 +9998,7 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 24,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Three of the words below are in the same classification; one does not belong. Choose the odd word.",
     "options": [
       "Scythe",
       "Knife",
@@ -10013,12 +10014,12 @@ const questionSet7: AfcatQuestion[] = [
     "source": "2020 I",
     "number": 25,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Three of the words below are in the same classification; one does not belong. Choose the odd word.",
     "options": [
       "Biology",
       "Chemistry",
       "Theology",
-      "Zoology DIRECTION (Qs. 26-29): In each of the following questions , select the related word/letter/figure from the given alternatives."
+      "Zoology"
     ],
     "subject": "Other subject",
     "sourcePage": 2
@@ -11679,7 +11680,8 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 29,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Three of the four figures are similar in some way and one is different. Select the odd figure.",
+    "figure": "/question-figures/afcat-2021-q29.png",
     "options": [
       "A",
       "Z",
@@ -11695,7 +11697,8 @@ const questionSet8: AfcatQuestion[] = [
     "source": "2021",
     "number": 30,
     "kind": "PYQ",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Three of the four figures are similar in some way and one is different. Select the odd figure.",
+    "figure": "/question-figures/afcat-2021-q30.png",
     "options": [
       "A",
       "B",
@@ -19321,7 +19324,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 6,
     "kind": "PYQ",
-    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The narrative presents an <u>archetypal</u> hero whose journey conforms precisely to established mythic patterns rather than deviating into idiosyncratic or experimental forms of character is ation.",
+    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The narrative presents an <u>archetypal</u> hero whose journey conforms precisely to established mythic patterns rather than deviating into idiosyncratic or experimental forms of characterisation.",
     "options": [
       "fortuitous",
       "anomalous",
@@ -20442,6 +20445,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 76,
     "kind": "PYQ",
     "question": "A dice has its faces named by two letters (P, Z), two numbers (2, 7) and two symbols (µ, Ω). Two positions of the same dice are given below. Which face is opposite to face µ?",
+    "figure": "/question-figures/afcat-2026-q76.png",
     "options": [
       "P",
       "2",
@@ -20474,6 +20478,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 78,
     "kind": "PYQ",
     "question": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series.",
+    "figure": "/question-figures/afcat-2026-q78.png",
     "options": [
       "A",
       "B",
@@ -20490,6 +20495,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 79,
     "kind": "PYQ",
     "question": "A dice has its faces marked by digits 1, 2, 5, 6, 8 and 9. Three positions of the dice are given below. One of the faces in the second image of the dice is masked by '#'. Which of the following statements is/are true? I) The product of the values of ‘#’ and the side opposite to it is 54. II) The sum of the values of ‘#’ and the side opposite to ‘6’ is a prime number. III) The square root of the sum of all the sides adjacent to ‘#’ gives a rational number.",
+    "figure": "/question-figures/afcat-2026-q79.png",
     "options": [
       "Both II and III",
       "Only II",
@@ -20506,6 +20512,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 80,
     "kind": "PYQ",
     "question": "Study the given pattern carefully and select the number that is the product of P and Q. (Different operations when performed on the two numbers given in each of the sectors in figure X yield the same result P. Similarly, different operations when performed on the two numbers given in each of the sectors in figure Y yield the same result Q.)",
+    "figure": "/question-figures/afcat-2026-q80.png",
     "options": [
       "54",
       "40",
@@ -20570,6 +20577,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 84,
     "kind": "PYQ",
     "question": "Study the given pattern carefully and select the letters that can replace the symbols in the last figure.",
+    "figure": "/question-figures/afcat-2026-q84.png",
     "options": [
       "$ = U, % = Q, @ = O",
       "$ = V, % = P, @ = O",
@@ -20618,6 +20626,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 87,
     "kind": "PYQ",
     "question": "This question contains three categories. These categories may or may not be linked to one another. Each category may fit into one of the diagrams given below in the options. Select the diagram which most aptly represents the relationship among the given categories. Prime numbers, Even numbers, Perfect squares",
+    "figure": "/question-figures/afcat-2026-q87.png",
     "options": [
       "A",
       "B",
@@ -20682,6 +20691,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 91,
     "kind": "PYQ",
     "question": "Three of the following four figures are alike in a certain way and thus form a group. Which figure DOES NOT belong to that group?",
+    "figure": "/question-figures/afcat-2026-q91.png",
     "options": [
       "A",
       "D",
@@ -20698,6 +20708,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 92,
     "kind": "PYQ",
     "question": "From the given options, select the option in which the dots can be placed in the same way as shown in the question figure below.",
+    "figure": "/question-figures/afcat-2026-q92.png",
     "options": [
       "A",
       "B",
@@ -20714,6 +20725,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 93,
     "kind": "PYQ",
     "question": "In the given diagram, the square represents Technicians, the triangle represents Botanists, the circle represents Managers, and the pentagon represents Physicists. A research institute plans to recruit personnel for various positions based on the following criteria. (i) Managers who are also Botanists but not Technicians (ii) Technicians who are either Botanists or Physicists but not Managers. Find the number of people in the Venn diagram who are eligible according to the criteria.",
+    "figure": "/question-figures/afcat-2026-q93.png",
     "options": [
       "35",
       "54",
@@ -20762,6 +20774,7 @@ const questionSet13: AfcatQuestion[] = [
     "number": 96,
     "kind": "PYQ",
     "question": "Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.",
+    "figure": "/question-figures/afcat-2026-q96.png",
     "options": [
       "A",
       "B",
@@ -22445,7 +22458,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 1,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Auctions are public (1) of goods, conducted by an (2) auctioneer. He encourages buyers to (3) higher prices and finally names the (4) bidder as the buyer of the goods. This is called ‘knocking down’ the goods, for when the bidding ends the auctioneer (5) a small hammer on a table in front of him. Choose the word for blank (1).",
     "options": [
       "sale",
       "marketing",
@@ -22461,7 +22474,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 2,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Auctions are public (1) of goods, conducted by an (2) auctioneer. He encourages buyers to (3) higher prices and finally names the (4) bidder as the buyer of the goods. This is called ‘knocking down’ the goods, for when the bidding ends the auctioneer (5) a small hammer on a table in front of him. Choose the word for blank (2).",
     "options": [
       "authoritative",
       "allowed",
@@ -22477,7 +22490,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 3,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Auctions are public (1) of goods, conducted by an (2) auctioneer. He encourages buyers to (3) higher prices and finally names the (4) bidder as the buyer of the goods. This is called ‘knocking down’ the goods, for when the bidding ends the auctioneer (5) a small hammer on a table in front of him. Choose the word for blank (3).",
     "options": [
       "bid",
       "buy",
@@ -22493,7 +22506,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 4,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Auctions are public (1) of goods, conducted by an (2) auctioneer. He encourages buyers to (3) higher prices and finally names the (4) bidder as the buyer of the goods. This is called ‘knocking down’ the goods, for when the bidding ends the auctioneer (5) a small hammer on a table in front of him. Choose the word for blank (4).",
     "options": [
       "smartest",
       "highest",
@@ -22509,7 +22522,7 @@ const questionSet15: AfcatQuestion[] = [
     "source": "Practice Set 2",
     "number": 5,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Auctions are public (1) of goods, conducted by an (2) auctioneer. He encourages buyers to (3) higher prices and finally names the (4) bidder as the buyer of the goods. This is called ‘knocking down’ the goods, for when the bidding ends the auctioneer (5) a small hammer on a table in front of him. Choose the word for blank (5).",
     "options": [
       "bangs",
       "thrashes",
@@ -25007,7 +25020,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 61,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Find the odd letter group from the alternatives.",
     "options": [
       "LPXOY",
       "RQST",
@@ -25023,7 +25036,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 62,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Find the odd number pair from the alternatives.",
     "options": [
       "14-16",
       "56-64",
@@ -25071,7 +25084,7 @@ const questionSet16: AfcatQuestion[] = [
     "source": "Practice Set 3",
     "number": 65,
     "kind": "Practice",
-    "question": "Refer to the original paper for the figure-based question.",
+    "question": "Find the odd word from the alternatives.",
     "options": [
       "Pathology",
       "Geology",
