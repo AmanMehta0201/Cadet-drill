@@ -19321,7 +19321,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 6,
     "kind": "PYQ",
-    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The narrative presents an archetypal hero whose journey conforms precisely to established mythic patterns rather than deviating into idiosyncratic or experimental forms of character is ation.",
+    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The narrative presents an <u>archetypal</u> hero whose journey conforms precisely to established mythic patterns rather than deviating into idiosyncratic or experimental forms of character is ation.",
     "options": [
       "fortuitous",
       "anomalous",
@@ -19481,7 +19481,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 16,
     "kind": "PYQ",
-    "question": "In the following question, out of the given alternatives, choose the best one which expresses the synonym of the underlined word. The tribunal dismissed the preliminary indictment after the emergence of exculpatory evidence, whose probative force effectively dismantled the prosecution’s circumstantial narrative and undermined its inferential coherence.",
+    "question": "In the following question, out of the given alternatives, choose the best one which expresses the synonym of the underlined word. The tribunal dismissed the preliminary indictment after the emergence of exculpatory evidence, whose <u>probative</u> force effectively dismantled the prosecution’s circumstantial narrative and undermined its inferential coherence.",
     "options": [
       "Tendentious",
       "Premonitory",
@@ -19577,7 +19577,7 @@ const questionSet13: AfcatQuestion[] = [
     "source": "2026 Candidate Response",
     "number": 22,
     "kind": "PYQ",
-    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The researcher responded with notable alacrity to methodological criticism, demonstrating an eagerness that contrasted sharply with the usual deliberative pace of academic revision.",
+    "question": "In the following sentence, choose the option that expresses the antonym of the underlined word. The researcher responded with notable <u>alacrity</u> to methodological criticism, demonstrating an eagerness that contrasted sharply with the usual deliberative pace of academic revision.",
     "options": [
       "disinclination",
       "buoyancy",
